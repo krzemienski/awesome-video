@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "Importly",
+      "description": "An API that turns any video or audio link into downloadable files, transcripts, and metadata, delivered to your own storage. Built for use from servers and backend pipelines.",
+      "homepage": "https://www.importly.io",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video",
+        "audio",
+        "transcription",
+        "metadata",
+        "api"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
