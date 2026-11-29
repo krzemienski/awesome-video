@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "Destiny",
+      "homepage": "https://github.com/karany97/destiny",
+      "description": "Native Apple Silicon studio combining ProRes NLE color scopes, 48 kHz audio DAW, C2PA provenance inspection, and MIT verification tools.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video",
+        "prores",
+        "audio",
+        "c2pa",
+        "macos"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
