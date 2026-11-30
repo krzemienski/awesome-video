@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "clipyouredit",
+      "homepage": "https://clipyouredit.com",
+      "description": "A browser-based video trimmer built on ffmpeg.wasm. Straight cuts are lossless stream copies, with a frame-accurate re-encode option, plus crop, rotate, loop and MOV to MP4 remux, all without uploading the file.",
+      "category": [
+        "encoding-tools"
+      ],
+      "tags": [
+        "ffmpeg",
+        "video-editing",
+        "lossless-cutting",
+        "webassembly",
+        "browser"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
