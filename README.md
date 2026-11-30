@@ -1032,6 +1032,7 @@
 - [media-converter (M1XZG)](https://github.com/M1XZG/media-converter) - Self-hosted web-UI media converter with GPU acceleration (NVENC/AMF/QSV), Docker-ready, supports batch resolution upscaling and audio extraction.
 - [unifi-protect-remux](https://github.com/petergeneric/unifi-protect-remux) - Niche true-remux tool converting proprietary Ubiquiti UniFi Protect.ubv camera format to MP4 without re-encoding.
 - [wo-video-converter](https://github.com/thurti/wo-video-converter) - Offline browser-based video converter powered by FFmpeg-WebAssembly, no server upload required.
+- [Offline GIF Editor](https://offlinegifeditor.com/) - 100% browser-local GIF89a, APNG, WebP, and MP4 editor and converter with strict frame disposal compositing and zero server uploads.
 
 ### Audio Analysis & Processing
 
