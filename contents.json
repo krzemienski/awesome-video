@@ -2620,6 +2620,21 @@
       ]
     },
     {
+      "title": "LOLS IRL",
+      "description": "LOLS IRL is an Android app for IRL live streaming over SRT, RTMP and RTMPS. It can bond Wi-Fi and cellular into one stream with srtla, the link aggregation protocol used by BELABOX, so the stream keeps going if one network drops.",
+      "homepage": "https://irl.lols.gg",
+      "category": [
+        "protocols-transport"
+      ],
+      "tags": [
+        "SRT",
+        "SRTLA",
+        "Android",
+        "mobile streaming",
+        "live streaming"
+      ]
+    },
+    {
       "title": "Haivision SRT Gateway",
       "description": "A cloud-based service by Haivision that acts as a video router, protocol converter, and stream duplicator. The SRT Gateway facilitates secure and reliable video transport across different networks and protocols, enhancing the flexibility of video streaming workflows.",
       "homepage": "https://www.haivision.com/products/srt-secure-reliable-transport/",
