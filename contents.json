@@ -30619,6 +30619,22 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "Offline GIF Editor",
+      "homepage": "https://offlinegifeditor.com",
+      "description": "Browser-local GIF89a, APNG, WebP, and MP4 editor and converter with frame-level disposal compositing and zero server uploads.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "gif",
+        "apng",
+        "webp",
+        "mp4",
+        "converter",
+        "browser-tools"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
