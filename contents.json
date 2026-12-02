@@ -30619,6 +30619,22 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "mp4mini",
+      "description": "Free browser-based video compressor that shrinks MP4 and other videos to an exact target file size in MB locally using WebCodecs and FFmpeg, with no uploads or watermarks.",
+      "homepage": "https://mp4mini.com/",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video",
+        "compression",
+        "mp4",
+        "webcodecs",
+        "ffmpeg",
+        "browser"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
