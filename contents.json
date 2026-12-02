@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "videolighting",
+      "homepage": "https://github.com/geosigno/videolighting",
+      "description": "JavaScript library that reads the colors along the edges of a video and uses them for a halo around the player, an ambient background or CSS theme variables.",
+      "category": [
+        "web-players"
+      ],
+      "tags": [
+        "html5",
+        "video",
+        "javascript",
+        "react",
+        "ambient"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
