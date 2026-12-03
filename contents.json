@@ -24440,6 +24440,20 @@
       ]
     },
     {
+      "title": "FootageFix",
+      "homepage": "https://github.com/lelanddutcher/video-file-repair",
+      "description": "Free, open-source app and command-line tool that repairs a corrupted MP4 or MOV file by rebuilding its missing index, with no re-encoding.",
+      "tags": [
+        "video-recovery",
+        "file-repair",
+        "mp4",
+        "mov"
+      ],
+      "category": [
+        "media-tools"
+      ]
+    },
+    {
       "title": "Natron",
       "homepage": "https://natron.fr/",
       "description": "A free and open source node-based compositing software, similar to After Effects or Nuke, for visual effects and motion graphics.",
