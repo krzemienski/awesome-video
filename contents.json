@@ -30620,6 +30620,22 @@
         "encoding"
       ]
     }
+,
+    {
+      "title": "VideoTranslator.org",
+      "description": "Web-based video subtitle translator and bilingual caption editor supporting uploads up to 2 hours across 31 languages, with SRT/VTT/ASS export, burned-in or soft-muxed MP4 rendering, and a standalone SRT/VTT subtitle file translator.",
+      "homepage": "https://videotranslator.org",
+      "category": [
+        "subtitles-captions"
+      ],
+      "tags": [
+        "subtitles",
+        "captions",
+        "translation",
+        "srt",
+        "localization"
+      ]
+    }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
 }
