@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "ClipVault",
+      "description": "Open-source Python DSP generator and browser soundboard for 48 kHz / 24-bit broadcast-standard short-form video editing sound effects (whooshes, risers, impacts, and UI clicks) designed for Premiere Pro, DaVinci Resolve, CapCut, and FFmpeg workflows.",
+      "homepage": "https://github.com/khanglvm/clipvault",
+      "category": [
+        "audio"
+      ],
+      "tags": [
+        "audio",
+        "sfx",
+        "dsp",
+        "video-editing",
+        "open-source"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
