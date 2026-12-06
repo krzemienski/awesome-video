@@ -30619,6 +30619,22 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "ffmpeg-vertical-video",
+      "description": "Tested FFmpeg commands for 9:16 vertical video for TikTok, Instagram Reels, YouTube Shorts and Facebook Reels: 16:9 to 9:16, export settings, captions inside the safe zone, compressing to a file size and setting the loudness. CI runs each command word for word on generated clips and checks the output with ffprobe and the decoded pixels.",
+      "homepage": "https://github.com/viewgum/ffmpeg-vertical-video",
+      "category": [
+        "ffmpeg"
+      ],
+      "tags": [
+        "ffmpeg",
+        "vertical video",
+        "9:16",
+        "short-form",
+        "captions",
+        "command-line"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
