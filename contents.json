@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "OmniShotCut",
+      "description": "NeurIPS 2026 shot boundary detector that also finds gradual transitions and sudden jumps, for any video including anime.",
+      "homepage": "https://github.com/UVA-Computer-Vision-Lab/OmniShotCut",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "shot boundary detection",
+        "scene detection",
+        "video segmentation",
+        "deep learning",
+        "anime"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
