@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "hardsub-check-mcp",
+      "description": "Zero-dependency Node.js CLI and MCP server that inspects video containers with ffprobe/ffmpeg to distinguish removable soft subtitle tracks from burned-in hardsubs, generating lossless cleanup and 3-frame QA commands.",
+      "homepage": "https://github.com/Nuco1231231321/hardsub-check-mcp",
+      "category": [
+        "subtitles-captions"
+      ],
+      "tags": [
+        "subtitles",
+        "hardsubs",
+        "ffmpeg",
+        "mcp",
+        "cli"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
