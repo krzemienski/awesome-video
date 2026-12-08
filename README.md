@@ -360,6 +360,7 @@
 - [Transcoding FFmpeg](https://github.com/LordCrainer/transcoding_ffmpeg) - Transcoding video usando FFmpeg.
 - [Use of Look-Up Tables (LUTs) in FFmpeg](https://downloads.bbc.co.uk/rd/pubs/papers/HDR/BBC_HDRTV_Use_of_LUTs_FFmpeg.pdf) - How to use luts with FFmpeg for converting between differnt hdr encodes.
 - [Useful FFmpeg Commands](https://github.com/mitio/useful-ffmpeg-commands) - A collection of FFmpeg commands taken from practice.
+- [Vertical 9:16 FFmpeg Layout Wrapper](https://github.com/xxrenzhe/ai-video-clipper-benchmark) - MIT-licensed Python/FFmpeg script and filter_complex recipes for converting 16:9 widescreen videos into 9:16 vertical clips (Title Bar, Blur Fill, Center Crop) while preserving slides and HUDs.
 - [VP9 Dash](https://github.com/Eyevinn/vp9-dash) - FFmpeg wrapper script to create VP9 MPEG-DASH packages.
 - [x264 FFmpeg Options Guide - Linux Encoding](https://sites.google.com/site/linuxencoding/x264-ffmpeg-mapping) - Reference guide mapping x264 encoder options to FFmpeg parameters for video encoding on Linux systems.
 - [Xabe.FFmpeg](https://github.com/tomaszzmuda/Xabe.FFmpeg) - A.NET Standard wrapper for FFmpeg, enabling developers to compose and execute FFmpeg commands in C# with a fluent interface.
