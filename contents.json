@@ -1168,6 +1168,20 @@
       ]
     },
     {
+      "title": "Shortsy SRT Subtitle Editor",
+      "description": "Browser-local SRT and WebVTT subtitle editor, bulk timecode shifter, and format converter with zero server uploads or signup.",
+      "homepage": "https://shortsyflow.com/tools/srt-subtitle-generator",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "subtitling",
+        "captioning",
+        "webvtt",
+        "video editing"
+      ]
+    },
+    {
       "title": "LEXI AI-Powered Captioning Toolkit",
       "description": "The LEXI AI-Powered Captioning Toolkit leverages AI advancements to provide a comprehensive suite covering live and recorded captioning, translation, display, archiving, and search. It includes LEXI Automatic Captioning, delivering AI-powered automatic captions with quality rivalling human captions at a fraction of the cost. LEXI Recorded makes captioning recorded content quick and easy with fully automated, fast turnaround times. LEXI Translate offers efficient and cost-effective solutions for global reach through automatic translation. LEXI Local provides on-premises solutions for live, automatic captions, ensuring elevated security and greater control. LEXI Library offers a caption archive and search tool for easy viewing, searching, editing, and archiving of live captions.",
       "homepage": "https://www.ai-media.tv/knowledge-hub/insights/free-captioning-tools/",
