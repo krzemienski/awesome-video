@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "Olicast",
+      "description": "Cloud playout service that runs a scheduled 24/7 linear channel from the browser, with live inputs (RTMP, SRT, HLS), on-screen graphics, and HLS output to a web player alongside YouTube and other RTMP destinations.",
+      "homepage": "https://olicast.tv",
+      "category": [
+        "infrastructure-delivery"
+      ],
+      "tags": [
+        "cloud playout",
+        "linear channel",
+        "24/7 streaming",
+        "HLS",
+        "SCTE-35"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
