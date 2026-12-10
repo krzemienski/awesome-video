@@ -472,6 +472,7 @@
 - [open-streamer](https://github.com/ntt0601zcoder/open-streamer) - Go live streaming server with in-process libavcodec ABR transcoding and full-GPU pipeline (NVDEC→scale_cuda→NVENC), 1×decode + N×encode fan-out to HLS/DASH.
 - [RTSP Stream](https://github.com/Roverr/rtsp-stream) - Out of box solution for RTSP - HLS live stream transcoding. Makes RTSP easy to play in browsers.
 - [StreamPack - Multiprotocol live streaming broadcaster libraries for Android](https://github.com/ThibaultBee/StreamPack) - StreamPack is a lightweight, high-performance toolkit for building streaming video processing pipelines on Android. It provides reusable components for frame sources, transformations, encoding, and output, making it easy to develop efficient real-time video applications with a modular and composable architecture.
+- [webcodecs-3d-demo](https://github.com/AIsuyue/webcodecs-3d-demo) - Zero-WebGL Canvas 2D 3D perspective screen recorder and local 720p30 H.264 MP4 exporter powered by WebCodecs and mediabunny.
 
 ### Scripting & Automation Tools
 

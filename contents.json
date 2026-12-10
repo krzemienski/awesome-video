@@ -30619,6 +30619,22 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "webcodecs-3d-demo",
+      "description": "Zero-WebGL Canvas 2D 3D perspective screen recorder and local 720p30 H.264 MP4 exporter powered by WebCodecs and mediabunny.",
+      "homepage": "https://github.com/AIsuyue/webcodecs-3d-demo",
+      "category": [
+        "encoding-tools"
+      ],
+      "tags": [
+        "webcodecs",
+        "canvas",
+        "screen-recorder",
+        "mp4",
+        "h264",
+        "browser"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
