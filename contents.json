@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "Plays",
+      "description": "A video and audio player for macOS and Linux that plays many files at once, side by side, each in a block of its own. It plays HLS, DASH, RTMP and RTSP streams, HDR10, HLG and Dolby Vision with hardware decoding, text and bitmap subtitles and closed captions, and casts to Chromecast, DLNA and AirPlay devices.",
+      "homepage": "https://github.com/velocityzen/Plays",
+      "category": [
+        "players-clients"
+      ],
+      "tags": [
+        "media player",
+        "open-source",
+        "macOS",
+        "Linux",
+        "HDR"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
