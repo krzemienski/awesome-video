@@ -366,6 +366,21 @@
   ],
   "projects": [
     {
+      "title": "SRT and VTT Converter",
+      "description": "Free in-browser tool that converts subtitles between SRT and WebVTT, shifts timing earlier or later, fixes frame-rate drift (e.g. 25 to 23.976 fps) and extracts plain text. Files are processed locally and never uploaded. Open source (MIT).",
+      "homepage": "https://rentleyai.com/srt-vtt-converter/",
+      "category": [
+        "subtitles-captions"
+      ],
+      "tags": [
+        "subtitles",
+        "srt",
+        "webvtt",
+        "captions",
+        "converter"
+      ]
+    },
+    {
       "title": "MPEG Standards Documentation",
       "description": "The official repository of MPEG standards, providing comprehensive documentation on various media coding standards, including MPEG-1, MPEG-2, MPEG-4, and the latest MPEG-I. This resource is essential for developers seeking in-depth understanding and implementation details of MPEG standards.",
       "homepage": "https://www.mpeg.org/standards/",
