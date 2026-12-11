@@ -30621,9 +30621,9 @@
       ]
     },
     {
-      "title": "Rixl",
+      "title": "RIXL Media Cloud",
       "homepage": "https://rixl.com",
-      "description": "Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic optimization, analytics, and multi-language SDKs.",
+      "description": "Video hosting, adaptive HLS transcoding, image optimization, content feeds, and playback analytics with developer SDKs and global delivery.",
       "category": [
         "cloud-platforms"
       ],
