@@ -25331,6 +25331,13 @@
         "web-players"
       ]
     },
+	{
+		"title": "M3UonWeb",
+		"homepage": "https://github.com/Mark44928/M3UonWeb",
+		"description": "Dependency-free browser PWA that plays user-supplied M3U/M3U8 and DASH playlists (file, paste, URL fetch or drag & drop) with grouped channels, favorites, quality/audio/subtitle pickers, proxy fallback for CORS-blocked streams, and offline service-worker caching.",
+		"tags": ["javascript", "pwa", "hls", "dash", "m3u", "iptv", "offline"],
+		"category": ["web-players"]
+	},
     {
       "title": "CyTube",
       "homepage": "https://github.com/calzoneman/sync",
