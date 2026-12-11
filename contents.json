@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "RIXL Media Cloud",
+      "homepage": "https://rixl.com",
+      "description": "Video hosting, adaptive HLS transcoding, image optimization, content feeds, and playback analytics with developer SDKs and global delivery.",
+      "category": [
+        "cloud-platforms"
+      ],
+      "tags": [
+        "video",
+        "hls",
+        "transcoding",
+        "api",
+        "streaming"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
