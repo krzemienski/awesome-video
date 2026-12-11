@@ -811,6 +811,7 @@
 - [AutoSubtitle — Whisper subtitle GUI with burn-in](https://github.com/Linwei-Chen/AutoSubtitle) - PyQt5 GUI that generates bilingual subtitles using faster-whisper and Silero VAD with LLM translation and FFmpeg burn-in/hardcode.
 - [Caption Inspector](https://github.com/Comcast/caption-inspector) - A reference decoder for Closed Captions (CEA-608 and CEA-708).
 - [CCExtractor](https://ccextractor.org) - De-facto standard open-source tool for extracting CEA-608/708 closed captions and subtitles from media files and streams.
+- [Whisper AI SRT Generator](https://whisper-ai.app/tools/srt-generator) - Browser-based AI subtitle generator for creating timecoded SRT captions from video and audio files.
 - [Ccextractor (GitHub)](https://github.com/CCExtractor/ccextractor) - CCExtractor - Official version maintained by the core team.
 - [CEA-608/708 Closed Captioning Standards](https://en.wikipedia.org/wiki/CEA-708) - The EIA-608 and EIA-708 standards define how closed captions are encoded in analog and digital television signals in the US. They are crucial for broadcast TV and cable, and understanding these can help when dealing with caption extraction or embedding in video files (e.g., in MPEG-2 or ATSC streams).
 - [Cea608 JS](https://github.com/Dash-Industry-Forum/cea608.js) - A JavaScript project designed to extract CEA-608 captions.
