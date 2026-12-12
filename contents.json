@@ -30621,9 +30621,9 @@
       ]
     },
     {
-      "title": "dubber",
+      "title": "masis-dub",
       "description": "Dubs a video into another language in the original speakers' voices, keeping the music and effects. Runs locally with Whisper and OmniVoice.",
-      "homepage": "https://github.com/masis-ai/dubber",
+      "homepage": "https://github.com/masis-ai/masis-dub",
       "category": [
         "audio"
       ],
