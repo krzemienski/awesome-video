@@ -30619,6 +30619,24 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "m314dev/m314dl",
+      "description": "Fast command-line HLS and DASH downloader in one Go binary. Decrypts CENC and cbcs in the same pass as the download, records live streams, downloads IPTV M3U lists and restreams as HLS, MPEG-TS or DASH. - m314dev/m314dl",
+      "homepage": "https://github.com/m314dev/m314dl",
+      "category": [
+        "hls"
+      ],
+      "tags": [
+        "downloader",
+        "hls",
+        "dash",
+        "m3u8",
+        "mpd",
+        "decryption",
+        "cli",
+        "golang"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
