@@ -26817,6 +26817,35 @@
       ]
     },
     {
+      "title": "Hookcut",
+      "homepage": "https://github.com/CancelYourSaas/hookcut-mcp",
+      "description": "Open source MCP server that turns long videos into captioned vertical shorts with auto-reframing, rendered locally with ffmpeg.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "shorts",
+        "captions",
+        "reframing",
+        "ffmpeg",
+        "mcp"
+      ]
+    },
+    {
+      "title": "Slidecut",
+      "homepage": "https://github.com/CancelYourSaas/slidecut-mcp",
+      "description": "Open source MCP server that renders TikTok and Instagram photo slideshows as JPEG slides, with an optional MP4 made with ffmpeg.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "slideshow",
+        "tiktok",
+        "ffmpeg",
+        "mcp"
+      ]
+    },
+    {
       "title": "Kvazaar HEVC Encoder",
       "homepage": "https://github.com/ultravideo/kvazaar",
       "description": "An open source HEVC encoder developed by Tampere University. Kvazaar is aimed at academic research and ultra HD content encoding, offering a modular codebase for experimentation with HEVC encoding algorithms while achieving competitive performance.",
