@@ -30619,6 +30619,20 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "masis-dub",
+      "description": "Dubs a video into another language in the original speakers' voices, keeping the music and effects. Runs locally with Whisper and OmniVoice.",
+      "homepage": "https://github.com/masis-ai/masis-dub",
+      "category": [
+        "audio"
+      ],
+      "tags": [
+        "dubbing",
+        "voice cloning",
+        "translation",
+        "open source"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
