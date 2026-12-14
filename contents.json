@@ -30619,6 +30619,35 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "Why your live stream is 10 to 20 seconds behind",
+      "homepage": "https://quicly.live/blog/why-is-my-stream-delayed",
+      "description": "A measurement of where an HLS live stream's delay comes from, with ffmpeg and hls.js: 19.2 s with 6-second segments, 4.2 s with 1-second segments.",
+      "category": [
+        "hls"
+      ],
+      "tags": [
+        "hls",
+        "latency",
+        "live streaming",
+        "hls.js"
+      ]
+    },
+    {
+      "title": "SRT latency in OBS, vMix and ffmpeg: what to set",
+      "homepage": "https://quicly.live/blog/srt-latency",
+      "description": "What the SRT latency value does, which unit OBS, vMix and ffmpeg expect, and which value holds up under packet loss, measured over a simulated bad link.",
+      "category": [
+        "srt"
+      ],
+      "tags": [
+        "srt",
+        "latency",
+        "obs",
+        "vmix",
+        "ffmpeg"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
