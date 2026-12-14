@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "headbop-engine",
+      "description": "Zero-dependency MIT HTML5 Canvas 2D micro-engine for BPM-synced headbop animations and clean #00FF00 chroma-key green screen overlays with deterministic renderAt(timeMs) stepping for MediaRecorder, WebCodecs, and GIF export.",
+      "homepage": "https://github.com/hyai-dev/headbop-engine",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "html5-canvas",
+        "green-screen",
+        "chroma-key",
+        "animation",
+        "webcodecs"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
