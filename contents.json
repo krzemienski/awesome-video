@@ -30619,6 +30619,22 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "Lighter",
+      "homepage": "https://github.com/416rehman/Lighter",
+      "description": "Open-source native Rust offline file compressor and converter supporting 136 video, audio, image, document, and archive formats with OS context menus, CLI, and a local web UI.",
+      "category": [
+        "ffmpeg-tools"
+      ],
+      "tags": [
+        "ffmpeg",
+        "compression",
+        "transcoding",
+        "rust",
+        "cli",
+        "cross-platform"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
