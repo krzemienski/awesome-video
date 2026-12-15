@@ -30619,6 +30619,20 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "subtitles-recut",
+      "description": "An offline Python CLI that applies source-time cuts to paired SRT tracks and flags cues crossing cut boundaries for review. It also diagnoses fixed offsets, drift, and timing steps from manually matched passages.",
+      "homepage": "https://github.com/agent-domain-platforms/subtitles-recut",
+      "category": [
+        "subtitles-captions"
+      ],
+      "tags": [
+        "subtitles",
+        "srt",
+        "python",
+        "timing"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
