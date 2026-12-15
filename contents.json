@@ -30619,6 +30619,20 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "Needle",
+      "homepage": "https://github.com/Yvsleyen00941/Needle",
+      "description": "Free, open source now playing widget for macOS that sits beside the Dock and shows the cover, title and artist of what is playing in Spotify, Apple Music or a browser tab.",
+      "tags": [
+        "macos",
+        "now playing",
+        "desktop",
+        "open source"
+      ],
+      "category": [
+        "media-tools"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
