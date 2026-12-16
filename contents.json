@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "Marly Studio",
+      "homepage": "https://marly.studio/?utm_source=github&utm_medium=referral",
+      "description": "Browser-based VOD-to-vertical clip cutter for Twitch and Kick streams or uploaded MP4/MOV files that exports 1080x1920 clips at source frame rate up to 60fps with a pick reason per clip.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video editing",
+        "streaming",
+        "clips",
+        "vertical video",
+        "twitch"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
