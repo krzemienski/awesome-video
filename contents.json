@@ -23501,6 +23501,21 @@
       ]
     },
     {
+      "title": "M3U.codes M3U Validator",
+      "homepage": "https://m3u.codes/tools/m3u-validator/",
+      "category": [
+        "quality-testing"
+      ],
+      "description": "Free in-browser validator for M3U and M3U8 playlists that reports #EXTINF syntax errors, broken quotes, malformed URLs and duplicate streams with line numbers, without uploading the file.",
+      "tags": [
+        "m3u",
+        "m3u8",
+        "validation",
+        "playlist",
+        "iptv"
+      ]
+    },
+    {
       "title": "Akamai Stream Validator",
       "homepage": "https://players.akamai.com/stream-validator",
       "category": [
