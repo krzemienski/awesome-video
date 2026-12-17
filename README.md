@@ -971,6 +971,7 @@
 
 - [AutoShot](https://github.com/wentaozhu/AutoShot) - CVPR-NAS 2023 shot boundary detection model with a NAS-optimized architecture and the new SHOT dataset (853 videos, 11,606 annotations).
 - [Comskip](https://github.com/erikkaashoek/Comskip) - Tool for automatically detecting and marking commercial breaks in recorded video content.
+- [Event-Lens](https://github.com/nazeeh111/Event-Lens) - Offline desktop app for finding events across local videos with playable evidence and reusing the same timing rules for live alerts.
 - [Katna](https://github.com/keplerlab/katna) - Pip-installable MIT library for automated keyframe extraction (LUV color-diff), video compression, and smart image cropping.
 - [LMSKE — Keyframe Extraction for Video Summarization](https://github.com/ttharden/Keyframe-Extraction-for-video-summarization) - Large-model sequential keyframe extraction pipeline combining TransNetV2 shot segmentation, CLIP features, and adaptive clustering.
 - [MKV-Chapter-Maker — auto chapters via black/silence/scene](https://github.com/optio50/MKV-Chapter-Maker) - Automatically generates MKV chapters using black-frame, silence or scene detection and writes them via mkvpropedit without re-encoding.
