@@ -29940,6 +29940,22 @@
       ]
     },
     {
+      "title": "VocalStack for OBS",
+      "homepage": "https://vocalstack.com/obs-studio-transcription-plugin/",
+      "description": "An open-source (GPL-2.0) OBS Studio plugin that adds live captions to a stream: drawn into the scene, sent as closed captions to YouTube and Twitch, saved as SRT beside recordings, and translated into up to 10 languages for viewers. Transcription runs on the VocalStack cloud service.",
+      "category": [
+        "subtitles-captions"
+      ],
+      "tags": [
+        "obs",
+        "live-captions",
+        "closed-captions",
+        "subtitles",
+        "translation",
+        "live-streaming"
+      ]
+    },
+    {
       "title": "Kaltura nginx-vod-module",
       "homepage": "https://github.com/kaltura/nginx-vod-module",
       "description": "An NGINX module for Video on Demand streaming that enables MP4 repackaging and dynamic adaptive streaming (HLS/DASH) support on Nginx servers.",
