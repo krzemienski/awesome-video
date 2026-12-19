@@ -856,6 +856,7 @@
 - [whisper-vtt2srt — AI transcript WebVTT→SRT cleaner](https://github.com/jorcelinojunior/whisper-vtt2srt) - Zero-dependency CLI/Python tool converting Whisper WebVTT to clean SRT, fixing karaoke-accumulation and filtering glitches.
 - [Whisper-WebUI — subtitle generation UI](https://github.com/jhj0517/Whisper-WebUI) - Gradio UI generating subtitles from files/YouTube/mic using faster-whisper; outputs SRT/WebVTT, translation (NLLB/DeepL), Silero VAD, diarization.
 - [WhisperX](https://github.com/m-bain/whisperx) - ASR pipeline producing word-level timestamps via wav2vec2 forced alignment plus speaker diarization, useful for accurate subtitle cue timing.
+- [YT to Text](https://yttotext.com/) - Web utility, REST API, and hosted remote MCP server (`https://github.com/Nuco1231231321/yttotext-mcp`) for extracting timestamped YouTube video, Shorts, playlist, and channel captions into TXT, SRT, VTT, CSV, Markdown, and JSON.
 
 #### Audio
 
