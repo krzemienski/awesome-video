@@ -30619,6 +30619,22 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "Gemini & Veo Watermark Remover",
+      "description": "MIT-licensed CLI, Node.js/TypeScript SDK (@pictx/gemini-veo-watermark-remover), browser WebCodecs app, Chrome extension, and userscript using deterministic reverse alpha blending to remove visible Gemini image and Veo / Google Flow MP4 video corner watermarks locally (requires FFmpeg/ffprobe in Node).",
+      "homepage": "https://github.com/ACs-del/gemini-veo-watermark-remover",
+      "category": [
+        "media-tools",
+        "ffmpeg-tools"
+      ],
+      "tags": [
+        "watermark-removal",
+        "webcodecs",
+        "ffmpeg",
+        "reverse-alpha-blending",
+        "open-source"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
