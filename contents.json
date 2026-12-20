@@ -30619,6 +30619,22 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "Native IPTV Streaming Tools",
+      "homepage": "https://nativetv.app/tools/",
+      "description": "A collection of 11 free, 100% browser-local utilities for testing HLS streams, editing, validating, and converting M3U/M3U8 playlists, inspecting and time-shifting XMLTV EPG files, syncing SRT/WebVTT subtitles, and calculating 4K HDR/AV1 bitrates without uploading files.",
+      "category": [
+        "hls",
+        "media-tools"
+      ],
+      "tags": [
+        "hls",
+        "m3u8",
+        "xmltv",
+        "subtitles",
+        "browser-tools"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
