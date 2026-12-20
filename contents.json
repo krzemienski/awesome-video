@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "aiclip",
+      "homepage": "https://clippingaifree.com/",
+      "description": "Free browser-local tool for clipping long MP4, WebM, or MOV videos into 9:16 vertical shorts using Web Audio energy-peak detection, safe-zone overlays, and copy-ready desktop FFmpeg batch commands with zero server uploads.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video-clipping",
+        "browser-local",
+        "ffmpeg",
+        "shorts",
+        "vertical-video"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
