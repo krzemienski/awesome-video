@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "shorts-qc",
+      "homepage": "https://github.com/bjskbl-cyber/shorts-qc",
+      "description": "Command-line tool that checks vertical short videos before publishing for format, loudness, silence, subtitles, and credits.",
+      "category": [
+        "quality-testing"
+      ],
+      "tags": [
+        "ffmpeg",
+        "ffprobe",
+        "cli",
+        "vertical-video",
+        "quality-check"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
