@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "BitMatch",
+      "homepage": "https://bitmatchapp.github.io/",
+      "description": "Copies a camera card to multiple drives on macOS and verifies each copy against the source using SHA-256. Can export transfer reports and ASC MHL inventories.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "camera cards",
+        "file transfer",
+        "checksums",
+        "media management",
+        "macos"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
