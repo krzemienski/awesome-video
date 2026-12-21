@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "Rustmotion",
+      "description": "Rustmotion is a Rust engine and CLI that renders code-defined 2D compositions to deterministic PNG frame sequences, MP4 and GIF.",
+      "homepage": "https://github.com/krilantis/rustmotion",
+      "category": [
+        "general-tools"
+      ],
+      "tags": [
+        "video",
+        "rust",
+        "video-creation",
+        "command-line",
+        "rendering"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
