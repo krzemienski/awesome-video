@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "vidtrim",
+      "homepage": "https://github.com/bjskbl-cyber/vidtrim",
+      "description": "Command-line tool that batch-transcodes everyday videos to smaller files while avoiding name collisions and preserving metadata.",
+      "category": [
+        "ffmpeg"
+      ],
+      "tags": [
+        "ffmpeg",
+        "cli",
+        "batch-processing",
+        "transcoding",
+        "metadata"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
