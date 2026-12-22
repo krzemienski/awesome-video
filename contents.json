@@ -23618,6 +23618,20 @@
       ]
     },
     {
+      "title": "XXF HLS Test Streams",
+      "homepage": "https://xxf.app/guides/hls-test-streams/",
+      "category": [
+        "hls"
+      ],
+      "description": "Test seeking and adaptive playback with a 13-second HLS clip, aligned 180p and 360p playlists and a one-second final segment.",
+      "tags": [
+        "hls",
+        "test-streams",
+        "adaptive-streaming",
+        "playback"
+      ]
+    },
+    {
       "title": "Mux HLS Streams",
       "homepage": "https://test-streams.mux.dev/",
       "category": [
