@@ -30619,6 +30619,20 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "jhu.cut",
+      "homepage": "https://github.com/Johau91/jhu.cut",
+      "description": "An MIT-licensed web app that finds and removes silent parts of a video in the browser, without uploading the file. It handles files up to 1 GB or one hour and works best in desktop Chrome; the interface is in Korean.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "silence removal",
+        "video editing",
+        "browser",
+        "open source"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
