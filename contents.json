@@ -30619,6 +30619,50 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "Sharpy LUFS Meter",
+      "homepage": "https://sharpy.live/tools/lufs-meter",
+      "description": "Free browser tool that measures a video or audio file's integrated loudness (ITU-R BS.1770), true peak and loudness range on your own computer, without uploading it.",
+      "category": [
+        "audio"
+      ],
+      "tags": [
+        "loudness",
+        "lufs",
+        "true-peak",
+        "audio",
+        "browser"
+      ]
+    },
+    {
+      "title": "Sharpy Subtitle Converter",
+      "homepage": "https://sharpy.live/tools/subtitle-converter",
+      "description": "Free browser tool that converts SRT to WebVTT and back or to plain text, and shifts or stretches subtitle timing between frame rates, without uploading the file.",
+      "category": [
+        "subtitles-captions"
+      ],
+      "tags": [
+        "subtitles",
+        "srt",
+        "webvtt",
+        "browser"
+      ]
+    },
+    {
+      "title": "Sharpy EDL and FCPXML Viewer",
+      "homepage": "https://sharpy.live/tools/edl-to-csv",
+      "description": "Free browser tool that reads a CMX 3600 EDL or an FCPXML as a table, exports it to CSV and turns its markers into YouTube chapters, without uploading the file.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "edl",
+        "fcpxml",
+        "timecode",
+        "csv",
+        "browser"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
