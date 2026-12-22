@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "FastSub AI",
+      "homepage": "https://fastsubai.xyz/en/",
+      "description": "Browser-based subtitle toolkit that transcribes, translates, syncs, edits, converts and burns in subtitles. Processing runs on the user's device, so media files are not uploaded.",
+      "category": [
+        "subtitles-captions"
+      ],
+      "tags": [
+        "subtitles",
+        "captions",
+        "browser-based",
+        "whisper",
+        "format conversion"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
