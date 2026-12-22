@@ -30619,6 +30619,22 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "NoSub",
+      "description": "Free browser-based HLS/M3U8 playlist inspector and web player for Twitch and Kick VODs and clips, with synced replay chat when available.",
+      "homepage": "https://nosubapp.com/m3u8-inspector",
+      "category": [
+        "web-players"
+      ],
+      "tags": [
+        "HLS",
+        "M3U8",
+        "web player",
+        "Twitch",
+        "Kick",
+        "inspector"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
