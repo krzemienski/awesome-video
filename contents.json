@@ -13642,6 +13642,21 @@
       "category": [
         "quality-testing"
       ],
+      "homepage": "https://yams.zhuwenq.cc/en/#probe",
+      "title": "yams-probe",
+      "description": "Command-line tool for detecting timestamp regressions in recordings and live captures, inspecting individual frames and extracting keyframe-aligned clips.",
+      "tags": [
+        "video",
+        "diagnostics",
+        "timestamps",
+        "streaming",
+        "cli"
+      ]
+    },
+    {
+      "category": [
+        "quality-testing"
+      ],
       "homepage": "https://github.com/crunchyroll/objective_perceptual_analysis",
       "title": "crunchyroll/objective_perceptual_analysis",
       "description": "A tool or resource for quality-analysis-metrics.",
