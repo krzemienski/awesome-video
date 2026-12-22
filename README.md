@@ -1025,6 +1025,7 @@
 - [OpenTimelineIO Swift Bindings](https://github.com/OpenTimelineIO/OpenTimelineIO-Swift-Bindings) - Swift language bindings for OpenTimelineIO, enabling OTIO timeline read/write from Swift apps.
 - [Revideo — Programmatic Video via Motion Canvas](https://github.com/redotvideo/revideo) - Open-source fork of Motion Canvas adding server-side rendering API and templates for automated/batch programmatic video pipelines.
 - [VoidCut](https://github.com/timii/voidcut) - Free, open-source browser-based non-linear video editor with drag-and-drop timeline, local-only processing (privacy-focused), FFmpeg integration, and simple export. All processing happens locally in the browser.
+- [obs-auto-clip-kick-twitch](https://github.com/flackomarketing/obs-auto-clip-kick-twitch) - MIT-licensed OBS Studio Lua plugin and cross-browser bookmarklet that automatically launches AI VOD clipping when a Kick, Twitch, or YouTube stream ends.
 
 ### Conversion & Format Tools
 
