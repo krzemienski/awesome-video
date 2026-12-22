@@ -730,6 +730,7 @@
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) - A command-line program to download videos from YouTube and many other video platforms. It's a fork of YouTube-dl with additional features and fixes, widely used for video retrieval.
 - [Zubtitle](https://zubtitle.com) - Automates the subtitling process, making it easy for beginners to add accurate captions. This AI-powered tool is designed to create professional subtitles quickly.
 - [zveloDB](https://zvelo.com/case-study/digital-video-ad-platform-roi-brand-safety) - A URL database that enhances brand safety in digital video advertising platforms. By integrating zveloDB, platforms can ensure that video ads are served in appropriate contexts, protecting brand reputation and providing greater transparency in ad placements.
+- [MakeAIVideo](https://makeaivideo.ai) - Browser-based AI video generator for turning text scripts, prompts, and images into short-form and marketing videos.
 
 ### Ads & QoE
 
