@@ -929,6 +929,7 @@
 - [AutoSub](https://github.com/abhirooptalasila/AutoSub) - A CLI application to generate subtitle file (.srt) for any video file using Mozilla DeepSpeech.
 - [Autosub (BingLingGroup)](https://github.com/BingLingGroup/autosub) - Command-line utility to transcribe/translate from video/audio/subtitles to subtitles.
 - [AutoSubSync](https://github.com/denizsafak/AutoSubSync) - Subtitle auto-sync GUI wrapping ffsubsync/autosubsync/alass; can sync against a reference subtitle instead of the video.
+- [Cohere Transcribe 2.0 & Whisper Long-Audio Subtitle Pipeline](https://github.com/liuyan-wjy/cohere-transcribe-2-pipeline) - Apache-2.0 long-audio transcription & SRT/VTT captioning pipeline (Docker/vLLM + browser-local Nano demo) with reproducible WER benchmarks comparing Whisper large-v3-turbo, Deepgram Nova-3, Cohere Transcribe 2.0, and Gemini Transcribe 1.
 - [Cea Extractor](https://github.com/Comcast/cea-extractor) - Parsing and display logic for CEA-608 caption data in fragmented MP4 files.
 - [Extract Subtitles](https://github.com/shawnsky/extract-subtitles) - Utility to extract subtitle streams from video containers into separate text-based subtitle files.
 - [Node Thumbnails Webvtt](https://github.com/estliberitas/node-thumbnails-webvtt) - Video thumbnail generator generating WebVTT spec file.
