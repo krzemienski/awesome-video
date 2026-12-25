@@ -30619,6 +30619,22 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "webgpu-video-upscaler",
+      "homepage": "https://github.com/flreey/webgpu-video-upscaler",
+      "description": "MIT-licensed in-browser AI video upscaler powered by WebGPU (ONNX Runtime Web with Real-ESRGAN general-x4v3) and WebCodecs (mediabunny), streaming full-length MP4 output to OPFS while preserving original audio with zero server upload.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "upscaling",
+        "super-resolution",
+        "webgpu",
+        "webcodecs",
+        "browser",
+        "onnx"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
