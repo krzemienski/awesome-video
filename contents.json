@@ -26817,6 +26817,20 @@
       ]
     },
     {
+      "title": "TextRemover.video",
+      "homepage": "https://textremover.video/",
+      "description": "A browser-based AI tool that removes text, captions and hardcoded subtitles from videos.",
+      "tags": [
+        "video editing",
+        "subtitles",
+        "captions",
+        "AI tools"
+      ],
+      "category": [
+        "media-tools"
+      ]
+    },
+    {
       "title": "Kvazaar HEVC Encoder",
       "homepage": "https://github.com/ultravideo/kvazaar",
       "description": "An open source HEVC encoder developed by Tampere University. Kvazaar is aimed at academic research and ultra HD content encoding, offering a modular codebase for experimentation with HEVC encoding algorithms while achieving competitive performance.",
