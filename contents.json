@@ -30619,6 +30619,24 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "NukeAV",
+      "homepage": "https://github.com/AnarchByte0/NukeAV",
+      "description": "Free open-source Rust and FFmpeg 9.1 importer and exporter plugin for Adobe Premiere Pro, After Effects, Media Encoder, and Audition supporting MKV, AV1, VP9, VP8, H.264, HEVC, ProRes, and multi-track audio with hardware acceleration.",
+      "category": [
+        "ffmpeg",
+        "media-tools"
+      ],
+      "tags": [
+        "ffmpeg",
+        "rust",
+        "premiere-pro",
+        "after-effects",
+        "av1",
+        "vp9",
+        "mkv"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
