@@ -30619,6 +30619,22 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "Chroma Audio Browser DSP Bench & OBS VST2 Plugins",
+      "homepage": "https://chroma-cdn.chromaaudio.workers.dev/demo",
+      "description": "Zero-install WebAudio DSP tester for auditioning local WAV/MP3 stream and mic audio with zero file uploads, paired with permanently free 64-bit Windows VST2 plugins (ChromaWidener, ChromaTransientShaper) and 5ms live voice processing (ChromaVoice, 14-day trial) compatible with OBS Studio.",
+      "category": [
+        "audio"
+      ],
+      "tags": [
+        "audio",
+        "dsp",
+        "webaudio",
+        "obs",
+        "vst2",
+        "streaming"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
