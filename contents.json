@@ -30619,6 +30619,24 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "Playfold",
+      "description": "A tiny, zero-dependency, framework-agnostic SDK for embedding a media player in an iframe and controlling it through a typed, promise-based postMessage API - the provider-agnostic equivalent of the Vimeo/YouTube player SDKs for your own media. Includes server-side link-preview helpers (Open Graph, Twitter, oEmbed) and a crawler checker.",
+      "homepage": "https://github.com/boy-offi9-inc/Playfold",
+      "category": [
+        "web-players"
+      ],
+      "tags": [
+        "iframe player",
+        "postMessage protocol",
+        "zero dependency",
+        "TypeScript",
+        "link preview",
+        "oembed",
+        "playlist",
+        "analytics"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
