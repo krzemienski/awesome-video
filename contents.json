@@ -30619,6 +30619,21 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "meeting-speed-benchmark",
+      "homepage": "https://github.com/FlicLabs/meeting-speed-benchmark",
+      "description": "Open-source Playwright, Chromium CDP, and WebRTC getStats() benchmark for measuring browser video meeting join speed, latency, and low-bandwidth stability (150-350 kbps).",
+      "category": [
+        "quality-testing"
+      ],
+      "tags": [
+        "webrtc",
+        "benchmark",
+        "video conferencing",
+        "latency",
+        "quality testing"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
