@@ -27580,6 +27580,21 @@
       ]
     },
     {
+      "title": "fframes",
+      "homepage": "https://fframes.studio/",
+      "description": "A Rust framework for animating SVG scenes, previewing frames in real time and exporting MP4 videos on the CPU or GPU.",
+      "tags": [
+        "video-generation",
+        "rust",
+        "programmatic-video",
+        "svg",
+        "mp4-export"
+      ],
+      "category": [
+        "media-tools"
+      ]
+    },
+    {
       "title": "Remotion",
       "homepage": "https://www.remotion.dev/",
       "description": "A framework for creating videos programmatically using React. Developers can use web technologies to render dynamic video content (with animations, data, etc.) and export it as MP4 videos.",
