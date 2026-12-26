@@ -30619,6 +30619,19 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "spscolour",
+      "homepage": "https://github.com/astytimestwo/spscolour",
+      "description": "C++20 library and command-line tool that rewrites the colour description in the SPS of raw H.264 and HEVC streams without re-encoding.",
+      "category": [
+        "encoding-codecs"
+      ],
+      "tags": [
+        "H264",
+        "HEVC",
+        "C++"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
