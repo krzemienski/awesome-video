@@ -30619,6 +30619,22 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "NeuLume OCR",
+      "homepage": "https://ocr.neulume.ai/en/",
+      "description": "Video hard-subtitle OCR service that exports SRT/WebVTT and supports timestamp search across extracted text, plus batch image/screenshot OCR.",
+      "category": [
+        "subtitles-captions"
+      ],
+      "tags": [
+        "ocr",
+        "subtitles",
+        "captions",
+        "srt",
+        "webvtt",
+        "video text"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
