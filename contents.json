@@ -13644,13 +13644,14 @@
       ],
       "homepage": "https://yams.zhuwenq.cc/en/#probe",
       "title": "yams-probe",
-      "description": "Command-line tool for detecting timestamp regressions in recordings and live captures, inspecting individual frames and extracting keyframe-aligned clips.",
+      "description": "Detect timestamp regressions in recordings and live captures with JSON reports. Inspect frames, codec fields and their exact bits in an interactive terminal.",
       "tags": [
         "video",
         "diagnostics",
         "timestamps",
         "streaming",
-        "cli"
+        "cli",
+        "tui"
       ]
     },
     {
