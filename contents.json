@@ -35878,6 +35878,20 @@
         "FFmpeg",
         "encoder benchmarking"
       ]
+    },
+    {
+      "title": "hevc.js",
+      "homepage": "https://github.com/lid-labs/hevc.js",
+      "description": "Open-source HEVC decoder in WebAssembly with plugins for dash.js, hls.js and Shaka Player. It converts HEVC to H.264 in the browser for viewers whose browser cannot play HEVC.",
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "tags": [
+        "hevc",
+        "webassembly",
+        "dash.js",
+        "hls.js"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
