@@ -62749,6 +62749,116 @@
         "low-latency",
         "mezzanine codec"
       ]
+    },
+    {
+      "title": "Muse Video AI",
+      "homepage": "https://muse-video-ai.com",
+      "description": "An all-in-one AI video generator that transforms text prompts and images into high-definition, cinematic videos with natural motion and synchronized audio.",
+      "category": [
+        "media-tools--ai-machine-learning-tools"
+      ],
+      "tags": [
+        "ai video",
+        "text-to-video",
+        "image to video"
+      ]
+    },
+    {
+      "title": "SubSpool — Free Online Subtitle Workspace & Hardsub Burn-in",
+      "homepage": "https://subspool.com",
+      "description": "SubSpool is a free online subtitle workspace for video creators, editors, and localization teams. Convert SRT, VTT, TXT, and ASS files locally in your browser with zero uploads, generate AI captions from video or audio, translate subtitles with intact timestamps, and burn clean hardsubs directly into MP4 videos.",
+      "category": [
+        "media-tools--subtitle-caption-tools"
+      ],
+      "tags": [
+        "subtitles",
+        "srt",
+        "vtt",
+        "captioning",
+        "hardsub",
+        "video tools",
+        "ffmpeg"
+      ]
+    },
+    {
+      "title": "CopyrightChecker",
+      "homepage": "https://copyrightchecker.org",
+      "description": "A music copyright checker for video creators. Upload a video or MP3 and it fingerprints the audio against a 150M+ track library, then reports the song title, artist, label, ISRC and a plain-language risk level for YouTube and TikTok, plus royalty-free alternatives. Free checks scan short clips (3 per day); files are deleted after 24 hours.",
+      "category": [
+        "media-tools--audio-analysis-processing"
+      ],
+      "tags": [
+        "music copyright checker",
+        "copyright check",
+        "youtube content id",
+        "tiktok copyright"
+      ]
+    },
+    {
+      "title": "Topaz AI",
+      "homepage": "https://topazai.org",
+      "description": "A browser-based AI photo and video enhancer. It restores sharpness to soft images, reduces low-light noise and compression artifacts, and upscales low-resolution photos and videos to HD and 4K. Processing runs online, with no desktop software or local GPU required. Photographers can sharpen portraits, reduce grain from dim scenes, and enlarge family photos for printing. E-commerce teams can improve small or compressed product shots so shoppers can see details in online catalogs. Video editors and social creators can clean up noisy night clips and upscale footage for 4K exports. Use sharpening to recover clarity from a soft image, denoising to reduce grain, or upscaling when you need more resolution for a larger display or print. A free starter tier lets you try the tools on your own media without a credit card.",
+      "category": [
+        "media-tools--ai-machine-learning-tools"
+      ],
+      "tags": [
+        "AI Image Upscaler",
+        "Photo Enhancer",
+        "Video Enhancer",
+        "4K Upscale",
+        "Denoise AI",
+        "Photo Restoration",
+        "Image Tools"
+      ]
+    },
+    {
+      "title": "Asciiwave",
+      "homepage": "https://asciiwave.com",
+      "description": "Turns any photo or video into ASCII art, pixel art, mosaic, halftone, dither, glitch or LEGO-style art right in your browser. No upload, no account, no watermark: all 13 styles render locally, and results export instantly as images or animated sequences.",
+      "category": [
+        "general-tools"
+      ],
+      "tags": [
+        "ascii art",
+        "image converter",
+        "pixel art",
+        "video filter",
+        "browser tool",
+        "free"
+      ]
+    },
+    {
+      "title": "Muart API",
+      "homepage": "https://muart.ai",
+      "description": "(HTTPS://muart.ai/) is a unified multimodal AI media API gateway and stateless remote MCP server built for developers, SaaS builders, and autonomous AI agents. Instead of juggling separate vendor SDKs, billing accounts, and unstable queue scripts across video, image, audio, and 3D providers, teams connect once via REST API or remote MCP (HTTPS://muart.ai/mcp). Capabilities include unified access to flagship text-to-video, image-to-video, motion transfer, text-to-image, image-to-image, TTS, music, and 3D generation models under one API key. It offers flat pay-as-you-go pricing, automatic $0 billing on failed calls, unified async polling, webhooks, and ready-to-use curl, TypeScript, and Python examples. Built for AI coding agents (Claude, Cursor, Windsurf), SaaS creative apps, and n8n/Make batch video pipelines-with free starter credits and no subscription lock-in.",
+      "category": [
+        "media-tools--ai-machine-learning-tools"
+      ],
+      "tags": [
+        "AI API Gateway",
+        "Remote MCP Server",
+        "Multimodal AI API",
+        "Video Generation API",
+        "Image Generation API",
+        "Audio AI API",
+        "AI Agent Tools",
+        "Developer Infrastructure",
+        "REST API",
+        "Pay As You Go AI"
+      ]
+    },
+    {
+      "title": "MindlyFlow",
+      "homepage": "https://mindlyflow.com",
+      "description": "A browser-based AI studio for creators: turn one selfie or a short prompt into photoshoots, videos, music and cloned voice, with 900+ ready templates and a free AI assistant. 35 free tokens to start.",
+      "category": [
+        "media-tools--ai-machine-learning-tools"
+      ],
+      "tags": [
+        "ai",
+        "video",
+        "generative"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
