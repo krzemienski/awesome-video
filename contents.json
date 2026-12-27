@@ -33729,6 +33729,19 @@
       ]
     },
     {
+      "title": "AIGC Ultra Prompt",
+      "homepage": "https://prompt.aigcultra.com/ai-video-prompt-generator",
+      "description": "Compare image-to-video clips made from the same input and prompt across models, then adapt camera moves and shot timing in a browser-based prompt editor.",
+      "category": [
+        "media-tools--ai-machine-learning-tools"
+      ],
+      "tags": [
+        "image-to-video",
+        "camera movement",
+        "prompt engineering"
+      ]
+    },
+    {
       "title": "Text2Video-Zero",
       "homepage": "https://github.com/Picsart-AI-Research/Text2Video-Zero",
       "description": "An AI model (ICCV 2023) for zero-shot text-to-video generation using image diffusion models. It allows generating short video clips from text prompts without training on video data.",
