@@ -31448,6 +31448,22 @@
         "vmix",
         "ffmpeg"
       ]
+    },
+    {
+      "title": "VocalStack for OBS",
+      "homepage": "https://vocalstack.com/obs-studio-transcription-plugin/",
+      "description": "An open-source (GPL-2.0) OBS Studio plugin that adds live captions to a stream: drawn into the scene, sent as closed captions to YouTube and Twitch, saved as SRT beside recordings, and translated into up to 10 languages for viewers. Transcription runs on the VocalStack cloud service.",
+      "category": [
+        "subtitles-captions"
+      ],
+      "tags": [
+        "obs",
+        "live-captions",
+        "closed-captions",
+        "subtitles",
+        "translation",
+        "live-streaming"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
