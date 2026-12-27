@@ -1525,21 +1525,6 @@
       ]
     },
     {
-      "title": "MediaMTX",
-      "description": "MediaMTX is a free, open-source media server supporting real-time video streaming, RTSP, RTMP, HLS, and WebRTC. It enables the management and streaming of video from various sources, including RTSP cameras, with low-latency performance.",
-      "homepage": "https://github.com/bluenviron/mediamtx",
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ],
-      "tags": [
-        "media server",
-        "streaming",
-        "RTSP",
-        "RTMP",
-        "open-source"
-      ]
-    },
-    {
       "title": "CDN Video Uploader and Transcoder",
       "description": "A tool designed for transcoding and uploading videos to a CDN network for HLS video streaming. It supports various input formats and resolutions, utilizes hardware-accelerated video transcoding, and automates the upload process to the target CDN.",
       "homepage": "https://github.com/SoftUni/CDN-Video-Uploader",
@@ -1849,21 +1834,6 @@
         "ad integration",
         "VAST",
         "VPAID"
-      ]
-    },
-    {
-      "title": "Bitmovin",
-      "description": "Bitmovin provides cloud-based video encoding and player solutions, offering high-quality streaming experiences with support for various codecs and formats. It enables efficient video workflows with features like adaptive streaming and analytics.",
-      "homepage": "https://bitmovin.com/",
-      "category": [
-        "infrastructure-delivery--streaming-analytics-monitoring"
-      ],
-      "tags": [
-        "video encoding",
-        "adaptive streaming",
-        "cloud",
-        "analytics",
-        "player"
       ]
     },
     {
@@ -3738,21 +3708,6 @@
       ]
     },
     {
-      "title": "YuJa Enterprise Video Platform",
-      "description": "YuJa offers an Enterprise Video Platform that serves as a comprehensive Video Content Management System (VCMS). It enables organizations to securely store, organize, and access media across platforms. Key features include automatic transcoding, deep branding capabilities, search-inside-video functionality, and secure content protection, making it a valuable resource for developers focusing on video infrastructure and delivery.",
-      "homepage": "https://www.yuja.com/video-cms/video-cloud/",
-      "category": [
-        "infrastructure-delivery"
-      ],
-      "tags": [
-        "video content management",
-        "VCMS",
-        "enterprise video",
-        "video repository",
-        "secure video storage"
-      ]
-    },
-    {
       "title": "mediacommon Go Package",
       "description": "A Go package providing definitions and functions shared between gortsplib, gohlslib, and MediaMTX, including codec and format utilities, as well as bit reader and writer functionalities.",
       "homepage": "https://pkg.go.dev/github.com/bluenviron/mediacommon",
@@ -3978,21 +3933,6 @@
       ]
     },
     {
-      "title": "Live Low-Latency Cloud-based Adaptive Video Streaming Evaluation Framework",
-      "description": "This open-source framework allows for the evaluation of adaptive video streaming in cloud environments. It supports testing multiple media players under different network conditions, providing insights into performance and quality of experience metrics.",
-      "homepage": "https://github.com/cd-athena/LLL-CAdViSE",
-      "category": [
-        "infrastructure-delivery--streaming-analytics-monitoring"
-      ],
-      "tags": [
-        "adaptive streaming",
-        "low latency",
-        "cloud evaluation",
-        "video quality",
-        "open source"
-      ]
-    },
-    {
       "title": "Cloud-Based Video Streaming",
       "description": "This project demonstrates the development of a secure, on-demand video streaming platform using AWS services. It includes a React-based frontend, AWS Cognito for user management, and AWS Media Package for video processing, offering a comprehensive solution for building scalable video streaming applications.",
       "homepage": "https://github.com/spatil36/Cloud-Based-Video-Streaming",
@@ -4005,21 +3945,6 @@
         "serverless",
         "React",
         "cloud computing"
-      ]
-    },
-    {
-      "title": "Video-Streaming-Service",
-      "description": "This project presents a cloud computing-based video streaming service with a REST API implemented using the Spring framework. It features a load balancer to distribute requests across multiple servers and utilizes SQLite for database management, providing a scalable and efficient solution for video delivery.",
-      "homepage": "https://github.com/hetjagani/Video-Streaming-Service",
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "tags": [
-        "video streaming",
-        "cloud computing",
-        "REST API",
-        "Spring framework",
-        "load balancing"
       ]
     },
     {
@@ -6218,21 +6143,6 @@
       ]
     },
     {
-      "title": "SuperStreamer",
-      "description": "An open, scalable, online streaming setup that provides an all-in-one toolkit from ingest to adaptive video playback. Built for developers in need of video tooling, SuperStreamer offers a comprehensive solution for setting up and managing video streaming infrastructure.",
-      "homepage": "https://github.com/matvp91/superstreamer",
-      "category": [
-        "infrastructure-delivery"
-      ],
-      "tags": [
-        "video streaming",
-        "scalable",
-        "adaptive playback",
-        "developer tools",
-        "open source"
-      ]
-    },
-    {
       "title": "TimeSide",
       "description": "TimeSide is a Python framework for scalable audio processing, analysis, imaging, transcoding, streaming, and labeling. It provides a high-level API designed to enable complex processing on large datasets of audio or video assets with a plug-in architecture and an extensible web frontend.",
       "homepage": "https://timeside.readthedocs.io/en/stable/intro.html",
@@ -7632,21 +7542,6 @@
       ]
     },
     {
-      "title": "Example Project: Video Streaming Platform",
-      "description": "An example of a Video on Demand (VOD) streaming platform built with open web services in Eyevinn Open Source Cloud. It includes a VOD preparation pipeline, orchestrator, database, and a simple web application.",
-      "homepage": "https://docs.osaas.io/osaas.wiki/Example-Project%3A-Video-Streaming-Platform.html",
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "tags": [
-        "VOD",
-        "streaming",
-        "open source",
-        "cloud",
-        "Eyevinn"
-      ]
-    },
-    {
       "title": "Introduction to the WebCodec API - Real Time Video Encoding and Display",
       "description": "A tutorial introducing the WebCodec API, demonstrating how to capture video from a user's camera, encode it in real time using VP8 encoding, and display both the raw video feed and the encoded frames on the screen.",
       "homepage": "https://dev.to/ethand91/introduction-to-the-webcodec-api-real-time-video-encoding-and-display-1b54",
@@ -7734,21 +7629,6 @@
         "webcam",
         "video recording",
         "browser"
-      ]
-    },
-    {
-      "title": "Ateme PILOT",
-      "description": "Ateme's PILOT is a management and operations software suite that facilitates the deployment and monitoring of video delivery services. It offers tools for resource management, service orchestration, and operational analytics, ensuring optimal performance and reliability.",
-      "homepage": "https://www.ateme.com/products/pilot/",
-      "category": [
-        "infrastructure-delivery--streaming-analytics-monitoring"
-      ],
-      "tags": [
-        "management",
-        "operations",
-        "orchestration",
-        "analytics",
-        "video delivery"
       ]
     },
     {
@@ -8428,37 +8308,6 @@
     },
     {
       "category": [
-        "infrastructure-delivery--streaming-servers"
-      ],
-      "homepage": "https://github.com/alfg/docker-nginx-rtmp",
-      "description": "🐋 A Dockerfile for nginx-rtmp-module + FFmpeg from source with basic settings for streaming HLS. Built on Alpine Linux. - alfg/docker-nginx-rtmp",
-      "title": "alfg/docker-nginx-rtmp",
-      "tags": [
-        "nginx",
-        "rtmp",
-        "docker",
-        "streaming",
-        "hls",
-        "server"
-      ]
-    },
-    {
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ],
-      "description": "NGINX-based Live Media Streaming Server.",
-      "homepage": "https://github.com/gnolizuh/BLSS",
-      "title": "gnolizuh/BLSS",
-      "tags": [
-        "nginx",
-        "live streaming",
-        "media server",
-        "server-side",
-        "streaming infrastructure"
-      ]
-    },
-    {
-      "category": [
         "players-clients--mobile-web-players--ios-tvos"
       ],
       "description": "HLS player for iOS that supports manual selection for the quality of adaptive streams - IvanoBilenchi/Adaptive-Video-Player",
@@ -8637,21 +8486,6 @@
     },
     {
       "category": [
-        "infrastructure-delivery--streaming-servers--storage-solutions"
-      ],
-      "description": "rsync for cloud storage - Google Drive, Amazon Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Cloudfiles, Google Cloud Storage, Yandex Files - rclone/rclone",
-      "homepage": "https://github.com/rclone/rclone",
-      "title": "rclone/rclone",
-      "tags": [
-        "cloud storage",
-        "sync",
-        "backup",
-        "file transfer",
-        "cloud services"
-      ]
-    },
-    {
-      "category": [
         "media-tools"
       ],
       "description": "A simple Python based HTTP server that sets CORS allow headers. Useful for streaming from files on local computer - Eyevinn/docker-serve",
@@ -8742,20 +8576,6 @@
     },
     {
       "category": [
-        "infrastructure-delivery--streaming-servers--storage-solutions"
-      ],
-      "description": "OpenStack Storage (Swift).",
-      "homepage": "https://github.com/openstack/swift",
-      "title": "openstack/swift",
-      "tags": [
-        "cloud storage",
-        "object storage",
-        "distributed systems",
-        "infrastructure"
-      ]
-    },
-    {
-      "category": [
         "media-tools--effects-compositing-tools"
       ],
       "description": "Snowmix Video Mixer",
@@ -8800,38 +8620,6 @@
     },
     {
       "category": [
-        "infrastructure-delivery--streaming-servers"
-      ],
-      "description": "A server that exposes a directory for video streaming via web interface - shimberger/gohls",
-      "homepage": "https://github.com/shimberger/gohls",
-      "title": "shimberger/gohls",
-      "tags": [
-        "go",
-        "hls",
-        "video-server",
-        "web-streaming",
-        "directory-streaming"
-      ]
-    },
-    {
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ],
-      "description": "Ant Media Server supports RTMP, RTSP, WebRTC and Adaptive Bitrate. It can also record videos in MP4, HLS and FLV - ant-media/Ant-Media-Server",
-      "homepage": "https://github.com/ant-media/Ant-Media-Server",
-      "title": "ant-media/Ant-Media-Server",
-      "tags": [
-        "streaming",
-        "server",
-        "RTMP",
-        "RTSP",
-        "WebRTC",
-        "recording",
-        "media server"
-      ]
-    },
-    {
-      "category": [
         "players-clients--web-players"
       ],
       "description": "A HTML5 video player with a parser that saves traffic - bytedance/xgplayer",
@@ -8843,21 +8631,6 @@
         "web",
         "javascript",
         "bytedance"
-      ]
-    },
-    {
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ],
-      "description": "SRS is a simple live streaming cluster, a simple joy. - ossrs/srs",
-      "homepage": "https://github.com/ossrs/srs",
-      "title": "ossrs/srs",
-      "tags": [
-        "live streaming",
-        "rtmp",
-        "server",
-        "cluster",
-        "open-source"
       ]
     },
     {
@@ -9476,24 +9249,6 @@
     },
     {
       "category": [
-        "infrastructure-delivery--streaming-analytics-monitoring"
-      ],
-      "homepage": "https://pulse.beon.live",
-      "description": "Free agentless web checker for live-stream delivery. Paste an HLS, DASH or WHEP URL and it grades live-edge latency, throughput, bitrate-ladder health and rebuffering from a viewer's perspective.",
-      "title": "Pulse",
-      "tags": [
-        "HLS",
-        "DASH",
-        "WebRTC",
-        "latency",
-        "stream monitoring",
-        "health check",
-        "reporting",
-        "performance"
-      ]
-    },
-    {
-      "category": [
         "players-clients--hardware-players--roku"
       ],
       "homepage": "https://github.com/juliomalves/roku-libs",
@@ -10031,21 +9786,6 @@
         "testing",
         "mock",
         "development"
-      ]
-    },
-    {
-      "category": [
-        "infrastructure-delivery--streaming-analytics-monitoring"
-      ],
-      "homepage": "https://medium.com/@eyevinntechnology/understanding-real-time-bidding-for-avod-services-861ebfa8bd13",
-      "description": "We have in previous blog articles described the principles behind server-side ad-insertion and described some of the challenges with it as…",
-      "title": "Understanding Real-time Bidding for AVOD Services",
-      "tags": [
-        "advertising",
-        "monetization",
-        "real-time bidding",
-        "AVOD",
-        "server-side ad insertion"
       ]
     },
     {
@@ -11125,22 +10865,6 @@
     },
     {
       "category": [
-        "infrastructure-delivery--streaming-analytics-monitoring"
-      ],
-      "homepage": "https://www.tvtechnology.com/opinions/scte10435-and-beyond-a-look-at-ad-insertion-in-an-ott-world",
-      "description": "Ad Insertion is a very important part of many video delivery systems because of the monetization aspect—it generates revenue!",
-      "title": "SCTE-104/35 and Beyond: A Look at Ad Insertion in an OTT World",
-      "tags": [
-        "advertising",
-        "monetization",
-        "SCTE-104",
-        "SCTE-35",
-        "OTT",
-        "ad insertion"
-      ]
-    },
-    {
-      "category": [
         "media-tools--ads-qoe--quality-testing"
       ],
       "homepage": "https://github.com/artilleryio/artillery-plugin-hls",
@@ -11153,20 +10877,6 @@
         "artillery",
         "streaming",
         "testing"
-      ]
-    },
-    {
-      "category": [
-        "infrastructure-delivery--streaming-servers--storage-solutions"
-      ],
-      "homepage": "https://github.com/minio/minio",
-      "description": "MinIO is a high performance object storage server compatible with Amazon S3 APIs - minio/minio",
-      "title": "minio/minio",
-      "tags": [
-        "object-storage",
-        "cloud-storage",
-        "s3-compatible",
-        "storage-server"
       ]
     },
     {
@@ -11271,20 +10981,6 @@
         "platform",
         "resources",
         "curation"
-      ]
-    },
-    {
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "homepage": "https://gitlab.com/olaris/olaris-server",
-      "description": "GitLab.com",
-      "title": "olaris / olaris-server",
-      "tags": [
-        "server",
-        "video streaming",
-        "gitlab",
-        "open source"
       ]
     },
     {
@@ -11408,21 +11104,6 @@
     },
     {
       "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "homepage": "https://www.smarthomebeginner.com/best-home-server-apps/",
-      "description": "These are top 9 best home server apps to automate media management, so you get the latest Movies, Music and TV Shows in the best quality available.",
-      "title": "9 Best Home Server Apps to Automate Media Management",
-      "tags": [
-        "media management",
-        "automation",
-        "home server",
-        "media organization",
-        "streaming"
-      ]
-    },
-    {
-      "category": [
         "protocols-transport--hls-tools"
       ],
       "homepage": "https://github.com/Eyevinn/vod-to-live",
@@ -11449,21 +11130,6 @@
         "relay",
         "origin",
         "protocol"
-      ]
-    },
-    {
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "homepage": "https://s3.amazonaws.com/solutions-reference/video-on-demand-on-aws/latest/video-on-demand-on-aws.pdf",
-      "title": "VOD on AWS",
-      "description": "A tool or resource for vod-streaming-servers.",
-      "tags": [
-        "aws",
-        "vod",
-        "streaming",
-        "cloud",
-        "server"
       ]
     },
     {
@@ -11660,20 +11326,6 @@
         "DASH",
         "multiview",
         "streaming"
-      ]
-    },
-    {
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "homepage": "https://github.com/Eyevinn/pseudo-live-playout",
-      "description": "Contribute to Eyevinn/pseudo-live-playout development by creating an account on GitHub.",
-      "title": "Eyevinn/pseudo-live-playout",
-      "tags": [
-        "live streaming",
-        "playout",
-        "adaptive bitrate",
-        "github"
       ]
     },
     {
@@ -12337,21 +11989,6 @@
     },
     {
       "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "homepage": "https://github.com/Eyevinn/channel-engine",
-      "description": "OTT TV Channel Engine.",
-      "title": "Eyevinn/channel-engine",
-      "tags": [
-        "OTT",
-        "channel",
-        "streaming",
-        "server",
-        "infrastructure"
-      ]
-    },
-    {
-      "category": [
         "players-clients--web-players"
       ],
       "homepage": "https://github.com/Eyevinn/av1-player",
@@ -12947,50 +12584,6 @@
     },
     {
       "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "homepage": "https://docs.google.com/presentation/d/1Ua76BBaZKtTmaZrlfM_eG0vwz0ZAqPIjreCSfB4qFQQ/edit?usp=sharing",
-      "description": "VOD2Live Kevin Staunton-Lambert Solutions Architect R&D @kevleyski www.switch.tv",
-      "title": "VOD2Live",
-      "tags": [
-        "vod",
-        "live streaming",
-        "content conversion",
-        "adaptive bitrate",
-        "streaming technology"
-      ]
-    },
-    {
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "homepage": "https://www.switch.tv/mediahq/",
-      "title": "switch media mediahq",
-      "description": "A tool or resource for vod-streaming-servers.",
-      "tags": [
-        "vod",
-        "streaming",
-        "server",
-        "media-management"
-      ]
-    },
-    {
-      "category": [
-        "infrastructure-delivery--streaming-analytics-monitoring"
-      ],
-      "homepage": "https://www.switch.tv/mediahq/adease/",
-      "title": "switch media adease",
-      "description": "A tool or resource for streaming-analytics-monitoring.",
-      "tags": [
-        "analytics",
-        "monitoring",
-        "streaming",
-        "performance",
-        "qoe"
-      ]
-    },
-    {
-      "category": [
         "players-clients--frameworks-ui-components"
       ],
       "homepage": "https://www.switch.tv/mediahq/universal-player/",
@@ -13002,21 +12595,6 @@
         "universal",
         "web",
         "framework"
-      ]
-    },
-    {
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "homepage": "https://www.switch.tv/mediahq/live2vod/",
-      "title": "switch media live2vod",
-      "description": "A tool or resource for vod-streaming-servers.",
-      "tags": [
-        "vod",
-        "streaming",
-        "server",
-        "live2vod",
-        "media-conversion"
       ]
     },
     {
@@ -13823,20 +13401,6 @@
       ]
     },
     {
-      "title": "Streama",
-      "homepage": "https://github.com/streamaserver/streama",
-      "description": "An open source Netflix-like streaming media server. Streama lets you host your own videos, organize them, and stream to clients with resume and user profiles.",
-      "tags": [
-        "self-hosted",
-        "media-server",
-        "video-streaming",
-        "open-source"
-      ],
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ]
-    },
-    {
       "description": "The gateway to a super high-definition future is ever-nearing",
       "title": "HDMI 2.1: features, specs and news about the latest HDMI standard",
       "homepage": "https://www.whathifi.com/advice/what-hdmi-21-everything-you-need-to-know",
@@ -14059,21 +13623,6 @@
         "manifest",
         "adaptive-streaming",
         "mpeg-dash"
-      ]
-    },
-    {
-      "description": "📺 a Youtube-like (without censorship and features you don&#39;t need!) Video Sharing App written in Go which also supports automatic transcoding to MP4 H.265 AAC, multiple collections and R...",
-      "title": "prologic/tube",
-      "homepage": "https://github.com/prologic/tube",
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "tags": [
-        "transcoding",
-        "go",
-        "h265",
-        "video-sharing",
-        "encoding"
       ]
     },
     {
@@ -14361,22 +13910,6 @@
       ]
     },
     {
-      "description": "Authored by Chirag Oswal, Solution Architect, AWS, and Vikas Tiwari, Solution Architect Manager, AWS Video has become the primary means of Information sharing and learning. Customers are investing in innovative solutions to tap into the e-learning and video space. Video content is their IP and needs to be protected and securely delivered. Online video is a […]",
-      "title": "Creating a secure video-on-demand (VOD) platform using AWS",
-      "homepage": "https://aws.amazon.com/blogs/media/creating-a-secure-video-on-demand-vod-platform-using-aws/",
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "tags": [
-        "aws",
-        "cloud",
-        "vod",
-        "security",
-        "e-learning",
-        "video platform"
-      ]
-    },
-    {
       "description": "Python module to read/write popular video caption formats - pbs/pycaption",
       "title": "pbs/pycaption",
       "homepage": "https://github.com/pbs/pycaption",
@@ -14406,21 +13939,6 @@
       ]
     },
     {
-      "description": "A Django project that allows you to catalog and stream your videos (using FFmpeg to add subtitles and transcode). - davidbt/djmediastreamer",
-      "title": "davidbt/djmediastreamer",
-      "homepage": "https://github.com/davidbt/djmediastreamer",
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "tags": [
-        "django",
-        "ffmpeg",
-        "video-transcoding",
-        "subtitle-processing",
-        "media-streaming"
-      ]
-    },
-    {
       "description": "Tools to batch transcode and process videos. ",
       "title": "bmhayward/Transcode",
       "homepage": "https://github.com/bmhayward/Transcode",
@@ -14432,21 +13950,6 @@
         "batch processing",
         "video tools",
         "ffmpeg"
-      ]
-    },
-    {
-      "description": ":clapper: A self-hosted opensource LTI video provider - openfun/marsha",
-      "title": "openfun/marsha",
-      "homepage": "https://github.com/openfun/marsha",
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "tags": [
-        "lti",
-        "open-source",
-        "video-hosting",
-        "self-hosted",
-        "education"
       ]
     },
     {
@@ -14520,22 +14023,6 @@
         "technical information",
         "video tools",
         "audio tools"
-      ]
-    },
-    {
-      "description": "Self hostable platform that aims to simplify the complexities of video delivery. Transcode and package your media for online streaming with simple API calls and sane defaults, or craft dynamic HLS playlists on the fly with bumpers, ads and filters.",
-      "title": "Mixwave",
-      "homepage": "https://github.com/matvp91/mixwave",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "tags": [
-        "self-hosted",
-        "video delivery",
-        "transcoding",
-        "HLS",
-        "streaming platform",
-        "API"
       ]
     },
     {
@@ -15398,35 +14885,6 @@
       ]
     },
     {
-      "title": "Unified Streaming Demos",
-      "homepage": "https://demo.unified-streaming.com/",
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "description": "A showcase of Unified Streaming's capabilities, including adaptive streaming formats and DRM-protected playback.",
-      "tags": [
-        "adaptive streaming",
-        "DRM",
-        "demo",
-        "streaming showcase"
-      ]
-    },
-    {
-      "title": "Unified Streaming Features Page",
-      "homepage": "https://demo.unified-streaming.com/k8s/features/stable/#!/mpd",
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "description": "A demonstration of Unified Streaming's feature set, including on-the-fly packaging and multi-format support.",
-      "tags": [
-        "streaming",
-        "packaging",
-        "multi-format",
-        "case study",
-        "feature demonstration"
-      ]
-    },
-    {
       "title": "Clappr",
       "homepage": "https://github.com/clappr/clappr",
       "description": "An open source HTML5 video player that supports custom plugins and playback of various formats.",
@@ -15705,70 +15163,6 @@
       ]
     },
     {
-      "title": "Owncast",
-      "homepage": "https://owncast.online/",
-      "description": "A self-hosted live video streaming server with a built-in chat. Owncast enables anyone to set up a live stream akin to Twitch, but on their own infrastructure.",
-      "tags": [
-        "self-hosted",
-        "live streaming",
-        "server",
-        "open-source",
-        "chat integration"
-      ],
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ]
-    },
-    {
-      "title": "MistServer",
-      "homepage": "https://mistserver.org/",
-      "description": "An open source streaming media server that supports multiple protocols (HLS, RTMP, WebRTC, etc.). It focuses on easy setup and compatibility with any device.",
-      "tags": [
-        "open source",
-        "media server",
-        "streaming",
-        "multi-protocol",
-        "HLS",
-        "RTMP",
-        "WebRTC"
-      ],
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ]
-    },
-    {
-      "title": "OvenMediaEngine",
-      "homepage": "https://github.com/AirenSoft/OvenMediaEngine",
-      "description": "A real-time streaming server with sub-second latency support. OvenMediaEngine offers WebRTC and Low Latency DASH/HLS for interactive live streaming.",
-      "tags": [
-        "streaming server",
-        "WebRTC",
-        "low-latency",
-        "DASH",
-        "HLS",
-        "real-time streaming"
-      ],
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ]
-    },
-    {
-      "title": "Janus WebRTC Server",
-      "homepage": "https://github.com/meetecho/janus-gateway",
-      "description": "An open source WebRTC server (SFU and gateway) that allows the creation of videoconferencing, streaming, and other real-time multimedia applications.",
-      "tags": [
-        "WebRTC",
-        "server",
-        "real-time",
-        "multimedia",
-        "video conferencing",
-        "gateway"
-      ],
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ]
-    },
-    {
       "title": "mediasoup",
       "homepage": "https://mediasoup.org/",
       "description": "A modern WebRTC SFU (Selective Forwarding Unit) for Node.js that enables building multi-party video conferencing and streaming applications with low latency.",
@@ -15781,21 +15175,6 @@
       ],
       "category": [
         "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "MediaCMS",
-      "homepage": "https://mediacms.io/",
-      "description": "An open source video and media CMS for building a YouTube-like platform. It supports uploading, transcoding, and managing video content with a modern UI.",
-      "tags": [
-        "cms",
-        "video-platform",
-        "content-management",
-        "transcoding",
-        "video-hosting"
-      ],
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
       ]
     },
     {
@@ -16185,20 +15564,6 @@
       ]
     },
     {
-      "description": "Self hosted streaming media server. https://docs.streama-project.com/ - streamaserver/streama",
-      "title": "streamaserver/streama",
-      "homepage": "https://github.com/streamaserver/streama",
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "tags": [
-        "media server",
-        "self-hosted",
-        "streaming",
-        "video hosting"
-      ]
-    },
-    {
       "title": "Tube Archivist",
       "homepage": "https://www.tubearchivist.com/",
       "description": "A self-hosted YouTube archival and library management application. It lets you subscribe to channels, automatically download videos, and index them with search and tags for offline access.",
@@ -16211,22 +15576,6 @@
       ],
       "category": [
         "media-tools--metadata-extraction-management"
-      ]
-    },
-    {
-      "title": "Tube (Self-hosted Video Sharing)",
-      "homepage": "https://github.com/prologic/tube",
-      "description": "A simple self-hosted video sharing platform (written in Go) that allows uploading videos and automatically transcodes them to streamable formats (H.265/AAC in MP4).",
-      "tags": [
-        "transcoding",
-        "self-hosted",
-        "go",
-        "video-processing",
-        "h265",
-        "mp4"
-      ],
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
       ]
     },
     {
@@ -17071,21 +16420,6 @@
       ]
     },
     {
-      "title": "CasparCG",
-      "homepage": "http://casparcg.com/",
-      "description": "An open source broadcast graphics and video playout server. CasparCG is used to deliver layered videos, images, and templates to professional broadcast environments in real-time.",
-      "tags": [
-        "broadcast",
-        "graphics",
-        "playout",
-        "real-time",
-        "server"
-      ],
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ]
-    },
-    {
       "title": "MKVToolNix",
       "homepage": "https://mkvtoolnix.download/",
       "description": "A set of tools to create, alter, and inspect Matroska (MKV) files. Includes mkvmerge for muxing streams into MKV and mkvinfo/mkvextract for inspecting and extracting content.",
@@ -17663,38 +16997,6 @@
       ]
     },
     {
-      "title": "Janus WebRTC Server",
-      "homepage": "https://janus.conf.meetecho.com/",
-      "description": "An open source, general-purpose WebRTC server (SFU and gateway). Janus is modular and can support video conferencing, streaming, and SIP/RTSP/WebRTC interop through its plugin architecture.",
-      "tags": [
-        "WebRTC",
-        "server",
-        "SFU",
-        "gateway",
-        "video conferencing",
-        "streaming"
-      ],
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ]
-    },
-    {
-      "title": "MediaCMS",
-      "homepage": "https://mediacms.io/",
-      "description": "An open source video sharing content management system built with Django. MediaCMS lets you create a YouTube-like site with features for uploading, encoding (via Celery/FFmpeg), and managing video content.",
-      "tags": [
-        "cms",
-        "django",
-        "video-hosting",
-        "content-management",
-        "ffmpeg",
-        "celery"
-      ],
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ]
-    },
-    {
       "title": "Syncplay",
       "homepage": "https://syncplay.pl/",
       "description": "A tool that synchronizes media playback across multiple computers over the internet. Syncplay allows friends to watch the same video file or stream in lockstep with a shared experience (works with MPC-HC, mpv, VLC).",
@@ -17876,20 +17178,6 @@
       ]
     },
     {
-      "title": "YouPHPTube (AVideo)",
-      "homepage": "https://github.com/WWBN/AVideo",
-      "description": "An open source, self-hosted video sharing website platform (formerly YouPHPTube). It supports user accounts, video uploads, streaming, and plugins for features like live broadcasting and advertisement.",
-      "tags": [
-        "video platform",
-        "self-hosted",
-        "streaming server",
-        "video hosting"
-      ],
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ]
-    },
-    {
       "title": "Opencast",
       "homepage": "https://opencast.org/",
       "description": "An open source lecture capture and video management system. Opencast allows universities and organizations to schedule recordings of lectures, process the videos (including multi-source), and distribute them to students.",
@@ -17902,22 +17190,6 @@
       ],
       "category": [
         "media-tools"
-      ]
-    },
-    {
-      "title": "Ant Media Server (Community Edition)",
-      "homepage": "https://github.com/ant-media/Ant-Media-Server",
-      "description": "A streaming engine focused on ultra-low latency WebRTC and RTMP streams. The Community Edition of Ant Media Server is open source and supports features like one-to-many WebRTC broadcasting and HLS/DASH output.",
-      "tags": [
-        "streaming",
-        "server",
-        "WebRTC",
-        "RTMP",
-        "open-source",
-        "low-latency"
-      ],
-      "category": [
-        "infrastructure-delivery--streaming-servers"
       ]
     },
     {
@@ -17961,21 +17233,6 @@
       ],
       "category": [
         "players-clients--mobile-web-players"
-      ]
-    },
-    {
-      "title": "Jellyfin",
-      "homepage": "https://jellyfin.org/",
-      "description": "An open source media server and client solution, providing streaming of video (and other media) to a variety of devices as a self-hosted alternative to Plex.",
-      "tags": [
-        "media server",
-        "self-hosted",
-        "streaming",
-        "open source",
-        "video hosting"
-      ],
-      "category": [
-        "infrastructure-delivery--streaming-servers"
       ]
     },
     {
@@ -18207,20 +17464,6 @@
       ]
     },
     {
-      "title": "ClipBucket",
-      "homepage": "https://github.com/arslancb/clipbucket",
-      "description": "An open source video sharing platform (YouTube-like) allowing users to upload, manage, and stream video content on their own server.",
-      "tags": [
-        "video platform",
-        "self-hosted",
-        "streaming server",
-        "video hosting"
-      ],
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ]
-    },
-    {
       "title": "GNU MediaGoblin",
       "homepage": "https://mediagoblin.org/",
       "description": "A decentralized, federated media hosting platform supporting video, images, and audio. MediaGoblin allows users to run their own instances for sharing media content.",
@@ -18344,21 +17587,6 @@
       ]
     },
     {
-      "title": "CasparCG",
-      "homepage": "https://github.com/CasparCG/server",
-      "description": "A professional open source graphics and video playback server used in TV broadcasting for overlaying graphics, playing videos, and mixing live inputs on multiple outputs.",
-      "tags": [
-        "broadcast",
-        "graphics",
-        "video server",
-        "live production",
-        "tv technology"
-      ],
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ]
-    },
-    {
       "title": "PySceneDetect",
       "homepage": "https://github.com/Breakthrough/PySceneDetect",
       "description": "An open source tool that automatically detects scene changes in video files. It can split video content into scenes using visual metrics (ideal for preprocessing editing).",
@@ -18478,20 +17706,6 @@
       ]
     },
     {
-      "title": "Opencast",
-      "homepage": "https://github.com/opencast/opencast",
-      "description": "An open source enterprise video capture and distribution system, commonly used by educational institutions to manage lecture recordings, process videos, and distribute them to students.",
-      "tags": [
-        "lecture capture",
-        "video distribution",
-        "enterprise video",
-        "education technology"
-      ],
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ]
-    },
-    {
       "title": "Livestreamer",
       "homepage": "https://github.com/chrippa/livestreamer",
       "description": "The precursor to Streamlink, a command-line utility that extracted streams from various services to feed into a media player. (No longer maintained, replaced by Streamlink.)",
@@ -18595,23 +17809,6 @@
       ],
       "category": [
         "intro-learning--tutorials-case-studies"
-      ]
-    },
-    {
-      "title": "SRS (Simple Realtime Server)",
-      "homepage": "https://github.com/ossrs/srs",
-      "description": "An open source real-time video server in C++ that supports RTMP, WebRTC, HLS, HTTP-FLV, and SRT. SRS is known for its use in low-latency live streaming and is easy to deploy.",
-      "tags": [
-        "server",
-        "RTMP",
-        "WebRTC",
-        "HLS",
-        "low-latency",
-        "open-source",
-        "C++"
-      ],
-      "category": [
-        "infrastructure-delivery--streaming-servers"
       ]
     },
     {
@@ -18890,39 +18087,6 @@
       ]
     },
     {
-      "title": "Kaltura nginx-vod-module",
-      "homepage": "https://github.com/kaltura/nginx-vod-module",
-      "description": "An NGINX module for Video on Demand streaming that enables MP4 repackaging and dynamic adaptive streaming (HLS/DASH) support on Nginx servers.",
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ],
-      "tags": [
-        "nginx",
-        "vod",
-        "streaming",
-        "server",
-        "hls",
-        "dash",
-        "mp4"
-      ]
-    },
-    {
-      "title": "NodeTube",
-      "homepage": "https://github.com/mayeaux/nodetube",
-      "description": "An open-source self-hosted online video platform (YouTube alternative) supporting video/audio upload, livestreaming, and monetization.",
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "tags": [
-        "open-source",
-        "video platform",
-        "self-hosted",
-        "streaming",
-        "infrastructure",
-        "monetization"
-      ]
-    },
-    {
       "title": "NymphCast",
       "homepage": "https://github.com/MayaPosch/NymphCast",
       "description": "An open source audio and video casting system with a client-server architecture, allowing media streaming to remote displays and custom application support.",
@@ -18967,57 +18131,6 @@
         "transport",
         "peer-to-peer",
         "communication"
-      ]
-    },
-    {
-      "title": "Nimble Streamer",
-      "homepage": "https://wmspanel.com/nimble",
-      "description": "A lightweight, free live streaming server supporting HLS, DASH, RTMP, SRT, and more, often used for low-latency streaming and transmuxing in production workflows.",
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ],
-      "tags": [
-        "live streaming",
-        "server",
-        "transmuxing",
-        "low-latency",
-        "HLS",
-        "DASH",
-        "RTMP",
-        "SRT"
-      ]
-    },
-    {
-      "title": "Icecast",
-      "homepage": "https://icecast.org/",
-      "description": "An open source streaming media server primarily for audio streaming (Ogg/Opus), which can also deliver video in formats like Ogg/Theora. Commonly used for internet radio and basic video streams.",
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ],
-      "tags": [
-        "streaming",
-        "server",
-        "open-source",
-        "audio",
-        "video",
-        "internet radio"
-      ]
-    },
-    {
-      "title": "ZLMediaKit",
-      "homepage": "https://github.com/ZLMediaKit/ZLMediaKit",
-      "description": "A high-performance C++ media server framework supporting WebRTC, RTSP, RTMP, HTTP-FLV, HLS, WebSocket streaming, and SRT, for building streaming server/client applications.",
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ],
-      "tags": [
-        "media server",
-        "WebRTC",
-        "RTSP",
-        "RTMP",
-        "streaming",
-        "C++",
-        "framework"
       ]
     },
     {
@@ -19094,23 +18207,6 @@
         "real-time streaming",
         "educational technology",
         "video sharing"
-      ]
-    },
-    {
-      "title": "go2rtc",
-      "homepage": "https://github.com/AlexxIT/go2rtc",
-      "description": "A flexible high-performance streaming server written in Go that can ingest RTSP, WebRTC, RTMP, HTTP-FLV, and LL-HLS and output streams to multiple protocols (commonly used for home camera streaming).",
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ],
-      "tags": [
-        "rtsp",
-        "webrtc",
-        "rtmp",
-        "streaming",
-        "server",
-        "go",
-        "home-camera"
       ]
     },
     {
@@ -19201,21 +18297,6 @@
         "action recognition",
         "video analysis",
         "AI"
-      ]
-    },
-    {
-      "title": "MediaCMS",
-      "homepage": "https://mediacms.io/",
-      "description": "An open source online video and media content management system. It supports uploading, transcoding (via FFmpeg), and streaming of video content, providing a self-hosted YouTube-like platform.",
-      "category": [
-        "infrastructure-delivery--vod-streaming-servers"
-      ],
-      "tags": [
-        "cms",
-        "video hosting",
-        "self-hosted",
-        "streaming",
-        "ffmpeg"
       ]
     },
     {
@@ -19401,21 +18482,6 @@
       "description": "Curated list of renderers, agent skills, MCP servers, pipelines, and research for producing video from code written or directed by AI agents.",
       "category": [
         "intro-learning--learning-resources"
-      ]
-    },
-    {
-      "title": "streamtop",
-      "homepage": "https://github.com/Jorji49/streamtop",
-      "description": "Terminal monitor for live HLS, DASH, and IPTV streams with segment wire probes, TR 101 290 checks, SCTE-35 markers, and Prometheus metrics.",
-      "category": [
-        "infrastructure-delivery--streaming-analytics-monitoring"
-      ],
-      "tags": [
-        "HLS",
-        "DASH",
-        "stream monitoring",
-        "cli",
-        "rust"
       ]
     },
     {
@@ -22288,86 +21354,6 @@
       "homepage": "https://opencaching.svta.org/open-caching-code",
       "category": [
         "infrastructure-delivery--multi-cdn-management"
-      ]
-    },
-    {
-      "title": "DVBlast — lightweight MPEG-TS demux & streamer",
-      "description": "Lightweight, stable MPEG-2/TS demultiplexer and streamer supporting DVB-S/S2/C/T and ASI inputs with RTP/TS output and CAM descrambling for 24/7 IPTV.",
-      "homepage": "https://github.com/gfto/dvblast",
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ]
-    },
-    {
-      "title": "Kurento Media Server",
-      "description": "An open source WebRTC media server with advanced capabilities like mixing, transcoding, and computer vision integration. Kurento allows building videoconferencing, broadcasting, and augmented video applications by handling streams on the server side.",
-      "homepage": "https://doc-kurento.readthedocs.io/en/stable",
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ]
-    },
-    {
-      "title": "Tvheadend — Linux TV streaming server",
-      "description": "Leading open-source Linux TV streaming server and DVR supporting ATSC, DVB, IPTV and SAT>IP inputs, a common backend for set-top box clients.",
-      "homepage": "https://github.com/tvheadend/tvheadend",
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ]
-    },
-    {
-      "title": "video-server — Go RTSP→HLS/MSE restream origin",
-      "description": "Go server connecting to a set of RTSP sources and providing HLS/MSE streams; restream origin.",
-      "homepage": "https://github.com/LdDl/video-server",
-      "category": [
-        "infrastructure-delivery--streaming-servers"
-      ]
-    },
-    {
-      "title": "aws-samples/cloudfront-cmcd-realtime-dashboard",
-      "description": "Grafana dashboard enriching CloudFront logs with CMCD fields (bl/mtp/br/tb) for real-time QoE monitoring.",
-      "homepage": "https://github.com/aws-samples/cloudfront-cmcd-realtime-dashboard",
-      "category": [
-        "infrastructure-delivery--streaming-analytics-monitoring"
-      ]
-    },
-    {
-      "title": "Inca — Message Tracing and Loss Detection For Streaming Data @Netflix",
-      "description": "Netflix engineering post introducing Inca, a message tracing and loss detection system for Netflix's real-time data infrastructure, built on a multi-cluster Kafka architecture and Flink-powered stream processing.",
-      "homepage": "https://medium.com/@NetflixTechBlog/inca-message-tracing-and-loss-detection-for-streaming-data-netflix-de4836fc38c9",
-      "category": [
-        "infrastructure-delivery--streaming-analytics-monitoring"
-      ]
-    },
-    {
-      "title": "NUStreaming/CMSD-DASH — CMSD in dash.js",
-      "description": "NUS implementation of CMSD in dash.js from the Mile-High Video paper on server-data-driven adaptation.",
-      "homepage": "https://github.com/NUStreaming/CMSD-DASH",
-      "category": [
-        "infrastructure-delivery--streaming-analytics-monitoring"
-      ]
-    },
-    {
-      "title": "OpenQoE — Open-Source Video QoE Analytics",
-      "description": "Apache-2.0 three-tier QoE stack: JS beaconing SDK (HTML5/Video.js/HLS.js/dash.js/Shaka) → Cloudflare Worker ingest → Prometheus/Grafana dashboards tracking startup time, rebuffer, errors, engagement.",
-      "homepage": "https://github.com/openqoe/openqoe-dev",
-      "category": [
-        "infrastructure-delivery--streaming-analytics-monitoring"
-      ]
-    },
-    {
-      "title": "realeyes-media/cta-wave-cmcd-lib — CMCD SDK",
-      "description": "CMCD SDK with examples for Android/Kotlin and TS/JS, including hls.js and ExoPlayer CMCDManager implementations.",
-      "homepage": "https://github.com/realeyes-media/cta-wave-cmcd-lib",
-      "category": [
-        "infrastructure-delivery--streaming-analytics-monitoring"
-      ]
-    },
-    {
-      "title": "unifiedstreaming/origin-cmsd — CMSD Server PoC",
-      "description": "Varnish-based proof-of-concept implementing CMSD (Common Media Server Data) at the origin/CDN.",
-      "homepage": "https://github.com/unifiedstreaming/origin-cmsd",
-      "category": [
-        "infrastructure-delivery--streaming-analytics-monitoring"
       ]
     },
     {
@@ -45851,6 +44837,1750 @@
         "vod",
         "live tv",
         "monetization"
+      ]
+    },
+    {
+      "title": "MediaMTX",
+      "description": "A free, open-source media server supporting real-time video streaming, RTSP, RTMP, HLS, and WebRTC. It enables the management and streaming of video from various sources, including RTSP cameras, with low-latency performance.",
+      "homepage": "https://github.com/bluenviron/mediamtx",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "media server",
+        "streaming",
+        "RTSP",
+        "RTMP",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Bitmovin",
+      "description": "Cloud-based video encoding and player solutions, offering high-quality streaming experiences with support for various codecs and formats. It enables efficient video workflows with features like adaptive streaming and analytics.",
+      "homepage": "https://bitmovin.com",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "video encoding",
+        "adaptive streaming",
+        "cloud",
+        "analytics",
+        "player"
+      ]
+    },
+    {
+      "title": "YuJa Lumina Video Platform",
+      "homepage": "https://www.yuja.com/lumina/video-cloud",
+      "description": "YuJa offers an Enterprise Video Platform that serves as a comprehensive Video Content Management System (VCMS). It enables organizations to securely store, organize, and access media across platforms. Key features include automatic transcoding, deep branding capabilities, search-inside-video functionality, and secure content protection, making it a valuable resource for developers focusing on video infrastructure and delivery.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "video content management",
+        "VCMS",
+        "enterprise video",
+        "video repository",
+        "secure video storage"
+      ]
+    },
+    {
+      "title": "Live Low-Latency Cloud-based Adaptive Video Streaming Evaluation Framework",
+      "description": "This open-source framework allows for the evaluation of adaptive video streaming in cloud environments. It supports testing multiple media players under different network conditions, providing insights into performance and quality of experience metrics.",
+      "homepage": "https://github.com/cd-athena/LLL-CAdViSE",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "adaptive streaming",
+        "low-latency",
+        "cloud evaluation",
+        "video quality",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Video Streaming Service",
+      "description": "This project presents a cloud computing-based video streaming service with a REST API implemented using the Spring framework. It features a load balancer to distribute requests across multiple servers and utilizes SQLite for database management, providing a scalable and efficient solution for video delivery.",
+      "homepage": "https://github.com/hetjagani/Video-Streaming-Service",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "tags": [
+        "video streaming",
+        "cloud computing",
+        "REST API",
+        "Spring framework",
+        "load balancing"
+      ]
+    },
+    {
+      "title": "SuperStreamer",
+      "homepage": "https://github.com/superstreamerapp/superstreamer",
+      "description": "An open, scalable, online streaming setup that provides an all-in-one toolkit from ingest to adaptive video playback. Built for developers in need of video tooling, SuperStreamer offers a comprehensive solution for setting up and managing video streaming infrastructure.",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "tags": [
+        "video streaming",
+        "scalable",
+        "adaptive playback",
+        "developer tool",
+        "open-source",
+        "developer tools"
+      ]
+    },
+    {
+      "title": "Example Project: Video Streaming Platform",
+      "description": "An example of a Video on Demand (VOD) streaming platform built with open web services in Eyevinn Open Source Cloud. It includes a VOD preparation pipeline, orchestrator, database, and a simple web application.",
+      "homepage": "https://docs.osaas.io/osaas.wiki/Example-Project%3A-Video-Streaming-Platform.html",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "tags": [
+        "VOD",
+        "streaming",
+        "open-source",
+        "cloud",
+        "Eyevinn"
+      ]
+    },
+    {
+      "title": "Ateme PILOT",
+      "description": "Ateme's PILOT is a management and operations software suite that facilitates the deployment and monitoring of video delivery services. It offers tools for resource management, service orchestration, and operational analytics, ensuring optimal performance and reliability.",
+      "homepage": "https://www.ateme.com/products/pilot",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "management",
+        "operations",
+        "orchestration",
+        "analytics",
+        "video delivery"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "homepage": "https://github.com/alfg/docker-nginx-rtmp",
+      "description": "A Dockerfile for nginx-rtmp-module + FFmpeg from source with basic settings for streaming HLS. Built on Alpine Linux.",
+      "title": "Docker NGINX RTMP",
+      "tags": [
+        "NGINX",
+        "RTMP",
+        "Docker",
+        "streaming",
+        "HLS",
+        "server"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "description": "NGINX-based Live Media Streaming Server.",
+      "homepage": "https://github.com/gnolizuh/BLSS",
+      "title": "BLSS",
+      "tags": [
+        "NGINX",
+        "live streaming",
+        "media server",
+        "server-side",
+        "streaming infrastructure"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "description": "Rsync for cloud storage - Google Drive, Amazon Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Cloudfiles, Google Cloud Storage, Yandex Files.",
+      "homepage": "https://github.com/rclone/rclone",
+      "title": "Rclone",
+      "tags": [
+        "cloud storage",
+        "sync",
+        "backup",
+        "file transfer",
+        "cloud service",
+        "cloud services"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "description": "OpenStack object storage system commonly used for storing and serving large video files at scale.",
+      "homepage": "https://github.com/openstack/swift",
+      "title": "Swift",
+      "tags": [
+        "cloud storage",
+        "object storage",
+        "distributed system",
+        "infrastructure",
+        "distributed systems"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "description": "A server that exposes a directory for video streaming via web interface.",
+      "homepage": "https://github.com/shimberger/gohls",
+      "title": "Gohls",
+      "tags": [
+        "Go",
+        "HLS",
+        "video-server",
+        "web-streaming",
+        "directory-streaming"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "description": "Ant Media Server supports RTMP, RTSP, WebRTC and Adaptive Bitrate. It can also record videos in MP4, HLS and FLV.",
+      "homepage": "https://github.com/ant-media/Ant-Media-Server",
+      "title": "Ant Media Server (GitHub)",
+      "tags": [
+        "streaming",
+        "server",
+        "RTMP",
+        "RTSP",
+        "WebRTC",
+        "recording",
+        "media server"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "description": "A simple live streaming cluster, a simple joy.",
+      "homepage": "https://github.com/ossrs/srs",
+      "title": "Srs",
+      "tags": [
+        "live streaming",
+        "RTMP",
+        "server",
+        "cluster",
+        "open-source"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "homepage": "https://medium.com/@eyevinntechnology/understanding-real-time-bidding-for-avod-services-861ebfa8bd13",
+      "description": "Explains the principles of real-time bidding for ad-supported video-on-demand (AVOD) services, building on earlier articles about server-side ad insertion and the challenges it presents.",
+      "title": "Understanding Real-time Bidding for AVOD Services",
+      "tags": [
+        "real-time bidding",
+        "AVOD",
+        "server-side ad insertion",
+        "ad-supported video-on-demand",
+        "ad monetization"
+      ]
+    },
+    {
+      "title": "Inca — Message Tracing and Loss Detection For Streaming Data @Netflix",
+      "description": "Netflix engineering post introducing Inca, a message tracing and loss detection system for Netflix's real-time data infrastructure, built on a multi-cluster Kafka architecture and Flink-powered stream processing.",
+      "homepage": "https://medium.com/@NetflixTechBlog/inca-message-tracing-and-loss-detection-for-streaming-data-netflix-de4836fc38c9",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "Kafka",
+        "Apache Flink",
+        "message tracing",
+        "loss detection",
+        "stream processing"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "homepage": "https://www.tvtechnology.com/opinions/scte10435-and-beyond-a-look-at-ad-insertion-in-an-ott-world",
+      "description": "Ad Insertion is a very important part of many video delivery systems because of the monetization aspect-it generates revenue!",
+      "title": "SCTE-104/35 and Beyond: A Look at Ad Insertion in an OTT World",
+      "tags": [
+        "SCTE-104",
+        "SCTE-35",
+        "ad insertion",
+        "OTT"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "homepage": "https://github.com/minio/minio",
+      "description": "A high performance object storage server compatible with Amazon S3 APIs.",
+      "title": "Minio",
+      "tags": [
+        "S3-compatible",
+        "object storage",
+        "AGPLv3",
+        "MinIO"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "homepage": "https://gitlab.com/olaris/olaris-server",
+      "description": "Self-hosted media server with transcoding and streaming capabilities for personal video libraries.",
+      "title": "olaris / olaris-server",
+      "tags": [
+        "self-hosted media server",
+        "transcoding",
+        "personal video libraries",
+        "GNU GPLv3"
+      ]
+    },
+    {
+      "title": "9 Best Home Server Apps to Automate Media Management",
+      "homepage": "https://www.simplehomelab.com/best-home-server-apps",
+      "description": "These are top 9 best home server apps to automate media management, so you get the latest Movies, Music and TV Shows in the best quality available.",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "tags": [
+        "Radarr",
+        "Sickrage",
+        "qBittorrent",
+        "NZBGet",
+        "media automation"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "homepage": "https://s3.amazonaws.com/solutions-reference/video-on-demand-on-aws/latest/video-on-demand-on-aws.pdf",
+      "title": "VOD on AWS",
+      "description": "AWS reference architecture document for implementing video-on-demand streaming solutions using Amazon Web Services infrastructure and tools.",
+      "tags": [
+        "AWS",
+        "video-on-demand",
+        "reference architecture",
+        "Amazon Web Services",
+        "VOD"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "homepage": "https://github.com/Eyevinn/pseudo-live-playout",
+      "description": "Eyevinn repository for a pseudo-live playout prototype, last changed in October 2017. It holds test code for Docker and MongoDB and has no documentation.",
+      "title": "Pseudo Live Playout",
+      "tags": [
+        "Docker",
+        "Python",
+        "MongoDB",
+        "pseudo-live playout"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "homepage": "https://github.com/Eyevinn/channel-engine",
+      "description": "Engine for generating linear OTT TV channels from VOD content. Useful for creating 24/7 streaming channels.",
+      "title": "Channel Engine",
+      "tags": [
+        "FAST channels",
+        "VOD2Live",
+        "HLS interstitials",
+        "Redis",
+        "Widevine"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "homepage": "https://docs.google.com/presentation/d/1Ua76BBaZKtTmaZrlfM_eG0vwz0ZAqPIjreCSfB4qFQQ/edit?usp=sharing",
+      "description": "Talk deck on VOD2Live - converting on-demand assets into linear live streams with Unified Streaming tooling.",
+      "title": "VOD2Live",
+      "tags": [
+        "VOD2Live",
+        "Unified Streaming",
+        "VOD-to-live",
+        "linear streams"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "homepage": "https://switch.tv/mediahq",
+      "title": "switch media mediahq",
+      "description": "Switch Media's VOD streaming server platform for delivering video-on-demand content.",
+      "tags": [
+        "MediaHQ",
+        "VOD platform",
+        "Media Manager",
+        "dynamic ad insertion"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "homepage": "https://switch.tv/mediahq/adease",
+      "title": "switch media adease",
+      "description": "Switch Media's analytics and monitoring tool for tracking streaming performance and ad delivery metrics.",
+      "tags": [
+        "AdEase",
+        "addressable advertising",
+        "ad insertion",
+        "monetisation"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "homepage": "https://switch.tv/mediahq/live2vod",
+      "title": "switch media live2vod",
+      "description": "Switch Media's live-to-VOD conversion service for transforming live streams into on-demand content.",
+      "tags": [
+        "Live2VOD",
+        "live-to-VOD",
+        "cloud",
+        "linear video"
+      ]
+    },
+    {
+      "title": "Streama",
+      "homepage": "https://github.com/streamaserver/streama",
+      "description": "Self hosted streaming media server. HTTPS://docs.streama-project.com/.",
+      "tags": [
+        "self-hosted",
+        "media server",
+        "VOD",
+        "theMovieDb API",
+        "video library"
+      ],
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ]
+    },
+    {
+      "description": "A YouTube-like (without censorship and features you don't need!).",
+      "title": "Tube",
+      "homepage": "https://github.com/prologic/tube",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "tags": [
+        "Go",
+        "MP4",
+        "H.265",
+        "AAC",
+        "RSS feed"
+      ]
+    },
+    {
+      "description": "Authored by Chirag Oswal, Solution Architect, AWS, and Vikas Tiwari, Solution Architect Manager, AWS Video has become the primary means of Information sharing and learning. Customers are investing in innovative solutions to tap into the e-learning and video space. Video content is their IP and needs to be protected and securely delivered. Online video is a (...).",
+      "title": "Creating a secure video-on-demand (VOD) platform using AWS",
+      "homepage": "https://aws.amazon.com/blogs/media/creating-a-secure-video-on-demand-vod-platform-using-aws",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "tags": [
+        "Amazon S3",
+        "Amazon CloudFront",
+        "serverless transcoding",
+        "VOD security",
+        "AWS"
+      ]
+    },
+    {
+      "description": "A Django project that allows you to catalog and stream your videos (using FFmpeg to add subtitles and transcode).",
+      "title": "Djmediastreamer",
+      "homepage": "https://github.com/davidbt/djmediastreamer",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "tags": [
+        "Django",
+        "PostgreSQL",
+        "FFmpeg",
+        "MediaInfo",
+        "VOD"
+      ]
+    },
+    {
+      "description": "A self-hosted opensource LTI video provider.",
+      "title": "Marsha",
+      "homepage": "https://github.com/openfun/marsha",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "tags": [
+        "LTI",
+        "HLS",
+        "DASH",
+        "AWS S3",
+        "Terraform"
+      ]
+    },
+    {
+      "title": "Unified Streaming Demos",
+      "homepage": "https://demo.unified-streaming.com",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "description": "A showcase of Unified Streaming's capabilities, including adaptive streaming formats and DRM-protected playback.",
+      "tags": [
+        "SCTE-35",
+        "CPIX",
+        "low-latency streaming",
+        "HLS",
+        "nPVR"
+      ]
+    },
+    {
+      "title": "Unified Streaming Features Page",
+      "homepage": "https://demo.unified-streaming.com/k8s/features/stable/#!/mpd",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "description": "A demonstration of Unified Streaming's feature set, including on-the-fly packaging and multi-format support.",
+      "tags": [
+        "on-the-fly packaging",
+        "multi-format support",
+        "MPD",
+        "Features Matrix",
+        "USP"
+      ]
+    },
+    {
+      "title": "Owncast",
+      "homepage": "https://owncast.online",
+      "description": "A self-hosted live video streaming server with a built-in chat. Owncast enables anyone to set up a live stream akin to Twitch, but on their own infrastructure.",
+      "tags": [
+        "self-hosted",
+        "live streaming",
+        "server",
+        "open-source",
+        "chat integration"
+      ],
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ]
+    },
+    {
+      "title": "MistServer",
+      "homepage": "https://mistserver.org",
+      "description": "An open source streaming media server that supports multiple protocols (HLS, RTMP, WebRTC, etc.). It focuses on easy setup and compatibility with any device.",
+      "tags": [
+        "open-source",
+        "media server",
+        "streaming",
+        "multi-protocol",
+        "HLS",
+        "RTMP",
+        "WebRTC"
+      ],
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ]
+    },
+    {
+      "title": "Janus WebRTC Server (GitHub)",
+      "homepage": "https://github.com/meetecho/janus-gateway",
+      "description": "An open source WebRTC server (SFU and gateway) that allows the creation of videoconferencing, streaming, and other real-time multimedia applications.",
+      "tags": [
+        "WebRTC",
+        "SFU",
+        "libnice",
+        "libsrtp",
+        "videoconferencing"
+      ],
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ]
+    },
+    {
+      "title": "MediaCMS",
+      "homepage": "https://mediacms.io",
+      "description": "An open source video and media CMS for building a YouTube-like platform. It supports uploading, transcoding, and managing video content with a modern UI.",
+      "tags": [
+        "cms",
+        "video platform",
+        "content-management",
+        "transcoding",
+        "video hosting"
+      ],
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ]
+    },
+    {
+      "title": "Kurento Media Server",
+      "description": "An open source WebRTC media server with advanced capabilities like mixing, transcoding, and computer vision integration. Kurento allows building videoconferencing, broadcasting, and augmented video applications by handling streams on the server side.",
+      "homepage": "https://doc-kurento.readthedocs.io/en/stable",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "WebRTC",
+        "media server",
+        "transcoding",
+        "video processing",
+        "server-side streaming"
+      ]
+    },
+    {
+      "title": "CasparCG",
+      "homepage": "https://casparcg.com",
+      "description": "An open source broadcast graphics and video playout server. CasparCG is used to deliver layered videos, images, and templates to professional broadcast environments in real-time.",
+      "tags": [
+        "broadcast",
+        "graphics",
+        "playout",
+        "real-time",
+        "server"
+      ],
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ]
+    },
+    {
+      "title": "Janus WebRTC Server",
+      "homepage": "https://janus.conf.meetecho.com",
+      "description": "An open source, general-purpose WebRTC server (SFU and gateway). Janus is modular and can support video conferencing, streaming, and SIP/RTSP/WebRTC interop through its plugin architecture.",
+      "tags": [
+        "WebRTC",
+        "server",
+        "SFU",
+        "gateway",
+        "video conferencing",
+        "streaming"
+      ],
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ]
+    },
+    {
+      "title": "YouPHPTube (AVideo)",
+      "homepage": "https://github.com/WWBN/AVideo",
+      "description": "An open source, self-hosted video sharing website platform (formerly YouPHPTube). It supports user accounts, video uploads, streaming, and plugins for features like live broadcasting and advertisement.",
+      "tags": [
+        "VOD",
+        "self-hosted",
+        "live streaming",
+        "FFmpeg",
+        "PHP"
+      ],
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ]
+    },
+    {
+      "title": "Jellyfin",
+      "homepage": "https://jellyfin.org",
+      "description": "An open source media server and client solution, providing streaming of video (and other media) to a variety of devices as a self-hosted alternative to Plex.",
+      "tags": [
+        "media server",
+        "self-hosted",
+        "streaming",
+        "open-source",
+        "video hosting"
+      ],
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ]
+    },
+    {
+      "title": "ClipBucket",
+      "homepage": "https://github.com/arslancb/clipbucket",
+      "description": "An open source video sharing platform (YouTube-like) allowing users to upload, manage, and stream video content on their own server.",
+      "tags": [
+        "PHP",
+        "video sharing",
+        "self-hosted",
+        "user uploads"
+      ],
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ]
+    },
+    {
+      "title": "CasparCG (GitHub)",
+      "homepage": "https://github.com/CasparCG/server",
+      "description": "A professional open source graphics and video playback server used in TV broadcasting for overlaying graphics, playing videos, and mixing live inputs on multiple outputs.",
+      "tags": [
+        "OpenGL 4.5",
+        "Decklink",
+        "broadcast graphics",
+        "video playout",
+        "multiple outputs"
+      ],
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ]
+    },
+    {
+      "title": "Opencast (GitHub)",
+      "homepage": "https://github.com/opencast/opencast",
+      "description": "An open source enterprise video capture and distribution system, commonly used by educational institutions to manage lecture recordings, process videos, and distribute them to students.",
+      "tags": [
+        "lecture capture",
+        "video management",
+        "content distribution",
+        "open source",
+        "educational video"
+      ],
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ]
+    },
+    {
+      "title": "nginx-vod-module (community continuation)",
+      "homepage": "https://github.com/dio-az/nginx-vod-module",
+      "description": "NGINX module that repackages MP4 files to HLS and DASH on the fly, from local, remote or JSON-mapped sources. This is a maintained community continuation of Kaltura's original module, which was removed from GitHub.",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "NGINX",
+        "MP4",
+        "HLS",
+        "DASH",
+        "on-the-fly repackaging"
+      ]
+    },
+    {
+      "title": "NodeTube",
+      "homepage": "https://github.com/mayeaux/nodetube",
+      "description": "An open-source self-hosted online video platform (YouTube alternative) supporting video/audio upload, livestreaming, and monetization.",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "tags": [
+        "Node.js",
+        "MongoDB",
+        "Redis",
+        "ffmpeg",
+        "livestreaming"
+      ]
+    },
+    {
+      "title": "Nimble Streamer",
+      "homepage": "https://softvelum.com/nimble",
+      "description": "A lightweight, free live streaming server supporting HLS, DASH, RTMP, SRT, and more, often used for low-latency streaming and transmuxing in production workflows.",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "SRT",
+        "WHIP",
+        "Low Latency HLS",
+        "DVR",
+        "Media over QUIC"
+      ]
+    },
+    {
+      "title": "Icecast",
+      "homepage": "https://icecast.org",
+      "description": "An open source streaming media server primarily for audio streaming (Ogg/Opus), which can also deliver video in formats like Ogg/Theora. Commonly used for internet radio and basic video streams.",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "streaming",
+        "server",
+        "open-source",
+        "audio",
+        "video",
+        "internet radio"
+      ]
+    },
+    {
+      "title": "ZLMediaKit",
+      "homepage": "https://github.com/ZLMediaKit/ZLMediaKit",
+      "description": "A high-performance C++ media server framework supporting WebRTC, RTSP, RTMP, HTTP-FLV, HLS, WebSocket streaming, and SRT, for building streaming server/client applications.",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "C++11",
+        "RTSP",
+        "RTMP",
+        "HLS",
+        "WebRTC"
+      ]
+    },
+    {
+      "title": "go2rtc",
+      "homepage": "https://github.com/AlexxIT/go2rtc",
+      "description": "A flexible high-performance streaming server written in Go that can ingest RTSP, WebRTC, RTMP, HTTP-FLV, and LL-HLS and output streams to multiple protocols (commonly used for home camera streaming).",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "RTSP",
+        "WebRTC",
+        "RTMP",
+        "LL-HLS",
+        "HTTP-FLV"
+      ]
+    },
+    {
+      "title": "CMSD-DASH — CMSD in dash.js",
+      "description": "NUS implementation of CMSD in dash.js from the Mile-High Video paper on server-data-driven adaptation.",
+      "homepage": "https://github.com/NUStreaming/CMSD-DASH",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "CMSD",
+        "dash.js",
+        "Nginx",
+        "server hinting",
+        "MPEG-DASH"
+      ]
+    },
+    {
+      "title": "origin-cmsd — CMSD Server PoC",
+      "description": "Varnish-based proof-of-concept implementing CMSD (Common Media Server Data) at the origin/CDN.",
+      "homepage": "https://github.com/unifiedstreaming/origin-cmsd",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "CMSD",
+        "Varnish",
+        "Unified Packager",
+        "MPEG-DASH",
+        "CTA-WAVE"
+      ]
+    },
+    {
+      "title": "CloudFront CMCD Realtime Dashboard",
+      "description": "Grafana dashboard enriching CloudFront logs with CMCD fields (bl/mtp/br/tb) for real-time QoE monitoring.",
+      "homepage": "https://github.com/aws-samples/cloudfront-cmcd-realtime-dashboard",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "CMCD",
+        "Amazon CloudFront",
+        "Grafana",
+        "Amazon Timestream",
+        "real-time logs"
+      ]
+    },
+    {
+      "title": "cta-wave-cmcd-lib — CMCD SDK",
+      "description": "CMCD SDK with examples for Android/Kotlin and TS/JS, including hls.js and ExoPlayer CMCDManager implementations.",
+      "homepage": "https://github.com/realeyes-media/cta-wave-cmcd-lib",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "CMCD",
+        "CTA-5004",
+        "ExoPlayer",
+        "hls.js",
+        "Kotlin"
+      ]
+    },
+    {
+      "title": "OpenQoE — Open-Source Video QoE Analytics",
+      "description": "Apache-2.0 three-tier QoE stack: JS beaconing SDK (HTML5/Video.js/HLS.js/dash.js/Shaka) → Cloudflare Worker ingest → Prometheus/Grafana dashboards tracking startup time, rebuffer, errors, engagement.",
+      "homepage": "https://github.com/openqoe/openqoe-dev",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "QoE",
+        "Prometheus",
+        "Grafana",
+        "OpenTelemetry",
+        "Cloudflare Workers"
+      ]
+    },
+    {
+      "title": "Tvheadend — Linux TV streaming server",
+      "description": "Leading open-source Linux TV streaming server and DVR supporting ATSC, DVB, IPTV and SAT-over-IP inputs, a common backend for set-top box clients.",
+      "homepage": "https://github.com/tvheadend/tvheadend",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "DVB",
+        "IPTV",
+        "SAT>IP",
+        "HTSP",
+        "DVR"
+      ]
+    },
+    {
+      "title": "DVBlast — lightweight MPEG-TS demux & streamer",
+      "description": "Lightweight, stable MPEG-2/TS demultiplexer and streamer supporting DVB-S/S2/C/T and ASI inputs with RTP/TS output and CAM descrambling for 24/7 IPTV.",
+      "homepage": "https://github.com/gfto/dvblast",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "MPEG-TS",
+        "DVB-ASI",
+        "RTP",
+        "CAM descrambling",
+        "PID filtering"
+      ]
+    },
+    {
+      "title": "video-server — Go RTSP→HLS/MSE restream origin",
+      "description": "Go server connecting to a set of RTSP sources and providing HLS/MSE streams; restream origin.",
+      "homepage": "https://github.com/LdDl/video-server",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "RTSP",
+        "HLS",
+        "MSE",
+        "Golang",
+        "restreaming"
+      ]
+    },
+    {
+      "title": "videojs_observability — OpenTelemetry Tracing for Video.js Playback",
+      "homepage": "https://github.com/ty-elastic/videojs_observability",
+      "description": "Instruments a playback session as an OpenTelemetry parent span with ABR segment fetches as linked child spans, shipped to Elastic for analysis.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "OpenTelemetry",
+        "Elastic APM",
+        "Video.js",
+        "distributed tracing",
+        "HLS"
+      ]
+    },
+    {
+      "title": "Standardizing Multimedia QoE Telemetry from Telecommunications Networks for Open Analytics",
+      "homepage": "https://dl.acm.org/doi/10.1145/3672196.3673400",
+      "description": "ACM SIGCOMM EMS '24 paper proposing a QoE telemetry schema extending IPFIX and OpenTelemetry, with an open source tool deployed on a live network.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "QoE telemetry",
+        "IPFIX",
+        "OpenTelemetry",
+        "open analytics",
+        "SIGCOMM"
+      ]
+    },
+    {
+      "title": "Building a Petabyte-Scale Video Archive with Fixed-Cost Ceph",
+      "homepage": "https://openmetal.io/resources/blog/building-a-petabyte-scale-video-archive-with-fixed-cost-ceph",
+      "description": "Architecture write-up on tiering a video archive in one Ceph cluster: hot pool with 2x replication plus an archive pool using 5+2 erasure coding.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "Ceph",
+        "Erasure coding",
+        "Replication",
+        "Object storage",
+        "Video archive"
+      ]
+    },
+    {
+      "title": "MinIO vs Ceph RGW vs SeaweedFS vs Garage in 2025",
+      "homepage": "https://onidel.com/blog/minio-ceph-seaweedfs-garage-2025",
+      "description": "Comparison of four S3-compatible object stores for large media workloads, including MinIO's license change and expansion/rebalance behaviour.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "MinIO",
+        "Ceph RGW",
+        "SeaweedFS",
+        "Garage",
+        "S3-compatible storage"
+      ]
+    },
+    {
+      "title": "PeerTube Administration — Transcoding Configuration",
+      "homepage": "https://docs.joinpeertube.org/admin/configuration",
+      "description": "Config reference explaining HLS (fMP4) vs Web Video storage tradeoffs, transcoding profiles and the HLS-only recommendation for P2P delivery.",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "tags": [
+        "PeerTube",
+        "HLS fMP4",
+        "WebTorrent",
+        "P2P delivery",
+        "transcoding profiles"
+      ]
+    },
+    {
+      "title": "NGINX VOD Module — advanced streaming configuration guide",
+      "homepage": "https://www.getpagespeed.com/server-setup/nginx/nginx-vod-module-video-streaming",
+      "description": "Detailed configuration walkthrough for nginx-vod-module doing on-the-fly HLS/DASH packaging with caching, DRM and mapping modes.",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "tags": [
+        "nginx-vod-module",
+        "HLS",
+        "DASH",
+        "on-the-fly packaging",
+        "DRM"
+      ]
+    },
+    {
+      "title": "Eyevinn docker-fast — FAST channel engine stack",
+      "homepage": "https://github.com/Eyevinn/docker-fast",
+      "description": "Docker Compose deployment combining the Eyevinn Channel Engine and a schedule service to run FAST linear channels from VOD libraries.",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "Docker Compose",
+        "FAST channels",
+        "HLS",
+        "VOD2Live",
+        "Channel Engine"
+      ]
+    },
+    {
+      "title": "tsduck-prometheus — TS analyser metrics exporter",
+      "homepage": "https://github.com/grf1/tsduck-prometheus",
+      "description": "Exports TSDuck transport-stream analyser values as Prometheus metrics covering most ETSI TR 101 290 checks for broadcast monitoring.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "TSDuck",
+        "Prometheus",
+        "ETSI TR 101 290",
+        "MPEG-TS",
+        "Grafana"
+      ]
+    },
+    {
+      "title": "video-service — gRPC HLS/DASH/CMAF microservice with S3 output",
+      "homepage": "https://github.com/mojtaba-arvin/video-service",
+      "description": "Python gRPC streaming microservice producing HLS, MPEG-DASH and CMAF fMP4 and writing to S3-compatible storage such as MinIO, packaged in a multi-stage FFmpeg Docker image.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "gRPC",
+        "HLS",
+        "MPEG-DASH",
+        "CMAF fMP4",
+        "FFmpeg"
+      ]
+    },
+    {
+      "title": "MinIO: Time to First Byte and Streaming Media",
+      "homepage": "https://web.archive.org/web/2024/https://blog.min.io/time-to-first-byte-streaming-media",
+      "description": "Engineering benchmark of range-GET streaming from object storage: TTFB across an 8-node NVMe cluster at 4000 concurrent readers and why offset reads stay flat.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "MinIO",
+        "range GET",
+        "object storage",
+        "time to first byte",
+        "NVMe"
+      ]
+    },
+    {
+      "title": "Streaming Media from Backblaze B2",
+      "homepage": "https://www.backblaze.com/blog/roll-camera-streaming-media-from-backblaze-b2",
+      "description": "Practical guide to serving video from B2 object storage, including the byte-range gotcha where the Native API breaks Safari while the S3-compatible endpoint always returns 206.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "Backblaze B2",
+        "S3-compatible API",
+        "byte-range requests",
+        "Safari",
+        "video streaming"
+      ]
+    },
+    {
+      "title": "Quantum StorNext 7 Tiering Features Explained",
+      "homepage": "https://elements.tv/blog/quantum-stornext-7-exploring-the-new-tiering-feature",
+      "description": "Technical walkthrough of StorNext File System Pooling versus Storage Manager tiering for media workflows, including the sntier CLI, from a post-production storage integrator.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "StorNext",
+        "sntier",
+        "file pooling",
+        "tiered storage",
+        "media workflows"
+      ]
+    },
+    {
+      "title": "Policy-Based S3-to-Tape Archiving with Ceph and PoINT Archival Gateway",
+      "homepage": "https://www.point.de/en/products/point-archival-gateway/tiering-to-tape-for-on-prem-object-storage",
+      "description": "Walkthrough of using S3 lifecycle transitions to move objects from Ceph to LTO tape with read-through restore, illustrated with a broadcaster footage archive use case.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "S3 lifecycle",
+        "LTO tape",
+        "Ceph",
+        "tiering",
+        "information lifecycle management"
+      ]
+    },
+    {
+      "title": "tube (wybiral)",
+      "homepage": "https://github.com/wybiral/tube",
+      "description": "Minimal single-binary Go personal VOD server, random port binding for privacy, no database, serves own video collection over HTTP.",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "tags": [
+        "Golang",
+        "MP4",
+        "HTTP",
+        "RSS feed",
+        "Tor onion service"
+      ]
+    },
+    {
+      "title": "SeaweedFS",
+      "homepage": "https://github.com/seaweedfs/seaweedfs",
+      "description": "Distributed object storage (S3 API), O(1) disk access, chunked large-file handling ideal for video segments, erasure coding.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "S3 API",
+        "Iceberg REST Catalog",
+        "POSIX file system",
+        "S3 Vector Buckets",
+        "cloud storage tiering"
+      ]
+    },
+    {
+      "title": "Videofront",
+      "homepage": "https://github.com/openfun/videofront",
+      "description": "Extensible video storage/transcode/stream backend system, pluggable storage backends (S3 + ElasticTranscoder + CloudFront).",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "Django",
+        "AWS S3",
+        "Elastic Transcoder",
+        "CloudFront",
+        "VTT subtitles"
+      ]
+    },
+    {
+      "title": "RustFS",
+      "homepage": "https://github.com/rustfs/rustfs",
+      "description": "Rust S3-compatible object storage claiming 2.3x MinIO performance on small-payload workloads, drop-in migration from MinIO/Ceph, good fit for video segment storage.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "S3-compatible",
+        "object storage",
+        "Rust",
+        "MinIO",
+        "Ceph"
+      ]
+    },
+    {
+      "title": "YIG",
+      "homepage": "https://github.com/journeymidnight/yig",
+      "description": "S3-compatible distributed object storage server, alternative to Ceph/MinIO for large-scale media deployments.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "S3-compatible",
+        "object storage",
+        "Ceph",
+        "MinIO",
+        "large-scale deployments"
+      ]
+    },
+    {
+      "title": "Opencast",
+      "homepage": "https://en.wikipedia.org/wiki/Opencast_%28software%29",
+      "description": "Open-source platform for capturing, processing, managing and distributing academic video, with its own storage and distribution architecture.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "Opencast",
+        "video capture",
+        "academic video",
+        "video distribution",
+        "video portal"
+      ]
+    },
+    {
+      "title": "Perkeep",
+      "homepage": "https://en.wikipedia.org/wiki/Perkeep",
+      "description": "Content-addressable storage system (Go, Apache 2.0) usable as a durable backing store for media/video content with a GPG-signed claims model.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "Perkeep",
+        "content-addressable storage",
+        "GPG-signed claims",
+        "Go",
+        "media storage"
+      ]
+    },
+    {
+      "title": "Garage",
+      "homepage": "https://garagehq.deuxfleurs.fr",
+      "description": "Lightweight, geo-distributed S3-compatible object store with erasure coding, built for storing media blobs across sites with high-latency links.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "S3-compatible",
+        "object storage",
+        "erasure coding",
+        "geo-distributed",
+        "data replication"
+      ]
+    },
+    {
+      "title": "eBandit: eBPF Kernel-Level Network Monitoring with MAB ABR Selection",
+      "homepage": "https://arxiv.org/html/2604.08791",
+      "description": "Academic paper implementing kernel-level (eBPF/sockops) network monitoring combined with multi-armed-bandit ABR selection for adaptive streaming.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "eBPF",
+        "sockops",
+        "multi-armed bandit",
+        "ABR",
+        "TCP metrics"
+      ]
+    },
+    {
+      "title": "AVideo Storage",
+      "homepage": "https://github.com/WWBN/AVideo-Storage",
+      "description": "Storage server component for the AVideo Platform, supporting moving videos between different storage backends.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "PHP",
+        "Apache XSendFile",
+        "YPTStorage",
+        "AVideo",
+        "Backblaze B2"
+      ]
+    },
+    {
+      "title": "Improving Hierarchy Storage for Video Streaming in Cloud",
+      "homepage": "https://arxiv.org/abs/2104.11317",
+      "description": "Academic paper proposing an algorithm to tier video segments by access frequency across cloud storage classes for streaming efficiency.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "cloud storage",
+        "video caching",
+        "storage tiering",
+        "cost optimization",
+        "pre-transcoding"
+      ]
+    },
+    {
+      "title": "Video Streaming in Distributed Erasure-coded Storage Systems: Stall Duration Analysis",
+      "homepage": "https://arxiv.org/abs/1703.08348",
+      "description": "Academic analysis modeling playback stall duration for video streaming over distributed erasure-coded storage systems.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "erasure coding",
+        "stall duration",
+        "distributed storage",
+        "video streaming",
+        "moment generating function"
+      ]
+    },
+    {
+      "title": "To Chunk or Not to Chunk (NOSSDAV)",
+      "homepage": "https://dl.acm.org/doi/10.1145/2229087.2229093",
+      "description": "ACM NOSSDAV workshop paper analyzing chunked vs unchunked video storage tradeoffs for streaming systems.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "chunked storage",
+        "video storage",
+        "NOSSDAV",
+        "storage tradeoffs",
+        "streaming systems"
+      ]
+    },
+    {
+      "title": "Common Media Client Data (CMCD)",
+      "homepage": "https://dl.acm.org/doi/10.1145/3458306.3461444",
+      "description": "Original academic paper (ACM NOSSDAV 2021) introducing Common Media Client Data for streaming analytics, initial findings.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "CMCD",
+        "Common Media Client Data",
+        "streaming analytics",
+        "ACM NOSSDAV 2021"
+      ]
+    },
+    {
+      "title": "ML-Driven Open-Source Framework for QoE in Multimedia Networks",
+      "homepage": "https://arxiv.org/pdf/2406.08564",
+      "description": "End-to-end ML framework predicting and optimizing QoE from network conditions, based on ITU-T P.1203, code released open source.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "QoE",
+        "ITU-T P.1203",
+        "machine-learning",
+        "multimedia networks",
+        "open-source"
+      ]
+    },
+    {
+      "title": "LeoFS",
+      "homepage": "https://github.com/leo-project/leofs",
+      "description": "Highly-available, distributed, eventually-consistent object/blob storage system used for large-scale media storage.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "distributed storage",
+        "object storage",
+        "high availability",
+        "media storage",
+        "blob storage"
+      ]
+    },
+    {
+      "title": "OpenIO SDS",
+      "homepage": "https://web.archive.org/web/2024/https://github.com/open-io/oio-sds",
+      "description": "Open-source object storage system for big-data/media workloads with erasure coding.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "object storage",
+        "distributed storage",
+        "erasure coding",
+        "media storage",
+        "big-data"
+      ]
+    },
+    {
+      "title": "datarhei Core",
+      "homepage": "https://github.com/datarhei",
+      "description": "Open-source video server/framework handling VOD storage and FFmpeg-based delivery.",
+      "category": [
+        "infrastructure-delivery--streaming-servers--storage-solutions"
+      ],
+      "tags": [
+        "VOD",
+        "streaming server",
+        "FFmpeg",
+        "video delivery",
+        "open-source"
+      ]
+    },
+    {
+      "title": "streamtop - Terminal Live HLS/DASH/IPTV Stream Diagnostics",
+      "homepage": "https://github.com/Jorji49/streamtop",
+      "description": "A zero payload terminal diagnostic tool for live HLS, DASH, and IPTV streams built in Rust. Instead of downloading full multi megabyte media chunks, it uses targeted HTTP Range requests (~2-64 KB) to inspect fMP4 and MPEG-TS container headers, verify cross-segment GOP cadence, extract wire-level audio metadata, and monitor CDN edge cache hit/miss behavior in real time.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "hls",
+        "dash",
+        "iptv",
+        "tui",
+        "diagnostics",
+        "stream monitoring",
+        "cdn",
+        "qoe",
+        "rust",
+        "cli"
+      ]
+    },
+    {
+      "title": "rtcstats",
+      "homepage": "https://github.com/rtcstats/rtcstats",
+      "description": "Client and server that collect Chrome getStats and WebRTC-internals dumps so engineers can query WebRTC session quality: bitrate, RTT, packet loss, and concealment.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "WebRTC",
+        "getStats",
+        "webrtc-internals",
+        "session quality monitoring",
+        "MCP"
+      ]
+    },
+    {
+      "title": "hls.js API reference — CMCD configuration",
+      "homepage": "https://hlsjs.video-dev.org/api-docs/hls.js.cmcdcontrollerconfig",
+      "description": "Hls.js API reference documenting the cmcd configuration object (contentId, sessionId, useHeaders, and related options) that maps player state onto CTA-5004 keys on HLS segment and playlist requests.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "CMCD",
+        "CTA-5004",
+        "hls.js",
+        "HLS",
+        "sessionId"
+      ]
+    },
+    {
+      "title": "OvenMediaEngine REST API — Statistics",
+      "homepage": "https://ovenmedia.com/docs/ome/rest-api/v1/statistics",
+      "description": "Official OvenMediaEngine docs for the statistics REST API covering per-host, per-application and per-stream live metrics (connections, bytes, throughput), with connection counts for WebRTC, LL-HLS and SRT.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "OvenMediaEngine",
+        "REST API",
+        "WebRTC",
+        "LL-HLS",
+        "SRT"
+      ]
+    },
+    {
+      "title": "streampulse — Synthetic HLS/DASH monitoring",
+      "homepage": "https://github.com/sthavana/streampulse",
+      "description": "Single-binary streaming health probe with manifest, DRM, low-latency and media checks, transport checks, JSON findings and Prometheus metrics.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "HLS",
+        "DASH",
+        "Prometheus",
+        "Go",
+        "synthetic monitoring"
+      ]
+    },
+    {
+      "title": "Owncast CMCD Playback Reporting",
+      "homepage": "https://owncast.online/dev-docs/cmcd-playback-reporting",
+      "description": "Developer documentation for Owncast's CMCD playback-health collection, including request parsing, event collection and fallback segment-transfer observations.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "CMCD",
+        "CTA-5004",
+        "HLS",
+        "playback health reporting",
+        "Owncast"
+      ]
+    },
+    {
+      "title": "MoQ Analyzer",
+      "homepage": "https://github.com/cameronelliott/moq-analyzer",
+      "description": "Browser analyzer for Media over QUIC mlog files that reports object latency, relay dwell, loss, bitrate, and jitter.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "Media over QUIC",
+        "MoQ",
+        "analytics",
+        "latency monitoring",
+        "jitter analysis"
+      ]
+    },
+    {
+      "title": "moqgen",
+      "homepage": "https://github.com/ColinLeeCampbell/moqgen",
+      "description": "Load generator and relay probe for Media over QUIC, analogous to telemetrygen for streaming relays.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "Media over QUIC",
+        "MoQ",
+        "load generator",
+        "relay probe",
+        "testing"
+      ]
+    },
+    {
+      "title": "Atabaque",
+      "homepage": "https://github.com/adrielvasques/atabaque",
+      "description": "Qt6/QML analyzer for TV 3.0 / ATSC 3.0 signaling (LLS, SLS, ROUTE, DASH) built on libatsc3.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "ATSC 3.0",
+        "signaling analysis",
+        "debugging",
+        "Qt6/QML",
+        "DASH"
+      ]
+    },
+    {
+      "title": "Node CMCD",
+      "homepage": "https://github.com/Eyevinn/node-cmcd",
+      "description": "Node library for Common Media Client Data (CTA-5004).",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "CMCD",
+        "CTA-5004",
+        "nodejs",
+        "analytics",
+        "metrics"
+      ]
+    },
+    {
+      "title": "cmcd",
+      "homepage": "https://github.com/juliantellez/cmcd",
+      "description": "Zero-dependency TypeScript library that parses and serializes Common Media Client Data for CTA-5004 v1 and CTA-5004-A v2.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "CMCD",
+        "CTA-5004",
+        "TypeScript",
+        "analytics",
+        "metrics"
+      ]
+    },
+    {
+      "title": "RT DVB-I Application Provider",
+      "homepage": "https://github.com/5G-MAG/rt-dvb-i-application-provider",
+      "description": "Publishes a DVB-I service list and content guide, including an editor, according to ETSI TS 103 770.",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "DVB-I",
+        "service list",
+        "ETSI TS 103 770",
+        "streaming server",
+        "broadcast"
+      ]
+    },
+    {
+      "title": "NMOS Federation",
+      "homepage": "https://github.com/Gemini2350/nmos-federation",
+      "description": "Gateway between ST 2110 systems: virtual senders and receivers, registry copies, SDP rewrite, and multicast NAT.",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "NMOS",
+        "ST 2110",
+        "federation",
+        "gateway",
+        "broadcast"
+      ]
+    },
+    {
+      "title": "cmcd.js",
+      "homepage": "https://github.com/littlespex/cmcd.js",
+      "description": "TypeScript definitions for Common Media Client Data (CMCD) keys and payloads.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "CMCD",
+        "TypeScript",
+        "API definitions",
+        "QoE metrics",
+        "streaming"
+      ]
+    },
+    {
+      "title": "MistServer",
+      "homepage": "https://github.com/DDVTECH/mistserver",
+      "description": "Official source of MistServer, a streaming media server for live and VOD that ingests and republishes common streaming protocols.",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "streaming server",
+        "live streaming",
+        "VOD",
+        "protocol ingestion",
+        "republishing"
+      ]
+    },
+    {
+      "title": "Strom",
+      "homepage": "https://github.com/Eyevinn/strom",
+      "description": "GStreamer media pipeline engine with a visual web GUI, useful for building and operating live video streaming pipelines.",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "GStreamer",
+        "live streaming",
+        "media pipeline",
+        "web-GUI",
+        "real-time"
+      ]
+    },
+    {
+      "title": "M3U Proxy",
+      "homepage": "https://github.com/m3ue/m3u-proxy",
+      "description": "IPTV streaming proxy supporting hardware-accelerated transcoding or stream passthrough, joining playlist/device workflows with live media delivery.",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": [
+        "IPTV",
+        "proxy",
+        "hardware acceleration",
+        "transcoding",
+        "live streaming"
+      ]
+    },
+    {
+      "title": "Video Proxy Server",
+      "homepage": "https://github.com/chinaxxren/video-proxy-server",
+      "description": "Rust-based media proxy/cache providing local HTTP and HLS streaming with range-based caching and optional peer-to-peer acceleration.",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "tags": [
+        "proxy",
+        "caching",
+        "HLS",
+        "HTTP",
+        "peer-to-peer"
+      ]
+    },
+    {
+      "title": "MP4 RB",
+      "homepage": "https://github.com/edgarMeinart/mp4-rb",
+      "description": "Ruby MP4 parser and fMP4 segmenter with a proof-of-concept origin server that packages MP4 content on demand for HLS and DASH delivery.",
+      "category": [
+        "infrastructure-delivery--vod-streaming-servers"
+      ],
+      "tags": [
+        "MP4",
+        "fMP4",
+        "HLS",
+        "DASH",
+        "origin server"
+      ]
+    },
+    {
+      "title": "OrbitStream SDR Live",
+      "homepage": "https://github.com/aryxnkve/orbitstream-sdr-live",
+      "description": "SDR-based live broadcast signal monitoring and error detection utility for diagnostics of incoming video transmission signals.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "SDR",
+        "broadcast monitoring",
+        "signal analysis",
+        "video transmission",
+        "error detection"
+      ]
+    },
+    {
+      "title": "VSE CMCD Monitor",
+      "homepage": "https://github.com/coderjun/vse-cmcd-monitor",
+      "description": "Streaming anomaly detection over Common Media Client Data, flagging playback problems from CMCD fields.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "CMCD",
+        "anomaly-detection",
+        "streaming analytics",
+        "playback-monitoring",
+        "QoE"
+      ]
+    },
+    {
+      "title": "HLS Stream Monitor",
+      "homepage": "https://github.com/biprajit007/hls-stream-monitor",
+      "description": "Python monitor that checks HLS stream uptime, latency, and playlist health.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "HLS",
+        "monitoring",
+        "uptime",
+        "latency",
+        "streaming analytics"
+      ]
+    },
+    {
+      "title": "Eyevinn Open Analytics",
+      "homepage": "https://github.com/Eyevinn/player-analytics-eventsink",
+      "description": "An open source video player analytics pipeline built on EPAS: an eventsink and a worker store player events in ClickHouse, with Grafana dashboards for startup time, rebuffering and playback errors. MIT-licensed and self-hostable, and also available as a hosted service.",
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "tags": [
+        "QoE",
+        "player analytics",
+        "ClickHouse",
+        "Grafana",
+        "self-hosted",
+        "open-source"
+      ]
+    },
+    {
+      "category": [
+        "infrastructure-delivery--streaming-analytics-monitoring"
+      ],
+      "homepage": "https://pulse.beon.live",
+      "description": "Free web checker for live streams. Paste a public HLS, DASH or WHEP address and it plays the stream and grades latency, buffering risk and the range of quality levels.",
+      "title": "Pulse",
+      "tags": [
+        "hls",
+        "dash",
+        "whep",
+        "latency"
       ]
     }
   ],
