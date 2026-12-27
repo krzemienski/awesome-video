@@ -13656,6 +13656,21 @@
       "category": [
         "subtitles-captions"
       ],
+      "homepage": "https://github.com/krisnaaroraa-cpu/subflash",
+      "title": "subflash",
+      "description": "Burns word-by-word animated captions onto a video from an existing .srt file, with six presets, using FFmpeg only.",
+      "tags": [
+        "subtitles",
+        "captions",
+        "ffmpeg",
+        "cli",
+        "python"
+      ]
+    },
+    {
+      "category": [
+        "subtitles-captions"
+      ],
       "homepage": "https://github.com/wargarblgarbl/libgosubs",
       "title": "wargarblgarbl/libgosubs",
       "description": "A tool or resource for subtitle-caption-tools.",
