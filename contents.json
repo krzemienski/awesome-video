@@ -62749,6 +62749,21 @@
         "low-latency",
         "mezzanine codec"
       ]
+    },
+    {
+      "title": "Framotion",
+      "homepage": "https://github.com/samiarif02/framotion",
+      "description": "Open-source command-line tool and MCP server that checks a finished video for black, frozen or empty picture, dangerous flashing, loudness, true peak and silence, and names the second of each problem.",
+      "category": [
+        "media-tools--ads-qoe--quality-testing"
+      ],
+      "tags": [
+        "quality control",
+        "loudness",
+        "photosensitivity",
+        "freeze detection",
+        "FFmpeg"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
