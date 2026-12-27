@@ -42916,6 +42916,21 @@
       ]
     },
     {
+      "title": "Kinoklip",
+      "homepage": "https://github.com/SeniorMatt/kinoklip",
+      "description": "Free, open source (GPL-3.0) non-linear editor for Linux, Windows and macOS that works like DaVinci Resolve: Edit, Color, Compositing, Audio and Deliver pages, GPU accelerated, H.264/H.265 via FFmpeg.",
+      "category": [
+          "media-tools--non-linear-editing-suites"
+      ],
+      "tags": [
+          "video editor",
+          "Qt",
+          "FFmpeg",
+          "GPU acceleration",
+          "GPLv3"
+      ]
+    },
+    {
       "title": "shot-boundary-detection",
       "homepage": "https://github.com/rsomani95/shot-boundary-detection",
       "description": "Survey and implementations of multiple shot-boundary detection techniques including hard-cuts, fades, and neural-net methods.",
