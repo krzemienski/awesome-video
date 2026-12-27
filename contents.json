@@ -30761,6 +30761,86 @@
         "machine learning",
         "ffmpeg"
       ]
+    },
+    {
+      "title": "RemotionUI",
+      "homepage": "https://remotionui.com",
+      "description": "Production-ready motion for Remotion. Source you own.",
+      "category": [
+        "general-tools"
+      ]
+    },
+    {
+      "title": "modelscope/FunClip",
+      "homepage": "https://github.com/modelscope/FunClip",
+      "description": "Open-source tool for AI-assisted video clipping and subtitle generation with FunASR transcription, SRT export, and LLM-assisted clip selection.",
+      "category": [
+        "media-tools"
+      ]
+    },
+    {
+      "title": "OrkasVideoStudio",
+      "homepage": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+      "description": "Local-first TypeScript CLI and MCP toolkit for coding-agent-driven video composition, editing, generation, and automatic assembly using editable `plan.json` timelines.",
+      "category": [
+        "media-tools"
+      ]
+    },
+    {
+      "title": "PostMicroTools Delivery Spec Validator",
+      "homepage": "https://www.postmicrotools.com/deliveryspec/",
+      "description": "Free browser tool that checks measured loudness, true peak, codec, resolution and colour space against EBU R128, ATSC A/85, Netflix and YouTube delivery specs — a pre-flight reference rather than automated QC.",
+      "category": [
+        "quality-testing"
+      ]
+    },
+    {
+      "title": "Hyperserve",
+      "homepage": "https://hyperserve.io/",
+      "description": "Video backend API that accepts any format your users upload, transcodes it to MP4, and delivers it globally over a CDN.",
+      "category": [
+        "encoding-tools"
+      ]
+    },
+    {
+      "title": "Roku Dev Studio",
+      "homepage": "https://github.com/paramount-engineering/roku-dev-studio",
+      "description": "Cross-platform Desktop Developer productivity tool for Debugging, and Managing Roku applications.",
+      "category": [
+        "roku"
+      ]
+    },
+    {
+      "title": "Deckboy",
+      "homepage": "https://github.com/Utopian-Academy/Deckboy",
+      "description": "Native, open-source media playback & show control app with SRT streaming, recording and Blackmagic SDI output.",
+      "category": [
+        "players-clients"
+      ]
+    },
+    {
+      "title": "WebCodecs vs ffmpeg.wasm: What We Measured",
+      "homepage": "https://videocompress.dev/webcodecs-vs-ffmpeg-wasm",
+      "description": "Measured comparison of the two browser-side encoding paths on identical clips: WebCodecs runs 7.5-10.1x faster, while ffmpeg.wasm's CRF rate control sometimes produces the smaller file. Also covers per-file routing, passthrough thresholds, and the 5x throughput spread between hardware and software WebCodecs encoders.",
+      "category": [
+        "tutorials-case-studies"
+      ]
+    },
+    {
+      "title": "SoulCut",
+      "homepage": "https://github.com/0xhappyboy/SoulCut",
+      "description": "A free non-linear audio and video editing system featuring built-in transitions, filters, VFX, and camera movement effects, as well as support for anchor points, timestamps, and linear keyframe animation.",
+      "category": [
+        "media-tools"
+      ]
+    },
+    {
+      "title": "Awesome Video as Code",
+      "homepage": "https://github.com/voidforall/awesome-video-as-code",
+      "description": "Curated list of renderers, agent skills, MCP servers, pipelines, and research for producing video from code written or directed by AI agents.",
+      "category": [
+        "learning-resources"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
