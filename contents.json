@@ -209,7 +209,7 @@
       "parent": "general-tools"
     },
     {
-      "title": "FFMPEG & Tools",
+      "title": "FFmpeg & Tools",
       "id": "general-tools--ffmpeg-tools",
       "parent": "general-tools"
     },
@@ -1359,21 +1359,6 @@
       ]
     },
     {
-      "title": "ffmpeg-gl-transition",
-      "description": "ffmpeg-gl-transition is an FFmpeg filter that applies GLSL transitions between video streams. It provides a collection of high-quality transitions that can be used to enhance video editing and production workflows.",
-      "homepage": "https://github.com/transitive-bullshit/ffmpeg-gl-transition",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ],
-      "tags": [
-        "ffmpeg",
-        "glsl",
-        "transitions",
-        "video-editing",
-        "filters"
-      ]
-    },
-    {
       "title": "VPlayed DRM Platform",
       "description": "VPlayed offers a comprehensive DRM platform designed to protect video content against piracy. It features AES256 encryption, dynamic watermarks, and access management, ensuring secure video and live streaming across various devices and platforms.",
       "homepage": "https://www.vplayed.com/video-security-drm-platform.php",
@@ -1507,51 +1492,6 @@
         "HLS",
         "RTMP",
         "security"
-      ]
-    },
-    {
-      "title": "FFMediaToolkit",
-      "description": "FFMediaToolkit is a cross-platform video decoder/encoder library for .NET that utilizes FFmpeg native libraries. It supports video frame extraction, reading stream metadata, and creating videos from bitmaps in any format supported by FFmpeg. This toolkit is particularly useful for developers working with multimedia applications in .NET environments.",
-      "homepage": "https://github.com/radek-k/FFMediaToolkit",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ],
-      "tags": [
-        "FFmpeg",
-        "video processing",
-        "decoder",
-        "encoder",
-        "dotnet"
-      ]
-    },
-    {
-      "title": "ffmpeg-tools",
-      "description": "ffmpeg-tools offers a collection of helpful FFmpeg commands designed to simplify common video processing tasks. It provides scripts for operations like splitting videos into chapters, concatenating multiple videos, and stacking videos horizontally or vertically. This tool is beneficial for developers and archivists who frequently work with FFmpeg for video manipulation.",
-      "homepage": "https://github.com/utility-toolbox/ffmpeg-tools",
-      "category": [
-        "general-tools--specialized-utility-scripts"
-      ],
-      "tags": [
-        "FFmpeg",
-        "video processing",
-        "utilities",
-        "command-line",
-        "scripting"
-      ]
-    },
-    {
-      "title": "Widevine",
-      "description": "Widevine is a proprietary digital rights management (DRM) system developed by Google. It is integrated into most major web browsers and operating systems, including Android and iOS. Widevine is utilized by streaming services such as Netflix, Amazon Prime, and Hulu to securely deliver content to authorized users while preventing unauthorized copying.",
-      "homepage": "https://widevine.com",
-      "category": [
-        "general-tools--widevine-fairplay-playready-integrations"
-      ],
-      "tags": [
-        "DRM",
-        "video streaming",
-        "content protection",
-        "Google",
-        "Widevine"
       ]
     },
     {
@@ -2227,36 +2167,6 @@
       ]
     },
     {
-      "title": "ffmpeg-concat",
-      "description": "ffmpeg-concat is a Node.js module that concatenates a list of videos together using FFmpeg with smooth OpenGL transitions. It provides an easy-to-use interface for merging multiple video files into a single output with customizable transitions, making it ideal for creating video montages or compilations.",
-      "homepage": "https://github.com/transitive-bullshit/ffmpeg-concat",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ],
-      "tags": [
-        "nodejs",
-        "ffmpeg",
-        "video-concatenation",
-        "transitions",
-        "video-editing"
-      ]
-    },
-    {
-      "title": "ffmpeg-static",
-      "description": "ffmpeg-static provides static FFmpeg binaries for macOS, Linux, and Windows. It simplifies the process of including FFmpeg in projects by offering precompiled binaries, eliminating the need for users to compile FFmpeg from source. This is particularly useful for CI/CD pipelines and cross-platform development.",
-      "homepage": "https://github.com/eugeneware/ffmpeg-static",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ],
-      "tags": [
-        "ffmpeg",
-        "static-binaries",
-        "cross-platform",
-        "ci-cd",
-        "video-processing"
-      ]
-    },
-    {
       "title": "Larix Broadcaster",
       "description": "A mobile application by Softvelum that enables live streaming from Android and iOS devices using the SRT protocol. Larix Broadcaster supports various streaming modes and provides a user-friendly interface for high-quality, low-latency video broadcasting.",
       "homepage": "https://softvelum.com/srt/",
@@ -2509,21 +2419,6 @@
         "low latency",
         "hardware acceleration",
         "open-source"
-      ]
-    },
-    {
-      "title": "VapourSynth",
-      "description": "VapourSynth is a video processing framework with a scripting interface. It is designed to be a modern replacement for AviSynth, offering support for multithreading and various video formats. VapourSynth allows developers to write scripts for video processing tasks, making it suitable for complex workflows and automation.",
-      "homepage": "http://www.vapoursynth.com/",
-      "category": [
-        "general-tools--specialized-utility-scripts"
-      ],
-      "tags": [
-        "video-processing",
-        "scripting",
-        "framework",
-        "multithreading",
-        "tool"
       ]
     },
     {
@@ -3364,21 +3259,6 @@
         "video ads",
         "sample tags",
         "ad serving"
-      ]
-    },
-    {
-      "title": "PallyCon Multi-DRM Integration Samples",
-      "description": "A collection of sample projects demonstrating the integration of PallyCon Multi-DRM services with various HTML5 players. These samples are valuable for developers looking to implement multi-DRM solutions in their web-based video applications.",
-      "homepage": "https://github.com/inka-pallycon/html5-player-drm-samples",
-      "category": [
-        "general-tools"
-      ],
-      "tags": [
-        "DRM",
-        "video player",
-        "PallyCon",
-        "HTML5",
-        "multi-DRM"
       ]
     },
     {
@@ -4993,21 +4873,6 @@
       ]
     },
     {
-      "title": "PallyCon DRM CLI Packager",
-      "description": "A command-line tool that packages original content into encrypted streaming content with Multi-DRM support. It facilitates the integration of DRM services into your platform, ensuring secure content distribution.",
-      "homepage": "https://pallycon.com/docs/en/multidrm/getting-started/downloads/",
-      "category": [
-        "general-tools--encryption-tools-for-streaming"
-      ],
-      "tags": [
-        "DRM",
-        "video packaging",
-        "content protection",
-        "CLI tool",
-        "streaming"
-      ]
-    },
-    {
       "title": "Digital Rights Management Project",
       "description": "A project involving cryptography for DRM, developed during a course on Security in Informatics and Organizations. It explores concepts associated with a secure media player, enabling clients to consume media content while enforcing strong restrictions through cryptographic primitives.",
       "homepage": "https://github.com/davidgmorais/digital-rights-management",
@@ -5215,36 +5080,6 @@
         "dynamic overlays",
         "content delivery",
         "user engagement"
-      ]
-    },
-    {
-      "title": "AutoVideo",
-      "description": "AutoVideo is a Python system designed for automated video action recognition. It features a modular infrastructure, an extensive list of primitives for pipeline construction, data-driven tuners for pipeline optimization, and an easy-to-use graphical user interface. This tool is valuable for developers working on video analysis and understanding tasks.",
-      "homepage": "https://github.com/datamllab/autovideo",
-      "category": [
-        "general-tools--research-projects-academic-resources"
-      ],
-      "tags": [
-        "video-processing",
-        "action-recognition",
-        "automation",
-        "Python",
-        "machine-learning"
-      ]
-    },
-    {
-      "title": "RAPIQUE",
-      "description": "RAPIQUE (Rapid and Accurate Video Quality Evaluator) is a model for blind video quality assessment of user-generated content. It combines quality-aware scene statistics features with semantics-aware deep convolutional features, offering efficient and accurate video quality predictions. This tool is beneficial for developers focusing on video quality analysis and enhancement.",
-      "homepage": "https://github.com/vztu/RAPIQUE",
-      "category": [
-        "general-tools--research-projects-academic-resources"
-      ],
-      "tags": [
-        "video-quality",
-        "assessment",
-        "machine-learning",
-        "Python",
-        "UGC"
       ]
     },
     {
@@ -6174,21 +6009,6 @@
       ]
     },
     {
-      "title": "FFmpeg-For-Beginners-Ebook",
-      "description": "An open-source ebook titled 'FFmpeg For Beginners - Edit Audio & Video Like a Pro for YouTube and Social Media'. It serves as a comprehensive guide for newcomers to FFmpeg, covering a wide range of topics from basic commands to advanced editing techniques.",
-      "homepage": "https://github.com/jdriselvato/FFmpeg-For-Beginners-Ebook",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ],
-      "tags": [
-        "FFmpeg",
-        "ebook",
-        "tutorial",
-        "audio editing",
-        "video editing"
-      ]
-    },
-    {
       "title": "Red5 Pro Mobile SDKs",
       "description": "Red5 Pro provides live video streaming SDKs for native applications across multiple platforms, including Android, iOS, Windows, macOS, and Linux. These SDKs are optimized to increase server capacity and reduce hosting costs, offering out-of-the-box functionality for live streaming.",
       "homepage": "https://www.red5.net/live-video-streaming-native-sdks/",
@@ -7013,36 +6833,6 @@
       ]
     },
     {
-      "title": "OpenDVC: Open Source Implementation of Deep Video Compression",
-      "description": "OpenDVC is an open-source TensorFlow implementation of the Deep Video Compression (DVC) method. It provides both PSNR-optimized and MS-SSIM-optimized models, achieving better MS-SSIM performance than the Low-Delay P (LDP) very fast setting of x265 and comparable PSNR performance. OpenDVC serves as a valuable resource for researchers and developers interested in learned video compression methods, offering pre-trained models and source codes for further development.",
-      "homepage": "https://github.com/RenYang-home/OpenDVC",
-      "category": [
-        "general-tools--research-projects-academic-resources"
-      ],
-      "tags": [
-        "video-compression",
-        "deep-learning",
-        "TensorFlow",
-        "PSNR",
-        "MS-SSIM"
-      ]
-    },
-    {
-      "title": "BONES: Near-Optimal Neural-Enhanced Video Streaming",
-      "description": "BONES is a Neural-Enhanced Streaming (NES) control algorithm that jointly manages network and computational resources to maximize the quality of experience (QoE) for users. It formulates NES as a Lyapunov optimization problem and solves it online with near-optimal performance. BONES increases QoE by 5% to 20% over state-of-the-art algorithms with minimal overhead, making it a significant advancement in video streaming technology.",
-      "homepage": "https://github.com/UMass-LIDS/bones",
-      "category": [
-        "general-tools--research-projects-academic-resources"
-      ],
-      "tags": [
-        "video-streaming",
-        "neural-enhancement",
-        "QoE",
-        "Lyapunov-optimization",
-        "NES"
-      ]
-    },
-    {
       "title": "Rec. 2100",
       "description": "Rec. 2100 is a recommendation by the International Telecommunication Union (ITU) that defines parameters for high dynamic range (HDR) television. It specifies aspects such as resolution, frame rates, bit depth, and color space, providing a standardized framework for HDR content production and distribution. Rec. 2100 is essential for ensuring consistency and compatibility in HDR video technology.",
       "homepage": "https://en.wikipedia.org/wiki/Rec._2100",
@@ -7220,51 +7010,6 @@
         "RTMP",
         "WebSocket",
         "HLS"
-      ]
-    },
-    {
-      "title": "FFmpeg Utilities Documentation",
-      "description": "The FFmpeg Utilities Documentation provides detailed information on various utilities and features offered by FFmpeg, including syntax, quoting and escaping mechanisms, date and time duration formats, video size and rate specifications, and color definitions. This resource is invaluable for developers seeking to understand and utilize FFmpeg's capabilities effectively.",
-      "homepage": "https://ffmpeg.org/ffmpeg-utils.html",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ],
-      "tags": [
-        "documentation",
-        "ffmpeg",
-        "utilities",
-        "syntax",
-        "video-processing"
-      ]
-    },
-    {
-      "title": "FFmpeg General Documentation",
-      "description": "The General Documentation for FFmpeg offers comprehensive guidance on various aspects of FFmpeg, including compilation guides, encoding instructions, hardware acceleration, streaming, filtering, and more. It serves as a crucial resource for developers aiming to leverage FFmpeg's full potential in their projects.",
-      "homepage": "https://ffmpeg.org/general.html",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ],
-      "tags": [
-        "documentation",
-        "ffmpeg",
-        "compilation",
-        "encoding",
-        "streaming"
-      ]
-    },
-    {
-      "title": "FFmpeg Wiki",
-      "description": "The FFmpeg Wiki is a community-contributed resource that supplements the official FFmpeg documentation. It includes guides on compiling FFmpeg, encoding, hardware acceleration, streaming, filtering, and more. This wiki is particularly useful for developers seeking practical examples and user-generated insights.",
-      "homepage": "https://trac.ffmpeg.org/wiki",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ],
-      "tags": [
-        "wiki",
-        "ffmpeg",
-        "community",
-        "guides",
-        "video-processing"
       ]
     },
     {
@@ -8397,19 +8142,6 @@
       ]
     },
     {
-      "title": "cinelerra-cv",
-      "description": "Cinelerra-CV is an advanced non-linear video editing and compositing software for Linux. It provides a comprehensive suite of tools for video processing, making it suitable for developers seeking a robust video editing platform.",
-      "homepage": "https://github.com/cinelerra-cv-team/cinelerra-cv",
-      "category": [
-        "general-tools--independent-hobbyist-projects"
-      ],
-      "tags": [
-        "video-editing",
-        "video-compositing",
-        "non-linear-editing"
-      ]
-    },
-    {
       "title": "CDN Transcode Sample",
       "description": "Powered by Open Visual Cloud, demonstrates how to integrate media transcoding and streaming services optimized for Intel® Xeon® processors. It utilizes an FFmpeg-based media transcoding stack and an NGINX-based streaming and web hosting stack. This sample is beneficial for developers aiming to build efficient and scalable video streaming solutions with CDN integration.",
       "homepage": "https://www.intel.com/content/www/us/en/developer/articles/technical/cdn-transcode-sample-powered-by-open-visual-cloud.html",
@@ -9114,21 +8846,6 @@
       ]
     },
     {
-      "title": "Process Home Videos",
-      "description": "A collection of helper scripts designed to process home videos and upload them to MediaGoblin. The scripts include functionalities for converting CSV metadata to YAML, rendering scenes by extracting clips based on metadata, and publishing processed videos to a MediaGoblin instance. This project is valuable for automating the organization and sharing of personal video collections.",
-      "homepage": "https://github.com/mtlynch/process-home-videos",
-      "category": [
-        "general-tools--specialized-utility-scripts"
-      ],
-      "tags": [
-        "video-processing",
-        "automation",
-        "MediaGoblin",
-        "home-videos",
-        "metadata"
-      ]
-    },
-    {
       "title": "HEVC/H.265 Encoding Guidelines",
       "description": "Comprehensive guidelines on encoding video using the HEVC/H.265 standard, including support for HDR content. This resource is valuable for developers seeking to implement efficient and standards-compliant video encoding workflows.",
       "homepage": "https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeHevc.html",
@@ -9366,21 +9083,6 @@
         "video compression",
         "MPEG-I",
         "ISO/IEC 23090-3"
-      ]
-    },
-    {
-      "title": "VideoProcessingTools",
-      "description": "A collection of video processing scripts designed to curate pre-training and fine-tuning data. It includes tools to split video files into frames and deduplicate them based on hash similarity, facilitating efficient data preparation for machine learning models.",
-      "homepage": "https://github.com/Otis-Laboratory/VideoProcessingTools",
-      "category": [
-        "general-tools--specialized-utility-scripts"
-      ],
-      "tags": [
-        "video-processing",
-        "data-curation",
-        "machine-learning",
-        "frame-extraction",
-        "deduplication"
       ]
     },
     {
@@ -10975,21 +10677,6 @@
     },
     {
       "category": [
-        "general-tools--independent-hobbyist-projects"
-      ],
-      "homepage": "https://github.com/nod/rokumote",
-      "description": "osx app for controlling your roku because sometimes your kids lose the remote - nod/rokumote",
-      "title": "nod/rokumote",
-      "tags": [
-        "roku",
-        "remote control",
-        "hardware",
-        "osx",
-        "device management"
-      ]
-    },
-    {
-      "category": [
         "players-clients--mobile-web-players--ios-tvos"
       ],
       "homepage": "https://github.com/nytimes/ios-360-videos",
@@ -11066,22 +10753,6 @@
     },
     {
       "category": [
-        "general-tools--independent-hobbyist-projects"
-      ],
-      "homepage": "https://github.com/rkoshak/sensorReporter",
-      "description": "A python based service that receives sensor inputs and publishes them over REST (should work with any API but mainly tested with openHAB) or MQTT. It can also receive commands and perform an action...",
-      "title": "rkoshak/sensorReporter",
-      "tags": [
-        "python",
-        "sensor",
-        "REST",
-        "MQTT",
-        "integration",
-        "service"
-      ]
-    },
-    {
-      "category": [
         "players-clients--hardware-players--roku"
       ],
       "homepage": "https://github.com/RokuCommunity/brighterscript-formatter",
@@ -11124,21 +10795,6 @@
         "roku",
         "quality-assurance",
         "webdriver"
-      ]
-    },
-    {
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ],
-      "homepage": "https://github.com/rokudev/dolby-audio-sample",
-      "description": "A collection of Dolby test content available in different streaming protocols. - rokudev/dolby-audio-sample",
-      "title": "rokudev/dolby-audio-sample",
-      "tags": [
-        "roku",
-        "dolby",
-        "audio",
-        "streaming",
-        "sample-content"
       ]
     },
     {
@@ -11475,20 +11131,6 @@
     },
     {
       "category": [
-        "general-tools--test-content-sample-streams"
-      ],
-      "homepage": "https://github.com/video-dev/streams",
-      "description": "A repository of shared streams - no media uploads.",
-      "title": "video-dev/streams",
-      "tags": [
-        "community",
-        "streams",
-        "sharing",
-        "collaboration"
-      ]
-    },
-    {
-      "category": [
         "media-tools--audio-subtitles--subtitles-captions"
       ],
       "homepage": "https://github.com/video-dev/vtt.js",
@@ -11695,21 +11337,6 @@
         "download",
         "adaptive-streaming",
         "manifest"
-      ]
-    },
-    {
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ],
-      "homepage": "https://bitmovin.com/mpeg-dash-hls-examples-sample-streams/",
-      "title": "DASH & HLS Sample Streams",
-      "description": "A tool or resource for test-content-sample-streams.",
-      "tags": [
-        "DASH",
-        "HLS",
-        "streaming",
-        "sample-streams",
-        "test-content"
       ]
     },
     {
@@ -12141,21 +11768,6 @@
     },
     {
       "category": [
-        "general-tools--widevine-fairplay-playready-integrations"
-      ],
-      "homepage": "https://github.com/CrackerCat/video_decrypter",
-      "description": "Decrypt video from a streaming site with MPEG-DASH Widevine DRM encryption. - CrackerCat/video_decrypter",
-      "title": "CrackerCat/video_decrypter",
-      "tags": [
-        "drm",
-        "decryption",
-        "widevine",
-        "streaming",
-        "encryption"
-      ]
-    },
-    {
-      "category": [
         "protocols-transport--adaptive-streaming--dash"
       ],
       "homepage": "https://github.com/Eyevinn/dash-validator-js",
@@ -12197,22 +11809,6 @@
         "adaptive-streaming",
         "mobile",
         "dash"
-      ]
-    },
-    {
-      "category": [
-        "general-tools--encryption-tools-for-streaming"
-      ],
-      "homepage": "https://www.wowza.com/docs/how-to-secure-apple-hls-streaming-using-drm-encryption",
-      "description": "Protect live and on-demand HLS streaming using DRM encryption in Wowza Streaming Engine.",
-      "title": "Secure HLS streaming using DRM encryption",
-      "tags": [
-        "HLS",
-        "streaming",
-        "encryption",
-        "security",
-        "Wowza",
-        "content protection"
       ]
     },
     {
@@ -13254,21 +12850,6 @@
     },
     {
       "category": [
-        "general-tools--test-content-sample-streams"
-      ],
-      "homepage": "https://github.com/bengarney/list-of-streams",
-      "description": "Community list of public test streams for HLS and DASH. - bengarney/list-of-streams",
-      "title": "bengarney/list-of-streams",
-      "tags": [
-        "HLS",
-        "DASH",
-        "streaming",
-        "test streams",
-        "public resources"
-      ]
-    },
-    {
-      "category": [
         "intro-learning--video-streaming-tutorials"
       ],
       "homepage": "https://github.com/Eyevinn/streaming-onboarding",
@@ -13868,21 +13449,6 @@
     },
     {
       "category": [
-        "general-tools--encryption-tools-for-streaming"
-      ],
-      "homepage": "https://github.com/videojs/aes-decrypter",
-      "description": "Contribute to videojs/aes-decrypter development by creating an account on GitHub.",
-      "title": "videojs/aes-decrypter",
-      "tags": [
-        "decryption",
-        "security",
-        "aes",
-        "video-js",
-        "encryption"
-      ]
-    },
-    {
-      "category": [
         "media-tools--audio-subtitles--subtitles-captions"
       ],
       "homepage": "https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API",
@@ -14261,21 +13827,6 @@
     },
     {
       "category": [
-        "general-tools--encryption-tools-for-streaming"
-      ],
-      "homepage": "https://docs.unified-streaming.com/documentation/package/multiple-keys.html",
-      "description": "DRM with multiple keys for Unified Packager",
-      "title": "Encryption & DRM with Multiple Keys — Unified Streaming",
-      "tags": [
-        "encryption",
-        "digital rights management",
-        "content protection",
-        "security",
-        "streaming"
-      ]
-    },
-    {
-      "category": [
         "protocols-transport--adaptive-streaming--hls"
       ],
       "homepage": "https://devstreaming-cdn.apple.com/videos/wwdc/2016/510ndmh9wkcvzneegv2/510/510_validating_http_live_streams.pdf",
@@ -14555,20 +14106,6 @@
         "HEVC",
         "transcoding",
         "tool"
-      ]
-    },
-    {
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ],
-      "homepage": "https://media.xiph.org/",
-      "title": "Xiph.org :: Test Media",
-      "description": "A tool or resource for test-content-sample-streams.",
-      "tags": [
-        "testing",
-        "sample-streams",
-        "media-utility",
-        "content-generation"
       ]
     },
     {
@@ -14953,21 +14490,6 @@
         "BBC",
         "video technology",
         "technical documentation"
-      ]
-    },
-    {
-      "category": [
-        "general-tools--research-projects-academic-resources"
-      ],
-      "description": "BBC R&D HDR project page.",
-      "homepage": "https://www.bbc.co.uk/rd/projects/high-dynamic-range",
-      "title": "High Dynamic Range Television and Hybrid Log-Gamma - BBC R&D",
-      "tags": [
-        "HDR",
-        "BBC",
-        "television",
-        "hybrid log-gamma",
-        "video technology"
       ]
     },
     {
@@ -15556,22 +15078,6 @@
       ]
     },
     {
-      "description": "The Content Manager is a visual production tool which is able to generate on the fly visualisation for DAB slideshow and RadioVIS. .NET framework based, it is developed in C# and is distributed und...",
-      "title": "ebu/content-manager",
-      "homepage": "https://github.com/ebu/content-manager",
-      "category": [
-        "general-tools--specialized-utility-scripts"
-      ],
-      "tags": [
-        "production",
-        "visualization",
-        ".NET",
-        "C#",
-        "radio",
-        "slideshow"
-      ]
-    },
-    {
       "description": "EBU on-demand test engine. ",
       "title": "ebu/test-engine-ondemand",
       "homepage": "https://github.com/ebu/test-engine-ondemand",
@@ -16029,25 +15535,6 @@
         "cross-browser",
         "web player",
         "media element"
-      ]
-    },
-    {
-      "description": "A set of command lines to debug video streaming files like mp4 (MPEG-4 Part 14), ts (MPEG-2 Part 1), fmp4 in Dash, HLS, or MSS, with or without DRM. - leandromoreira/video-containers-debugging-tools",
-      "title": "leandromoreira/video-containers-debugging-tools",
-      "homepage": "https://github.com/leandromoreira/video-containers-debugging-tools",
-      "category": [
-        "general-tools--logging-debugging-tools"
-      ],
-      "tags": [
-        "debugging",
-        "video-containers",
-        "mp4",
-        "ts",
-        "fmp4",
-        "DASH",
-        "HLS",
-        "MSS",
-        "DRM"
       ]
     },
     {
@@ -16588,21 +16075,6 @@
       ]
     },
     {
-      "description": "Python script to download all Springer books released for free during the 2020 COVID-19 quarantine - alexgand/springer_free_books",
-      "title": "alexgand/springer_free_books: Python script to download all Springer books released for free during the 2020 COVID-19 quarantine",
-      "homepage": "https://github.com/alexgand/springer_free_books",
-      "category": [
-        "general-tools--specialized-utility-scripts"
-      ],
-      "tags": [
-        "python",
-        "download",
-        "books",
-        "education",
-        "script"
-      ]
-    },
-    {
       "description": "",
       "title": "HowVideo.works",
       "homepage": "https://howvideo.works",
@@ -16829,20 +16301,6 @@
     },
     {
       "description": "",
-      "title": "Pssh box",
-      "homepage": "https://raw.githubusercontent.com/google/shaka-packager/master/packager/tools/pssh/pssh-box.py",
-      "category": [
-        "general-tools--specialized-utility-scripts"
-      ],
-      "tags": [
-        "security",
-        "drm",
-        "utility",
-        "video-tools"
-      ]
-    },
-    {
-      "description": "",
       "title": "DASH-IF-IOP-v3.2-diff-3.1.pdf",
       "homepage": "https://dashif.org/docs/DASH-IF-IOP-v3.2-diff-3.1.pdf",
       "category": [
@@ -16869,20 +16327,6 @@
         "learning",
         "reference",
         "development"
-      ]
-    },
-    {
-      "description": "Base64 encoding schemes are used when binary data needs to be stored or transferred as textual data. Therefore 64 characters are chosen that are both members of a subset common to most encodings (ASCII), and also printable.",
-      "title": "Binary to base64: Convert between bytes and base64 — Cryptii",
-      "homepage": "https://cryptii.com/pipes/binary-to-base64",
-      "category": [
-        "general-tools--specialized-utility-scripts"
-      ],
-      "tags": [
-        "encoding",
-        "base64",
-        "data-conversion",
-        "cryptography"
       ]
     },
     {
@@ -16961,21 +16405,6 @@
         "x265",
         "vpx",
         "bitrate"
-      ]
-    },
-    {
-      "description": "In this installment of TheDRMBlog we take an in-depth look at Advanced Encryption Techniques.",
-      "title": "Advanced Encryption Techniques: ContentProtection Tags for MPDs and PSSH Boxes for DASH.",
-      "homepage": "https://go.buydrm.com/thedrmblog/advanced_encryption_techniques",
-      "category": [
-        "general-tools--encryption-tools-for-streaming"
-      ],
-      "tags": [
-        "digital rights management",
-        "encryption",
-        "content protection",
-        "DASH",
-        "security"
       ]
     },
     {
@@ -17129,38 +16558,6 @@
       ]
     },
     {
-      "title": "Bitmovin Test Stream",
-      "homepage": "https://bitmovin.com/demos/stream-test",
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ],
-      "description": "Bitmovin's Test Player allows users to experience their HTML5 video player demo, showcasing adaptive streaming capabilities.",
-      "tags": [
-        "html5",
-        "player",
-        "adaptive streaming",
-        "web player",
-        "demo"
-      ]
-    },
-    {
-      "title": "Basis Video GOP Structure Test Streams",
-      "homepage": "https://basisvideo.com/video-encoding/free-h-264-test-streams-ffmpeg-recipes-gop-bitrate",
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ],
-      "description": "A curated reference suite of H.264 test streams isolating GOP structures, keyframing, and rate-control parameters for decoder compliance and ABR testing.",
-      "tags": [
-        "h264",
-        "test streams",
-        "gop",
-        "ffmpeg",
-        "abr",
-        "video encoding",
-        "streaming"
-      ]
-    },
-    {
       "title": "Eyevinn Stream Corruptor",
       "homepage": "https://github.com/Eyevinn/streaming-onboarding/blob/master/Stream-Corruptor.md",
       "category": [
@@ -17202,34 +16599,6 @@
         "reference",
         "development",
         "Apple"
-      ]
-    },
-    {
-      "title": "Eyevinn Streaming Samples",
-      "homepage": "https://github.com/eyevinn/http-streaming-samples",
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ],
-      "description": "A collection of HTTP streaming samples curated by Eyevinn, available for testing and development.",
-      "tags": [
-        "samples",
-        "http-streaming",
-        "development",
-        "testing"
-      ]
-    },
-    {
-      "title": "XXF HLS Test Streams",
-      "homepage": "https://xxf.app/guides/hls-test-streams/",
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ],
-      "description": "Test seeking and adaptive playback with a 13-second HLS clip, aligned 180p and 360p playlists and a one-second final segment.",
-      "tags": [
-        "hls",
-        "test-streams",
-        "adaptive-streaming",
-        "playback"
       ]
     },
     {
@@ -17548,36 +16917,6 @@
         "broadcast",
         "stream-parsing",
         "MPEG-TS"
-      ]
-    },
-    {
-      "title": "Chrome Media Internals",
-      "homepage": "https://developer.chrome.com/docs/devtools/media-panel/",
-      "category": [
-        "general-tools--logging-debugging-tools"
-      ],
-      "description": "A built-in Chrome tool that provides detailed logs and diagnostics for media playback and streaming issues.",
-      "tags": [
-        "diagnostics",
-        "debugging",
-        "media-playback",
-        "browser-tools",
-        "chrome"
-      ]
-    },
-    {
-      "title": "Man in the Middle Proxy",
-      "homepage": "https://github.com/mitmproxy/mitmproxy",
-      "category": [
-        "general-tools--logging-debugging-tools"
-      ],
-      "description": "An interactive HTTPS proxy that allows inspection, modification, and debugging of network traffic, useful for video streaming analysis.",
-      "tags": [
-        "proxy",
-        "network",
-        "debugging",
-        "traffic-analysis",
-        "https"
       ]
     },
     {
@@ -18953,21 +18292,6 @@
       ]
     },
     {
-      "title": "bento4.mp4encrypt",
-      "homepage": "https://www.bento4.com/documentation/mp4encrypt/",
-      "description": "Part of the Bento4 suite, mp4encrypt is a command-line utility to apply DRM encryption (e.g., Common Encryption) to MP4 files. It's used to encrypt media files for DASH (cenc) or HLS (sample AES) and is essential for preparing content protection in adaptive streaming workflows.",
-      "tags": [
-        "drm",
-        "encryption",
-        "mp4",
-        "content-protection",
-        "streaming-security"
-      ],
-      "category": [
-        "general-tools--encryption-tools-for-streaming"
-      ]
-    },
-    {
       "title": "Netflix Titus (Container orchestration for video)",
       "homepage": "https://netflix.github.io/titus/",
       "description": "Netflix's open source container management platform that runs video processing workloads among others. While not video-specific, Titus is key to how Netflix deploys and scales encoding and other batch jobs in a containerized fashion, ensuring efficient resource usage.",
@@ -19813,36 +19137,6 @@
       ],
       "category": [
         "media-tools--ai-machine-learning-tools"
-      ]
-    },
-    {
-      "title": "DeepFaceLab",
-      "homepage": "https://github.com/iperov/DeepFaceLab",
-      "description": "The leading software for creating deepfakes. It's an open source toolkit that allows users to swap faces in videos using machine learning, with support for multiple models and GPU acceleration.",
-      "tags": [
-        "machine-learning",
-        "video-editing",
-        "deepfake",
-        "ai-tools",
-        "video-manipulation"
-      ],
-      "category": [
-        "general-tools--independent-hobbyist-projects"
-      ]
-    },
-    {
-      "title": "FaceSwap",
-      "homepage": "https://github.com/deepfakes/faceswap",
-      "description": "An open source deepfake application that provides tools to extract, train, and swap faces in videos. FaceSwap has an active community and supports plugins for different neural network models.",
-      "tags": [
-        "deepfake",
-        "machine-learning",
-        "video-editing",
-        "neural-networks",
-        "face-swapping"
-      ],
-      "category": [
-        "general-tools--independent-hobbyist-projects"
       ]
     },
     {
@@ -20828,20 +20122,6 @@
       ],
       "category": [
         "media-tools--ai-machine-learning-tools"
-      ]
-    },
-    {
-      "title": "FaceSwap",
-      "homepage": "https://github.com/deepfakes/faceswap",
-      "description": "An open source deepfakes tool that allows the swapping of faces in videos using machine learning. It provides implementations of several face-swapping algorithms and a GUI.",
-      "tags": [
-        "machine-learning",
-        "deepfakes",
-        "video-editing",
-        "ai-tools"
-      ],
-      "category": [
-        "general-tools--independent-hobbyist-projects"
       ]
     },
     {
@@ -22161,20 +21441,6 @@
         "opencolorio",
         "vfx",
         "video-converter"
-      ]
-    },
-    {
-      "title": "SpeakerEject 5.1 and 7.1 Channel Test MP4s",
-      "description": "Short CC BY 4.0 H.264 MP4 fixtures with 5.1 or 7.1 AAC-LC audio and spoken and on-screen channel labels for testing playback routing.",
-      "homepage": "https://speakereject.com/surround-sound-test/#voice-announced-files",
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ],
-      "tags": [
-        "testing",
-        "sample-streams",
-        "test-content",
-        "audio"
       ]
     },
     {
@@ -24591,371 +23857,11 @@
       ]
     },
     {
-      "title": "AviSynth",
-      "description": "A powerful scripting-based tool for video post-production. It allows users to process videos through scripts without a GUI, enabling tasks like cutting, trimming, cropping, and applying various filters. AviSynth acts as a non-linear video editor controlled entirely by scripting, making it highly flexible for complex video processing workflows.",
-      "homepage": "https://github.com/AviSynth/AviSynthPlus",
-      "category": [
-        "general-tools--specialized-utility-scripts"
-      ]
-    },
-    {
-      "title": "alfg/widevine (Go library)",
-      "description": "Go library for Widevine license/content key operations (GetLicense, GetContentKey), used as a base for building custom proxy/key servers.",
-      "homepage": "https://github.com/alfg/widevine",
-      "category": [
-        "general-tools--widevine-fairplay-playready-integrations"
-      ]
-    },
-    {
-      "title": "Axinom DRM Quick Start",
-      "description": "Node.js sample wiring Widevine + PlayReady + FairPlay license/key services together, with AWS SPEKE and Widevine CENC API support.",
-      "homepage": "https://github.com/Axinom/drm-quick-start",
-      "category": [
-        "general-tools--widevine-fairplay-playready-integrations"
-      ]
-    },
-    {
-      "title": "FairPlay-KSM — .NET Core FairPlay Key Security Module",
-      "description": ".NET Core FairPlay Key Security Module (KSM) with license expeditor and SPC/CKC debugger.",
-      "homepage": "https://github.com/diegojfer/FairPlay-KSM",
-      "category": [
-        "general-tools--widevine-fairplay-playready-integrations"
-      ]
-    },
-    {
-      "title": "gowidevine",
-      "description": "Go implementation of the Widevine CDM with license proxy server/client, aimed at DRM integration and testing.",
-      "homepage": "https://github.com/iyear/gowidevine",
-      "category": [
-        "general-tools--widevine-fairplay-playready-integrations"
-      ]
-    },
-    {
-      "title": "ksm — Go FairPlay Key Security Module",
-      "description": "Go implementation of an Apple FairPlay Streaming Key Security Module (KSM).",
-      "homepage": "https://github.com/easonlin404/ksm",
-      "category": [
-        "general-tools--widevine-fairplay-playready-integrations"
-      ]
-    },
-    {
-      "title": "pywidevine",
-      "description": "Python implementation of the Widevine CDM with a built-in test command that validates license acquisition against a sample stream; useful for DRM integration/testing.",
-      "homepage": "https://github.com/devine-dl/pywidevine",
-      "category": [
-        "general-tools--widevine-fairplay-playready-integrations"
-      ]
-    },
-    {
-      "title": "widevine-license-proxy-server-Node.js",
-      "description": "Node/Express reverse proxy for Widevine license acquisition, adding rate limiting, auth, and caching layers.",
-      "homepage": "https://github.com/WINOFFRG/widevine-license-proxy-server-nodejs",
-      "category": [
-        "general-tools--widevine-fairplay-playready-integrations"
-      ]
-    },
-    {
-      "title": "240pTestSuite_HCFR — Display Test Patterns",
-      "description": "240p Test Suite HCFR patterns for geometry, luminance, gamma, latency, and display calibration.",
-      "homepage": "https://github.com/danmons/240pTestSuite_HCFR",
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ]
-    },
-    {
-      "title": "CTA-WAVE dpctf-deploy — device test suite",
-      "description": "CTA-WAVE Streaming Media Test Suite (Devices): MSE/EME/CMAF test content and local content server for device conformance.",
-      "homepage": "https://github.com/cta-wave/dpctf-deploy",
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ]
-    },
-    {
-      "title": "ebu/hbbtv-dvbstream — HbbTV test stream builder",
-      "description": "EBU tool building an MPEG-2 TS carrying a test URL to inject HbbTV applications into a device under test.",
-      "homepage": "https://github.com/ebu/hbbtv-dvbstream",
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ]
-    },
-    {
-      "title": "Eyevinn tsgen-svc",
-      "description": "Transport Stream Generator: an FFmpeg microservice producing MPEG-TS test streams with burned-in timecode and wall-clock for latency measurement, with a control API and Docker image.",
-      "homepage": "https://github.com/Eyevinn/tsgen-svc",
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ]
-    },
-    {
-      "title": "FFmpeg-dailies",
-      "description": "YAML-driven burn-in/slate pipeline using FFmpeg drawtext (timecode, frame number, filename) with OpenColorIO support for generating dailies.",
-      "homepage": "https://github.com/richardssam/ffmpeg-dailies",
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ]
-    },
-    {
-      "title": "Kodi Wiki — Sample Media Files (incl. Dolby Vision)",
-      "description": "Curated sample media files including Dolby Vision HEVC FEL Profile-7 test clips for player testing.",
-      "homepage": "https://kodi.wiki/view/Samples",
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ]
-    },
-    {
-      "title": "unifiedstreaming/live-demo-cmaf — DASH/HLS/CMAF Demo Origin",
-      "description": "Docker demo serving DASH, HLS-TS, and HLS-CMAF via shaka/hls.js for streaming testing.",
-      "homepage": "https://github.com/unifiedstreaming/live-demo-cmaf",
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ]
-    },
-    {
-      "title": "Xiph.org derf's Test Media Collection",
-      "description": "Xiph's canonical uncompressed Y4M SD/HD test sequences (akiyo, foreman, CrowdRun, ParkJoy) used across compression research.",
-      "homepage": "https://media.xiph.org/video/derf",
-      "category": [
-        "general-tools--test-content-sample-streams"
-      ]
-    },
-    {
-      "title": "CodenameGogh",
-      "description": "Node-based (nodal) graphical interface to the FFmpeg transcoder for visually building conversion pipelines.",
-      "homepage": "https://github.com/eliemichel/CodenameGogh",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ]
-    },
-    {
-      "title": "FFmpeg-gui (Haoming02)",
-      "description": "Lightweight Tauri FFmpeg GUI for batch-processing folders with CRF/bitrate control, progress bar, and interrupt support.",
-      "homepage": "https://github.com/Haoming02/ffmpeg-gui",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ]
-    },
-    {
-      "title": "FFmpeg-gui (puzzithinker)",
-      "description": "Tauri 2 + Rust + React FFmpeg GUI with visual trim timeline, subtitle burn, and real-time progress; uses the system FFmpeg.",
-      "homepage": "https://github.com/puzzithinker/ffmpeg-gui",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ]
-    },
-    {
-      "title": "FFmpeg-web",
-      "description": "Web + Electron UI built on FFmpeg.WebAssembly for converting video (H264/H265/VP9/VP8/Theora/WMV), audio, and images, with merging and album-art video generation, all client-side.",
-      "homepage": "https://github.com/dinoosauro/ffmpeg-web",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ]
-    },
-    {
-      "title": "FFmpeg.audio.WebAssembly",
-      "description": "Audio-focused FFmpeg WebAssembly build: transcode to wav/mp3/opus, extract audio, pitch-shift and time-stretch via a single-file JS wrapper.",
-      "homepage": "https://github.com/JorenSix/ffmpeg.audio.wasm",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ]
-    },
-    {
-      "title": "ffui — FFmpeg desktop GUI",
-      "description": "Tauri/Rust + Vue3 desktop FFmpeg GUI with batch video/audio/image queue workflow, preset management, quality comparison, and auto-download of FFmpeg. MIT.",
-      "homepage": "https://github.com/muyuanjin/ffui",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ]
-    },
-    {
-      "title": "gui-for-FFmpeg",
-      "description": "Go + Fyne cross-platform FFmpeg GUI frontend with multi-language support.",
-      "homepage": "https://github.com/lostdusty/gui-for-ffmpeg",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ]
-    },
-    {
-      "title": "HBBatchBeast",
-      "description": "HandBrake + FFmpeg/FFprobe batch automation GUI with recursive folder scans, folder watching, and multi-instance encoding across Windows/macOS/Linux/Docker.",
-      "homepage": "https://github.com/HaveAGitGat/HBBatchBeast",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ]
-    },
-    {
-      "title": "video-compress (FFmpeg.WebAssembly)",
-      "description": "React + FFmpeg.WebAssembly in-browser video compression with real-time preview and no server uploads.",
-      "homepage": "https://github.com/addyosmani/video-compress",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ]
-    },
-    {
-      "title": "Videomass",
-      "description": "Cross-platform FFmpeg GUI in Python3/wxPython with multitasking transcoding, running on Linux/macOS/Windows/FreeBSD.",
-      "homepage": "https://github.com/jeanslack/Videomass",
-      "category": [
-        "general-tools--ffmpeg-tools"
-      ]
-    },
-    {
-      "title": "codec-from-scratch (kevmo314)",
-      "description": "~120-line Go weekend project building a simple video encoder from scratch (YUV420P → RLE → DEFLATE).",
-      "homepage": "https://github.com/kevmo314/codec-from-scratch",
-      "category": [
-        "general-tools--independent-hobbyist-projects"
-      ]
-    },
-    {
-      "title": "FFmpeg Thumbnail Sprite Sheet Generator (gist)",
-      "description": "Bash script that loops a video folder, extracts frames via FFmpeg, and builds a vertical thumbnail sprite strip per video.",
-      "homepage": "https://gist.github.com/IAmStoxe/9a5a16c282a9039f21da20eeace4cfa6",
-      "category": [
-        "general-tools--specialized-utility-scripts"
-      ]
-    },
-    {
-      "title": "jwplayer-thumbnail-preview-generator",
-      "description": "Small PHP CLI generating sprite sheets and VTT files for JW Player scrub-bar thumbnail previews.",
-      "homepage": "https://github.com/amnuts/jwplayer-thumbnail-preview-generator",
-      "category": [
-        "general-tools--specialized-utility-scripts"
-      ]
-    },
-    {
-      "title": "tcCoca — SMPTE/EBU Timecode Calculator",
-      "description": "Small C CLI tool converting/calculating SMPTE/EBU timecodes, supporting drop/non-drop frame and 14 framerates.",
-      "homepage": "https://github.com/agfline/tcCoca",
-      "category": [
-        "general-tools--specialized-utility-scripts"
-      ]
-    },
-    {
-      "title": "ByteDance NEVC — Neural Video Coding",
-      "description": "ByteDance's open-source neural video coding implementation (EHVC, ACM MM 2025) with code.",
-      "homepage": "https://github.com/bytedance/NEVC",
-      "category": [
-        "general-tools--research-projects-academic-resources"
-      ]
-    },
-    {
       "title": "Convex Hull Prediction Methods: Design, Eval & Comparison",
       "description": "Survey and benchmark of convex-hull bitrate-ladder prediction methods for per-title encoding (ACM TOMM 2025).",
       "homepage": "https://arxiv.org/html/2310.15163",
       "category": [
         "general-tools--research-projects-academic-resources"
-      ]
-    },
-    {
-      "title": "GIViC — Generative Implicit Video Compression (ICCV 2025)",
-      "description": "ICCV 2025 paper on Generative Implicit Video Compression, using implicit neural representations with generative priors for video coding.",
-      "homepage": "https://arxiv.org/pdf/2503.19604",
-      "category": [
-        "general-tools--research-projects-academic-resources"
-      ]
-    },
-    {
-      "title": "Microsoft DCVC — Deep Contextual Video Compression",
-      "description": "Neural video codec research line from Microsoft Research (DCVC, DCVC-RT), CVPR 2024/2025 papers with open-source code and pretrained checkpoints.",
-      "homepage": "https://github.com/microsoft/DCVC",
-      "category": [
-        "general-tools--research-projects-academic-resources"
-      ]
-    },
-    {
-      "title": "NVRC — Neural Video Representation Codec (NeurIPS 2024)",
-      "description": "First INR-based neural video codec to beat VTM (random-access) on long sequences; NeurIPS 2024 code release.",
-      "homepage": "https://github.com/hmkx/NVRC",
-      "category": [
-        "general-tools--research-projects-academic-resources"
-      ]
-    },
-    {
-      "title": "REVISION: Roadmap on Adaptive Video Streaming Optimization",
-      "description": "Survey/roadmap of ABR optimization techniques by Tashtarian & Timmerer (Alpen-Adria Universität Klagenfurt, ATHENA group).",
-      "homepage": "https://arxiv.org/abs/2409.06051",
-      "category": [
-        "general-tools--research-projects-academic-resources"
-      ]
-    },
-    {
-      "title": "uvg266 VVC Intra Encoder (ACM MM 2024 paper)",
-      "description": "ACM Multimedia 2024 paper describing uvg266, an open-source VVC intra encoder design and its rate-distortion/speed benchmarks.",
-      "homepage": "https://dl.acm.org/doi/10.1145/3664647.3685525",
-      "category": [
-        "general-tools--research-projects-academic-resources"
-      ]
-    },
-    {
-      "title": "Video Streaming Over QUIC: A Comprehensive Study",
-      "description": "Academic study analyzing QUIC transport protocol for low-latency video streaming performance.",
-      "homepage": "https://arxiv.org/pdf/2505.21769",
-      "category": [
-        "general-tools--research-projects-academic-resources"
-      ]
-    },
-    {
-      "title": "ffmpeg_exporter",
-      "description": "Prometheus exporter probing stream URLs directly via FFmpeg, exposing bitrate/fps/connection-state as gauges, server-agnostic.",
-      "homepage": "https://github.com/domcyrus/ffmpeg_exporter",
-      "category": [
-        "general-tools--performance-monitoring-tools"
-      ]
-    },
-    {
-      "title": "Improving Video Observability with CMCD and CloudFront",
-      "description": "AWS engineering blog on parsing CMCD query-string metrics from CloudFront real-time logs into Timestream with a Grafana dashboard for session-level rebuffering analysis.",
-      "homepage": "https://aws.amazon.com/blogs/networking-and-content-delivery/improving-video-observability-with-cmcd-and-cloudfront",
-      "category": [
-        "general-tools--performance-monitoring-tools"
-      ]
-    },
-    {
-      "title": "nginx_rtmp_prometheus",
-      "description": "Prometheus exporter scraping NGINX-RTMP module's rtmp_stat, exposing stream count, bytes in/out, and bandwidth metrics.",
-      "homepage": "https://github.com/mauricioabreu/nginx_rtmp_prometheus",
-      "category": [
-        "general-tools--performance-monitoring-tools"
-      ]
-    },
-    {
-      "title": "streamsurfer",
-      "description": "Go tool that probes HTTP video streams (HLS) for errors in a health-check style, successor to the Python hlsprobe tool.",
-      "homepage": "https://github.com/grafov/streamsurfer",
-      "category": [
-        "general-tools--performance-monitoring-tools"
-      ]
-    },
-    {
-      "title": "video-quality-tools (LCMApps)",
-      "description": "Node.js tools wrapping ffprobe to detect fps/bitrate drops and GOP structure changes in real time on live streams.",
-      "homepage": "https://github.com/LCMApps/video-quality-tools",
-      "category": [
-        "general-tools--performance-monitoring-tools"
-      ]
-    },
-    {
-      "title": "Axinom CPIX (.NET)",
-      "description": "MIT-licensed.NET library implementing CPIX 2.3 for reading/writing Content Protection Information Exchange documents, available via NuGet.",
-      "homepage": "https://github.com/Axinom/cpix",
-      "category": [
-        "general-tools--encryption-tools-for-streaming"
-      ]
-    },
-    {
-      "title": "Bento4 (GitHub)",
-      "description": "MP4/DASH/HLS/CMAF SDK with mp4encrypt/mp4decrypt CLI tools supporting CENC, CBC1, CENS, CBCS, PIFF, ISMA, and OMA DRM encryption methods.",
-      "homepage": "https://github.com/axiomatic-systems/Bento4",
-      "category": [
-        "general-tools--encryption-tools-for-streaming"
-      ]
-    },
-    {
-      "title": "Dash-Industry-Forum CPIX Spec",
-      "description": "Official CPIX (Content Protection Information Exchange) specification source and issue tracker from DASH-IF.",
-      "homepage": "https://github.com/Dash-Industry-Forum/CPIX",
-      "category": [
-        "general-tools--encryption-tools-for-streaming"
       ]
     },
     {
@@ -41151,6 +40057,3871 @@
         "remotion",
         "react",
         "motion graphics"
+      ]
+    },
+    {
+      "title": "FFmpeg GL Transition",
+      "description": "FFmpeg-gl-transition is an FFmpeg filter that applies GLSL transitions between video streams. It provides a collection of high-quality transitions that can be used to enhance video editing and production workflows.",
+      "homepage": "https://github.com/transitive-bullshit/ffmpeg-gl-transition",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "glsl",
+        "transitions",
+        "video editing",
+        "filters"
+      ]
+    },
+    {
+      "title": "FFMediaToolkit",
+      "description": "A cross-platform video decoder/encoder library for .NET that utilizes FFmpeg native libraries. It supports video frame extraction, reading stream metadata, and creating videos from bitmaps in any format supported by FFmpeg. This toolkit is particularly useful for developers working with multimedia applications in .NET environments.",
+      "homepage": "https://github.com/radek-k/FFMediaToolkit",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "video processing",
+        "decoder",
+        "encoder",
+        "dotnet"
+      ]
+    },
+    {
+      "title": "FFmpeg-tools",
+      "description": "A collection of helpful FFmpeg commands designed to simplify common video processing tasks. It provides scripts for operations like splitting videos into chapters, concatenating multiple videos, and stacking videos horizontally or vertically. This tool is beneficial for developers and archivists who frequently work with FFmpeg for video manipulation.",
+      "homepage": "https://github.com/utility-toolbox/ffmpeg-tools",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "FFmpeg",
+        "video processing",
+        "utility",
+        "command-line",
+        "scripting",
+        "utilities"
+      ]
+    },
+    {
+      "title": "Widevine",
+      "description": "A proprietary digital rights management (DRM) system developed by Google. It is integrated into most major web browsers and operating systems, including Android and iOS. Widevine is utilized by streaming services such as Netflix, Amazon Prime, and Hulu to securely deliver content to authorized users while preventing unauthorized copying.",
+      "homepage": "https://widevine.com",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "DRM",
+        "video streaming",
+        "content protection",
+        "Google",
+        "Widevine"
+      ]
+    },
+    {
+      "title": "FFmpeg Concat",
+      "description": "FFmpeg-concat is a Node.js module that concatenates a list of videos together using FFmpeg with smooth OpenGL transitions. It provides an easy-to-use interface for merging multiple video files into a single output with customizable transitions, making it ideal for creating video montages or compilations.",
+      "homepage": "https://github.com/transitive-bullshit/ffmpeg-concat",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "nodejs",
+        "FFmpeg",
+        "video-concatenation",
+        "transitions",
+        "video editing"
+      ]
+    },
+    {
+      "title": "FFmpeg Static",
+      "description": "FFmpeg-static provides static FFmpeg binaries for macOS, Linux, and Windows. It simplifies the process of including FFmpeg in projects by offering precompiled binaries, eliminating the need for users to compile FFmpeg from source. This is particularly useful for CI/CD pipelines and cross-platform development.",
+      "homepage": "https://github.com/eugeneware/ffmpeg-static",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "static-binaries",
+        "Cross-platform",
+        "ci-cd",
+        "video processing"
+      ]
+    },
+    {
+      "title": "AviSynth+ (GitHub source)",
+      "description": "AviSynth is a powerful scripting-based tool for video post-production. It allows users to process videos through scripts without a GUI, enabling tasks like cutting, trimming, cropping, and applying various filters. AviSynth acts as a non-linear video editor controlled entirely by scripting, making it highly flexible for complex video processing workflows.",
+      "homepage": "https://github.com/AviSynth/AviSynthPlus",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "scripting",
+        "video editing",
+        "video processing",
+        "non-linear",
+        "tool"
+      ]
+    },
+    {
+      "title": "VapourSynth",
+      "description": "A video processing framework with a scripting interface. It is designed to be a modern replacement for AviSynth, offering support for multithreading and various video formats. VapourSynth allows developers to write scripts for video processing tasks, making it suitable for complex workflows and automation.",
+      "homepage": "https://www.vapoursynth.com",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "video processing",
+        "scripting",
+        "framework",
+        "multithreading",
+        "tool"
+      ]
+    },
+    {
+      "title": "PallyCon DRM CLI Packager",
+      "description": "A command-line tool that packages original content into encrypted streaming content with Multi-DRM support. It facilitates the integration of DRM services into your platform, ensuring secure content distribution.",
+      "homepage": "https://pallycon.com/docs/en/multidrm/getting-started/downloads",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "DRM",
+        "video packaging",
+        "content protection",
+        "CLI tool",
+        "streaming"
+      ]
+    },
+    {
+      "title": "AutoVideo",
+      "description": "A Python system designed for automated video action recognition. It features a modular infrastructure, an extensive list of primitives for pipeline construction, data-driven tuners for pipeline optimization, and an easy-to-use graphical user interface. This tool is valuable for developers working on video analysis and understanding tasks.",
+      "homepage": "https://github.com/datamllab/autovideo",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "video processing",
+        "action-recognition",
+        "automation",
+        "Python",
+        "machine-learning"
+      ]
+    },
+    {
+      "title": "RAPIQUE",
+      "description": "(Rapid and Accurate Video Quality Evaluator) is a model for blind video quality assessment of user-generated content. It combines quality-aware scene statistics features with semantics-aware deep convolutional features, offering efficient and accurate video quality predictions. This tool is beneficial for developers focusing on video quality analysis and enhancement.",
+      "homepage": "https://github.com/vztu/RAPIQUE",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "video quality",
+        "assessment",
+        "machine-learning",
+        "Python",
+        "UGC"
+      ]
+    },
+    {
+      "title": "FFmpeg For Beginners - Edit Audio & Video Like a Pro for YouTube and Social Media",
+      "description": "An open-source ebook titled 'FFmpeg For Beginners - Edit Audio & Video Like a Pro for YouTube and Social Media'. It serves as a comprehensive guide for newcomers to FFmpeg, covering a wide range of topics from basic commands to advanced editing techniques.",
+      "homepage": "https://github.com/jdriselvato/FFmpeg-For-Beginners-Ebook",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "ebook",
+        "tutorial",
+        "audio editing",
+        "video editing"
+      ]
+    },
+    {
+      "title": "OpenDVC: Open Source Implementation of Deep Video Compression",
+      "description": "OpenDVC is an open-source TensorFlow implementation of the Deep Video Compression (DVC) method. It provides both PSNR-optimized and MS-SSIM-optimized models, achieving better MS-SSIM performance than the Low-Delay P (LDP) very fast setting of x265 and comparable PSNR performance. OpenDVC serves as a valuable resource for researchers and developers interested in learned video compression methods, offering pre-trained models and source codes for further development.",
+      "homepage": "https://github.com/RenYang-home/OpenDVC",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "video compression",
+        "deep learning",
+        "TensorFlow",
+        "PSNR",
+        "MS-SSIM"
+      ]
+    },
+    {
+      "title": "BONES: Near-Optimal Neural-Enhanced Video Streaming",
+      "description": "BONES is a Neural-Enhanced Streaming (NES) control algorithm that jointly manages network and computational resources to maximize the quality of experience (QoE) for users. It formulates NES as a Lyapunov optimization problem and solves it online with near-optimal performance. BONES increases QoE by 5% to 20% over state-of-the-art algorithms with minimal overhead, making it a significant advancement in video streaming technology.",
+      "homepage": "https://github.com/UMass-LIDS/bones",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "video streaming",
+        "neural-enhancement",
+        "QoE",
+        "Lyapunov-optimization",
+        "NES"
+      ]
+    },
+    {
+      "title": "FFmpeg Utilities Documentation",
+      "description": "Detailed information on various utilities and features offered by FFmpeg, including syntax, quoting and escaping mechanisms, date and time duration formats, video size and rate specifications, and color definitions. This resource is invaluable for developers seeking to understand and utilize FFmpeg's capabilities effectively.",
+      "homepage": "https://ffmpeg.org/ffmpeg-utils.html",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "documentation",
+        "FFmpeg",
+        "utility",
+        "syntax",
+        "video processing",
+        "utilities"
+      ]
+    },
+    {
+      "title": "FFmpeg General Documentation",
+      "description": "The General Documentation for FFmpeg offers comprehensive guidance on various aspects of FFmpeg, including compilation guides, encoding instructions, hardware acceleration, streaming, filtering, and more. It serves as a crucial resource for developers aiming to leverage FFmpeg's full potential in their projects.",
+      "homepage": "https://ffmpeg.org/general.html",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "documentation",
+        "FFmpeg",
+        "compilation",
+        "encoding",
+        "streaming"
+      ]
+    },
+    {
+      "title": "FFmpeg Wiki",
+      "description": "A community-contributed resource that supplements the official FFmpeg documentation. It includes guides on compiling FFmpeg, encoding, hardware acceleration, streaming, filtering, and more. This wiki is particularly useful for developers seeking practical examples and user-generated insights.",
+      "homepage": "https://trac.ffmpeg.org/wiki",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "wiki",
+        "FFmpeg",
+        "community",
+        "guide",
+        "video processing",
+        "guides"
+      ]
+    },
+    {
+      "title": "Cinelerra-CV",
+      "description": "An advanced non-linear video editing and compositing software for Linux. It provides a comprehensive suite of tools for video processing, making it suitable for developers seeking a robust video editing platform.",
+      "homepage": "https://github.com/cinelerra-cv-team/cinelerra-cv",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "video editing",
+        "video-compositing",
+        "non-linear editing"
+      ]
+    },
+    {
+      "title": "Process Home Videos",
+      "description": "A collection of helper scripts designed to process home videos and upload them to MediaGoblin. The scripts include functionalities for converting CSV metadata to YAML, rendering scenes by extracting clips based on metadata, and publishing processed videos to a MediaGoblin instance. This project is valuable for automating the organization and sharing of personal video collections.",
+      "homepage": "https://github.com/mtlynch/process-home-videos",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "video processing",
+        "automation",
+        "MediaGoblin",
+        "home-videos",
+        "metadata"
+      ]
+    },
+    {
+      "title": "VideoProcessingTools",
+      "description": "A collection of video processing scripts designed to curate pre-training and fine-tuning data. It includes tools to split video files into frames and deduplicate them based on hash similarity, facilitating efficient data preparation for machine learning models.",
+      "homepage": "https://github.com/Otis-Laboratory/VideoProcessingTools",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "video processing",
+        "data-curation",
+        "machine learning",
+        "frame-extraction",
+        "deduplication",
+        "machine-learning"
+      ]
+    },
+    {
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "homepage": "https://github.com/nod/rokumote",
+      "description": "macOS app for controlling your roku because sometimes your kids lose the remote.",
+      "title": "Rokumote",
+      "tags": [
+        "Roku",
+        "macOS",
+        "Swift",
+        "CocoaPods",
+        "remote control app"
+      ]
+    },
+    {
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "homepage": "https://github.com/rkoshak/sensorReporter",
+      "description": "A Python based service that receives sensor inputs and publishes them over REST (should work with any API but mainly tested with openHAB) or MQTT.",
+      "title": "sensorReporter",
+      "tags": [
+        "Python",
+        "MQTT",
+        "openHAB",
+        "REST API",
+        "Bluetooth LE"
+      ]
+    },
+    {
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "homepage": "https://github.com/rokudev/dolby-audio-sample",
+      "description": "A collection of Dolby test content available in different streaming protocols.",
+      "title": "Dolby Audio Sample",
+      "tags": [
+        "Dolby Audio",
+        "Test Content",
+        "Streaming Protocols"
+      ]
+    },
+    {
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "homepage": "https://github.com/video-dev/streams",
+      "description": "A repository of shared streams - no media uploads.",
+      "title": "Streams",
+      "tags": [
+        "shared test streams",
+        "sample streams",
+        "TypeScript",
+        "Babel",
+        "generate-html.js"
+      ]
+    },
+    {
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "homepage": "https://bitmovin.com/mpeg-dash-hls-examples-sample-streams",
+      "title": "DASH & HLS Sample Streams",
+      "description": "Collection of sample streams in DASH and HLS formats provided by Bitmovin for testing adaptive bitrate streaming implementations and player functionality.",
+      "tags": [
+        "DASH",
+        "HLS",
+        "test streams",
+        "adaptive bitrate",
+        "Bitmovin"
+      ]
+    },
+    {
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "homepage": "https://github.com/CrackerCat/video_decrypter",
+      "description": "Decrypt video from a streaming site with MPEG-DASH Widevine DRM encryption.",
+      "title": "Video Decrypter",
+      "tags": [
+        "Widevine",
+        "MPEG-DASH",
+        "DRM decryption",
+        "CMake",
+        "MinGW"
+      ]
+    },
+    {
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "homepage": "https://www.wowza.com/docs/how-to-secure-apple-hls-streaming-using-drm-encryption",
+      "description": "Protect live and on-demand HLS streaming using DRM encryption in Wowza Streaming Engine.",
+      "title": "Secure HLS streaming using DRM encryption",
+      "tags": [
+        "HLS",
+        "DRM encryption",
+        "Wowza Streaming Engine",
+        "live streaming",
+        "on-demand streaming"
+      ]
+    },
+    {
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "homepage": "https://github.com/bengarney/list-of-streams",
+      "description": "Community list of public test streams for HLS and DASH.",
+      "title": "List Of Streams",
+      "tags": [
+        "HLS",
+        "MPEG-DASH",
+        "test streams",
+        "Dolby Vision",
+        "CEA-608 captions"
+      ]
+    },
+    {
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "homepage": "https://github.com/videojs/aes-decrypter",
+      "description": "Decrypter for AES-encrypted data that takes encrypted bytes, a key and an IV and returns the decrypted bytes through a callback. Installable with npm or Bower and released under the Apache-2.0 license.",
+      "title": "Aes Decrypter",
+      "tags": [
+        "AES decryption",
+        "Decrypter",
+        "npm package",
+        "Bower",
+        "DataView"
+      ]
+    },
+    {
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "homepage": "https://docs.unified-streaming.com/documentation/package/multiple-keys.html",
+      "description": "DRM with multiple keys for Unified Packager.",
+      "title": "Encryption & DRM with Multiple Keys — Unified Streaming",
+      "tags": [
+        "Unified Packager",
+        "multi-key encryption",
+        "CENC",
+        "Widevine",
+        "PlayReady"
+      ]
+    },
+    {
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "homepage": "https://media.xiph.org",
+      "title": "Xiph.org :: Test Media",
+      "description": "Repository of royalty-free test media files and sample streams for video development and testing.",
+      "tags": [
+        "Elephants Dream",
+        "Big Buck Bunny",
+        "Sintel",
+        "y4m",
+        "FLAC"
+      ]
+    },
+    {
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "description": "BBC R&D's project page on HDR television and Hybrid Log-Gamma. Resource for HDR workflow development.",
+      "homepage": "https://www.bbc.co.uk/rd/projects/high-dynamic-range",
+      "title": "High Dynamic Range Television and Hybrid Log-Gamma - BBC R&D",
+      "tags": [
+        "Hybrid Log-Gamma",
+        "HDR",
+        "10-bit",
+        "live broadcast",
+        "camera signal"
+      ]
+    },
+    {
+      "description": "A visual production tool which generates on-the-fly visualisations for DAB slideshow and RadioVIS. Based on the .NET framework, it is developed in C# and distributed as open source.",
+      "title": "Content Manager",
+      "homepage": "https://github.com/ebu/content-manager",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "DAB slideshow",
+        "RadioVIS",
+        "DataGateway",
+        "C#",
+        ".NET"
+      ]
+    },
+    {
+      "description": "A set of command lines to debug video streaming files like mp4 (MPEG-4 Part 14), ts (MPEG-2 Part 1), fmp4 in DASH, HLS, or MSS, with or without DRM.",
+      "title": "Video Containers Debugging Tools",
+      "homepage": "https://github.com/leandromoreira/video-containers-debugging-tools",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "FFprobe",
+        "MediaInfo",
+        "TSDuck",
+        "Bento4",
+        "MPEG-TS"
+      ]
+    },
+    {
+      "description": "Python script to download all Springer books released for free during the 2020 COVID-19 quarantine.",
+      "title": "Springer Free Books",
+      "homepage": "https://github.com/alexgand/springer_free_books",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "Python",
+        "Springer",
+        "PDF",
+        "EPUB",
+        "downloader script"
+      ]
+    },
+    {
+      "description": "Python utility for parsing and generating PSSH boxes used in content protection and multi-DRM workflows.",
+      "title": "Pssh box",
+      "homepage": "https://raw.githubusercontent.com/google/shaka-packager/master/packager/tools/pssh/pssh-box.py",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "PSSH box",
+        "DRM",
+        "Python",
+        "multi-DRM",
+        "MP4 boxes"
+      ]
+    },
+    {
+      "description": "Base64 encoding schemes are used when binary data needs to be stored or transferred as textual data. Therefore 64 characters are chosen that are both members of a subset common to most encodings (ASCII), and also printable.",
+      "title": "Binary to base64: Convert between bytes and base64 — Cryptii",
+      "homepage": "https://cryptii.com/pipes/binary-to-base64",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "base64",
+        "binary encoding",
+        "ASCII",
+        "Cryptii",
+        "data conversion"
+      ]
+    },
+    {
+      "title": "Advanced Encryption Techniques: ContentProtection Tags for MPDs and PSSH Boxes for DASH.",
+      "homepage": "https://go.buydrm.com/thedrmblog/advanced-encryption-techniques",
+      "description": "In this installment of TheDRMBlog we take an in-depth look at Advanced Encryption Techniques.",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "ContentProtection",
+        "PSSH boxes",
+        "MPEG-DASH",
+        "MPD",
+        "KeyOS Encryption Key API"
+      ]
+    },
+    {
+      "title": "Bitmovin Test Stream",
+      "homepage": "https://bitmovin.com/demos/stream-test",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "description": "Bitmovin's Test Player allows users to experience their HTML5 video player demo, showcasing adaptive streaming capabilities.",
+      "tags": [
+        "HTML5 video",
+        "adaptive streaming",
+        "test stream",
+        "Bitmovin",
+        "demo player"
+      ]
+    },
+    {
+      "title": "Eyevinn Streaming Samples",
+      "homepage": "https://github.com/eyevinn/http-streaming-samples",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "description": "A collection of HTTP streaming samples curated by Eyevinn, available for testing and development.",
+      "tags": [
+        "HLS",
+        "CMAF",
+        "CPIX",
+        "CBCS",
+        "CENC"
+      ]
+    },
+    {
+      "title": "Chrome Media Internals",
+      "homepage": "https://developer.chrome.com/docs/devtools/media-panel",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "description": "A built-in Chrome tool that provides detailed logs and diagnostics for media playback and streaming issues.",
+      "tags": [
+        "Chrome DevTools",
+        "Media panel",
+        "remote debugging",
+        "playback events",
+        "media player logs"
+      ]
+    },
+    {
+      "title": "Man in the Middle Proxy",
+      "homepage": "https://github.com/mitmproxy/mitmproxy",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "description": "An interactive HTTPS proxy that allows inspection, modification, and debugging of network traffic, useful for video streaming analysis.",
+      "tags": [
+        "HTTP proxy",
+        "TLS interception",
+        "mitmdump",
+        "HTTP/2",
+        "WebSockets"
+      ]
+    },
+    {
+      "title": "mp4encrypt",
+      "homepage": "https://www.bento4.com/documentation/mp4encrypt",
+      "description": "Part of the Bento4 suite, mp4encrypt is a command-line utility to apply DRM encryption (e.g., Common Encryption) to MP4 files. It's used to encrypt media files for DASH (cenc) or HLS (sample AES) and is essential for preparing content protection in adaptive streaming workflows.",
+      "tags": [
+        "DRM",
+        "encryption",
+        "MP4",
+        "content protection",
+        "streaming-security"
+      ],
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ]
+    },
+    {
+      "title": "DeepFaceLab",
+      "homepage": "https://github.com/iperov/DeepFaceLab",
+      "description": "The leading software for creating deepfakes. It's an open source toolkit that allows users to swap faces in videos using machine learning, with support for multiple models and GPU acceleration.",
+      "tags": [
+        "deepfakes",
+        "face swapping",
+        "TensorFlow",
+        "CUDA",
+        "deep learning"
+      ],
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ]
+    },
+    {
+      "title": "FaceSwap",
+      "homepage": "https://github.com/deepfakes/faceswap",
+      "description": "An open source deepfake application that provides tools to extract, train, and swap faces in videos. FaceSwap has an active community and supports plugins for different neural network models.",
+      "tags": [
+        "deep learning",
+        "face swapping",
+        "neural networks",
+        "Phaze-A model"
+      ],
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ]
+    },
+    {
+      "title": "DASH Industry Forum CPIX Spec",
+      "description": "Official CPIX (Content Protection Information Exchange) specification source and issue tracker from DASH-IF.",
+      "homepage": "https://github.com/Dash-Industry-Forum/CPIX",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "CPIX",
+        "content protection",
+        "DRM",
+        "key exchange",
+        "XML"
+      ]
+    },
+    {
+      "title": "Axinom CPIX (.NET)",
+      "description": "MIT-licensed .NET library implementing CPIX 2.3 for reading/writing Content Protection Information Exchange documents, available via NuGet.",
+      "homepage": "https://github.com/Axinom/cpix",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        ".NET Standard",
+        "CPIX",
+        "NuGet",
+        "content keys",
+        "X.509"
+      ]
+    },
+    {
+      "title": "alfg/widevine (Go library)",
+      "description": "Go library for Widevine license/content key operations (GetLicense, GetContentKey), used as a base for building custom proxy/key servers.",
+      "homepage": "https://github.com/alfg/widevine",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "Widevine",
+        "Go",
+        "content key",
+        "license keys",
+        "PSSH"
+      ]
+    },
+    {
+      "title": "widevine-license-proxy-server-Node.js",
+      "description": "Node/Express reverse proxy for Widevine license acquisition, adding rate limiting, auth, and caching layers.",
+      "homepage": "https://github.com/WINOFFRG/widevine-license-proxy-server-nodejs",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "Widevine",
+        "reverse proxy",
+        "license server",
+        "Node.js",
+        "Express"
+      ]
+    },
+    {
+      "title": "Bento4 (GitHub)",
+      "description": "MP4/DASH/HLS/CMAF SDK with mp4encrypt/mp4decrypt CLI tools supporting CENC, CBC1, CENS, CBCS, PIFF, ISMA, and OMA DRM encryption methods.",
+      "homepage": "https://github.com/axiomatic-systems/Bento4",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "MP4",
+        "CENC",
+        "PIFF",
+        "CMAF",
+        "MPEG DASH"
+      ]
+    },
+    {
+      "title": "Improving Video Observability with CMCD and CloudFront",
+      "description": "AWS engineering blog on parsing CMCD query-string metrics from CloudFront real-time logs into Timestream with a Grafana dashboard for session-level rebuffering analysis.",
+      "homepage": "https://aws.amazon.com/blogs/networking-and-content-delivery/improving-video-observability-with-cmcd-and-cloudfront",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "CMCD",
+        "CloudFront",
+        "Grafana",
+        "Timestream",
+        "rebuffering analysis"
+      ]
+    },
+    {
+      "title": "video-quality-tools (LCMApps)",
+      "description": "Node.js tools wrapping ffprobe to detect fps/bitrate drops and GOP structure changes in real time on live streams.",
+      "homepage": "https://github.com/LCMApps/video-quality-tools",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "ffprobe",
+        "Node.js",
+        "RTMP",
+        "HLS",
+        "GOP structure"
+      ]
+    },
+    {
+      "title": "streamsurfer",
+      "description": "Go tool that probes HTTP video streams (HLS) for errors in a health-check style, successor to the Python hlsprobe tool.",
+      "homepage": "https://github.com/grafov/streamsurfer",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "Go",
+        "HLS",
+        "m3u8",
+        "Zabbix",
+        "playlist validation"
+      ]
+    },
+    {
+      "title": "ffmpeg_exporter",
+      "description": "Prometheus exporter probing stream URLs directly via FFmpeg, exposing bitrate/fps/connection-state as gauges, server-agnostic.",
+      "homepage": "https://github.com/domcyrus/ffmpeg_exporter",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "Prometheus",
+        "ffprobe",
+        "SRT",
+        "RTMP",
+        "HLS"
+      ]
+    },
+    {
+      "title": "nginx_rtmp_prometheus",
+      "description": "Prometheus exporter scraping NGINX-RTMP module's rtmp_stat, exposing stream count, bytes in/out, and bandwidth metrics.",
+      "homepage": "https://github.com/mauricioabreu/nginx_rtmp_prometheus",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "Prometheus",
+        "NGINX-RTMP",
+        "rtmp_stat",
+        "RTMP",
+        "Grafana"
+      ]
+    },
+    {
+      "title": "ByteDance NEVC — Neural Video Coding",
+      "description": "ByteDance's open-source neural video coding implementation (EHVC, ACM MM 2025) with code.",
+      "homepage": "https://github.com/bytedance/NEVC",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "neural video coding",
+        "EHVC",
+        "pretrained models",
+        "ACM MM 2025",
+        "video compression"
+      ]
+    },
+    {
+      "title": "Video Streaming Over QUIC: A Comprehensive Study",
+      "description": "Academic study analyzing QUIC transport protocol for low-latency video streaming performance.",
+      "homepage": "https://arxiv.org/pdf/2505.21769",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "QUIC",
+        "low-latency streaming",
+        "transport protocol",
+        "video streaming"
+      ]
+    },
+    {
+      "title": "REVISION: Roadmap on Adaptive Video Streaming Optimization",
+      "description": "Survey/roadmap of ABR optimization techniques by Tashtarian & Timmerer (Alpen-Adria Universität Klagenfurt, ATHENA group).",
+      "homepage": "https://arxiv.org/abs/2409.06051",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "adaptive bitrate",
+        "HTTP adaptive streaming",
+        "QoE",
+        "video streaming optimization"
+      ]
+    },
+    {
+      "title": "Microsoft DCVC — Deep Contextual Video Compression",
+      "description": "Neural video codec research line from Microsoft Research (DCVC, DCVC-RT), CVPR 2024/2025 papers with open-source code and pretrained checkpoints.",
+      "homepage": "https://github.com/microsoft/DCVC",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "neural video codec",
+        "DCVC-UF",
+        "YUV420",
+        "rate control"
+      ]
+    },
+    {
+      "title": "Kodi Wiki — Sample Media Files (incl. Dolby Vision)",
+      "description": "Curated sample media files including Dolby Vision HEVC FEL Profile-7 test clips for player testing.",
+      "homepage": "https://kodi.wiki/view/Samples",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "Dolby Vision",
+        "HEVC",
+        "HDR",
+        "test clips",
+        "Kodi"
+      ]
+    },
+    {
+      "title": "240pTestSuite_HCFR — Display Test Patterns",
+      "description": "240p Test Suite HCFR patterns for geometry, luminance, gamma, latency, and display calibration.",
+      "homepage": "https://github.com/danmons/240pTestSuite_HCFR",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "HCFR",
+        "display calibration",
+        "test patterns",
+        "240p Test Suite",
+        "colorimeter"
+      ]
+    },
+    {
+      "title": "live-demo-cmaf — DASH/HLS/CMAF Demo Origin",
+      "description": "Docker demo serving DASH, HLS-TS, and HLS-CMAF via shaka/hls.js for streaming testing.",
+      "homepage": "https://github.com/unifiedstreaming/live-demo-cmaf",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "DASH",
+        "HLS",
+        "CMAF",
+        "Docker",
+        "FFmpeg"
+      ]
+    },
+    {
+      "title": "Xiph.org derf's Test Media Collection",
+      "description": "Xiph's canonical uncompressed Y4M SD/HD test sequences (akiyo, foreman, CrowdRun, ParkJoy) used across compression research.",
+      "homepage": "https://media.xiph.org/video/derf",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "YUV4MPEG",
+        "Y4M",
+        "CIF",
+        "test sequences",
+        "akiyo"
+      ]
+    },
+    {
+      "title": "NVRC — Neural Video Representation Codec (NeurIPS 2024)",
+      "description": "First INR-based neural video codec to beat VTM (random-access) on long sequences; NeurIPS 2024 code release.",
+      "homepage": "https://github.com/hmkx/NVRC",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "neural video codec",
+        "implicit neural representation",
+        "VTM comparison",
+        "HiNeRV",
+        "CompressAI"
+      ]
+    },
+    {
+      "title": "GIViC — Generative Implicit Video Compression (ICCV 2025)",
+      "description": "ICCV 2025 paper on Generative Implicit Video Compression, using implicit neural representations with generative priors for video coding.",
+      "homepage": "https://arxiv.org/pdf/2503.19604",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "implicit neural representation",
+        "generative priors",
+        "video compression",
+        "ICCV 2025"
+      ]
+    },
+    {
+      "title": "uvg266 VVC Intra Encoder (ACM MM 2024 paper)",
+      "description": "ACM Multimedia 2024 paper describing uvg266, an open-source VVC intra encoder design and its rate-distortion/speed benchmarks.",
+      "homepage": "https://dl.acm.org/doi/10.1145/3664647.3685525",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "VVC",
+        "uvg266",
+        "intra encoding",
+        "rate-distortion",
+        "open-source encoder"
+      ]
+    },
+    {
+      "title": "FFmpeg-dailies",
+      "description": "YAML-driven burn-in/slate pipeline using FFmpeg drawtext (timecode, frame number, filename) with OpenColorIO support for generating dailies.",
+      "homepage": "https://github.com/richardssam/ffmpeg-dailies",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "FFmpeg",
+        "drawtext",
+        "OpenColorIO",
+        "burn-in timecode",
+        "VFX dailies"
+      ]
+    },
+    {
+      "title": "Eyevinn tsgen-svc",
+      "description": "Transport Stream Generator: an FFmpeg microservice producing MPEG-TS test streams with burned-in timecode and wall-clock for latency measurement, with a control API and Docker image.",
+      "homepage": "https://github.com/Eyevinn/tsgen-svc",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "MPEG-TS",
+        "FFmpeg",
+        "Docker",
+        "test stream generation",
+        "burned-in timecode"
+      ]
+    },
+    {
+      "title": "CodenameGogh",
+      "description": "Node-based (nodal) graphical interface to the FFmpeg transcoder for visually building conversion pipelines.",
+      "homepage": "https://github.com/eliemichel/CodenameGogh",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "node-based editor",
+        "Qt 5",
+        "C++11",
+        "transcoding pipelines"
+      ]
+    },
+    {
+      "title": "Videomass",
+      "description": "Cross-platform FFmpeg GUI in Python3/wxPython with multitasking transcoding, running on Linux/macOS/Windows/FreeBSD.",
+      "homepage": "https://github.com/jeanslack/Videomass",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "wxPython",
+        "Python 3",
+        "GUI",
+        "multitasking transcoding"
+      ]
+    },
+    {
+      "title": "FFmpeg-web",
+      "description": "Web + Electron UI built on FFmpeg.WebAssembly for converting video (H264/H265/VP9/VP8/Theora/WMV), audio, and images, with merging and album-art video generation, all client-side.",
+      "homepage": "https://github.com/dinoosauro/ffmpeg-web",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "ffmpeg-wasm",
+        "Electron",
+        "WebAssembly",
+        "client-side transcoding",
+        "album art video"
+      ]
+    },
+    {
+      "title": "Axinom DRM Quick Start",
+      "description": "Node.js sample wiring Widevine + PlayReady + FairPlay license/key services together, with AWS SPEKE and Widevine CENC API support.",
+      "homepage": "https://github.com/Axinom/drm-quick-start",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "Widevine",
+        "PlayReady",
+        "FairPlay",
+        "Axinom DRM",
+        "key service"
+      ]
+    },
+    {
+      "title": "gowidevine",
+      "description": "Go implementation of the Widevine CDM with license proxy server/client, aimed at DRM integration and testing.",
+      "homepage": "https://github.com/iyear/gowidevine",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "Widevine CDM",
+        "Go",
+        "PSSH",
+        "MP4 decryption",
+        "license proxy"
+      ]
+    },
+    {
+      "title": "pywidevine",
+      "description": "Python implementation of the Widevine CDM with a built-in test command that validates license acquisition against a sample stream; useful for DRM integration/testing.",
+      "homepage": "https://github.com/devine-dl/pywidevine",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "Widevine CDM",
+        "Python",
+        "WVD",
+        "PSSH",
+        "license acquisition"
+      ]
+    },
+    {
+      "title": "FFmpeg.audio.WebAssembly",
+      "description": "Audio-focused FFmpeg WebAssembly build: transcode to wav/mp3/opus, extract audio, pitch-shift and time-stretch via a single-file JS wrapper.",
+      "homepage": "https://github.com/JorenSix/ffmpeg.audio.wasm",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "WebAssembly",
+        "FFmpeg",
+        "Rubber Band",
+        "Web Audio",
+        "ffprobe"
+      ]
+    },
+    {
+      "title": "ffui — FFmpeg desktop GUI",
+      "description": "Tauri/Rust + Vue3 desktop FFmpeg GUI with batch video/audio/image queue workflow, preset management, quality comparison, and auto-download of FFmpeg. MIT.",
+      "homepage": "https://github.com/muyuanjin/ffui",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "Tauri",
+        "Vue3",
+        "Rust",
+        "batch transcoding"
+      ]
+    },
+    {
+      "title": "HBBatchBeast",
+      "description": "HandBrake + FFmpeg/FFprobe batch automation GUI with recursive folder scans, folder watching, and multi-instance encoding across Windows/macOS/Linux/Docker.",
+      "homepage": "https://github.com/HaveAGitGat/HBBatchBeast",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "HandBrake",
+        "FFmpeg",
+        "FFprobe",
+        "batch conversion",
+        "folder watching"
+      ]
+    },
+    {
+      "title": "jwplayer-thumbnail-preview-generator",
+      "description": "Small PHP CLI generating sprite sheets and VTT files for JW Player scrub-bar thumbnail previews.",
+      "homepage": "https://github.com/amnuts/jwplayer-thumbnail-preview-generator",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "JW Player",
+        "thumbnail sprite sheets",
+        "WebVTT",
+        "FFmpeg",
+        "PHP CLI"
+      ]
+    },
+    {
+      "title": "FFmpeg Thumbnail Sprite Sheet Generator (gist)",
+      "description": "Bash script that loops a video folder, extracts frames via FFmpeg, and builds a vertical thumbnail sprite strip per video.",
+      "homepage": "https://gist.github.com/IAmStoxe/9a5a16c282a9039f21da20eeace4cfa6",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "FFmpeg",
+        "sprite sheets",
+        "Bash",
+        "ffprobe",
+        "thumbnail generation"
+      ]
+    },
+    {
+      "title": "tcCoca — SMPTE/EBU Timecode Calculator",
+      "description": "Small C CLI tool converting/calculating SMPTE/EBU timecodes, supporting drop/non-drop frame and 14 framerates.",
+      "homepage": "https://github.com/agfline/tcCoca",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "SMPTE timecode",
+        "EBU timecode",
+        "drop-frame",
+        "LibTC",
+        "frame rates"
+      ]
+    },
+    {
+      "title": "codec-from-scratch (kevmo314)",
+      "description": "~120-line Go weekend project building a simple video encoder from scratch (YUV420P → RLE → DEFLATE).",
+      "homepage": "https://github.com/kevmo314/codec-from-scratch",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "Go",
+        "YUV420P",
+        "run-length encoding",
+        "DEFLATE",
+        "video encoder from scratch"
+      ]
+    },
+    {
+      "title": "GUI for FFmpeg",
+      "description": "Go + Fyne cross-platform FFmpeg GUI frontend with multi-language support.",
+      "homepage": "https://github.com/lostdusty/gui-for-ffmpeg",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "Go",
+        "Fyne",
+        "FFmpeg",
+        "GUI",
+        "translations"
+      ]
+    },
+    {
+      "title": "video-compress (FFmpeg.WebAssembly)",
+      "description": "React + FFmpeg.WebAssembly in-browser video compression with real-time preview and no server uploads.",
+      "homepage": "https://github.com/addyosmani/video-compress",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "FFmpeg.wasm",
+        "H.264",
+        "H.265",
+        "CRF",
+        "React"
+      ]
+    },
+    {
+      "title": "FFmpeg-gui (puzzithinker)",
+      "description": "Tauri 2 + Rust + React FFmpeg GUI with visual trim timeline, subtitle burn, and real-time progress; uses the system FFmpeg.",
+      "homepage": "https://github.com/puzzithinker/ffmpeg-gui",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "Tauri 2",
+        "Rust",
+        "React",
+        "FFmpeg",
+        "subtitle burn"
+      ]
+    },
+    {
+      "title": "FFmpeg-gui (Haoming02)",
+      "description": "Lightweight Tauri FFmpeg GUI for batch-processing folders with CRF/bitrate control, progress bar, and interrupt support.",
+      "homepage": "https://github.com/Haoming02/ffmpeg-gui",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "Tauri",
+        "Rust",
+        "CRF",
+        "batch processing",
+        "FFmpeg"
+      ]
+    },
+    {
+      "title": "hbbtv-dvbstream — HbbTV test stream builder",
+      "description": "EBU tool building an MPEG-2 TS carrying a test URL to inject HbbTV applications into a device under test.",
+      "homepage": "https://github.com/ebu/hbbtv-dvbstream",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "HbbTV",
+        "MPEG-2 TS",
+        "Opencaster",
+        "FFmpeg",
+        "DVB"
+      ]
+    },
+    {
+      "title": "CTA-WAVE dpctf-deploy — device test suite",
+      "description": "CTA-WAVE Streaming Media Test Suite (Devices): MSE/EME/CMAF test content and local content server for device conformance.",
+      "homepage": "https://github.com/cta-wave/dpctf-deploy",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "CTA-WAVE",
+        "MSE",
+        "EME",
+        "CMAF",
+        "device conformance testing"
+      ]
+    },
+    {
+      "title": "ksm — Go FairPlay Key Security Module",
+      "description": "Go implementation of an Apple FairPlay Streaming Key Security Module (KSM).",
+      "homepage": "https://github.com/easonlin404/ksm",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "FairPlay",
+        "FPS",
+        "Go",
+        "KSM",
+        "DRM"
+      ]
+    },
+    {
+      "title": "FairPlay-KSM — .NET Core FairPlay Key Security Module",
+      "description": ".NET Core FairPlay Key Security Module (KSM) with license expeditor and SPC/CKC debugger.",
+      "homepage": "https://github.com/diegojfer/FairPlay-KSM",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "FairPlay",
+        ".NET Core",
+        "KSM",
+        "NuGet",
+        "SPC/CKC"
+      ]
+    },
+    {
+      "title": "Test Media Video Repo",
+      "homepage": "https://github.com/sitkevij/test-media",
+      "description": "Short clipped videos (CC-BY Tears of Steel) for quick media-service and pipeline testing.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "Tears of Steel",
+        "H.264",
+        "ffprobe",
+        "AAC audio",
+        "CC-BY"
+      ]
+    },
+    {
+      "title": "AOMedia AV1 test data",
+      "homepage": "https://storage.googleapis.com/aom-test-data",
+      "description": "AOMedia's public AV1 conformance test-data bucket of reference bitstreams for decoder validation.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "AV1",
+        "AOMedia",
+        "reference bitstreams",
+        "decoder validation",
+        "conformance test data"
+      ]
+    },
+    {
+      "title": "JVET VVC (H.266) conformance bitstreams",
+      "homepage": "https://www.itu.int/wftp3/av-arch/jvet-site",
+      "description": "Official JVET archive of VVC/H.266 conformance bitstreams (.bit/.md5/.opl packages) for decoder validation.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "VVC",
+        "H.266",
+        "conformance bitstreams",
+        "MD5",
+        "JVET"
+      ]
+    },
+    {
+      "title": "Video Generator",
+      "homepage": "https://github.com/diederickh/video_generator",
+      "description": "YUV420P test-video generator for encoder and audio/video-sync testing.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "YUV420P",
+        "audio/video sync",
+        "int16 audio",
+        "44100 Hz audio",
+        "C library"
+      ]
+    },
+    {
+      "title": "video-test-file-links",
+      "homepage": "https://github.com/joshuatz/video-test-file-links",
+      "description": "Curated directory of test-video file sources, including decoder-tripping edge cases and codec/container variety.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "test video files",
+        "Chromium media tests",
+        "DASH",
+        "HLS",
+        "Wikimedia Commons"
+      ]
+    },
+    {
+      "title": "test-patterns",
+      "homepage": "https://github.com/timvideos/test-patterns",
+      "description": "Collection of static and dynamic video test patterns (scripts) for debugging video capture/playback problems.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "GStreamer",
+        "test patterns",
+        "JPEG compression",
+        "HDMI2USB",
+        "video capture"
+      ]
+    },
+    {
+      "title": "tfb-video (test file generator)",
+      "homepage": "https://github.com/test-full-band/tfb-video",
+      "description": "Java tool that generates test video files for playback-device validation and TV calibration using x264/x265/FFmpeg.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "x264",
+        "x265",
+        "MP4Box",
+        "ffmpeg",
+        "Java 21"
+      ]
+    },
+    {
+      "title": "gststudio (node-based GStreamer editor)",
+      "homepage": "https://github.com/drook207/gststudio",
+      "description": "Node-based visual GStreamer pipeline editor that auto-discovers elements via gst-inspect, validates connections, and exports C++/Python.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "GStreamer",
+        "Qt6",
+        "QML",
+        "gst-inspect",
+        "code generation"
+      ]
+    },
+    {
+      "title": "CableLabs mse-eme",
+      "homepage": "https://github.com/abdul/mse-eme",
+      "description": "CableLabs reference MSE/EME tools with an EME-specific logging window that surfaces the live DRM/key-exchange process in dash.js.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "MSE",
+        "EME",
+        "DASH",
+        "Common Encryption",
+        "PlayReady"
+      ]
+    },
+    {
+      "title": "GstPipelineStudio",
+      "homepage": "https://github.com/patrickelectric/GstPipelineStudio",
+      "description": "GUI for graphically constructing, running, and debugging GStreamer pipelines (Pipeviz successor).",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "GStreamer",
+        "GTK",
+        "pipeline debugging",
+        "Rust",
+        "Flatpak"
+      ]
+    },
+    {
+      "title": "player-inspector",
+      "homepage": "https://github.com/peaBerberian/player-inspector",
+      "description": "Tool for inspecting the runtime behavior of MSE-based video players (buffer, segment requests, quality switches).",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "MSE",
+        "ABR",
+        "buffer monitoring",
+        "segment requests",
+        "quality switches"
+      ]
+    },
+    {
+      "title": "shaka-player-cmcd-v2-plugin",
+      "homepage": "https://github.com/qualabs/shaka-player-cmcd-v2-plugin",
+      "description": "Proof-of-concept CMCD v2 plugin for Shaka Player, including Response Mode server-response metrics collection.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "CMCD v2",
+        "Shaka Player",
+        "Response Mode",
+        "JSON Mode",
+        "Query Mode"
+      ]
+    },
+    {
+      "title": "CMCD-Analyzer",
+      "homepage": "https://github.com/montevideo-tech/cmcd-analyzer",
+      "description": "Intercepts player requests and validates CMCD keys against the spec, visualizing Common Media Client Data via Elasticsearch + Kibana.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "CMCD",
+        "Elasticsearch",
+        "Kibana",
+        "Docker",
+        "CDN"
+      ]
+    },
+    {
+      "title": "debug.video",
+      "homepage": "https://github.com/gesinger/debug-video",
+      "description": "Electron/React desktop tool for debugging HLS and DASH streams, wrapping FFmpeg/ffprobe to inspect manifests and segments.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "HLS",
+        "DASH",
+        "ffmpeg",
+        "ffprobe",
+        "Electron"
+      ]
+    },
+    {
+      "title": "SIGMM Records: Open Dataset Sessions & Benchmarking Competitions, ACM MMSys 2023–2025",
+      "homepage": "https://records.sigmm.org/2025/11/20/overview-of-open-dataset-sessions-and-benchmarking-competitions-in-2023-2025-part-4-acm-mmsys-2023-2024-2025",
+      "description": "Curated overview of MMSys open-dataset and open-source track papers 2023-2025 with links to released datasets and code (volumetric VQA, 8K sequences, streaming traces).",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "ACM MMSys",
+        "open datasets",
+        "volumetric VQA",
+        "streaming traces",
+        "benchmarking"
+      ]
+    },
+    {
+      "title": "Shaka Packager Encryption Options — cenc/cbc1/cens/cbcs Reference",
+      "homepage": "https://github.com/shaka-project/shaka-packager/blob/main/docs/source/options/general_encryption_options.rst",
+      "description": "Exact reference for MPEG Common Encryption protection schemes in Shaka Packager, including --protection_scheme, --crypt_byte_block and --skip_byte_block pattern-encryption parameters.",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "CENC",
+        "cbcs",
+        "Shaka Packager",
+        "pattern encryption",
+        "clear lead"
+      ]
+    },
+    {
+      "title": "Exploring Widevine for Fun and Profit",
+      "homepage": "https://arxiv.org/pdf/2204.09298",
+      "description": "Research paper reverse-engineering the Widevine protocol and key ladder on Android, introducing the WideXtractor analysis tool with a Netflix case study.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "Widevine",
+        "key ladder",
+        "Android",
+        "WideXtractor",
+        "Netflix"
+      ]
+    },
+    {
+      "title": "castLabs DRMtoday Tizen AVPlay Demo",
+      "homepage": "https://github.com/castlabs/drmtoday-tizen-avplay-demo",
+      "description": "Working demo of DRM-protected playback through Tizen's native AVPlay API with the DRMtoday multi-DRM service.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "Tizen AVPlay",
+        "DRMtoday",
+        "Widevine",
+        "PlayReady",
+        "Tizen 5.0"
+      ]
+    },
+    {
+      "title": "livesim2 — DASH-IF Public Live Stream Simulator",
+      "homepage": "https://livesim2.dashif.org",
+      "description": "Public instance of livesim2 serving endless UTC-synced live DASH/HLS test streams plus VoD assets, including hosted CTA WAVE vectors and encrypted variants.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "MPEG-DASH",
+        "CMAF ingest",
+        "low-latency DASH",
+        "live stream simulation",
+        "VoD assets"
+      ]
+    },
+    {
+      "title": "CTA WAVE Test Content Generation",
+      "homepage": "https://github.com/cta-wave/Test-Content-Generation",
+      "description": "Scripts and sparse-matrix configuration that generate the official CTA WAVE CMAF test vectors, validated against the DASH-IF conformance tool.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "CTA WAVE",
+        "CMAF",
+        "HEVC test vectors",
+        "tcgen",
+        "conformance testing"
+      ]
+    },
+    {
+      "title": "Argon Streams AV1 — Decoder Conformance Suite (VideoLAN Mirror)",
+      "homepage": "https://streams.videolan.org/argon",
+      "description": "No-login mirror of Graphcore's open-sourced AV1 conformance suite: 2763 bitstreams with MD5 digests, runnable via dav1d's dav1d_argon.bash.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "AV1",
+        "conformance testing",
+        "MD5 digests",
+        "dav1d",
+        "bitstreams"
+      ]
+    },
+    {
+      "title": "UVG Dataset — Ultra Video Group 4K/120fps Test Sequences",
+      "homepage": "https://ultravideo.fi/dataset.html",
+      "description": "16 raw 4K sequences at 50 and 120 fps in 8/10-bit 4:2:0 YUV plus HEVC encodes, widely used for codec benchmarking (CC BY-NC).",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "4K",
+        "YUV",
+        "HEVC",
+        "120fps",
+        "codec benchmarking"
+      ]
+    },
+    {
+      "title": "SVT Open Content — 4K HDR Reference Material",
+      "homepage": "https://svt.github.io/en/content",
+      "description": "Swedish Television's open test content: 3840x2160p50 \"Natural Complexity\" set in lossless EXR/JPEG2000 with ACES/Rec.2100/Rec.709 grades, plus the classic MultiFormat sequences, CC BY 4.0.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "SVT",
+        "Natural Complexity",
+        "4K",
+        "CC BY 4.0",
+        "codec evaluation"
+      ]
+    },
+    {
+      "title": "SRT Prometheus Exporter",
+      "homepage": "https://github.com/Haivision/srt-prometheus-exporter",
+      "description": "Library exposing per-socket SRT statistics (CBytePerfMon) as Prometheus metrics with a built-in scrape endpoint and stat whitelist/blacklist filtering.",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "SRT",
+        "Prometheus",
+        "SRT Stats API",
+        "CBytePerfMon",
+        "metrics exporter"
+      ]
+    },
+    {
+      "title": "SRT CookBook: Analysing SRT Traffic with TShark/Wireshark",
+      "homepage": "https://srtlab.github.io/srt-cookbook/how-to-articles/using-tshark-wireshark-to-analyse-srt-traffic.html",
+      "description": "Practical guide to capturing and dissecting SRT traffic, including the UDP heuristic-dissector gotcha and useful display filters.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "SRT",
+        "Wireshark",
+        "TShark",
+        "packet capture",
+        "display filters"
+      ]
+    },
+    {
+      "title": "Chromium Media Internals Documentation",
+      "homepage": "https://www.chromium.org/audio-video/media-internals",
+      "description": "Official docs for chrome://media-internals: player state, buffered ranges, event logs, audio streams and media cache inspection for debugging web playback.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "chrome://media-internals",
+        "MediaLog",
+        "buffered ranges",
+        "WebMediaPlayer",
+        "Chromium"
+      ]
+    },
+    {
+      "title": "mp4box.js File Reader — Browser ISOBMFF Box Inspector",
+      "homepage": "https://gpac.github.io/mp4box.js/test/filereader.html",
+      "description": "Zero-install browser tool that renders the full box tree of any MP4/CMAF file for structural debugging.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "ISOBMFF",
+        "MP4",
+        "CMAF",
+        "box tree",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "INSA Rennes VAADER Bitrate Ladder Dataset",
+      "homepage": "https://nasext-vaader.insa-rennes.fr/ietr-vaader/datasets/br_ladder",
+      "description": "Released convex-hull / bitrate-ladder dataset of UHD shots encoded across AVC, HEVC and VVC, supporting reproducible per-title ladder research.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "bitrate ladder",
+        "convex hull",
+        "VVC",
+        "UHD"
+      ]
+    },
+    {
+      "title": "FFmpeg 8.0 Released — Whisper Filter, Vulkan Video Improvements",
+      "homepage": "https://www.phoronix.com/news/FFmpeg-8.0-Released",
+      "description": "Feature breakdown of FFmpeg 8.0: OpenAI Whisper audio filter, Vulkan AV1 encode and VP9 hwaccel, VVC VAAPI decode, APV and ProRes RAW support.",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "FFmpeg 8.0",
+        "Whisper filter",
+        "Vulkan Video",
+        "VVC VAAPI",
+        "APV"
+      ]
+    },
+    {
+      "title": "WebRTC-dump-importer — chrome://WebRTC-internals Dump Analyzer",
+      "homepage": "https://github.com/fippo/webrtc-dump-importer",
+      "description": "Imports WebRTC-internals JSON dumps and plots getStats time series as zoomable graphs for diagnosing real-time session issues.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "webrtc-internals",
+        "getStats",
+        "RTCStats",
+        "Highcharts",
+        "JSON dumps"
+      ]
+    },
+    {
+      "title": "dump-WebRTC-event-log — Chrome RTC Event Log Parser",
+      "homepage": "https://github.com/fippo/dump-webrtc-event-log",
+      "description": "Parses Chrome RTC event log protobufs (RTP headers) in the browser, graphs them, and exports pcap files for Wireshark analysis.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "WebRTC",
+        "RTP",
+        "pcap",
+        "Wireshark",
+        "protobuf"
+      ]
+    },
+    {
+      "title": "Ultra HD Forum Watermark Pre-Processor (WMP) API for Encoder Integration v1.0.1",
+      "homepage": "https://web.archive.org/web/2024/https://ultrahdforum.org/wp-content/uploads/watermarking-API-for-encoder-integration.1.0.1.pdf",
+      "description": "Normative encoder-side interface for generating A/B forensic watermark variants per representation, referenced by DASH-IF and ETSI A/B watermarking architectures.",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "A/B watermarking",
+        "forensic watermark",
+        "DASH-IF",
+        "encoder integration"
+      ]
+    },
+    {
+      "title": "AMWA NMOS Testing Tool",
+      "homepage": "https://github.com/AMWA-TV/nmos-testing",
+      "description": "Web-service test suite that generates NMOS API conformance tests from the specs; the basis of JT-NM Tested certification.",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "NMOS",
+        "IS-04",
+        "IS-05",
+        "JT-NM"
+      ]
+    },
+    {
+      "title": "EBU SMPTE ST 2110 Packet Analyzer",
+      "homepage": "https://github.com/ebu/smpte2110-analyzer",
+      "description": "Python analyzer for ST 2110 packet captures, checking timing and conformance from nanosecond-precision pcap files.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "SMPTE ST 2110-20",
+        "RTP",
+        "PTP",
+        "pcap",
+        "Wireshark"
+      ]
+    },
+    {
+      "title": "CBC ST 2110 Toolkit",
+      "homepage": "https://github.com/cbcrc/st2110-toolkit",
+      "description": "Broadcaster-built toolkit for ST 2110 environments: PTP setup, DPDK capture, transcoding, EBU LIST and NMOS installation roles.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "DPDK",
+        "PTP",
+        "linuxptp",
+        "EBU LIST",
+        "H.264"
+      ]
+    },
+    {
+      "title": "EBU DMF Media eXchange Layer (MXL): Streamlining Multi-Vendor Live Video (Mile-High Video)",
+      "homepage": "https://dl.acm.org/doi/10.1145/3789239.3793280",
+      "description": "Conference paper describing MXL's design goals and grain-exchange architecture for interoperable software-based live production.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "MXL",
+        "grain exchange",
+        "multi-vendor live video",
+        "software-based live production",
+        "Dynamic Media Facility"
+      ]
+    },
+    {
+      "title": "Open Sourcing Our PTP and ST 2110 Analysis Tool (Open Broadcast Systems)",
+      "homepage": "https://www.obe.tv/open-sourcing-our-ptp-and-st-2110-analysis-tool",
+      "description": "Release write-up for a lightweight open source PTP and ST 2110 stream analyzer aimed at practical field troubleshooting.",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "PTP",
+        "SMPTE ST 2110",
+        "ST 2022-6",
+        "RTP timestamps",
+        "ST 2110-30"
+      ]
+    },
+    {
+      "title": "pl_mpeg — Single-File MPEG1 Video and MP2 Audio Decoder",
+      "homepage": "https://github.com/phoboslab/pl_mpeg",
+      "description": "~3000-line dependency-free C library decoding MPEG1 video, MP2 audio and MPEG-PS containers, fast enough for 4K60 on one core.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "MPEG-1",
+        "MP2",
+        "MPEG-PS",
+        "C library",
+        "SDL2"
+      ]
+    },
+    {
+      "title": "Radiant Media Player — DRM with MPEG-DASH and HLS",
+      "homepage": "https://www.radiantmediaplayer.com/docs/latest/dash-drm-documentation.html",
+      "description": "Player-vendor documentation of DRM device/CDM compatibility across browsers and smart TVs, with the practical constraints of each key system.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "Widevine",
+        "PlayReady",
+        "ClearKey",
+        "MPEG-DASH",
+        "HLS"
+      ]
+    },
+    {
+      "title": "OpenAPV: Open Collaborative Innovation in the Professional Video Ecosystem (ACM MM'25)",
+      "homepage": "https://dl.acm.org/doi/10.1145/3746027.3756876",
+      "description": "ACM Multimedia 2025 paper introducing OpenAPV and the design rationale for an open professional mezzanine codec, with companion open source code.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "OpenAPV",
+        "APV",
+        "mezzanine codec",
+        "ACM Multimedia",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Video Quality Assessment: A Comprehensive Survey (living index)",
+      "homepage": "https://github.com/taco-group/Video-Quality-Assessment-A-Comprehensive-Survey",
+      "description": "Continuously updated survey repository indexing modern VQA methods (DisCoVQA, SAMA, PTM-VQA, SSL-VQA, KVQE/KVQ and more) with links to papers and code.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "video quality assessment",
+        "VQA",
+        "full-reference metrics",
+        "UGC datasets",
+        "AIGC datasets"
+      ]
+    },
+    {
+      "title": "NihAV — Rust multimedia framework",
+      "homepage": "https://nihav.org",
+      "description": "Independent Rust multimedia framework with decoders for rare and legacy formats, written as a clean-room alternative to libavcodec.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "Rust",
+        "VP6",
+        "libavcodec",
+        "Decoders",
+        "AGPL"
+      ]
+    },
+    {
+      "title": "Cloudflare Stream — Securing your stream (signed tokens)",
+      "homepage": "https://developers.cloudflare.com/stream/viewing-videos/securing-your-stream",
+      "description": "Docs on signed-token protection of HLS/DASH manifests and segments on Cloudflare Stream, including Worker-based local token signing and allowed-origin restrictions.",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "Cloudflare Stream",
+        "signed URLs",
+        "HLS",
+        "DASH",
+        "requireSignedURLs"
+      ]
+    },
+    {
+      "title": "FairPlay Streaming Overview (Apple)",
+      "homepage": "https://developer.apple.com/streaming/fps/FairPlayStreamingOverview.pdf",
+      "description": "Apple's architecture document for FairPlay Streaming covering the SPC/CKC exchange and Key Security Module responsibilities for license servers.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "FairPlay Streaming",
+        "SPC",
+        "CKC",
+        "Key Security Module",
+        "license server"
+      ]
+    },
+    {
+      "title": "GStreamer debugging tools tutorial",
+      "homepage": "https://gstreamer.freedesktop.org/documentation/tutorials/basic/debugging-tools.html",
+      "description": "Official guide to GST_DEBUG levels and categories plus GST_DEBUG_DUMP_DOT_DIR pipeline graph dumps for diagnosing media pipelines.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "GST_DEBUG",
+        "GStreamer",
+        "pipeline graph dump",
+        "debug categories",
+        "GST_DEBUG_DUMP_DOT_DIR"
+      ]
+    },
+    {
+      "title": "xHE-AAC Codec Test Service (Fraunhofer)",
+      "homepage": "https://test.xhe-aac.com",
+      "description": "Conformance bitstreams and test tooling for xHE-AAC covering loudness normalization, DRC and immediate playout frame behaviour.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "xHE-AAC",
+        "MPEG-D DRC",
+        "loudness normalization",
+        "conformance bitstreams",
+        "immediate playout"
+      ]
+    },
+    {
+      "title": "DoveRunner HTML5 Player Multi-DRM Integration Guide",
+      "homepage": "https://pallycon.com/docs/en/multidrm/clients/html5-player",
+      "description": "EME integration guide for Widevine/PlayReady DASH CENC plus FairPlay specifics (certificateURL, prepareContentId, prepareCertificate), including Widevine CDM revocation floor and error codes 7110/7115.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "EME",
+        "Widevine",
+        "PlayReady",
+        "FairPlay",
+        "DASH CENC"
+      ]
+    },
+    {
+      "title": "Verimatrix: Configure DRM Access for PlayReady, Widevine and FairPlay",
+      "homepage": "https://docs.verimatrix.com/docs/configure-drm-access-for-playready-widevine-and-fairplay-1",
+      "description": "Verimatrix documentation on multi-DRM configuration fields - IV, license secret, PlayReady deployment certificate, Service Access Key - and CPIX-based packaging with VCAS.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "PlayReady",
+        "Widevine",
+        "FairPlay",
+        "CPIX",
+        "VCAS"
+      ]
+    },
+    {
+      "title": "Canary Monitor for HLS and DASH Streams",
+      "homepage": "https://github.com/aws-samples/monitor-hls-and-dash-streams-using-canary-monitor",
+      "description": "Synthetic probe that periodically fetches HLS/DASH manifests and ad-tracking beacons, detecting stale segments, manifest regressions, DASH period-set changes and missing availabilityStartTime.",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "HLS",
+        "DASH",
+        "AWS CloudWatch",
+        "AWS Elemental MediaPackage",
+        "manifest validation"
+      ]
+    },
+    {
+      "title": "wav1c: An AV1 Encoder from Scratch in Rust (WebAssembly)",
+      "homepage": "https://caricio.com/blog/an-exercise-in-agentic-coding-av1-encoder-from-scratch-in-rust",
+      "description": "Writeup of building wav1c, a from-scratch Rust AV1 encoder compiled to WebAssembly that performs real-time in-browser encoding.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "AV1",
+        "Rust",
+        "WebAssembly",
+        "encoder",
+        "agentic coding"
+      ]
+    },
+    {
+      "title": "Hello, Video Codec! — Build an Intra-Only Codec in ~100 Lines of Rust",
+      "homepage": "https://github.com/tempus-ex/hello-video-codec",
+      "description": "Tutorial building a working intra-only video codec with intra prediction and Rice/Golomb residual coding in about 100 lines of Rust, outperforming pngcrush on a 4K frame.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "Rust",
+        "intra prediction",
+        "Rice-Golomb coding",
+        "residual coding",
+        "intra-only codec"
+      ]
+    },
+    {
+      "title": "ATHENA Lab Publications (AAU Klagenfurt / Bitmovin)",
+      "homepage": "https://athena.itec.aau.at/publications",
+      "description": "Open publication index of the ATHENA research lab covering HTTP adaptive streaming, encoding, packaging, players and energy-efficient streaming, with per-paper preprints.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "HTTP adaptive streaming",
+        "video encoding",
+        "packaging",
+        "energy-efficient streaming",
+        "QoE"
+      ]
+    },
+    {
+      "title": "CTA WAVE Mezzanine Test Content Generator",
+      "homepage": "https://github.com/cta-wave/mezzanine",
+      "description": "Generates mezzanine source content with per-frame QR codes embedding timing metadata, enabling frame-accurate device playback measurement.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "QR codes",
+        "frame-accurate timing",
+        "timecode",
+        "mezzanine content",
+        "WAVE test suite"
+      ]
+    },
+    {
+      "title": "JVET VVC Trac — Conformance Bitstream Tracker",
+      "homepage": "https://www.hhi.fraunhofer.de/en/departments/vca/technologies-and-solutions/h266-vvc.html",
+      "description": "JVET issue tracker for VVC conformance, with pointers to VTM reference software and the official conformance bitstream sets.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "H.266/VVC",
+        "VVenC",
+        "VVdeC",
+        "JVET",
+        "H.265/HEVC"
+      ]
+    },
+    {
+      "title": "SJTU 4K Test Video Sequences",
+      "homepage": "https://medialab.sjtu.edu.cn/post/sjtu-4k-video-sequences",
+      "description": "Fifteen 4K test sequences in YUV 4:4:4 10-bit and 4:2:0 8-bit released for academic codec research and evaluation.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "4K",
+        "YUV 4:4:4",
+        "YUV 4:2:0",
+        "10-bit",
+        "QoMEX"
+      ]
+    },
+    {
+      "title": "Xiph.Org Test Media on AWS Open Data Registry",
+      "homepage": "https://registry.opendata.aws/xiph-media",
+      "description": "S3-hosted mirror of the Xiph test media collection, enabling fast bulk retrieval of uncompressed reference sequences.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "Xiph.Org",
+        "AWS S3",
+        "uncompressed video",
+        "video compression research",
+        "AV1"
+      ]
+    },
+    {
+      "title": "CMCD-CAdViSE",
+      "homepage": "https://github.com/cd-athena/CMCD-CAdViSE",
+      "description": "Academic tool extending the CAdViSE streaming testbed for CMCD-aware per-device bitrate ladder evaluation (CADLAD).",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "CMCD",
+        "CADLAD",
+        "bitrate ladder",
+        "dash.js",
+        "AWS testbed"
+      ]
+    },
+    {
+      "title": "Eyevinn HLS Stream Monitor",
+      "homepage": "https://docs.osaas.io/osaas.wiki/Service:-HLS-Stream-Monitor.html",
+      "description": "Self-hosted Grafana+Prometheus stack with preconfigured dashboards/datasources for monitoring HLS stream metrics.",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "HLS",
+        "manifest validation",
+        "media sequence",
+        "Prometheus",
+        "Grafana"
+      ]
+    },
+    {
+      "title": "Python-h264-scratch",
+      "homepage": "https://github.com/abhiksark/python-h264-scratch",
+      "description": "Pixel-perfect H.264 decoder implemented in pure Python/NumPy (no C extensions), spec-mapped CAVLC/CABAC, IDCT, deblocking, decodes real MP4 files.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "H.264",
+        "CAVLC",
+        "CABAC",
+        "Python",
+        "NumPy"
+      ]
+    },
+    {
+      "title": "avd - Apple Video Decoder reverse engineering",
+      "homepage": "https://github.com/eiln/avd",
+      "description": "Reverse-engineering project for Apple's hardware Video Decoder block on Apple Silicon.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "Apple Silicon",
+        "H.264",
+        "H.265",
+        "VP9",
+        "hardware video decoder"
+      ]
+    },
+    {
+      "title": "hls4encdec",
+      "homepage": "https://github.com/rscosta/hls4encdec",
+      "description": "Pure C tool encrypting/decrypting HLS segments via OpenSSL AES-128-CBC, batch processes chunks from m3u8 playlists.",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "HLS",
+        "AES-128-CBC",
+        "OpenSSL",
+        "m3u8",
+        "C"
+      ]
+    },
+    {
+      "title": "node-FFmpeg-hls-encryption",
+      "homepage": "https://github.com/diego3g/node-ffmpeg-hls-encryption",
+      "description": "FFmpeg-based reference implementation transcoding to multi-resolution HLS with AES-128 encryption baked in.",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "FFmpeg",
+        "HLS",
+        "AES-128",
+        "multi-resolution transcoding",
+        "Video.js"
+      ]
+    },
+    {
+      "title": "DRM Video Encoder & Player",
+      "homepage": "https://github.com/karandeepsingh7070/DRM-Encoder",
+      "description": "Full-stack web app converting video to DRM-encrypted output (Widevine/PlayReady/Raw Key) using Go + Shaka Packager backend and Next.js frontend with Shaka Player test playback.",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "Widevine",
+        "PlayReady",
+        "Shaka Packager",
+        "Go",
+        "Next.js"
+      ]
+    },
+    {
+      "title": "Video-Lit",
+      "homepage": "https://github.com/SINRG-Lab/Video-Lit",
+      "description": "Research-lab-maintained curated literature index of systems/networking video research (ABR, QoE) from major CS venues, linking code and datasets.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "adaptive bitrate",
+        "QoE",
+        "video streaming research",
+        "SIGCOMM",
+        "NSDI"
+      ]
+    },
+    {
+      "title": "ABR-video-transcode (Xilinx)",
+      "homepage": "https://github.com/Xilinx/ABR-video-transcode",
+      "description": "Hardware ABR transcode pipeline: H.264 decode to multi-rendition scale to VP9/HEVC encode via FPGA TDM encoder.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "FPGA",
+        "H.264",
+        "HEVC",
+        "VP9",
+        "ABR transcoding"
+      ]
+    },
+    {
+      "title": "jpegdecoder",
+      "homepage": "https://github.com/matja/jpegdecoder",
+      "description": "JPEG/JFIF decoder built from scratch as a learning exercise, with SDL display and custom Huffman decoding.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "JPEG",
+        "JFIF",
+        "Huffman coding",
+        "inverse DCT",
+        "SDL"
+      ]
+    },
+    {
+      "title": "jpezy",
+      "homepage": "https://github.com/falgon/jpezy",
+      "description": "Full from-scratch C++ JPEG encoder and decoder pair, explicitly built as a learning exercise.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "JPEG",
+        "JFIF",
+        "C++",
+        "Huffman coding",
+        "image encoding"
+      ]
+    },
+    {
+      "title": "mpeg (gen2brain)",
+      "homepage": "https://github.com/gen2brain/mpeg",
+      "description": "Pure-Go MPEG-1 video decoder, MP2 audio decoder, and MPEG-PS demuxer in one small repo.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "MPEG-1",
+        "MP2",
+        "MPEG-PS",
+        "Go",
+        "demuxer"
+      ]
+    },
+    {
+      "title": "jMPEG",
+      "homepage": "https://github.com/exaskye/jMPEG",
+      "description": "Pure Java MPEG-1 decoder with frame-exact seeking, originally derived from the ViPER project.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "MPEG-1",
+        "Java",
+        "video decoding",
+        "frame seeking",
+        "ViPER"
+      ]
+    },
+    {
+      "title": "video-latency-toolkit",
+      "homepage": "https://github.com/sandersaares/video-latency-toolkit",
+      "description": "Measures end-to-end video latency via encoded time-signal image, capture and parse, outputs Prometheus metrics.",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "latency measurement",
+        "Prometheus",
+        "NV12",
+        "time signal",
+        "dash-timeserver"
+      ]
+    },
+    {
+      "title": "HTTP Live Streaming Examples",
+      "homepage": "https://github.com/adimango/http-live-streaming-examples",
+      "description": "Curated collection of public HLS sample streams and datasets covering diverse adaptive-streaming playback scenarios.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "HLS",
+        "M3U8",
+        "EXT-X-KEY",
+        "adaptive streaming",
+        "test streams"
+      ]
+    },
+    {
+      "title": "CPH",
+      "homepage": "https://github.com/HEVC-Projects/CPH",
+      "description": "CU-partition dataset with 111 raw test sequences (JCT-VC classes A-E, 1080p set, Xiph-sourced) for HEVC research.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "HEVC",
+        "CU partition",
+        "HM 16.5",
+        "RAISE dataset",
+        "deep learning"
+      ]
+    },
+    {
+      "title": "HDR-VDC",
+      "homepage": "https://github.com/gfxdisp/HDR-VDC",
+      "description": "HDR viewing-distance/distortion dataset with 16 reference and 132 SVT-AV1-encoded test videos at 4K/1080p/720p.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "SVT-AV1",
+        "HDR",
+        "JOD scores",
+        "Lanczos filter",
+        "pairwise comparison"
+      ]
+    },
+    {
+      "title": "HDR-JNDNet",
+      "homepage": "https://github.com/shki1004/HDR-JNDNet",
+      "description": "10 4K-UHD 10-bit HDR test clips in BT.2020 PQ, YCbCr 4:2:0, prepared for JND/quality research.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "HDR",
+        "HEVC",
+        "HM 16.17",
+        "BT.2020 PQ",
+        "JND"
+      ]
+    },
+    {
+      "title": "InfiniteStream",
+      "homepage": "https://github.com/jonathaneoliver/infinite-streaming",
+      "description": "Dockerized HLS/DASH server for deterministic failure-injection testing (packet loss, ABR stress), enabling reproducible player testing.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "LL-HLS",
+        "LL-DASH",
+        "failure injection",
+        "Docker",
+        "ABR testing"
+      ]
+    },
+    {
+      "title": "Video_Codec (GandElf47)",
+      "homepage": "https://github.com/GandElf47/Video_Codec",
+      "description": "Small coursework-style video codec design learning project.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "video codec design",
+        "from-scratch codec",
+        "signal processing",
+        "coursework"
+      ]
+    },
+    {
+      "title": "FFmpeg-video-player",
+      "homepage": "https://github.com/rambod-rahmani/ffmpeg-video-player",
+      "description": "Updated FFmpeg+SDL video player tutorial repo in under 1000 lines, teaches demux/decode pipeline from scratch.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "FFmpeg",
+        "SDL",
+        "demuxing",
+        "decoding",
+        "Docker"
+      ]
+    },
+    {
+      "title": "Show HN: I tried one-shotting a video codec like H.264",
+      "homepage": "https://news.ycombinator.com/item?id=47638148",
+      "description": "Hobbyist Show HN thread testing AI one-shot capability against codec complexity, building an efficient video codec.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "H.264",
+        "AI-generated code",
+        "video codec design",
+        "codec licensing",
+        "Show HN"
+      ]
+    },
+    {
+      "title": "WaterlooSQoE-IV Database",
+      "homepage": "https://ivc.uwaterloo.ca/database/WaterlooSQoE-IV",
+      "description": "Largest subject-rated ABR QoE database with 1350 videos across diverse encoders, network traces, ABR algorithms, and devices.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "ABR",
+        "QoE",
+        "DASH",
+        "subjective testing",
+        "video quality"
+      ]
+    },
+    {
+      "title": "live-streaming-ingest-advanced-simulation",
+      "homepage": "https://github.com/jordicenzano/live-streaming-ingest-advanced-simulation",
+      "description": "Netem-based simulator injecting packet loss/delay/reorder/dup on RTMP/SRT/UDP/TS+FEC live ingest, measures and visualizes effects.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "RTMP",
+        "SRT",
+        "SMPTE 2022 FEC",
+        "netem",
+        "packet loss"
+      ]
+    },
+    {
+      "title": "encrypted-hls-with-laravel-FFmpeg-demo",
+      "homepage": "https://github.com/pascalbaljet/encrypted-hls-with-laravel-ffmpeg-demo",
+      "description": "Laravel+FFmpeg reference implementation for AES-128 HLS encryption including key rotation pattern.",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "AES-128",
+        "HLS",
+        "Laravel",
+        "FFmpeg",
+        "key rotation"
+      ]
+    },
+    {
+      "title": "Ant Media Server: HLS AES Encryption Wiki",
+      "homepage": "https://github.com/ant-media/Ant-Media-Server/wiki/HLS-AES-Encryption",
+      "description": "Docs for built-in AES-128 key management/rotation in an open-source media server.",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "AES-128",
+        "HLS",
+        "key rotation",
+        "Ant Media Server",
+        "HLS AES encryption"
+      ]
+    },
+    {
+      "title": "html5-player-drm-samples (DoveRunner)",
+      "homepage": "https://github.com/doverunner/html5-player-drm-samples",
+      "description": "Multi-DRM (PlayReady+Widevine+FairPlay) HTML5 integration samples working with Shaka/Video.js/Bitmovin.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "DRM",
+        "HTML5",
+        "PallyCon",
+        "multi-DRM",
+        "video player"
+      ]
+    },
+    {
+      "title": "EME & MediaCapabilities Encryption Scheme Polyfill",
+      "homepage": "https://github.com/shaka-project/eme-encryption-scheme-polyfill",
+      "description": "EME polyfill for EncryptionScheme queries across key systems, later merged into Shaka Player core.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "EME",
+        "MediaCapabilities",
+        "EncryptionScheme",
+        "polyfill",
+        "Shaka Player"
+      ]
+    },
+    {
+      "title": "Open Content Decryption Module (OCDM)",
+      "homepage": "https://github.com/fraunhoferfokus/open-content-decryption-module",
+      "description": "W3C EME-spec CDM implementation, tested against PlayReady CDMi, research-grade interop layer.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "W3C EME",
+        "CDMi",
+        "PlayReady",
+        "CENC",
+        "Pepper Plugin API"
+      ]
+    },
+    {
+      "title": "TOY Audio Codec",
+      "homepage": "https://github.com/maikmerten/toy-audio-codec",
+      "description": "Built as learning exercise, simple decoder illustrating basic audio coding concepts.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "MDCT",
+        "Huffman coding",
+        "Mid-Side stereo",
+        "audio codec",
+        "Java"
+      ]
+    },
+    {
+      "title": "PyH264",
+      "homepage": "https://github.com/balbekov/PyH264",
+      "description": "Educational pure-Python H.264 encoder and decoder implementation with CLI, explicitly for learning codec internals.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "H.264",
+        "Python",
+        "DCT",
+        "intra-frame prediction",
+        "Exp-Golomb"
+      ]
+    },
+    {
+      "title": "py-h264-decoder",
+      "homepage": "https://github.com/halochou/py-h264-decoder",
+      "description": "Pure Python3 H.264 baseline decoder implementing macroblock parsing, CAVLC, and IDCT modules for learning purposes.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "H.264",
+        "Baseline profile",
+        "CAVLC",
+        "IDCT",
+        "Python"
+      ]
+    },
+    {
+      "title": "hls-cmcd",
+      "homepage": "https://github.com/eyevinn/hls-cmcd",
+      "description": "Library for decorating HLS manifests/requests with CTA-5004 CMCD (Common Media Client Data) query parameters.",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "HLS",
+        "CMCD",
+        "CTA-5004",
+        "Node.js",
+        "manifest decoration"
+      ]
+    },
+    {
+      "title": "GPAC cecrypt",
+      "homepage": "https://github.com/gpac/gpac/wiki/cecrypt",
+      "description": "GPAC's CENC encryptor supporting CENC/ISMA/Adobe encryption schemes via DRM config file.",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "CENC",
+        "ISMA",
+        "Adobe encryption",
+        "DRM config file",
+        "GPAC filter"
+      ]
+    },
+    {
+      "title": "HomeBrewPlex",
+      "homepage": "https://github.com/jrtechs/HomeBrewPlex",
+      "description": "Solo-built Node.js home media streaming server, an independent alternative to Plex/Jellyfin.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "Node.js",
+        "HTML5 video",
+        "ffmpeg",
+        "gifski",
+        "media server"
+      ]
+    },
+    {
+      "title": "Offstream",
+      "homepage": "https://github.com/Bluppie05/Offstream",
+      "description": "Small self-hosted local media streaming server built in Flask/Python, hobbyist-scale project.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "Flask",
+        "Python",
+        "self-hosted",
+        "TMDB",
+        "local streaming"
+      ]
+    },
+    {
+      "title": "antares",
+      "homepage": "https://github.com/abema/antares",
+      "description": "Go tool that monitors HLS/DASH streams, outputs inspection reports, includes SpeedInspector checking segment-addition speed vs real time.",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "HLS",
+        "MPEG-DASH",
+        "stream monitoring",
+        "SpeedInspector",
+        "Go"
+      ]
+    },
+    {
+      "title": "stream-tester",
+      "homepage": "https://github.com/livepeer/stream-tester",
+      "description": "Livepeer's load/health-check tool that pushes RTMP ingest, reads back HLS, reports segment success rate with Discord alerting.",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "Livepeer",
+        "RTMP",
+        "HLS",
+        "load testing",
+        "Docker"
+      ]
+    },
+    {
+      "title": "Open Analytics Specification",
+      "homepage": "https://github.com/Eyevinn/player-analytics-specification",
+      "description": "Open, backend-agnostic spec (TypeScript/JSON schema) for video player analytics data format.",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "player analytics",
+        "QoE metrics",
+        "TypeScript",
+        "JSON schema",
+        "ClickHouse"
+      ]
+    },
+    {
+      "title": "Extract I-frames from video using FFmpeg",
+      "homepage": "https://gist.github.com/brainiarc7/35909986a66acfd32559c371725f8a52",
+      "description": "FFmpeg script gist for extracting only I-frames from video as images.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "ffmpeg",
+        "I-frame extraction",
+        "keyframes",
+        "shell script",
+        "image extraction"
+      ]
+    },
+    {
+      "title": "twitch_exporter",
+      "homepage": "https://github.com/lucymhdavies/twitch_exporter",
+      "description": "Prometheus exporter for the Twitch.tv API, ships a pre-built Grafana dashboard.",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "Prometheus",
+        "Grafana",
+        "Twitch API",
+        "Docker Compose",
+        "Helix API"
+      ]
+    },
+    {
+      "title": "YouTube Stream Monitoring Dashboard",
+      "homepage": "https://grafana.com/grafana/dashboards/23108-youtube-stream-monitoring",
+      "description": "Grafana dashboard for YouTube live stream monitoring: status, viewers, engagement metrics.",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "Grafana",
+        "YouTube Live",
+        "stream monitoring",
+        "viewer metrics",
+        "engagement metrics"
+      ]
+    },
+    {
+      "title": "ICSPCodec",
+      "homepage": "https://github.com/JawThrow/ICSPCodec",
+      "description": "H.261-based codec implementation, educational step-through of motion estimation, DCT, and quantization.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "H.261",
+        "motion estimation",
+        "DCT",
+        "intra prediction",
+        "quantization"
+      ]
+    },
+    {
+      "title": "rmp-create-vtt-thumbnails",
+      "homepage": "https://github.com/radiantmediaplayer/rmp-create-vtt-thumbnails",
+      "description": "Node script generating VTT files and thumbnail mosaics for the Radiant Media Player preview-thumbnails feature.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "Node.js",
+        "FFmpeg",
+        "VTT",
+        "preview thumbnails",
+        "mosaic"
+      ]
+    },
+    {
+      "title": "pyvideothumbnailer",
+      "homepage": "https://github.com/hhtznr/pyvideothumbnailer",
+      "description": "CLI tool generating video preview thumbnail sheets with directory/recursive support, built on PyAV, MediaInfo, and Pillow.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "PyAV",
+        "MediaInfo",
+        "Pillow",
+        "Video thumbnails"
+      ]
+    },
+    {
+      "title": "NetLLM",
+      "homepage": "https://github.com/duowuyms/NetLLM",
+      "description": "SIGCOMM 2024 research adapting LLMs for networking tasks including adaptive bitrate streaming, viewport prediction, and job scheduling, with released code.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "Large Language Models",
+        "Networking",
+        "Adaptive Bitrate Streaming",
+        "Viewport Prediction",
+        "Job Scheduling"
+      ]
+    },
+    {
+      "title": "RL-DASH",
+      "homepage": "https://github.com/dattnguyenx/RL-DASH",
+      "description": "Reinforcement learning (Q-learning) based adaptive bitrate control simulated over ns3 and DASH.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "Q-learning",
+        "ns-3",
+        "DASH",
+        "Adaptive Bitrate",
+        "Reinforcement Learning"
+      ]
+    },
+    {
+      "title": "VideoATLAS",
+      "homepage": "https://github.com/christosbampis/VideoATLAS_release",
+      "description": "Academic QoE prediction model release using rebuffering statistics as efficient predictors of viewer quality of experience.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "QoE Prediction",
+        "Rebuffering Statistics",
+        "Video Quality Assessment",
+        "Stalling"
+      ]
+    },
+    {
+      "title": "NUS VV-Streams QoE Model",
+      "homepage": "https://github.com/nus-vv-streams/qoe-model",
+      "description": "Subjective QoE dataset and model for volumetric video geometry/texture compression from NUS research lab.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "Volumetric Video",
+        "V-PCC",
+        "Point Cloud Compression",
+        "QoE Model",
+        "Subjective Quality Assessment"
+      ]
+    },
+    {
+      "title": "Lunarr",
+      "homepage": "https://github.com/lunarr-app/lunarr-go",
+      "description": "Self-hosted, Docker-first Plex-alternative media server passion project with SFTP/WebDAV library support.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "Self-hosted",
+        "HLS transcoding",
+        "WebDAV",
+        "SFTP",
+        "Chromecast"
+      ]
+    },
+    {
+      "title": "Video Thumbnail Sprite",
+      "homepage": "https://github.com/emgag/video-thumbnail-sprite",
+      "description": "PHP library generating thumbnail sprite sheets and VTT files from video using FFmpeg/ffmpegthumbnailer and ImageMagick, for JWPlayer-style preview thumbnails.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "ffmpeg",
+        "ffmpegthumbnailer",
+        "ImageMagick",
+        "WebVTT",
+        "JW Player"
+      ]
+    },
+    {
+      "title": "FFmpeg Generate Video Preview",
+      "homepage": "https://github.com/transitive-bullshit/ffmpeg-generate-video-preview",
+      "description": "CLI tool generating GIF or image-strip video previews with configurable width, quality, and frame count.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "FFmpeg",
+        "gifski",
+        "GIF previews",
+        "image strip",
+        "npm"
+      ]
+    },
+    {
+      "title": "Silencecut FFmpeg",
+      "homepage": "https://github.com/beenotung/silencecut-ffmpeg",
+      "description": "Node/TypeScript CLI using FFmpeg's silencedetect and silenceremove filters to automatically cut silence from video/audio.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "silencedetect",
+        "silenceremove",
+        "FFmpeg",
+        "TypeScript",
+        "npx"
+      ]
+    },
+    {
+      "title": "desilence",
+      "homepage": "https://github.com/chrisliebaer/desilence",
+      "description": "Lecture-recording silence remover with JSON configuration presets, built on FFmpeg.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "FFmpeg",
+        "silence removal",
+        "Python",
+        "lecture recordings",
+        "jump cut"
+      ]
+    },
+    {
+      "title": "Video Media Samples",
+      "homepage": "https://github.com/chthomos/video-media-samples",
+      "description": "Big Buck Bunny sample videos in multiple resolutions (480p/1080p/1080p60) with H264/AAC, widely cited for browser media testing.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "Big Buck Bunny",
+        "H.264",
+        "AAC",
+        "1080p60",
+        "browser testing"
+      ]
+    },
+    {
+      "title": "shotstack test-media",
+      "homepage": "https://github.com/shotstack/test-media",
+      "description": "CC0-licensed test videos at SD/720p/1080p/4K resolutions, maintained by video-editing API vendor Shotstack.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "CC0",
+        "test media",
+        "4K",
+        "frame rate samples",
+        "video editing"
+      ]
+    },
+    {
+      "title": "HDR Tests",
+      "homepage": "https://github.com/haasn/hdr-tests",
+      "description": "Curated collection of HDR sample files (madVR, projector, Dolby Vision variants) from an mpv developer.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "HDR10",
+        "Dolby Vision",
+        "HLG",
+        "HEVC",
+        "madVR"
+      ]
+    },
+    {
+      "title": "Argosy",
+      "homepage": "https://github.com/Einlanzerous/argosy",
+      "description": "Self-hosted media streaming server built solo: Go backend, PostgreSQL LISTEN/NOTIFY, Vue 3 web UI, native Kotlin/ExoPlayer Android app, HLS/CMAF transcoding with cross-device resume.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "HLS",
+        "CMAF",
+        "ExoPlayer",
+        "PostgreSQL",
+        "hardware transcoding"
+      ]
+    },
+    {
+      "title": "ErsatzTV",
+      "homepage": "https://github.com/ErsatzTV/legacy",
+      "description": "Turns a personal media library into live custom TV channels with EPG and channel scheduling.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "IPTV",
+        "EPG",
+        "hardware transcoding",
+        "NVENC",
+        "VAAPI"
+      ]
+    },
+    {
+      "title": "OwnTV",
+      "homepage": "https://github.com/ahXN00/OwnTV",
+      "description": "Native Android TV IPTV player in Kotlin/Compose with dual playback engine (libmpv + ExoPlayer), bring-your-own-source.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "Android TV",
+        "ExoPlayer",
+        "libmpv",
+        "IPTV",
+        "Jetpack Compose"
+      ]
+    },
+    {
+      "title": "ezIPTV",
+      "homepage": "https://github.com/spencerthayer/ezIPTV",
+      "description": "Simple personal IPTV manager/M3U toolkit, single-maintainer DIY project.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "M3U",
+        "IPTV",
+        "EPG",
+        "CSV conversion",
+        "Heroku"
+      ]
+    },
+    {
+      "title": "FairPlay iOS Demo",
+      "homepage": "https://github.com/MostafamShuman/FairPlay-iOS-Demo",
+      "description": "Client-side SPC/CKC FairPlay Streaming flow demo implementing Apple's FairPlay Streaming Programming Guide, MIT licensed.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "FairPlay Streaming",
+        "HLS",
+        "SPC/CKC",
+        "iOS"
+      ]
+    },
+    {
+      "title": "FairPlay KSM",
+      "homepage": "https://github.com/payt0nc/fairplay-ksm",
+      "description": "Go implementation of a FairPlay Key Security Module (license server) with a verify_ckc test utility for validating CKC output.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "FairPlay Streaming",
+        "Key Security Module",
+        "Go",
+        "CKC verification",
+        "license server"
+      ]
+    },
+    {
+      "title": "GREEM: Measuring Energy Consumption of Video Encoding/Decoding",
+      "homepage": "https://dl.acm.org/doi/10.1145/3625468.3652168",
+      "description": "Open-source library for measuring energy consumption of video encoding and decoding, targeting sustainability-focused benchmarking.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "energy measurement",
+        "video encoding",
+        "video decoding",
+        "sustainability benchmarking"
+      ]
+    },
+    {
+      "title": "YTLive: A Dataset of Real-World YouTube Live Streaming Sessions",
+      "homepage": "https://arxiv.org/pdf/2510.24769",
+      "description": "Academic dataset paper capturing real-world YouTube live streaming session traces for research use.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "YouTube Live",
+        "live streaming",
+        "session traces",
+        "dataset"
+      ]
+    },
+    {
+      "title": "Puffer (Stanford research study)",
+      "homepage": "https://en.wikipedia.org/wiki/Puffer_%28research_study%29",
+      "description": "Overview of Stanford's Puffer, a live production research platform with real users studying ML-driven adaptive bitrate algorithms.",
+      "category": [
+        "general-tools--research-projects-academic-resources"
+      ],
+      "tags": [
+        "Puffer",
+        "ABR algorithms",
+        "machine-learning",
+        "WebSocket",
+        "live TV"
+      ]
+    },
+    {
+      "title": "whammy",
+      "homepage": "https://github.com/antimatter15/whammy",
+      "description": "Real-time JavaScript WebM encoder using a canvas-based hack, a classic small hobby project.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "WebM",
+        "VP8",
+        "WebP",
+        "JavaScript",
+        "canvas"
+      ]
+    },
+    {
+      "title": "µStreamer (ustreamer)",
+      "homepage": "https://github.com/pikvm/ustreamer",
+      "description": "Lightweight MJPEG-over-HTTP streamer built from scratch in C with hardware JPEG acceleration, originally a personal itch-scratch project.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "MJPEG",
+        "V4L2",
+        "HTTP streaming",
+        "PiKVM",
+        "hardware JPEG encoding"
+      ]
+    },
+    {
+      "title": "RTSP Client Server",
+      "homepage": "https://github.com/mutaphore/RTSP-Client-Server",
+      "description": "From-scratch educational implementation of an RTSP/RTP client-server pair.",
+      "category": [
+        "general-tools--independent-hobbyist-projects"
+      ],
+      "tags": [
+        "RTSP",
+        "RTP",
+        "RTCP",
+        "UDP",
+        "video streaming"
+      ]
+    },
+    {
+      "title": "DemoVideos",
+      "homepage": "https://github.com/andreasbotsikas/DemoVideos",
+      "description": "Collection of IPR-free MP4 sample videos (Big Buck Bunny variants, Elephants Dream) under CC-Attribution, freely reusable commercially.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "H.264",
+        "AAC",
+        "MP4",
+        "Big Buck Bunny",
+        "Elephants Dream"
+      ]
+    },
+    {
+      "title": "Live Stream From Desktop",
+      "homepage": "https://github.com/leandromoreira/live-stream-from-desktop",
+      "description": "Scripts to spin up local HLS/DASH/RTMP/SRT test streams from your desktop via FFmpeg, useful for throwaway live test sources.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "FFmpeg",
+        "HLS",
+        "DASH",
+        "RTMP",
+        "SRT"
+      ]
+    },
+    {
+      "title": "FFMpegGUI",
+      "homepage": "https://github.com/BafS/FFMpegGUI",
+      "description": "Simple, lightweight FFmpeg GUI wrapper.",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "GUI wrapper",
+        "Wrapper"
+      ]
+    },
+    {
+      "title": "FFmpeg-gui (vegnuli)",
+      "homepage": "https://github.com/vegnuli/ffmpeg-gui",
+      "description": "Another lightweight GUI wrapper for FFmpeg conversion tasks.",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "Qt",
+        "FFmpeg",
+        "Batch conversion",
+        "Presets",
+        "HTML log"
+      ]
+    },
+    {
+      "title": "ffnode",
+      "homepage": "https://github.com/coderofsalvation/ffnode",
+      "description": "Visual node editor powered by the FFmpeg filtergraph; create/edit graphs, tweak params, live preview, import/export ffplay format.",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "filtergraph",
+        "Qt5",
+        "ffplay",
+        "video filters"
+      ]
+    },
+    {
+      "title": "FFmpeg Explorer",
+      "homepage": "https://lav.io/notes/ffmpeg-explorer",
+      "description": "Browser-based node editor (xyflow/svelte) for visually chaining FFmpeg inputs and filters, auto-inserting filter nodes.",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "xyflow",
+        "Svelte",
+        "filter graph",
+        "node editor"
+      ]
+    },
+    {
+      "title": "Typed FFmpeg",
+      "homepage": "https://github.com/lucemia/typed-ffmpeg",
+      "description": "Strongly-typed Python interface to FFmpeg plus a drag-drop visual playground that generates commands.",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "Python",
+        "TypeScript",
+        "filter graphs",
+        "JSON serialization",
+        "Graphviz"
+      ]
+    },
+    {
+      "title": "EME Tools (CableLabs)",
+      "homepage": "https://github.com/greg80303/eme-tools",
+      "description": "CableLabs dash.js-based reference player with dedicated EME logging window for debugging encrypted media playback.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "EME",
+        "MSE",
+        "CableLabs",
+        "DASH",
+        "Widevine"
+      ]
+    },
+    {
+      "title": "Subjective Dataset for Multi-Screen Video Streaming QoE",
+      "homepage": "https://arxiv.org/html/2305.03138",
+      "description": "Academic dataset and code with QoE ratings collected across TV/tablet/mobile screens at various streaming bitrates.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "QoE",
+        "subjective quality assessment",
+        "Mean Opinion Scores",
+        "ITU-T P.1204",
+        "multi-screen streaming"
+      ]
+    },
+    {
+      "title": "AVT-VQDB-UHD-1",
+      "homepage": "https://github.com/Telecommunication-Telemedia-Assessment/AVT-VQDB-UHD-1",
+      "description": "TU Ilmenau large-scale UHD-1 (4K) video quality database (~55GB) with included download tooling.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "UHD-1",
+        "video quality database",
+        "download tool",
+        "full-reference metrics",
+        "codec retraining"
+      ]
+    },
+    {
+      "title": "MCML 4K UHD Video Quality Database",
+      "homepage": "https://github.com/manricheon/MCML-4K-UHD-video-quality-database",
+      "description": "10 reference and 240 distorted YUV sequences coded with AVC/HEVC/VP9 for UHD video quality research, with one-line download script.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "AVC",
+        "HEVC",
+        "VP9",
+        "subjective quality assessment",
+        "YUV sequences"
+      ]
+    },
+    {
+      "title": "100-4K (BVI-1004K) Test Sequence Dataset",
+      "homepage": "https://angkats.github.io/Dataset-1004K",
+      "description": "100 open UHD test sequences aggregated from Netflix Chimera, UVG, SJTU, and AWS sources, cropped/normalized for ML video-coding research.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "UHD test sequences",
+        "4:2:0 chroma subsampling",
+        "bitrate ladder",
+        "Netflix Chimera",
+        "video coding research"
+      ]
+    },
+    {
+      "title": "fffv",
+      "homepage": "https://github.com/Stevring/fffv",
+      "description": "FFmpeg filter graph visualizer for debugging complex -filter_complex pipelines.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "filter graphs",
+        "visualization",
+        "debugging",
+        "pipeline analysis"
+      ]
+    },
+    {
+      "title": "GStreamerVideoMetrics",
+      "homepage": "https://github.com/seans-lab/GStreamerVideoMetrics",
+      "description": "Ingests RTMP via GStreamer and exposes Prometheus metrics (fps, pipeline uptime, frame size, codec).",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "GStreamer",
+        "RTMP",
+        "metrics",
+        "monitoring",
+        "Prometheus"
+      ]
+    },
+    {
+      "title": "MediaLyze",
+      "homepage": "https://github.com/frederikemmer/MediaLyze",
+      "description": "Self-hosted media-library analysis tool for examining large media collections and generating inventory or technical-analysis reports useful for media asset management and workflow auditing.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "media library",
+        "analysis",
+        "inventory",
+        "asset management",
+        "self-hosted"
+      ]
+    },
+    {
+      "title": "Rusty AV2D",
+      "homepage": "https://github.com/Remade-With-Rust/rusty_av2d",
+      "description": "Pure-Rust AV2 decoder project reporting byte-identical output to the AVM reference decoder across a 45-clip conformance corpus, making it a useful implementation and conformance-testing reference.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "AV2",
+        "video decoder",
+        "Rust",
+        "conformance",
+        "codec implementation"
+      ]
+    },
+    {
+      "title": "SCTE35 Inserter",
+      "homepage": "https://github.com/Eyevinn/scte35-inserter",
+      "description": "Tool that inserts SCTE-35 splice messages into a stream at a configurable interval, for ad-break signaling tests.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "SCTE-35",
+        "splice messages",
+        "ad breaks",
+        "insertion tool",
+        "signaling"
+      ]
+    },
+    {
+      "title": "threefive (SCTE-35)",
+      "homepage": "https://github.com/superkabuki/threefive_is_scte35",
+      "description": "SCTE-35 encode and decode library covering the full SCTE-35 splice message formats (the threefive project).",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "SCTE-35",
+        "splice messages",
+        "encoding",
+        "decoding",
+        "ad signaling"
+      ]
+    },
+    {
+      "title": "h264Bitstream",
+      "homepage": "https://github.com/ChristianFeldmann/h264Bitstream",
+      "description": "Parser and analyzer for raw H.264 NAL units, for inspecting bitstream structure without a full decoder.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "H.264",
+        "bitstream parser",
+        "NAL units",
+        "codec analysis",
+        "inspection"
+      ]
+    },
+    {
+      "title": "ccx",
+      "homepage": "https://github.com/zsiec/ccx",
+      "description": "Zero-dependency Go library that extracts and decodes CEA-608 and CEA-708 closed captions from H.264 and H.265 streams.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "closed captions",
+        "CEA-708",
+        "CEA-608",
+        "H.264",
+        "H.265"
+      ]
+    },
+    {
+      "title": "libcea",
+      "homepage": "https://github.com/enen92/libcea",
+      "description": "Minimal C library that extracts EIA-608 and CEA-708 closed captions from video bitstreams.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "closed captions",
+        "CEA-708",
+        "EIA-608",
+        "caption extraction",
+        "C library"
+      ]
+    },
+    {
+      "title": "SPEKE Reference Container",
+      "homepage": "https://github.com/chankh/speke-reference-container",
+      "description": "Containerized SPEKE reference key server for AWS Elemental-style packager-to-DRM key exchange.",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "SPEKE",
+        "DRM",
+        "key exchange",
+        "AWS-Elemental",
+        "containerized"
+      ]
+    },
+    {
+      "title": "FFmpeg The Third",
+      "homepage": "https://github.com/shssoichiro/ffmpeg-the-third",
+      "description": "Maintained Rust fork of the abandoned FFmpeg-next crate, providing libav bindings for in-process encoding and decoding.",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "Rust",
+        "FFmpeg bindings",
+        "Libav",
+        "maintained fork",
+        "in-process encoding"
+      ]
+    },
+    {
+      "title": "FFmpeg Kit Next",
+      "homepage": "https://github.com/arthenica/ffmpeg-kit-next",
+      "description": "Continuation of FFmpegKit: embeddable FFmpeg for Android, iOS, Flutter, React Native, desktop, and WebAssembly.",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "cross-platform",
+        "mobile SDK",
+        "Wasm",
+        "embedded encoding"
+      ]
+    },
+    {
+      "title": "mooncake",
+      "homepage": "https://github.com/amphineko/mooncake",
+      "description": ".NET Core bindings for libav and libswscale, for in-process video processing from C#.",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        ".NET Core",
+        "C#",
+        "Libav bindings",
+        "libswscale",
+        "video processing"
+      ]
+    },
+    {
+      "title": "VTT to SRT & TXT Converter",
+      "homepage": "https://vimeodownloader.app/tools/vtt-to-srt",
+      "description": "Free, 100% client-side browser tool that converts WebVTT (.vtt) captions into standard SubRip (.srt) or deduplicated plain-text transcripts (.txt) - strips NOTE/STYLE blocks, inline tags and rolling duplicates with zero file uploads, no sign-up and no ads.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "webvtt",
+        "srt",
+        "subtitles",
+        "captions",
+        "accessibility",
+        "client-side"
+      ]
+    },
+    {
+      "title": "REVMark",
+      "homepage": "https://github.com/yulinsysu/REVMark",
+      "description": "Deep-learning video watermarking framework with enhanced robustness against H.264/AVC compression, from academic research on resilient video watermarking.",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "watermarking",
+        "deep learning",
+        "H.264",
+        "compression-robustness",
+        "academic-research"
+      ]
+    },
+    {
+      "title": "blind-video-watermark (Eluvio)",
+      "homepage": "https://github.com/eluv-io/blind-video-watermark",
+      "description": "Blind video watermarking implementation designed for high invisibility and robustness against attacks, used for forensic content tracing/anti-piracy marking.",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "watermarking",
+        "anti-piracy",
+        "content protection",
+        "forensic-tracing",
+        "robustness"
+      ]
+    },
+    {
+      "title": "mpeg-ts-analyzer — TS/M2TS timing and compliance checker",
+      "homepage": "https://github.com/small-teton/mpeg-ts-analyzer",
+      "description": "MPEG-2 Transport Stream analyzer for 188-byte TS, 192-byte M2TS and 204-byte TS with timing and compliance checks and a pass/fail verdict.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "MPEG-2 TS",
+        "transport stream",
+        "debugging",
+        "compliance",
+        "timing analysis"
+      ]
+    },
+    {
+      "title": "obuparse — portable single-file AV1 OBU parser",
+      "homepage": "https://github.com/dwbuiten/obuparse",
+      "description": "Simple, portable single-file AV1 OBU parser written in mostly C89 with a permissive license, for embedding AV1 bitstream parsing without a full decoder.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "AV1",
+        "OBU parser",
+        "bitstream parsing",
+        "codec",
+        "C language"
+      ]
+    },
+    {
+      "title": "scte35 — Java SCTE-35 decoding library",
+      "homepage": "https://github.com/nfl/scte35",
+      "description": "NFL-maintained Java library that decodes SCTE-35 splice information strings for ad-marker handling in JVM streaming pipelines.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": [
+        "SCTE-35",
+        "ad markers",
+        "Java library",
+        "splice information",
+        "streaming"
+      ]
+    },
+    {
+      "title": "Kinescope iOS-fairplay-offline — offline HLS with persistent FairPlay keys",
+      "homepage": "https://github.com/kinescope/ios-fairplay-offline",
+      "description": "Minimal SwiftUI sample from video platform Kinescope showing offline HLS playback on iOS using persistent FairPlay content keys.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "FairPlay",
+        "iOS",
+        "HLS",
+        "DRM",
+        "offline playback"
+      ]
+    },
+    {
+      "title": "Obscura — self-hosted encrypted HLS from S3 with revocable sessions",
+      "homepage": "https://github.com/himanshkukreja/obscura",
+      "description": "Self-hostable HLS streaming from S3-compatible storage with encrypted segments, short-lived revocable playback sessions, signed integrity manifests and verified deletion.",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "HLS",
+        "encryption",
+        "S3",
+        "streaming",
+        "DRM"
+      ]
+    },
+    {
+      "title": "xfade-easing — FFmpeg xfade easing & GLSL transition extensions",
+      "homepage": "https://github.com/scriptituk/xfade-easing",
+      "description": "Extends FFmpeg's xfade filter with custom expression-based easing, CSS easing functions and GLSL transitions ported to FFmpeg expressions.",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "video transitions",
+        "GLSL",
+        "easing functions",
+        "effects"
+      ]
+    },
+    {
+      "title": "FFmpegX-Android — FFmpeg for Android 10+ with MediaCodec acceleration",
+      "homepage": "https://github.com/mzgs/FFmpegX-Android",
+      "description": "Native FFmpeg library for Android that works around Android 10+ W^X exec restrictions, with MediaCodec hardware-accelerated codecs, a full GPL build with 300+ filters, and Android 15+ 16KB page alignment.",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "Android",
+        "hardware acceleration",
+        "MediaCodec",
+        "transcoding"
+      ]
+    },
+    {
+      "title": "Vualto vuplay-jwplayer (VUDRM + JW Player sample)",
+      "homepage": "https://github.com/Vualto/vuplay-jwplayer",
+      "description": "Vualto's sample showing how to set up JW Player to play VUDRM-protected streams in the browser.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "VUDRM",
+        "JW Player",
+        "DRM",
+        "web player",
+        "Widevine"
+      ]
+    },
+    {
+      "title": "Livepeer Media Server (LPMS)",
+      "homepage": "https://github.com/livepeer/lpms",
+      "description": "Livepeer's Go media server library. It links directly against libavcodec and the other FFmpeg libraries to ingest RTMP, transcode, and output RTMP/HLS. It can run standalone or as the transcoding core of the Livepeer network.",
+      "category": [
+        "general-tools--ffmpeg-tools"
+      ],
+      "tags": [
+        "transcoding",
+        "FFmpeg",
+        "RTMP",
+        "HLS",
+        "real-time"
+      ]
+    },
+    {
+      "title": "castLabs DRMtoday AVPlayer Demo (FairPlay)",
+      "homepage": "https://github.com/castlabs/drmtoday-avplayer-demo",
+      "description": "CastLabs' iOS sample showing Apple AVPlayer integrated with the DRMtoday multi-DRM service for FairPlay-protected HLS playback.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "FairPlay",
+        "DRM",
+        "iOS",
+        "AVPlayer",
+        "HLS"
+      ]
+    },
+    {
+      "title": "DoveRunner (PallyCon) DRM License Token Sample – Python",
+      "homepage": "https://github.com/doverunner/drm-license-token-sample-python",
+      "description": "Vendor sample code that generates the license token for DoveRunner (formerly PallyCon) multi-DRM integration. The token is the server-side authorization step that comes before Widevine, PlayReady or FairPlay license acquisition.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "DRM",
+        "license token",
+        "Widevine",
+        "PlayReady",
+        "FairPlay"
+      ]
+    },
+    {
+      "title": "StreamLens — CMCD-native video delivery analytics (ClickHouse)",
+      "homepage": "https://github.com/CodecWhiz/streamlens",
+      "description": "Open-source video delivery analytics stack that ingests CMCD (Common Media Client Data) telemetry and stores/queries it in ClickHouse.",
+      "category": [
+        "general-tools--logging-debugging-tools"
+      ],
+      "tags": [
+        "CMCD",
+        "analytics",
+        "ClickHouse",
+        "monitoring",
+        "telemetry"
+      ]
+    },
+    {
+      "title": "THEOplayer DRM Integration Samples",
+      "homepage": "https://github.com/THEOplayer/samples-drm-integration",
+      "description": "Official THEOplayer code samples demonstrating Widevine, FairPlay, and PlayReady DRM integration across platforms.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": [
+        "DRM",
+        "Widevine",
+        "FairPlay",
+        "PlayReady",
+        "THEOplayer"
+      ]
+    },
+    {
+      "title": "demo-cmcd (MOQtail CMCD v2 over MOQT)",
+      "homepage": "https://github.com/burak-kara/demo-cmcd",
+      "description": "Demo pipeline where viewers of a live Media-over-QUIC (MOQT draft-22, MSF/CMSF) stream report CMCD v2 data back over MOQT, either directly to a collector or via the relay, for storage and live dashboards.",
+      "category": [
+        "general-tools--performance-monitoring-tools"
+      ],
+      "tags": [
+        "MOQT",
+        "CMCD v2",
+        "ClickHouse",
+        "Grafana",
+        "WebTransport"
+      ]
+    },
+    {
+      "title": "XXF HLS Test Streams",
+      "homepage": "https://xxf.app/guides/hls-test-streams",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "description": "Guide with a 13-second sample HLS stream for testing playback, seeking and quality switching. It offers aligned 180p and 360p playlists and a one-second final segment.",
+      "tags": [
+        "hls",
+        "test streams",
+        "adaptive streaming"
+      ]
+    },
+    {
+      "title": "SpeakerEject 5.1 and 7.1 Channel Test Files",
+      "description": "Surround sound test page with downloadable 5.1 and 7.1 files, including short MP4 clips that announce each channel by voice. Use them to check audio channel routing in players. Licensed CC BY 4.0.",
+      "homepage": "https://speakereject.com/surround-sound-test",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "surround sound",
+        "test files",
+        "audio channels"
+      ]
+    },
+    {
+      "title": "Basis Video H.264 GOP and Bitrate Test Streams",
+      "homepage": "https://basisvideo.com/video-encoding/free-h-264-test-streams-ffmpeg-recipes-gop-bitrate",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "description": "Eleven downloadable H.264 test streams, each isolating one GOP or bitrate setting, with the FFmpeg commands that made them. Use them to test decoders and adaptive bitrate pipelines.",
+      "tags": [
+        "h.264",
+        "gop",
+        "test streams",
+        "ffmpeg"
       ]
     }
   ],
