@@ -62859,6 +62859,23 @@
         "video",
         "generative"
       ]
+    },
+    {
+      "title": "TranscriptFeed",
+      "description": "Developer API and 9-tool read-only MCP server for extracting YouTube transcripts, timestamps, metadata, comments, search results, playlists, and chapter-aware RAG chunks in JSON, Markdown, SRT, or plain text.",
+      "homepage": "https://transcriptfeed.com",
+      "category": [
+        "media-tools--audio-subtitles--subtitles-captions",
+        "general-tools--api-libraries-sdks"
+      ],
+      "tags": [
+        "youtube",
+        "transcripts",
+        "subtitles",
+        "api",
+        "mcp",
+        "rag"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
