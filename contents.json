@@ -2633,6 +2633,21 @@
       ]
     },
     {
+      "title": "LOLS IRL",
+      "description": "LOLS IRL is an Android app for IRL live streaming over SRT, RTMP and RTMPS. It can bond Wi-Fi and cellular into one stream with srtla, the link aggregation protocol used by BELABOX, so the stream keeps going if one network drops.",
+      "homepage": "https://irl.lols.gg",
+      "category": [
+        "protocols-transport"
+      ],
+      "tags": [
+        "SRT",
+        "SRTLA",
+        "Android",
+        "mobile streaming",
+        "live streaming"
+      ]
+    },
+    {
       "title": "Haivision SRT Gateway",
       "description": "A cloud-based service by Haivision that acts as a video router, protocol converter, and stream duplicator. The SRT Gateway facilitates secure and reliable video transport across different networks and protocols, enhancing the flexibility of video streaming workflows.",
       "homepage": "https://www.haivision.com/products/srt-secure-reliable-transport/",
@@ -24518,6 +24533,20 @@
       ]
     },
     {
+      "title": "FootageFix",
+      "homepage": "https://github.com/lelanddutcher/video-file-repair",
+      "description": "Free, open-source app and command-line tool that repairs a corrupted MP4 or MOV file by rebuilding its missing index, with no re-encoding.",
+      "tags": [
+        "video-recovery",
+        "file-repair",
+        "mp4",
+        "mov"
+      ],
+      "category": [
+        "media-tools"
+      ]
+    },
+    {
       "title": "Natron",
       "homepage": "https://natron.fr/",
       "description": "A free and open source node-based compositing software, similar to After Effects or Nuke, for visual effects and motion graphics.",
@@ -29025,6 +29054,21 @@
       ]
     },
     {
+      "title": "TorrentGlide",
+      "homepage": "https://torrentglide.github.io/",
+      "description": "A browser extension for Chrome and Firefox that plays magnet and .torrent links in a player tab while they download, streamed by a local rqbit client. It decodes MKV, HEVC and AVI in the browser with FFmpeg compiled to WebAssembly and WebCodecs.",
+      "tags": [
+        "torrent",
+        "browser extension",
+        "video player",
+        "WebAssembly",
+        "WebCodecs"
+      ],
+      "category": [
+        "web-players"
+      ]
+    },
+    {
       "title": "ClipBucket",
       "homepage": "https://github.com/arslancb/clipbucket",
       "description": "An open source video sharing platform (YouTube-like) allowing users to upload, manage, and stream video content on their own server.",
@@ -30045,6 +30089,21 @@
         "Linux",
         "text-editing",
         "translation"
+      ]
+    },
+    {
+      "title": "suba",
+      "homepage": "https://github.com/xy3/suba",
+      "description": "Command-line tool that re-times out-of-sync subtitles to their video using Whisper and speech-timing correlation, including translated tracks, PAL/NTSC drift and offsets of several minutes, and refuses subtitles that do not match.",
+      "category": [
+        "subtitles-captions"
+      ],
+      "tags": [
+        "subtitle",
+        "sync",
+        "whisper",
+        "cli",
+        "python"
       ]
     },
     {
@@ -31125,6 +31184,163 @@
       "description": "Inspect HLS playlists in the browser, including variants, tracks, segments, codecs and encryption metadata.",
       "category": [
         "hls"
+      ]
+    },
+    {
+      "title": "CutVoke",
+      "homepage": "https://github.com/frankShan001/CutVoke",
+      "description": "An open-source, local-first video editor where AI agents (via MCP, HTTP or CLI) and people edit the same multitrack timeline and export MP4 or an editable project.",
+      "category": [
+        "encoding-tools"
+      ],
+      "tags": [
+        "video editor",
+        "open source",
+        "mcp",
+        "ai agents",
+        "ffmpeg"
+      ]
+    },
+    {
+      "title": "Kinetograph",
+      "description": "A programmatic video engine: write Remotion-style TypeScript or HTML, and a Rust GPU compositor renders it to video with no browser.",
+      "homepage": "https://github.com/0xS4N4TG/kinetograph",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video-generation",
+        "programmatic-video",
+        "remotion",
+        "Node.js",
+        "Rust"
+      ]
+    },
+    {
+      "title": "VideoDB",
+      "homepage": "https://videodb.io/",
+      "description": "VideoDB lets an AI agent watch, search and clip video. Works in Claude, ChatGPT, Claude Code, Cursor and any MCP client.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "ai agents",
+        "mcp",
+        "video search",
+        "clipping",
+        "captions"
+      ]
+    },
+    {
+      "title": "CueCheck Subtitle Checker",
+      "description": "Browser-local SRT, WebVTT, and MKV subtitle validator, reading-speed checker, and format converter. Checks Netflix, BBC, DCMP, and YouTube timing and line-length standards without uploading media files.",
+      "homepage": "https://cuecheck.app",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "subtitles",
+        "captioning",
+        "webvtt",
+        "srt",
+        "localization"
+      ]
+    },
+    {
+      "title": "EXR Converter",
+      "description": "Desktop app and CLI for EXR to video and video to EXR conversion, built for VFX dailies, review exports, and plate round-trips, with OpenColorIO color management, slates, and camera RAW support.",
+      "homepage": "https://github.com/derek-rein/exr-converter",
+      "category": [
+        "encoding-tools"
+      ],
+      "tags": [
+        "ffmpeg",
+        "exr",
+        "opencolorio",
+        "vfx",
+        "video-converter"
+      ]
+    },
+    {
+      "title": "SpeakerEject 5.1 and 7.1 Channel Test MP4s",
+      "description": "Short CC BY 4.0 H.264 MP4 fixtures with 5.1 or 7.1 AAC-LC audio and spoken and on-screen channel labels for testing playback routing.",
+      "homepage": "https://speakereject.com/surround-sound-test/#voice-announced-files",
+      "category": [
+        "general-tools"
+      ],
+      "tags": [
+        "testing",
+        "sample-streams",
+        "test-content",
+        "audio"
+      ]
+    },
+    {
+      "title": "explainroo",
+      "homepage": "https://github.com/vincentsch/explainroo",
+      "description": "Open-source tool that lets a coding agent like Claude Code or Codex make narrated explainer videos and product demos. It renders on your own computer with a local voice (Kokoro), word timing (Whisper) and FFmpeg, with no account or API key.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video generation",
+        "explainer video",
+        "text-to-speech",
+        "ai agents",
+        "open source"
+      ]
+    },
+    {
+      "title": "Gumlet CLI",
+      "description": "Open-source command-line tool for the Gumlet video platform to upload videos and manage assets, playlists, live streams and image CDN cache purges from the terminal or CI.",
+      "homepage": "https://github.com/gumlet/cli",
+      "category": [
+        "infrastructure-delivery"
+      ],
+      "tags": [
+        "video hosting",
+        "video streaming",
+        "CLI",
+        "live streaming",
+        "developer tools"
+      ]
+    },
+    {
+      "title": "videojs-story-view",
+      "description": "Instagram-style stories for the web, as a dependency-free <story-view> custom element or a Video.js 8 plugin, with tap and swipe navigation, hold to pause and muted autoplay on phones.",
+      "homepage": "https://github.com/hicay/videojs-story-view",
+      "category": [
+        "web-players"
+      ],
+      "tags": [
+        "video.js",
+        "plugin",
+        "web components",
+        "stories",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "videolighting",
+      "homepage": "https://github.com/geosigno/videolighting",
+      "description": "JavaScript library that reads the colors along the edges of a video and uses them for a halo around the player, an ambient background or CSS theme variables.",
+      "category": [
+        "web-players"
+      ],
+      "tags": [
+        "html5",
+        "video",
+        "javascript",
+        "react",
+        "ambient"
+      ]
+    },
+    {
+      "title": "Coreplay",
+      "homepage": "https://github.com/imCore-ai/coreplay",
+      "description": "A free, open-source player for movies and image sequences (EXR, DPX, TIFF) made for film and VFX work. It plays at the exact frame rate, manages colour with OpenColorIO, compares two clips (wipe, side by side, difference), grades while playing and exports to ProRes, DNxHR, EXR and more with exact frame counts. Windows, macOS and Linux.",
+      "category": [
+        "media-tools"
       ]
     }
   ],
