@@ -31508,6 +31508,21 @@
         "media management",
         "macos"
       ]
+    },
+    {
+      "title": "Sharpy EDL and FCPXML Viewer",
+      "homepage": "https://sharpy.live/tools/edl-to-csv",
+      "description": "Free browser tool that reads a CMX 3600 EDL or an FCPXML as a table, exports it to CSV and turns its markers into YouTube chapters, without uploading the file.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "edl",
+        "fcpxml",
+        "timecode",
+        "csv",
+        "browser"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
