@@ -7154,39 +7154,6 @@
     },
     {
       "category": [
-        "media-tools--vmaf-psnr-ssim-tools"
-      ],
-      "homepage": "https://github.com/slhck/ffmpeg-quality-metrics",
-      "description": "Calculate quality metrics with FFmpeg (SSIM, PSNR, VMAF)",
-      "title": "slhck/ffmpeg-quality-metrics",
-      "tags": [
-        "ffmpeg",
-        "quality-metrics",
-        "video-analysis",
-        "ssim",
-        "psnr",
-        "vmaf"
-      ]
-    },
-    {
-      "category": [
-        "media-tools--video-analytics-benchmarking"
-      ],
-      "homepage": "https://www.elecard.com/products/video-analysis/stream-analyzer",
-      "description": "Professional Video Analysis Tool For Syntax Analysis Of Encoded Media Streams. Operates With MPEG-2 PS/TS, VES and MP4 Files. Automation, batch execution via Command Line Interface. Check your multiplexer",
-      "title": "Stream Analyzer - ts analyzer, stream validation, ETSI TR 101 290 | Elecard: Video Compression Guru ",
-      "tags": [
-        "analysis",
-        "validation",
-        "MPEG-2",
-        "stream validation",
-        "syntax analysis",
-        "multiplexer",
-        "encoding"
-      ]
-    },
-    {
-      "category": [
         "players-clients--hardware-players--roku"
       ],
       "homepage": "https://github.com/T-Pham/RokuJSONHelperNode",
@@ -8665,21 +8632,6 @@
     },
     {
       "category": [
-        "media-tools--vmaf-psnr-ssim-tools"
-      ],
-      "homepage": "https://streaminglearningcenter.com/blogs/collection-of-vmaf-resources.html",
-      "description": "A colleague asked for some resources relating to VMAF. Rather than answer in an email I thought I would create a post around it. Some of these are from Netflix, most from me (Jan Ozer). I’ve broken the items into three groups; Computing VMAF, Using VMAF, and About VMAF. I hope you find this collection useful.…",
-      "title": "Collection of VMAF Resources",
-      "tags": [
-        "vmaf",
-        "video quality",
-        "netflix",
-        "tutorial",
-        "resource collection"
-      ]
-    },
-    {
-      "category": [
         "standards-industry--industry-forums-standards-bodies"
       ],
       "homepage": "https://tech.ebu.ch/docs/tech/tech3324.pdf",
@@ -9262,21 +9214,6 @@
       ]
     },
     {
-      "description": "Python script to easily compute VMAF using FFmpeg. It allows to deinterlace, scale and sync Ref and Distorted video automatically - gdavila/easyVmaf",
-      "title": "gdavila/easyVmaf",
-      "homepage": "https://github.com/gdavila/easyVmaf",
-      "category": [
-        "media-tools--vmaf-psnr-ssim-tools"
-      ],
-      "tags": [
-        "ffmpeg",
-        "vmaf",
-        "video-processing",
-        "python",
-        "encoding"
-      ]
-    },
-    {
       "title": "DVBlast",
       "homepage": "https://www.videolan.org/projects/dvblast.html",
       "description": "A simple and powerful MPEG-2/TS demux and streaming application. DVBlast can stream digital TV (DVB) channels over a network, often used for IPTV or SAT-IP solutions.",
@@ -9289,21 +9226,6 @@
       ],
       "category": [
         "protocols-transport--transport-protocols"
-      ]
-    },
-    {
-      "description": "Download DVB Inspector for free. DVB transport stream analyzer written in java. DVB Inspector is a java program to analyze captured DVB-streams. It is not a real time tool that can interact with PC-TV DVB hardware directly.",
-      "title": "DVB Inspector",
-      "homepage": "https://sourceforge.net/projects/dvbinspector/",
-      "category": [
-        "media-tools--video-analytics-benchmarking"
-      ],
-      "tags": [
-        "dvb",
-        "stream analyzer",
-        "java",
-        "transport stream",
-        "video inspection"
       ]
     },
     {
@@ -9483,22 +9405,6 @@
         "go",
         "manifest",
         "adaptive-streaming"
-      ]
-    },
-    {
-      "description": "[vc_row margin_top=”30″][vc_column][vc_column_text]I began testing AV1 early this week. Briefly, my tests involve 16 ten-second clips in four genres (movies, sports, animations, gaming) and an “other” category (music video, nature video). I’ve completed the first set of tests with FFmpeg 4.3, benchmarking x264, x265, and the latest version of the Alliance for Open Media AV1 codec,…",
-      "title": "Promising Initial Results with AV1 Testing - Streaming Learning Center",
-      "homepage": "https://streaminglearningcenter.com/blogs/promising-initial-results-with-av1-testing.html",
-      "category": [
-        "media-tools--video-analytics-benchmarking"
-      ],
-      "tags": [
-        "AV1",
-        "codec",
-        "FFmpeg",
-        "benchmarking",
-        "video encoding",
-        "testing"
       ]
     },
     {
@@ -12162,54 +12068,6 @@
       "homepage": "https://github.com/madebyhiro/codem-isoboxer",
       "category": [
         "media-tools--metadata-extraction-management"
-      ]
-    },
-    {
-      "title": "dynamic-crf",
-      "description": "Go CLI performing target-VMAF CRF search via bisection/interpolation for per-scene variable-CRF encoding.",
-      "homepage": "https://github.com/terranvigil/dynamic-crf",
-      "category": [
-        "media-tools--vmaf-psnr-ssim-tools"
-      ]
-    },
-    {
-      "title": "FFMetrics",
-      "description": "Windows GUI that visualizes PSNR, SSIM, XPSNR, and VMAF computed via FFmpeg with interactive graphs and batch processing.",
-      "homepage": "https://github.com/fifonik/FFMetrics",
-      "category": [
-        "media-tools--vmaf-psnr-ssim-tools"
-      ]
-    },
-    {
-      "title": "ssimulacra2_rs",
-      "description": "Rust implementation of the SSIMULACRA2 perceptual quality metric, among the first with video input support.",
-      "homepage": "https://github.com/rust-av/ssimulacra2",
-      "category": [
-        "media-tools--vmaf-psnr-ssim-tools"
-      ]
-    },
-    {
-      "title": "sxpsnr",
-      "description": "Standalone XPSNR CLI computing the perceptually-weighted PSNR metric between two YUV/Y4M sources.",
-      "homepage": "https://github.com/gianni-rosato/sxpsnr",
-      "category": [
-        "media-tools--vmaf-psnr-ssim-tools"
-      ]
-    },
-    {
-      "title": "turbo-metrics",
-      "description": "CUDA GPU-accelerated video quality metrics: XPSNR, Butteraugli, VMAF, and CAMBI banding detection.",
-      "homepage": "https://github.com/Gui-Yom/turbo-metrics",
-      "category": [
-        "media-tools--vmaf-psnr-ssim-tools"
-      ]
-    },
-    {
-      "title": "Vship — GPU visual fidelity metrics",
-      "description": "GPU-accelerated (HIP/CUDA) implementation of visual quality metrics SSIMULACRA2, Butteraugli and ColorVideoVDP for fast perceptual video comparison.",
-      "homepage": "https://github.com/Line-fr/Vship",
-      "category": [
-        "media-tools--vmaf-psnr-ssim-tools"
       ]
     },
     {
@@ -53998,6 +53856,709 @@
       ],
       "category": [
         "media-tools--effects-compositing-tools"
+      ]
+    },
+    {
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "homepage": "https://github.com/slhck/ffmpeg-quality-metrics",
+      "description": "Calculate quality metrics with FFmpeg (SSIM, PSNR, VMAF).",
+      "title": "FFmpeg Quality Metrics",
+      "tags": [
+        "VMAF",
+        "PSNR",
+        "SSIM",
+        "VIF",
+        "FFmpeg"
+      ]
+    },
+    {
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "homepage": "https://www.elecard.com/products/video-analysis/stream-analyzer",
+      "description": "Professional Video Analysis Tool For Syntax Analysis Of Encoded Media Streams. Operates With MPEG-2 PS/TS, VES and MP4 Files. Automation, batch execution via Command Line Interface. Check your multiplexer.",
+      "title": "Elecard Stream Analyzer",
+      "tags": [
+        "MPEG-2 TS",
+        "ETSI TR 101 290",
+        "HDR10",
+        "HEVC",
+        "bitstream analysis"
+      ]
+    },
+    {
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "homepage": "https://streaminglearningcenter.com/blogs/collection-of-vmaf-resources.html",
+      "description": "A colleague asked for some resources relating to VMAF. Rather than answer in an email I thought I would create a post around it. Some of these are from Netflix, most from me (Jan Ozer). I've broken the items into three groups; Computing VMAF, Using VMAF, and About VMAF.",
+      "title": "Collection of VMAF Resources",
+      "tags": [
+        "VMAF",
+        "Netflix",
+        "video quality",
+        "Computing VMAF",
+        "Using VMAF"
+      ]
+    },
+    {
+      "description": "Python script to easily compute VMAF using FFmpeg. It allows to deinterlace, scale and sync Ref and Distorted video automatically.",
+      "title": "easyVmaf",
+      "homepage": "https://github.com/gdavila/easyVmaf",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "VMAF",
+        "FFmpeg",
+        "FFprobe",
+        "deinterlacing",
+        "frame synchronization"
+      ]
+    },
+    {
+      "description": "Download DVB Inspector for free. DVB transport stream analyzer written in java. DVB Inspector is a java program to analyze captured DVB-streams. It is not a real time tool that can interact with PC-TV DVB hardware directly.",
+      "title": "DVB Inspector",
+      "homepage": "https://sourceforge.net/projects/dvbinspector",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "DVB",
+        "MPEG-2 transport stream",
+        "DVB subtitles",
+        "teletext",
+        "DSM-CC"
+      ]
+    },
+    {
+      "description": "Jan Ozer's July 2020 test of AV1 encoding in FFmpeg 4.3 against x264 and x265, using 16 ten-second clips. Includes VMAF rate-distortion curves, BD-Rate results and the command scripts.",
+      "title": "Promising Initial Results with AV1 Testing - Streaming Learning Center",
+      "homepage": "https://streaminglearningcenter.com/blogs/promising-initial-results-with-av1-testing.html",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "AV1",
+        "codec benchmarking",
+        "test clips",
+        "encoding quality"
+      ]
+    },
+    {
+      "title": "Vship — GPU visual fidelity metrics",
+      "description": "GPU-accelerated (HIP/CUDA) implementation of visual quality metrics SSIMULACRA2, Butteraugli and ColorVideoVDP for fast perceptual video comparison.",
+      "homepage": "https://github.com/Line-fr/Vship",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "SSIMULACRA2",
+        "Butteraugli",
+        "ColorVideoVDP",
+        "HIP",
+        "CUDA"
+      ]
+    },
+    {
+      "title": "FFMetrics",
+      "description": "Windows GUI that visualizes PSNR, SSIM, XPSNR, and VMAF computed via FFmpeg with interactive graphs and batch processing.",
+      "homepage": "https://github.com/fifonik/FFMetrics",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "VMAF",
+        "PSNR",
+        "SSIM",
+        "XPSNR"
+      ]
+    },
+    {
+      "title": "dynamic-crf",
+      "description": "Go CLI performing target-VMAF CRF search via bisection/interpolation for per-scene variable-CRF encoding.",
+      "homepage": "https://github.com/terranvigil/dynamic-crf",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "CRF",
+        "VMAF",
+        "per-title encoding",
+        "target VMAF",
+        "bisection search"
+      ]
+    },
+    {
+      "title": "Standalone XPSNR (sxpsnr)",
+      "description": "Standalone XPSNR CLI computing the perceptually-weighted PSNR metric between two YUV/Y4M sources.",
+      "homepage": "https://github.com/gianni-rosato/sxpsnr",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "XPSNR",
+        "PSNR",
+        "Y4M",
+        "YUV",
+        "Zig"
+      ]
+    },
+    {
+      "title": "TurboMetrics",
+      "description": "CUDA GPU-accelerated video quality metrics: XPSNR, Butteraugli, VMAF, and CAMBI banding detection.",
+      "homepage": "https://github.com/Gui-Yom/turbo-metrics",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "CUDA",
+        "XPSNR",
+        "Butteraugli",
+        "CAMBI",
+        "ssimulacra2"
+      ]
+    },
+    {
+      "title": "ssimulacra2",
+      "description": "Rust implementation of the SSIMULACRA2 perceptual quality metric, among the first with video input support.",
+      "homepage": "https://github.com/rust-av/ssimulacra2",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "SSIMULACRA2",
+        "Rust",
+        "perceptual quality metric",
+        "video input",
+        "image quality"
+      ]
+    },
+    {
+      "title": "opentestbench",
+      "homepage": "https://github.com/uclouvain/opentestbench",
+      "description": "Codec testbench running consecutive encode/decode passes with PSNR measurement and bit-flip error robustness testing.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "PSNR",
+        "bit-flip robustness",
+        "encode/decode passes",
+        "image compression",
+        "GNU GPL"
+      ]
+    },
+    {
+      "title": "rtc-video-quality",
+      "homepage": "https://github.com/google/rtc-video-quality",
+      "description": "Real-time codec quality comparison framework across VP8/VP9/H.264/AV1 with RD-curve output for WebRTC scenarios.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "VP8",
+        "VP9",
+        "H.264",
+        "AV1",
+        "WebRTC"
+      ]
+    },
+    {
+      "title": "CODECbench",
+      "homepage": "https://github.com/vigata/codecbench",
+      "description": "Config-matrix codec benchmarking tool that sweeps every setting combination and writes bitstreams plus quality metrics per run.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "x265",
+        "JSON configuration",
+        "PSNR",
+        "per-title encoding",
+        "bitrate sweep"
+      ]
+    },
+    {
+      "title": "Gitl HEVC Analyzer",
+      "homepage": "https://github.com/lheric/GitlHEVCAnalyzer",
+      "description": "Qt-based HEVC/H.265 bitstream analyzer with filter-based visualization of coding structures, motion vectors, and prediction modes.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "HEVC",
+        "H.265",
+        "bitstream analysis",
+        "motion vectors",
+        "Qt"
+      ]
+    },
+    {
+      "title": "HEVCESBrowser",
+      "homepage": "https://github.com/virinext/hevcesbrowser",
+      "description": "Cross-platform GUI and CLI tool for analyzing HEVC (H.265) elementary bitstream syntax elements (NAL units, parameter sets, slices).",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "HEVC",
+        "H.265",
+        "elementary stream",
+        "NAL units",
+        "Qt"
+      ]
+    },
+    {
+      "title": "ColorVideoVDP — color spatiotemporal visible difference predictor (Cambridge Rainbow Group)",
+      "homepage": "https://www.cl.cam.ac.uk/research/rainbow/projects/colorvideovdp",
+      "description": "Project page for ColorVideoVDP, a full-reference perceptual video quality metric modeling chromatic and spatiotemporal contrast sensitivity, outputting JOD scores plus distortion maps and \"distograms\"; differentiable so it can be used as a training loss.",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "ColorVideoVDP",
+        "full-reference VQA",
+        "JOD scores",
+        "distogram",
+        "perceptual metric"
+      ]
+    },
+    {
+      "title": "ColorVideoVDP — reference implementation",
+      "homepage": "https://github.com/gfxdisp/ColorVideoVDP",
+      "description": "PyTorch implementation of the ColorVideoVDP full-reference metric (SIGGRAPH 2024), usable as a CLI quality tool or as a differentiable perceptual loss for training encoders and enhancement models.",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "PyTorch",
+        "CUDA",
+        "full-reference metric",
+        "HDR",
+        "SDR"
+      ]
+    },
+    {
+      "title": "What's new in AVQT (Advanced Video Quality Tool) — WWDC22",
+      "homepage": "https://developer.apple.com/videos/play/wwdc2022/10149",
+      "description": "Apple session covering AVQT, a full-reference perceptual video quality tool producing MOS-scale scores with per-scene evaluation and HDR support.",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "AVQT",
+        "Full-Reference Metric",
+        "HDR10",
+        "HLG",
+        "Dolby Vision"
+      ]
+    },
+    {
+      "title": "mv-extractor — H.264 motion vector extraction",
+      "homepage": "https://github.com/LukasBommes/mv-extractor",
+      "description": "Extracts and visualises motion vectors and frame types from H.264 video in real time, useful for analysis and compressed-domain processing.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "H.264",
+        "motion vectors",
+        "MPEG-4 Part 2",
+        "OpenCV",
+        "frame types"
+      ]
+    },
+    {
+      "title": "aomanalyzer — AV1/VP9 bitstream analyzer",
+      "homepage": "https://github.com/xiph/aomanalyzer",
+      "description": "Xiph's Electron/web bitstream analyzer visualizing AV1 and VP9 block partitions, modes, motion vectors and residuals.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "AV1",
+        "VP9",
+        "bitstream analysis",
+        "motion vectors",
+        "Electron"
+      ]
+    },
+    {
+      "title": "MSU Video Quality Measurement Tool (VQMT)",
+      "homepage": "https://videoprocessing.ai/vqmt",
+      "description": "MSU Graphics & Media Lab's tool suite computing dozens of full-reference and no-reference video quality metrics, with fast SSIM/MS-SSIM/VMAF implementations and CLI batch mode.",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "VMAF",
+        "SSIM",
+        "MS-SSIM",
+        "PSNR",
+        "batch processing"
+      ]
+    },
+    {
+      "title": "MSU Super-Resolution for Video Compression Benchmark",
+      "homepage": "https://videoprocessing.ai/benchmarks/super-resolution-for-video-compression.html",
+      "description": "Leaderboard evaluating AI upscaling models paired with codecs across 66 quality metrics and 1187 videos, measuring restoration quality of compressed content.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "Super-Resolution",
+        "AI Upscaling",
+        "Video Compression",
+        "Quality Metrics",
+        "Benchmark"
+      ]
+    },
+    {
+      "title": "Codec Wiki: XPSNR Metric Guide",
+      "homepage": "https://github.com/av1-community-contributors/codec-wiki/blob/main/docs/metrics/XPSNR.mdx",
+      "description": "Community codec wiki page on XPSNR usage: the FFmpeg 7.0 HHI filter, (4*Y+U+V)/6 plane weighting, and the ~42 dB visually-lossless threshold.",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "XPSNR",
+        "FFmpeg 7.0",
+        "HHI filter",
+        "plane weighting",
+        "visually-lossless threshold"
+      ]
+    },
+    {
+      "title": "WebRTC-vmaf",
+      "homepage": "https://github.com/livekit/webrtc-vmaf",
+      "description": "VMAF benchmarking tool specifically for WebRTC codecs and real-time encode profiles versus source.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "VMAF",
+        "WebRTC",
+        "VP9",
+        "AV1",
+        "H.264"
+      ]
+    },
+    {
+      "title": "Video Decoding Benchmark",
+      "homepage": "https://github.com/danilhendrasr/video-decoding-benchmark",
+      "description": "Benchmarking tool comparing NVIDIA Video Codec SDK, PyAV, and OpenCV video decode performance.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "NVDEC",
+        "PyAV",
+        "OpenCV",
+        "NVIDIA Video Codec SDK",
+        "Docker"
+      ]
+    },
+    {
+      "title": "2BiVQA: Double Bi-LSTM No-Reference Video Quality Assessment",
+      "homepage": "https://github.com/atelili/2BiVQA",
+      "description": "No-reference VQA model for UGC video using double Bi-LSTM, companion code to arXiv:2208.14774.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "no-reference VQA",
+        "Bi-LSTM",
+        "UGC video",
+        "ResNet50",
+        "KonViD-1K"
+      ]
+    },
+    {
+      "title": "CompressedVQA: Full/No-Reference VQA for Compressed UGC Video",
+      "homepage": "https://github.com/sunwei925/CompressedVQA",
+      "description": "ICME 2021 grand challenge-winning full-reference and no-reference video quality models for compressed user-generated content.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "video quality assessment",
+        "no-reference VQA",
+        "full-reference VQA",
+        "UGC video",
+        "deep learning"
+      ]
+    },
+    {
+      "title": "KSQI: Knowledge-driven Streaming Quality Index",
+      "homepage": "https://github.com/zduanmu/ksqi",
+      "description": "Knowledge-driven QoE model for adaptive streaming video with implementations of multiple objective QoE models, companion to arXiv:1911.07944.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "QoE model",
+        "adaptive streaming",
+        "video quality assessment",
+        "objective QoE",
+        "Python"
+      ]
+    },
+    {
+      "title": "5G QoE Prediction: ML-based Quality-Shift Prediction for Video Streaming",
+      "homepage": "https://github.com/rulmustafa/5g-qoe-prediction",
+      "description": "Machine-learning quality-shift prediction for video streaming over 5G networks, includes 1-sec granularity CLM/YouTube QoE dataset, companion to arXiv:2504.17938.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "5G",
+        "QoE prediction",
+        "machine-learning",
+        "YouTube streaming",
+        "RSRP RSRQ SNR"
+      ]
+    },
+    {
+      "title": "KVQ: NTIRE 2024 Short-form UGC Video Quality Assessment Challenge",
+      "homepage": "https://github.com/lixinustc/KVQ-Challenge-CVPR-NTIRE2024",
+      "description": "CVPR NTIRE 2024 challenge dataset and code for short-form UGC video quality assessment, 600 videos/3600 processed clips.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "short-form video",
+        "UGC quality assessment",
+        "NTIRE 2024",
+        "KVQ dataset",
+        "CVPR challenge"
+      ]
+    },
+    {
+      "title": "VMAF Torch",
+      "homepage": "https://github.com/alvitrioliks/VMAF-torch",
+      "description": "PyTorch reimplementation of VMAF metric, GPU/gradient-friendly for use in learned codec optimization loops.",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "VMAF",
+        "PyTorch",
+        "video quality metric",
+        "GPU",
+        "learned codec optimization"
+      ]
+    },
+    {
+      "title": "AVT-VQDB-UHD-1-NVC",
+      "homepage": "https://github.com/Telecommunication-Telemedia-Assessment/AVT-VQDB-UHD-1-NVC",
+      "description": "Dataset and code for 4K/UHD neural-video-codec quality evaluation, comparing VMAF, AVQBits, FasterVQA, CVQA-FR, LPIPS metrics.",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "VMAF",
+        "UHD-1",
+        "neural video codecs",
+        "subjective quality dataset",
+        "LPIPS"
+      ]
+    },
+    {
+      "title": "VQEG Software Tools",
+      "homepage": "https://vqeg.github.io/software-tools/tags",
+      "description": "Video Quality Experts Group's curated index of academic/industry video quality assessment software tools and research collaboration hub.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "VQEG",
+        "video quality assessment",
+        "subjective testing",
+        "ffmpeg-quality-metrics",
+        "AVRate"
+      ]
+    },
+    {
+      "title": "BsrVideoAnalyzer",
+      "homepage": "https://github.com/JieHe96/BsrVideoAnalyzer",
+      "description": "FFmpeg+SDL based video bitstream analyzer with macroblock/CTU type overlay, I/P/B frame navigation, and bitstream header offset inspection.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "bitstream analysis",
+        "FFmpeg",
+        "HEVC",
+        "macroblock visualization",
+        "video inspection"
+      ]
+    },
+    {
+      "title": "VQA² (Visual Question Answering for Video Quality Assessment)",
+      "homepage": "https://github.com/q-future/visual-question-answering-for-video-quality-assessment",
+      "description": "ACM MM 2025 paper and code for VQA²-Assistant, a unified video/image quality scoring and interpretation model.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "video quality assessment",
+        "visual question answering",
+        "AI/ML",
+        "image quality",
+        "interpretation"
+      ]
+    },
+    {
+      "title": "GHVQ: Benchmark and Metric for AI-Generated Human-Activity Video Quality",
+      "homepage": "https://arxiv.org/html/2411.16619",
+      "description": "Academic paper introducing a benchmark dataset and objective quality metric for AI-generated human-activity video, with companion code.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "AI-generated video",
+        "quality assessment",
+        "benchmark dataset",
+        "human activity video",
+        "objective metrics"
+      ]
+    },
+    {
+      "title": "Evaluating Video Quality Metrics for Neural and Traditional Codecs (4K/UHD-1)",
+      "homepage": "https://arxiv.org/abs/2511.00969",
+      "description": "Academic comparison of VMAF, AVQBits, and FasterVQA no-reference quality metrics on 4K content.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "VMAF",
+        "video quality metrics",
+        "4K",
+        "neural codecs",
+        "FasterVQA"
+      ]
+    },
+    {
+      "title": "Encoder-Quantization-Motion (EQM) Video Quality Metric",
+      "homepage": "https://arxiv.org/html/2404.06620",
+      "description": "Academic paper on an encoder-side video quality metric for low-latency use, addressing gaps in VMAF/P.1204.3 via contrast/motion masking and MV-saliency-weighted quantization features.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": [
+        "video quality metric",
+        "quantization parameter",
+        "motion masking",
+        "HEVC",
+        "low-latency"
+      ]
+    },
+    {
+      "title": "FovVideoVDP",
+      "homepage": "https://github.com/gfxdisp/FovVideoVDP",
+      "description": "Cambridge Rainbow Group's foveated visible-difference predictor for video and images, with Python and Matlab implementations used as a perceptual quality metric beyond VMAF.",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "perceptual quality metric",
+        "VMAF",
+        "HDR",
+        "PyTorch",
+        "MATLAB"
+      ]
+    },
+    {
+      "title": "VMAF Reproducibility: Validating a Perceptual Practical Video Quality Metric",
+      "homepage": "https://web.archive.org/web/20251230074940/https://realnetworks.com/sites/default/files/vmaf_reproducibility_ieee.pdf",
+      "description": "Peer-reviewed IEEE paper on Netflix VMAF metric validation and reproducibility; authoritative reference for quality metrics in codec benchmarking and rate-distortion analysis.",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "VMAF",
+        "quality metrics",
+        "rate-distortion analysis",
+        "codec benchmarking"
+      ]
+    },
+    {
+      "title": "VMAF RS",
+      "homepage": "https://github.com/shiguredo/vmaf-rs",
+      "description": "Rust bindings for libvmaf so video pipelines can compute VMAF without shelling out to FFmpeg.",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "Rust bindings",
+        "VMAF",
+        "video quality",
+        "libvmaf",
+        "API library"
+      ]
+    },
+    {
+      "title": "Objective Metrics",
+      "homepage": "https://github.com/bikingSolo/objective-metrics",
+      "description": "CLI for image and video quality assessment covering learned metrics (MDTVSFA, FAST-VQA, MUSIQ) as well as VMAF.",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "video quality assessment",
+        "VMAF",
+        "learned metrics",
+        "command-line tool",
+        "quality metrics"
+      ]
+    },
+    {
+      "title": "xpsnr (Fraunhofer HHI)",
+      "homepage": "https://github.com/fraunhoferhhi/xpsnr",
+      "description": "FFmpeg filter plug-in from Fraunhofer HHI implementing XPSNR, a perceptually weighted PSNR that weights block error by local visual sensitivity.",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "XPSNR",
+        "perceptual-metrics",
+        "FFmpeg",
+        "quality assessment",
+        "PSNR"
+      ]
+    },
+    {
+      "title": "NoR-VDPNet",
+      "homepage": "https://github.com/banterle/NoR-VDPNet",
+      "description": "Deep-learning no-reference approximation of HDR-VDP for estimating high-dynamic-range visible differences without a reference.",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "HDR",
+        "no-reference",
+        "quality assessment",
+        "deep learning",
+        "perceptual-metrics"
+      ]
+    },
+    {
+      "title": "Common Metrics On Video Quality",
+      "homepage": "https://github.com/JunyaoHu/common_metrics_on_video_quality",
+      "description": "Python runner computing FVD, PSNR, SSIM, and LPIPS on generated or predicted video sequences.",
+      "category": [
+        "media-tools--vmaf-psnr-ssim-tools"
+      ],
+      "tags": [
+        "quality metrics",
+        "PSNR",
+        "SSIM",
+        "FVD",
+        "LPIPS"
       ]
     }
   ],
