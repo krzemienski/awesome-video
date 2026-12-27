@@ -1035,7 +1035,6 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 - [transcode2H265](https://github.com/amaurypm/transcode2H265) - Unattended video transcoder to H265 and ACC codecs, in MKV containers.
 - [Vantage Transcode by Telestream](https://www.telestream.com/vantage) - Vantage Transcode is a powerful transcoding solution that automates the conversion of media files into various formats. It supports a broad array of codecs and containers, including MPEG-2, H.264, HEVC, and more, making it suitable for professional media workflows.
 - [Vcodes](https://vcodes.tv) - High-performance media processing solutions, supporting major formats and standards used by TV, OTT, and post-production houses. It enables automated media processing workflows, eliminating the need for expensive in-house video expertise. Vcodes provides features like content-aware encoding, automated quality checks, and easily scalable resources, making it a valuable tool for video streaming and encoding developers.
-- [Video Transcoding](https://github.com/donmelton/video_transcoding) - Tools to transcode, inspect and convert videos.
 - [Video Transcoding Scripts](https://github.com/lisamelton/video-transcoding-scripts) - A collection of Bash scripts designed to transcode, inspect, and convert videos using tools like HandBrake, MKVToolNix, MPlayer, FFmpeg, and MP4v2. These scripts serve as intelligent wrappers around these tools, facilitating efficient video processing.
 - [Vireo](https://github.com/twitter/vireo) - A lightweight and versatile video processing library written in C++11.
 - [VLC Media Player](https://www.videolan.org/vlc) - VLC is a free and open-source multimedia player that also offers video conversion tools. It supports a wide range of formats and provides basic video encoding functionalities, making it a versatile tool for both media playback and simple encoding tasks.
@@ -2463,10 +2462,8 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 - [Plex](https://www.plex.tv) - A popular media server and client platform for organizing and streaming personal video (and other media) collections across devices.
 - [Processing Video Library](https://processing.org/reference/libraries/video) - Enables playback of movie files and capture of video data from cameras. It supports a wide range of media formats and is based on the GStreamer multimedia framework, facilitating video processing tasks in Java.
 - [Renee Video Editor Pro](https://www.reneelab.com/add-subtitles-to-video.html) - A comprehensive video editing software that allows users to add subtitles and text to videos effortlessly. It supports various video formats and provides multiple editing tools, including cutting, merging, cropping, rotating, and transforming videos. Users can change and add background music, subtitles, and remove watermarks from videos. The software also supports format conversion, enabling users to convert videos and audios into different formats. Additionally, it offers screen recording capabilities, allowing users to record screen and webcam activities on Windows computers. The intuitive interface and diverse functionalities make it suitable for both beginners and professionals.
-- [ScreenToGif](https://www.screentogif.com/) - An open source tool to record a selected screen area, webcam, or whiteboard and export it as an animated GIF or video. It includes basic editing like frame-by-frame editing and text/brush overlays.
 - [Seafile](https://github.com/haiwen/seafile) - High performance file syncing and sharing, with also Markdown WYSIWYG editing, Wiki, file label and other knowledge management features.
 - [SponsorBlock](https://github.com/ajayyy/SponsorBlock) - An open source browser extension to skip sponsor segments in YouTube videos.
-- [Subsync](https://github.com/smacke/subsync) - Automagically synchronize subtitles with video.
 - [Subtitld](https://subtitld.org/en) - An open-source software designed to edit, transcribe, and create subtitles. It supports various formats like SRT, SSA, TTML, and more. Features include timeline adjustments, playback speed control, and the ability to export videos with burned-in subtitles, enhancing the workflow for video developers.
 - [Subtitle Workshop](https://www.uruworks.net/) - A free subtitle editor with a user-friendly interface and support for multiple subtitle formats. It offers features like spell checking, translation mode, and subtitle synchronization tools, making it suitable for both beginners and experienced users.
 - [Syncplay](https://syncplay.pl) - A tool that synchronizes media playback across multiple computers over the internet. Syncplay allows friends to watch the same video file or stream in lockstep with a shared experience (works with MPC-HC, mpv, VLC).
@@ -2683,153 +2680,288 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 
 ### Audio & Subtitles
 
-- [ffsubsync](https://github.com/smacke/ffsubsync) - A tool to automatically synchronize subtitles with video by analyzing audio tracks. It uses speech detection to align subtitle timing via FFmpeg and machine learning.
-- [Gaupol](https://otsaloma.io/gaupol/) - An open source subtitle editor for text-based subtitle files, featuring timing adjustment, translation support, and built-in video preview (Linux).
-- [Otter.ai](https://otter.ai/) - Otter.ai is an AI-powered transcription service that automatically generates subtitles for videos. It integrates with platforms like YouTube and Vimeo, offering features like real-time transcription and collaboration tools, streamlining the subtitle integration process.
+- [FFsubsync](https://github.com/smacke/ffsubsync) - A tool to automatically synchronize subtitles with video by analyzing audio tracks. It uses speech detection to align subtitle timing via FFmpeg and machine learning.
+- [Gaupol](https://otsaloma.io/gaupol) - An open source subtitle editor for text-based subtitle files, featuring timing adjustment, translation support, and built-in video preview (Linux).
+- [Otter Meeting Agent](https://otter.ai) - Otter.ai is an AI-powered transcription service that automatically generates subtitles for videos. It integrates with platforms like YouTube and Vimeo, offering features like real-time transcription and collaboration tools, streamlining the subtitle integration process.
+- [StreamLoudnessMeter](https://github.com/lsl666/StreamLoudnessMeter) - Python library that measures streaming audio loudness against the EBU R128 standard.
 
 #### Audio
 
-- [AAC Audio Coding Standard - ISO/IEC 14496-3](https://www.iso.org/standard/76383.html) - Defines the compressed audio format AAC
+- [AAC Audio Coding Standard - ISO/IEC 14496-3](https://www.iso.org/standard/76383.html) - Defines the compressed audio format AAC.
 - [aubio](https://github.com/aubio/aubio) - C library with Python bindings for audio/music analysis: onset detection, pitch tracking, tempo/beat detection, and MIDI-from-audio conversion.
-- [Audio Loudness | Conversational Actions | Google Developers](https://developers.google.com/assistant/tools/audio-loudness) - A tool or resource for audio-analysis-processing.
-- [Audio normalization with ffmpeg using loudnorm (ebur128) filter](https://bytesandbones.wordpress.com/2017/03/16/audio-nomalization-with-ffmpeg-using-loudnorm-ebur128-filter/) - A tool or resource for audio-analysis-processing.
+- [Audio Loudness (Google Conversational Actions)](https://developers.google.com/assistant/tools/audio-loudness) - Google developer tool for analyzing and measuring audio loudness levels in media content to meet broadcast and platform-specific audio standards.
+- [Audio normalization with FFmpeg using loudnorm (ebur128) filter](https://bytesandbones.wordpress.com/2017/03/16/audio-nomalization-with-ffmpeg-using-loudnorm-ebur128-filter) - Tutorial on using FFmpeg's loudnorm filter based on EBU R128 standards to normalize and adjust audio levels in media files.
+- [audio-loudness-batch-normalize](https://github.com/lxl66566/audio-loudness-batch-normalize) - Rust CLI for batch EBU R128 loudness normalization, fast alternative to FFmpeg loudnorm scripting.
 - [AudioSeal — localized audio watermarking](https://github.com/facebookresearch/audioseal) - Meta's localized sample-level audio watermarking with fast detector, robust to compression/re-encoding; MIT with weights.
 - [audiowmark — robust audio watermarking](https://github.com/swesterfeld/audiowmark) - Robust blind audio watermarking that survives mp3/ogg re-encoding at ≥128kbit/s, with tunable strength.
+- [AutoDub](https://autodub.net) - A free browser extension that translates and dubs foreign-language YouTube videos into your language inside the YouTube player. It dubs the part you are watching first and loads the REST in the background, so there is no upload or download step. It detects the source language automatically, offers 42 dubbing languages and 90+ AI voices, and shows bilingual, draggable subtitles plus a full transcript. You can keep, lower or mute the original audio and set the dubbing speed from 0.5x to 5x. No account, no API key and no daily limit. Works in Chrome, Edge and Brave, with a Firefox version.
 - [Cavern — object-based audio engine (Atmos render)](https://github.com/VoidXH/Cavern) - Object-based audio engine and codec pack: Dolby Atmos rendering, HRTF, room correction, unlimited objects (C#).
+- [DASH-IF Interoperability Guidelines Part 8: Audio v5.0.0](https://dashif.org/docs/IOP-Guidelines/DASH-IF-IOP-Part8-v5.0.0.pdf) - Authoritative next-generation audio guideline covering AC-4 CMAF media profiles, E-AC-3+JOC signalling with the 'ceao' brand, CMAF audio profile tables and NGA Preselection elements.
+- [EBU ADM Guidelines and Example Files](https://adm.ebu.io) - EBU hub for Audio Definition Model guidelines, sample ADM/BW64 files and the ADM Production Profile for practical broadcast interchange.
 - [EBU ADM Renderer (EAR)](https://github.com/ebu/ebu_adm_renderer) - EBU's reference implementation of ADM rendering (Tech 3388) in Python, shipping ear-utils CLI tools including dump_axml, dump_chna, ambix_to_bwf, and make_test_bwf.
+- [EBU EAR Production Suite](https://ear-production-suite.ebu.io) - Free plugin suite implementing the EBU ADM Renderer inside REAPER for authoring and monitoring object-based / next-generation audio.
+- [ebur128 — Rust EBU R128 Loudness Library](https://github.com/sdroege/ebur128) - Rust port of libebur128 for loudness measurement, passing EBU-TECH 3341/3342, C-ABI compatible.
 - [Essentia](https://github.com/MTG/essentia) - C++ audio/music analysis library with a large algorithm set for spectral/tonal/rhythm descriptors, Python bindings, and an essentia.js WebAssembly port.
+- [exhale — Open Source xHE-AAC (USAC) Encoder](https://gitlab.com/ecodis/exhale) - Upstream repository for exhale, an open-source ISO/IEC 23003-3 USAC/xHE-AAC encoder that writes DRC peak and loudness metadata and supports SBR down to 18 kbps per channel.
 - [fdk-aac](https://github.com/mstorsjo/fdk-aac) - Standalone Fraunhofer FDK AAC codec library (from Android AOSP) supporting AAC-LC/HE-AAC/HE-AACv2/LD/ELD encode and decode, commonly paired with FFmpeg's --enable-libfdk-aac.
-- [How to Set Audio Levels for Video](https://www.premiumbeat.com/blog/how-to-set-audio-levels-for-video/) - Bad sound can easily ruin good footage. Use these tips when it comes time to set audio levels for video and film projects.
+- [Fraunhofer xHE-AAC White Paper](https://www.digitalmedia.fraunhofer.de/content/dam/dcinema/en/documents/FraunhoferIIS_xHE-AAC_Whitepaper.pdf) - Technical white paper on xHE-AAC for streaming: immediate playout frame signalling in SyncSampleBox, LATM/LOAS transport, mandatory MPEG-D DRC loudness, and seamless ABR switching.
+- [How to Set Audio Levels for Video](https://www.premiumbeat.com/blog/how-to-set-audio-levels-for-video) - Bad sound can easily ruin good footage. Use these tips when it comes time to set audio levels for video and film projects.
 - [iamf-tools (AOM)](https://github.com/AOMediaCodec/iamf-tools) - Alliance for Open Media's Immersive Audio Model and Formats encoder/tools, CLI-encoding WAV or ADM-BWF into the IAMF container - an open alternative to Atmos/MPEG-H object audio.
-- [libadm](https://github.com/irt-open-source/libadm) - C++11 library to parse, create, and write ITU-R BS.2076 Audio Definition Model (ADM) XML, pairing with libbw64 for BW64/BWF file I/O - a building block for object-based/Atmos-adjacent audio packaging.
+- [Introducing an Open Source DAW Plugin for Eclipsa Audio (IAMF)](https://opensource.googleblog.com/2025/06/introducing-open-source-daw-plugin-for-eclipsa-audio.html) - June 2025 announcement of an open source DAW plugin for authoring IAMF/Eclipsa immersive audio, including the YouTube ingest path.
+- [libadm](https://github.com/ebu/libadm) - C++11 library to parse, create, and write ITU-R BS.2076 Audio Definition Model (ADM) XML, pairing with libbw64 for BW64/BWF file I/O - a building block for object-based/Atmos-adjacent audio packaging.
 - [libebur128](https://github.com/jiixyj/libebur128) - An open source C library implementing the EBU R128 loudness standard. It can be used to measure and normalize audio loudness (LUFS) for broadcast compliance.
-- [libspatialaudio — VideoLAN spatial audio renderer](https://github.com/videolabs/libspatialaudio) - Spatial audio renderer supporting ADM objects, Higher-Order Ambisonics and IAMF; from VideoLAN, actively maintained.
+- [libspatialaudio — VideoLAN spatial audio renderer](https://github.com/videolan/libspatialaudio) - Spatial audio renderer supporting ADM objects, Higher-Order Ambisonics and IAMF; from VideoLAN, actively maintained.
 - [loudgain](https://github.com/ghedo/loudgain) - CLI ReplayGain/R128Gain-style loudness tagger built on libebur128.
 - [loudgain — ReplayGain 2.0 / EBU R128 CLI normalizer](https://github.com/Moonbase59/loudgain) - CLI loudness normalizer implementing ReplayGain 2.0 on EBU R128/BS.1770 with non-destructive tagging for FLAC/Opus/AAC and more.
-- [masis-dub](https://github.com/masis-ai/masis-dub) - Dubs a video into another language in the original speakers' voices, keeping the music and effects. Runs locally with Whisper and OmniVoice.
-- [normalizing Audio](https://www.learndigitalaudio.com/normalize-audio) - Educational resource explaining audio normalization techniques for adjusting audio levels to consistent volumes across digital media.
-- [Oboe](https://github.com/google/oboe) - Oboe is a C++ library that wraps OpenSL ES and AAudio, offering high-performance audio operations for Android applications. It simplifies the development of real-time audio apps by providing a consistent API across different Android versions.
+- [Low Latency Android iOS Linux Windows tvOS macOS Interactive Audio Platform](https://github.com/superpoweredSDK/Low-Latency-Android-iOS-Linux-Windows-tvOS-macOS-Interactive-Audio-Platform) - Superpowered Audio, Networking and Cryptographics SDKs. High performance and cross platform on Android, iOS, macOS, tvOS, Linux, Windows and modern web browsers.
+- [masis-dub](https://github.com/masis-ai/masis-dub) - Open-source command-line tool that dubs a video into another language in the original speakers' voices. It runs locally, keeps music and effects, and can translate with Claude, OpenAI or a local model.
+- [MPEG-H Audio (Fraunhofer IIS)](https://www.iis.fraunhofer.de/en/ff/amm/broadcast-streaming/mpegh.html) - Technical overview from the primary developer of MPEG-H 3D Audio covering object-based next-generation audio for broadcast and streaming, including personalization and loudness.
+- [mpeghdec — Fraunhofer MPEG-H 3D Audio decoder](https://github.com/Fraunhofer-IIS/mpeghdec) - Open-sourced C/C++ decoder for ISO/IEC 23008-3 MPEG-H Audio (Low Complexity profile), the next-gen audio codec used in ATSC 3.0 and Brazil TV 3.0.
+- [Normalize Audio](https://github.com/r0n0c/Normalize-Audio) - Batch EBU R128 loudness normalization tool for MKV files via FFmpeg, preserves video stream and caches loudness analysis.
+- [normalizing Audio](https://higherhz.org/learn/what-is-audio-normalization) - Educational resource explaining audio normalization techniques for adjusting audio levels to consistent volumes across digital media.
+- [Oboe](https://github.com/google/oboe) - A C++ library that wraps OpenSL ES and AAudio, offering high-performance audio operations for Android applications. It simplifies the development of real-time audio apps by providing a consistent API across different Android versions.
+- [Opus Pure](https://github.com/stephenberry/opus-pure) - Pure-Rust Opus encoder/decoder implementing SILK, CELT, and hybrid modes with Ogg encapsulation, offering an implementation-oriented resource for audio codec behavior and streaming workflows.
 - [opus-tools](https://github.com/xiph/opus-tools) - Xiph's official CLI tools for encoding, inspecting, and decoding Opus audio (opusenc, opusdec, opusinfo).
 - [pyAudioAnalysis — Python Audio Analysis Library](https://github.com/tyiannak/pyAudioAnalysis) - Python library for audio segmentation, silence removal via dynamic thresholding, spectral features, and classification.
 - [pyloudnorm](https://github.com/csteinmetz1/pyloudnorm) - Pure-Python loudness measurement and normalization library with no FFmpeg dependency.
 - [RNNoise](https://github.com/xiph/rnnoise) - Xiph's RNN-based real-time noise suppression library for speech, operating on 16-bit 48kHz PCM with a CLI example included.
-- [sdroege/ebur128 — Rust EBU R128 Loudness Library](https://github.com/sdroege/ebur128) - Rust port of libebur128 for loudness measurement, passing EBU-TECH 3341/3342, C-ABI compatible.
-- [SoX (Sound eXchange)](http://sox.sourceforge.net/) - SoX is a command-line utility for audio manipulation and processing. It supports various audio formats and provides a range of effects, making it useful for developers needing to process audio within video projects.
-- [superpoweredSDK/Low-Latency-Android-iOS-Linux-Windows-tvOS-macOS-Interactive-Audio-Platform](https://github.com/superpoweredSDK/Low-Latency-Android-iOS-Linux-Windows-tvOS-macOS-Interactive-Audio-Platform) - 🇸Superpowered Audio, Networking and Cryptographics SDKs. High performance and cross platform on Android, iOS, macOS, tvOS, Linux, Windows and modern web browsers. - superpoweredSDK/Low-Latency-Andr...
+- [SoX (Sound eXchange)](https://sox.sourceforge.net) - SoX is a command-line utility for audio manipulation and processing. It supports various audio formats and provides a range of effects, making it useful for developers needing to process audio within video projects.
+- [TSCutter.GUI](https://github.com/nilaoda/TSCutter.GUI) - Cross-platform MPEG transport-stream editing and diagnostic toolkit useful for inspecting, trimming, and validating streams that carry audio and video program data.
+- [Youlean Loudness Meter](https://youlean.co/youlean-loudness-meter) - Free loudness meter (standalone and plugin) that measures integrated, short-term, and momentary loudness plus true peak against EBU R128 and ITU-R BS.1770.
 
 #### Subtitles & Captions
 
-- [active-video/subtitles](https://github.com/active-video/subtitles) - AV Platform MPEG DASH subtitles.
-- [Aegisub](http://www.aegisub.org/) - A free, cross-platform open source tool for creating and modifying subtitles (advanced subtitle editor supporting ASS/SSA formats).
+- [Aegisub](https://aegisub.org) - A free, cross-platform open source tool for creating and modifying subtitles (advanced subtitle editor supporting ASS/SSA formats).
 - [AutoSubtitle — Whisper subtitle GUI with burn-in](https://github.com/Linwei-Chen/AutoSubtitle) - PyQt5 GUI that generates bilingual subtitles using faster-whisper and Silero VAD with LLM translation and FFmpeg burn-in/hardcode.
+- [Caption Inspector](https://github.com/Comcast/caption-inspector) - A reference decoder for Closed Captions (CEA-608 and CEA-708).
 - [CCExtractor](https://ccextractor.org) - De-facto standard open-source tool for extracting CEA-608/708 closed captions and subtitles from media files and streams.
-- [CCExtractor/ccextractor: CCExtractor - Official version maintained by the core team](https://github.com/CCExtractor/ccextractor) - CCExtractor - Official version maintained by the core team - CCExtractor/ccextractor
+- [Ccextractor (GitHub)](https://github.com/CCExtractor/ccextractor) - CCExtractor - Official version maintained by the core team.
 - [CEA-608/708 Closed Captioning Standards](https://en.wikipedia.org/wiki/CEA-708) - The EIA-608 and EIA-708 standards define how closed captions are encoded in analog and digital television signals in the US. They are crucial for broadcast TV and cable, and understanding these can help when dealing with caption extraction or embedding in video files (e.g., in MPEG-2 or ATSC streams).
-- [Closed Captioning and Subtitling Products - MacCaption and CaptionMaker Overview - Telestream](https://www.telestream.net/captioning/overview.htm?utm_campaign=partners&utm_source=itunespartner.apple.com&utm_medium=text_link) - Telestream Closed Captioning: MacCaption and CaptionMaker allow you to easily author, edit, create subtitles, and encode and repurpose video captions for television, web and mobile delivery
-- [Comcast/caption-inspector](https://github.com/Comcast/caption-inspector) - Caption Inspector is a reference decoder for Closed Captions (CEA-608 and CEA-708). - Comcast/caption-inspector
-- [Dash-Industry-Forum/cea608.js](https://github.com/Dash-Industry-Forum/cea608.js) - A JavaScript project designed to extract CEA-608 captions. - Dash-Industry-Forum/cea608.js
-- [DVB captions in media convert](https://docs.aws.amazon.com/mediaconvert/latest/ug/dvb-sub-output-captions.html) - ** If your output captions are DVB-Sub, set them up in your outputs according to the following information.
-- [EBU-TT Live Interoperability Toolkit](http://ebu.github.io/ebu-tt-live-toolkit/) - A tool or resource for closed-captioning-subtitling-standards.
-- [glut23/webvtt-py](https://github.com/glut23/webvtt-py) - Read, write and segment WebVTT caption files in Python.
+- [Cea608 JS](https://github.com/Dash-Industry-Forum/cea608.js) - A JavaScript project designed to extract CEA-608 captions.
+- [Closed Captioning and Subtitling Products - MacCaption and CaptionMaker Overview - Telestream](https://www.telestream.net/captioning/overview.htm) - Telestream Closed Captioning: MacCaption and CaptionMaker allow you to easily author, edit, create subtitles, and encode and repurpose video captions for television, web and mobile delivery.
+- [DVB-Sub Captions in AWS Elemental MediaConvert](https://docs.aws.amazon.com/mediaconvert/latest/ug/dvb-sub-output-captions.html) - AWS guide to DVB-Sub output captions in MediaConvert. It explains where to specify the captions, how to set up several caption tracks and how to choose the font script.
+- [EBU-TT Live Interoperability Toolkit](https://ebu.github.io/ebu-tt-live-toolkit) - Toolkit for implementing and testing EBU-TT Live, a subtitle standard used for live broadcast streaming across multiple platforms.
+- [Extract Subtitle](https://github.com/xinnjie/extract-subtitle) - Tool to extract embedded subtitle tracks from video files for separate processing or storage.
+- [FlashKit Subtitle Translator](https://www.flashkit.tools/tool/video-subtitle-translator-free) - Browser-based tool that transcribes speech with Whisper, translates the segments and exports subtitles or a dubbed audio track.
 - [go-astisub](https://github.com/asticode/go-astisub) - A Golang library for manipulating subtitles (supports formats like SRT, WebVTT, SSA/ASS, etc.), useful for automated subtitle processing.
-- [IMSC 1.0.1 Text test content](https://github.com/w3c/IMSC-1.0.1_Text_TestContent/) - A tool or resource for closed-captioning-subtitling-standards.
-- [IMSC 1.1 Image test content](https://github.com/w3c/IMSC-1.1_Image_TestContent/) - A tool or resource for closed-captioning-subtitling-standards.
-- [IMSC 1.1 Text test content](https://github.com/w3c/IMSC-1.1_Text_TestContent/) - A tool or resource for closed-captioning-subtitling-standards.
-- [IMSC HRM validator](https://github.com/sandflow/imscHRM) - Validator for the IMSC Hypothetical Render Model (HRM), which constrains TTML document complexity
-- [IMSC Specification](https://www.w3.org/TR/ttml-imsc1.1/) - A tool or resource for closed-captioning-subtitling-standards.
-- [IMSC validator](https://imscv.sandflow.com) - Online validation tool for checking compliance of subtitle files with the IMSC (International Movie Standardization Committee) specification.
+- [IMSC 1.0.1 Text test content](https://github.com/w3c/IMSC-1.0.1_Text_TestContent) - GitHub repository containing test content files for validating IMSC 1.0.1 text-based subtitle implementations.
+- [IMSC 1.1 Image test content](https://github.com/w3c/IMSC-1.1_Image_TestContent) - GitHub repository containing test content files for validating IMSC 1.1 image-based subtitle implementations.
+- [IMSC 1.1 Text test content](https://github.com/w3c/IMSC-1.1_Text_TestContent) - GitHub repository containing test content files for validating IMSC 1.1 text-based subtitle implementations.
+- [IMSC HRM validator](https://github.com/sandflow/imscHRM) - Validator for the IMSC Hypothetical Render Model (HRM), which constrains TTML document complexity.
+- [IMSC Specification](https://www.w3.org/TR/ttml-imsc1.1) - W3C technical specification defining the IMSC 1.1 standard for timed text markup language used in subtitle and caption formatting.
+- [IMSC validator](https://imscv.sandflow.com) - Online validation tool for checking compliance of subtitle files with the IMSC (TTML Profiles for Internet Media Subtitles and Captions) specification.
 - [imscED — IMSC subtitle/caption editor](https://github.com/IRT-Open-Source/imsced) - IMSC (TTML) subtitle/caption editor built on imscJS, with a Video Image Burner REST service for IMSC burn-in.
-- [imscJS: IMSC/TTML/SMPTE-TT/EBU-TT-D renderer](https://github.com/sandflow/imscJS/) - Renders IMSC/TTML/SMPTE-TT/EBU-TT-D subtitles and captions to HTML
-- [jnorton001/pycaption-cli](https://github.com/jnorton001/pycaption-cli) - A command line interface for the pycaption module. - jnorton001/pycaption-cli
+- [imscJS: IMSC/TTML/SMPTE-TT/EBU-TT-D renderer](https://github.com/sandflow/imscJS) - Renders IMSC/TTML/SMPTE-TT/EBU-TT-D subtitles and captions to HTML.
+- [Libcaption](https://github.com/szatmary/libcaption) - Free open-source CEA608 / CEA708 closed-caption encoder/decoder.
+- [Libgosubs](https://github.com/wargarblgarbl/libgosubs) - A library for parsing and manipulating subtitle files in various formats for processing and conversion.
 - [Live Streaming with Automated Multi-Language Subtitling (AWS Labs)](https://github.com/awslabs/live-streaming-with-automated-multi-language-subtitling) - Reference architecture chaining MediaLive → Lambda@Edge (WebVTT injection) → MediaPackage with Transcribe Streaming + Translate for live multi-language captions.
-- [Marcos-A/STRCleaner](https://github.com/Marcos-A/STRCleaner) - Script that extracts all the text from a subtitles file ignoring time indications, HTML tags and other alien info. - Marcos-A/STRCleaner
 - [Netflix Timed Text Style Guide (English)](https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements) - Netflix's style guide for subtitles and captions outlines the editorial and formatting standards for timed text on their platform. It's a comprehensive resource for best practices in captioning (e.g., line length, timing, speaker labels) that is often referenced industry-wide.
-- [opencoconut/webvtt-ruby](https://github.com/opencoconut/webvtt-ruby) - WebVTT Ruby parser and segmenter.
-- [osk/node-webvtt](https://github.com/osk/node-webvtt) - Parse WebVTT files, segments and generates HLS playlists for them.
-- [pbs/pycaption](https://github.com/pbs/pycaption) - Python module to read/write popular video caption formats - pbs/pycaption
-- [Pysub Parser](https://github.com/federicocalendino/pysub-parser) - Utility to extract the text and timestamps of a subtitle file (.srt,.ssa,.sub,.txt).
+- [Node Webvtt](https://github.com/osk/node-webvtt) - Parse WebVTT files, segments and generates HLS playlists for them.
+- [Pycaption](https://github.com/pbs/pycaption) - Python module to read/write popular video caption formats.
+- [Pycaption CLI](https://github.com/jnorton001/pycaption-cli) - A command line interface for the pycaption module.
+- [Pysub Parser](https://github.com/fedecalendino/pysub-parser) - Utility to extract the text and timestamps of a subtitle file (.srt, .ssa, .sub, .txt).
 - [pyvideotrans — video translation/dubbing pipeline](https://github.com/jianchang512/pyvideotrans) - End-to-end pipeline: ASR → subtitle translation → multi-role dubbing → audio-video re-sync, offline or via API models.
 - [SCF — Subtitling Conversion Framework (EBU)](https://github.com/IRT-Open-Source/scf) - IRT's Subtitling Conversion Framework converting between EBU STL, EBU-TT Part 1 (Tech 3350/3360) and EBU-TT-D (Tech 3380) with strict conformance via XSLT and Python.
+- [SRT to VTT CL](https://github.com/nwoltman/srt-to-vtt-cl) - Small CLI tool converting SRT subtitle files to WebVTT format.
 - [stable-ts](https://github.com/jianfch/stable-ts) - Whisper-based transcription with forced alignment and audio indexing, including a mode that loads audio in 30s chunks for near-streaming subtitle generation.
 - [STL2TTML — EBU STL to TTML/WebVTT converter](https://github.com/hurdlea/STL2TTML) - Java tool converting EBU STL (Tech 3264) binary subtitle files to TTML and WebVTT for streaming delivery.
+- [STRCleaner](https://github.com/Marcos-A/STRCleaner) - Script that extracts all the text from a subtitles file ignoring time indications, HTML tags and other alien info.
+- [Subaligner](https://github.com/baxtree/subaligner) - Automatic subtitle synchronization tool using deep neural networks and forced alignment, with translation support.
 - [subconv — SCC (CEA-608) to WebVTT converter](https://github.com/yol/subconv) - Ruby library converting SCC (EIA-608/CEA-608) caption files to WebVTT; niche 608 conversion path.
+- [Subservient](https://github.com/N3xigen/Subservient) - Fully automated subtitle fetching and syncing suite with Smart Sync/DRIFT Recovery, Python/Docker, actively shipping.
+- [subsrt](https://github.com/papnkukn/subsrt) - Node.js library and CLI converting between subtitle formats: srt, sbv, vtt, lrc, smi, ssa, ass, JSON.
 - [Subtitle Composer](https://github.com/maxrd2/subtitlecomposer) - A Qt-based subtitle editor for KDE/Linux that supports multiple subtitle formats and provides tools for timing, text editing, and translation.
 - [Subtitle Edit](https://github.com/SubtitleEdit/subtitleedit) - A free, open source subtitle editor that supports over 200 subtitle formats, with tools for sync, translation, and conversion.
-- [Subtitle Workshop XE](https://subworkshop.sourceforge.io/) - One of the oldest and popular freeware tools for subtitle editing. Subtitle Workshop XE is a modern update that supports a variety of subtitle formats, offering spell check, timing adjustment, and format conversion in a user-friendly environment.
-- [szatmary/libcaption](https://github.com/szatmary/libcaption) - Free open-source CEA608 / CEA708 closed-caption encoder/decoder - szatmary/libcaption
-- [The ultimate guide to CCs](https://www.3playmedia.com/resources/popular-topics/closed-captioning/) - Comprehensive guide covering closed captioning practices, standards, and implementation methods for video accessibility.
-- [ttconv: subtitle/caption format converter](https://github.com/sandflow/ttconv) - Converts EBU STL, IMSC/TTML/SMPTE-TT/EBU-TT-D and 608/SCC into IMSC, WebVTT and SRT
-- [TTML/WebVTT Coding of audio-visual objects - ISO/IEC 14496-30](https://www.iso.org/standard/75394.html) - Defines formatting for text tracks webvtt or ttml
-- [video-dev/vtt.js](https://github.com/video-dev/vtt.js) - A JavaScript implementation of the WebVTT specification - video-dev/vtt.js
-- [wargarblgarbl/libgosubs](https://github.com/wargarblgarbl/libgosubs) - A tool or resource for subtitle-caption-tools.
-- [Web Video Text Tracks Format (WebVTT)](https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API) - Web Video Text Tracks Format (WebVTT) is a format for displaying timed text tracks (such as subtitles or captions) using the track element.
-- [Web Video Text Tracks Format (WebVTT)](https://www.w3.org/TR/webvtt1/) - The W3C recommendation for WebVTT, a text format for captioning and subtitling web video. It defines the syntax for caption files used in HTML5 video.
+- [Subtitle Workshop XE](https://subworkshop.sourceforge.net) - One of the oldest and popular freeware tools for subtitle editing. Subtitle Workshop XE is a modern update that supports a variety of subtitle formats, offering spell check, timing adjustment, and format conversion in a user-friendly environment.
+- [SubtitleMedic](https://www.subtitlemedic.com) - Browser-based subtitle tools to shift timing, change frame rate, convert between SRT, VTT, ASS/SSA, SBV and SUB, fix broken encoding and extract subtitle tracks from MKV/MP4/WebM, all running client-side.
+- [Subtitles](https://github.com/active-video/subtitles) - AV Platform MPEG DASH subtitles.
+- [The ultimate guide to CCs](https://www.3playmedia.com/popular-topics/closed-captioning) - Comprehensive guide covering closed captioning practices, standards, and implementation methods for video accessibility.
+- [ttconv: subtitle/caption format converter](https://github.com/sandflow/ttconv) - Converts EBU STL, IMSC/TTML/SMPTE-TT/EBU-TT-D and 608/SCC into IMSC, WebVTT and SRT.
+- [TTML/WebVTT Coding of audio-visual objects - ISO/IEC 14496-30](https://www.iso.org/standard/75394.html) - Defines formatting for text tracks webvtt or ttml.
+- [VideoText](https://videotext.io) - Online tool that turns video and audio into transcripts and SRT/VTT subtitles, translates subtitles into 104 languages, and fixes subtitle timing, reading-speed and overlap problems (Fix Subtitles). Free plan for files up to 30 minutes.
+- [Vtt JS](https://github.com/video-dev/vtt.js) - A JavaScript implementation of the WebVTT specification.
+- [Web Video Text Tracks Format (WebVTT)](https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API) - A format for displaying timed text tracks (such as subtitles or captions) using the track element.
+- [Web Video Text Tracks Format (WebVTT) (W3C)](https://www.w3.org/TR/webvtt1) - The W3C recommendation for WebVTT, a text format for captioning and subtitling web video. It defines the syntax for caption files used in HTML5 video.
+- [Webvtt Py](https://github.com/glut23/webvtt-py) - Read, write and segment WebVTT caption files in Python.
+- [Webvtt Ruby](https://github.com/opencoconut/webvtt-ruby) - Parser and segmenter.
 - [whisper-vtt2srt — AI transcript WebVTT→SRT cleaner](https://github.com/jorcelinojunior/whisper-vtt2srt) - Zero-dependency CLI/Python tool converting Whisper WebVTT to clean SRT, fixing karaoke-accumulation and filtering glitches.
 - [Whisper-WebUI — subtitle generation UI](https://github.com/jhj0517/Whisper-WebUI) - Gradio UI generating subtitles from files/YouTube/mic using faster-whisper; outputs SRT/WebVTT, translation (NLLB/DeepL), Silero VAD, diarization.
 - [WhisperX](https://github.com/m-bain/whisperx) - ASR pipeline producing word-level timestamps via wav2vec2 forced alignment plus speaker diarization, useful for accurate subtitle cue timing.
-- [xinnjie/extract-subtitle](https://github.com/xinnjie/extract-subtitle) - extract subtitles from video.
+- [YTSubConverter](https://github.com/arcusmaximus/YTSubConverter) - Converts subtitles between .ass/.sbv/.srt/.srv3/.ytt formats while preserving YouTube-style caption styling.
 
 ### Audio Analysis & Processing
 
+- [AC3ESBrowser](https://github.com/virinext/ac3esbrowser) - GUI analyzer that displays syntax elements of AC-3 / E-AC-3 (Dolby Digital / DD+) elementary streams.
+- [audalign](https://github.com/benfmiller/audalign) - Python package that aligns audio files via fingerprinting/cross-correlation/spectrograms and inserts silence to auto-sync multi-source captures.
+- [audfprint](https://github.com/dpwe/audfprint) - Landmark-based audio fingerprinting in Python, Shazam-style, supports fingerprint databases of ~1M entries.
+- [Audio Offset Finder](https://github.com/bbc/audio-offset-finder) - Find the offset of an audio file within another audio file.
+- [Audio Sync Kit](https://github.com/google/audio-sync-kit) - Google library and CLI for measuring audio/video latency and A/V sync using characterized reference audio signals.
+- [AudioAlign](https://github.com/protyposis/AudioAlign) - GUI research tool for aligning/synchronizing audio and video recordings of the same event captured from multiple sources.
+- [audioprint](https://github.com/ctoth/audioprint) - Python MFCC-based perceptual-hash audio fingerprinting library.
 - [AudioTools Server by Telos Alliance](https://success.telosalliance.com/file-based-audio-processing) - AudioTools Server is a collection of enterprise-ready audio solutions designed to add file-based expertise to automated environments. It automates sophisticated audio tasks and offers a wide variety of processing options, specifically created for use in cable, satellite, OTT, terrestrial and IPTV, radio, and post-production facilities.
-- [bbc/audio-offset-finder: Find the offset of an audio file within another audio file](https://github.com/bbc/audio-offset-finder) - Find the offset of an audio file within another audio file - bbc/audio-offset-finder
-- [Librosa](https://librosa.org/) - Librosa is a Python library for analyzing and processing audio signals. It provides functionalities such as feature extraction, visualization, and audio effects, which are essential for audio analysis in video applications.
-- [OpenIMAJ Audio Processing Libraries](https://openimaj.org/openimaj-audio/) - OpenIMAJ provides a suite of audio processing and analysis tools, including implementations of various audio processors such as multichannel conversion and volume change. It is designed for developers working on audio-related functionalities.
-- [slhck/ffmpeg-normalize](https://github.com/slhck/ffmpeg-normalize#examples) - Audio Normalization for Python/ffmpeg.
-- [TimeSide](https://timeside.readthedocs.io/en/stable/intro.html) - TimeSide is a Python framework for scalable audio processing, analysis, imaging, transcoding, streaming, and labeling. It provides a high-level API designed to enable complex processing on large datasets of audio or video assets with a plug-in architecture and an extensible web frontend.
-- [TorchAudio](https://github.com/pytorch/audio) - TorchAudio provides a set of tools and building blocks for audio and speech processing, designed to accelerate the development and deployment of machine learning applications in these domains. It offers GPU-compatible, differentiable, and production-ready components, making it valuable for integrating audio processing into video streaming and encoding workflows.
+- [audiowaveform](https://github.com/bbc/audiowaveform) - BBC-authored C++ tool generating waveform data files and rendering waveform images from audio, pairs with FFmpeg for video overlays.
+- [Chromaprint — audio fingerprinting library](https://github.com/acoustid/chromaprint) - C library and fpcalc CLI generating acoustic fingerprints from PCM audio, used for content identification and dedup in media pipelines.
+- [EBU ADM Toolbox](https://github.com/ebu/ebu-adm-toolbox) - Config-driven eat-process CLI for validating and transforming ADM (ITU-R BS.2076) next-generation-audio files, building on libadm, libbw64, libear and libebur128.
+- [EBU ADM Toolbox Documentation](https://ebu-adm-toolbox.readthedocs.io) - Official documentation for eat-process configuration, ADM validation profiles and processing blocks in the EBU ADM Toolbox.
+- [FFmpeg Normalize](https://github.com/slhck/ffmpeg-normalize#examples) - Audio Normalization for Python/FFmpeg.
+- [FreeLCS](https://github.com/mhartzel/freelcs) - Watch-folder server that auto-corrects dropped audio files to EBU R128 loudness using libebur128, FFmpeg, and sox.
+- [gst-home-audio (Dolby Laboratories)](https://github.com/DolbyLaboratories/gst-home-audio) - Official Dolby GStreamer plugins: EC3 parser/decoder and Object Audio Renderer for Atmos metadata-driven rendering.
+- [libfvad](https://github.com/dpirch/libfvad) - Standalone extraction of the WebRTC voice activity detection engine into a small, battle-tested C library.
+- [Librosa](https://librosa.org) - A Python library for analyzing and processing audio signals. It provides functionalities such as feature extraction, visualization, and audio effects, which are essential for audio analysis in video applications.
+- [loudness-scanner](https://github.com/jiixyj/loudness-scanner) - CLI over libebur128 that scans files for Momentary/Short-term/Integrated loudness, LRA, and true-peak, and writes ReplayGain tags.
+- [loudness_ebur128 — C++ EBU R128 Loudness Analyzer](https://github.com/google/loudness_ebur128) - Apache-2.0 C++ implementation of EBU R128 / ITU-R BS.1770 with an EbuR128Analyzer providing gated integrated loudness, loudness range and true-peak dBFS.
+- [MPEG-H Authoring Suite](https://mpegh.com/academy/mas) - Official toolset to author, monitor, analyze and encode MPEG-H Audio, with MPF and BWF/ADM import/export for immersive and personalized audio delivery.
+- [Olaf (Overly Lightweight Acoustic Fingerprinting)](https://github.com/JorenSix/Olaf) - Portable C library for acoustic fingerprinting, runs on embedded devices and WebAssembly.
+- [OpenIMAJ Audio Processing Libraries](https://openimaj.org/openimaj-audio) - OpenIMAJ provides a suite of audio processing and analysis tools, including implementations of various audio processors such as multichannel conversion and volume change. It is designed for developers working on audio-related functionalities.
+- [Panako](https://github.com/JorenSix/Panako) - Content-based audio search and fingerprinting system robust to noise and distortion, with stream-monitoring subapps, academic-backed.
+- [R128 (NDR)](https://github.com/NorddeutscherRundfunk/R128) - GUI loudness measurement app wrapping FFmpeg/ffprobe for EBU R128, built by German broadcaster NDR.
+- [r128x](https://github.com/audionuma/r128x) - macOS CLI and GUI that reports Integrated LUFS, Loudness Range (LU), and max True Peak (dBTP) per audio/video file.
+- [SeeWav](https://github.com/adefossez/seewav) - Python CLI that renders audio waveform as an animated MP4 video via FFmpeg.
+- [Silero VAD](https://github.com/snakers4/silero-vad) - Enterprise-grade, lightweight pretrained voice activity detection model, widely used for speech/silence segmentation.
+- [SoundFingerprinting](https://github.com/AddictedCS/soundfingerprinting) - Pure C# acoustic fingerprinting library that since v8 also supports video fingerprinting, with spectral-profile bridging for silence/fade regions.
+- [SparseSync: Audio-Visual Synchronisation with Trainable Selectors](https://github.com/v-iashin/SparseSync) - BMVC 2022 Spotlight paper and code for sparse-in-space-and-time audio-visual sync detection.
+- [spectre](https://github.com/snuffpuppet/spectre) - Go audio fingerprinting library built specifically for syncing movie subtitles to audio tracks.
+- [SpectroMap: Peak Detection Algorithm for Audio Fingerprinting](https://arxiv.org/pdf/2211.00982) - Academic paper on a peak-detection algorithm for audio fingerprinting with implementation.
+- [SyncSink](https://github.com/JorenSix/SyncSink) - Synchronizes media files sharing common audio by computing sub-second offsets to align multi-camera/multi-mic recordings.
+- [TimeSide](https://timeside.readthedocs.io/en/stable/intro.html) - A Python framework for scalable audio processing, analysis, imaging, transcoding, streaming, and labeling. It provides a high-level API designed to enable complex processing on large datasets of audio or video assets with a plug-in architecture and an extensible web frontend.
+- [TorchAudio](https://github.com/pytorch/audio) - A set of tools and building blocks for audio and speech processing, designed to accelerate the development and deployment of machine learning applications in these domains. It offers GPU-compatible, differentiable, and production-ready components, making it valuable for integrating audio processing into video streaming and encoding workflows.
+- [Virinext Bitstream Analyzer](https://virinext.com) - Bitstream syntax analyser and validator for AAC, AC-3/E-AC-3, MPEG-2 Audio, FLAC, Opus and PCM elementary streams.
+- [ViSQOL v3 — Objective Audio and Speech Quality Metric](https://github.com/google/visqol) - Google's full-reference perceptual audio/speech quality metric producing MOS-LQO scores, with C++ CLI/API, Python bindings and a retrainable SVR model.
+- [Waveform Data JS](https://github.com/bbc/waveform-data.js) - BBC R&D library for generating and manipulating zoomable waveform data, commonly paired with peaks.js.
+- [wavesurfer.js](https://wavesurfer.xyz) - Interactive JavaScript audio waveform player and visualization library built on HTML5/WebAudio with a plugin system.
 
 ### Batch Processing & Automation
 
-- [antiboredom/videogrep](https://github.com/antiboredom/videogrep) - automatic video supercuts with python.
-- [bmhayward/Transcode](https://github.com/bmhayward/Transcode) - Tools to batch transcode and process videos.
-- [DemoForge](https://github.com/DixitRam/Demo-Forge) - An open source tool that records narrated product demo videos from a Playwright script, with auto-zoom on every click, a drawn cursor and a browser editor. Re-running the script regenerates the video after UI changes.
+- [AWS Batch with FFmpeg](https://github.com/aws-samples/aws-batch-with-FFmpeg) - Reference architecture running FFmpeg containers (ARM64/x86-64/NVIDIA/Xilinx) on AWS Batch with Spot compute environments and SDK/REST job submission.
+- [batch-transcode-video](https://github.com/nwronski/batch-transcode-video) - Ruby gem CLI for batch crop-detection and transcoding video files across a directory.
+- [BFI DataDigipres Transcoding Scripts](https://github.com/bfidatadigipres/transcoding) - Archival-grade cron-driven batch transcode scripts used by the BFI National Archive, focused on FFV1/V210 preservation workflows.
+- [DemoForge](https://github.com/DixitRam/Demo-Forge) - Open-source tool that records narrated product demo videos from a script that drives the app. It zooms on each click, draws the cursor and exports MP4, so a demo can be re-recorded after the interface changes.
+- [ff-batch](https://github.com/dudewheresmycode/ff-batch) - Simple CLI batch FFmpeg utility with presets (e.g. ff-batch -i /in -o /out -p 720p) for bulk transcoding.
 - [FFmpeg Batch AV Converter](https://github.com/eibols/ffmpeg_batch) - Drag-and-drop FFmpeg batch converter GUI running parallel processes up to the CPU thread count.
-- [flavioribeiro/video-thumbnail-generator](https://github.com/flavioribeiro/video-thumbnail-generator) - :camera: Generate thumbnail sprites from videos.
-- [How to decode a video (memory file / byte string) and step through it frame by frame in python?](https://stackoverflow.com/questions/60558412/how-to-decode-a-video-memory-file-byte-string-and-step-through-it-frame-by-f) - I am using python to do some basic image processing, and want to extend it to process a video frame by frame. I get the video as a blob from a server - .webm encoded - and have it in python as a b...
-- [Kinetograph](https://github.com/0xS4N4TG/kinetograph) - A programmatic video engine: write Remotion-style TypeScript or HTML, and a Rust GPU compositor renders it to video with no browser.
-- [product_video_ads](https://github.com/google/product_video_ads) - A solution developed by Google to build video ads at scale, enabling the creation of product video ads efficiently.
+- [FFmpeg Queue](https://github.com/uwutube/ffmpeg-queue) - Fastify + Redis job queue for dispatching FFmpeg transcoding jobs, Docker Compose ready, production-used.
+- [handbrake-batch-transcoder-win](https://github.com/e2m32/handbrake-batch-transcoder-win) - Multi-threaded HandBrakeCLI batch driver with network-move retry, pause/resume and skip logic for bulk library transcoding.
+- [How to decode a video (memory file / byte string) and step through it frame by frame in Python?](https://stackoverflow.com/questions/60558412/how-to-decode-a-video-memory-file-byte-string-and-step-through-it-frame-by-f) - Stack Overflow question about decoding a WebM video held in memory as a Python byte string and reading it frame by frame, without first writing it to disk. One answer pipes the data through FFmpeg.
+- [Kinetograph](https://github.com/0xS4N4TG/kinetograph) - Open-source engine that renders video from TypeScript written with Remotion's API, or from plain HTML pages, without a browser. Node runs the code and a Rust GPU compositor draws each frame.
+- [Open Workflows](https://github.com/amiaopensource/open-workflows) - Open audiovisual archiving workflows and resources supporting repeatable media processing and preservation quality-control practices.
+- [photo-walkthrough](https://github.com/plotlumestudio/photo-walkthrough) - Command line tool that turns a folder of photos into a walkthrough video, panning or zooming each shot and crossfading between them, built on FFmpeg. It also writes a vertical version in the same run and picks the most detailed slice of each photo for narrow frames. Free and open source; a browser version runs the same idea with no install.
+- [Popcorn Batch](https://github.com/thekozugroup/Popcorn-Batch) - Hardware-accelerated batch transcoder for converting personal media libraries to open codecs including AV1 video and Opus audio.
+- [Product Video Ads](https://github.com/google/product_video_ads) - A solution developed by Google to build video ads at scale, enabling the creation of product video ads efficiently.
+- [pytranscoder](https://github.com/mlsmithjr/transcoder) - Python batch/concurrent transcoder with YAML profiles, rule matching, and cluster mode for automated FFmpeg pipelines.
+- [QC Video](https://github.com/ddfzhh/qc-video) - Batch video and audio QC scanner reporting black frames, freezes, dropped frames, interlacing, flash, blur, silence, clipping, and loudness with timecode.
+- [Reeling](https://reeling.app) - A social publishing workspace and AI-assisted content preparation platform for video ads, scheduled publishing, calendar workflows, and multi-channel marketing campaigns.
+- [Resolve Linux](https://github.com/ChrisTitusTech/resolve-linux) - A script that batch-transcodes media into formats DaVinci Resolve can import on Linux, using freely available codecs. It also has a secondary backup feature.
 - [SimpleVideoCutter](https://github.com/bartekmotyl/simple-video-cutter) - A straightforward Windows tool for browsing and cutting segments from video files without re-encoding. It provides a preview and easy selection of in/out points to extract clips quickly.
+- [SMPL RAWcooked Workflow (srw)](https://github.com/Stanford-Media-Preservation-Lab/srw) - Stanford Media Preservation Lab batch workflow that transcodes DPX sequences to FFV1 in MKV with verification and logging.
+- [Snacks](https://github.com/derekshreds/Snacks) - Automated transcoding workflow for video and music libraries, supporting unattended media-library conversion.
+- [SubPlz](https://github.com/kanjieater/SubPlz) - Subtitle workflow automation tool for generating, synchronizing, and managing subtitle files across a media collection.
+- [Tdarr — Distributed Transcode Automation](https://github.com/HaveAGitGat/Tdarr) - Server/node architecture for distributed library transcoding over FFmpeg and HandBrake with folder watching, health checks, plugin pipelines and CPU/GPU worker classes.
+- [Tidal](https://github.com/rustyguts/tidal) - Multi-node video transcoding engine intended to distribute processing jobs across machines, providing queue-based scale-out for batch video workflows.
+- [Transcodarr](https://github.com/reedylab/transcodarr) - Watch-folder FFmpeg transcode orchestrator for the *arr/Jellyfin stack, with web UI, task queue, and automatic library refresh post-process.
+- [Transcode (bmhayward)](https://github.com/bmhayward/Transcode) - Tools to batch transcode and process videos.
 - [VHS (Terminal Recorder)](https://github.com/charmbracelet/vhs) - A tool for turning terminal sessions into animated GIFs or videos. VHS lets you script terminal interactions and outputs them as recordings, useful for demos and documentation.
+- [Video Thumbnail Generator](https://github.com/flavioribeiro/video-thumbnail-generator) - Generate thumbnail sprites from videos.
+- [Videogrep](https://github.com/antiboredom/videogrep) - Automatic video supercuts with Python.
 
 ### Color Grading & Correction Tools
 
-- [3DLUT Creator](https://3dlutcreator.com/) - A stand-alone software to create and edit 3D LUTs (Look Up Tables) for color grading. It provides a unique interface for manipulating the color response of images and videos, which can then be applied via LUT in other grading software or on monitors.
-- [aras-p/smol-cube — Compact LUT Binary Format](https://github.com/aras-p/smol-cube) - C++17 compact binary format for Adobe/Resolve.cube LUTs using half-precision floats, aimed at game engines.
-- [bbc/qtff-parameter-editor](https://github.com/bbc/qtff-parameter-editor) - QuickTime file parameter editor for modifying transfer function, colour primary and matrix characteristics.
+- [3DLUT Creator](https://3dlutcreator.com) - A stand-alone software to create and edit 3D LUTs (Look Up Tables) for color grading. It provides a unique interface for manipulating the color response of images and videos, which can then be applied via LUT in other grading software or on monitors.
+- [aces-input-and-colorspaces (ACES/ASWF)](https://github.com/aces-aswf/aces-input-and-colorspaces) - Official ACES color space conversion transforms from the Academy Software Foundation.
+- [CDL Convert](https://github.com/shidarin/cdl_convert) - Converts between the common ASC Color Decision List (CDL) file formats.
+- [ComfyUI-EasyColorCorrector](https://github.com/regiellis/ComfyUI-EasyColorCorrector) - AI-driven color correction node for ComfyUI using perceptual color-space algorithms with face-aware skin tone preservation.
 - [DoVi_Scripts](https://github.com/R3S3t9999/DoVi_Scripts) - Drag-and-drop scripts wrapping dovi_tool for Dolby Vision: extract/parse/inject/edit RPU, P8 hybrid creation, RPU resync, and profile conversion to Profile 8.
+- [FFmpeg 8.0 libplacebo Filter — Full Option Reference](https://ayosec.github.io/ffmpeg-filters-docs/8.0/Filters/Video/libplacebo.html) - Complete searchable option reference for FFmpeg's libplacebo filter, including the frame-analysis compute shader path for static-HDR10 and untagged sources.
+- [hdr10plus_tool — Codec Wiki Usage Guide](https://codecs.wiki/docs/utilities/hdr10plus_tool) - Community reference with flags and FFmpeg pipe recipes for extracting, injecting and inspecting HDR10+ dynamic metadata in HEVC/MKV.
 - [HDR2SDR LUT Generator](https://github.com/n9Mtq4/HDR2SDR) - Generates a 3D cube LUT for HDR-to-SDR conversion by comparing paired HDR/SDR video samples.
 - [hdrfix](https://github.com/bvibber/hdrfix) - CLI tool for tone-mapping HDR screenshots/video to SDR using multiple algorithms (Hable, Uncharted2, ACES filmic, Reinhard) with exposure/levels control.
+- [libplacebo-rs](https://github.com/rust-av/libplacebo-rs) - Rust bindings for libplacebo, exposing GPU video rendering and color mapping to Rust media pipelines.
+- [lut (ray-cast)](https://github.com/ray-cast/lut) - Single-header C++11 library for color correction/grading, embeddable in apps and engines.
+- [LUT Explorer](https://github.com/2TallTim/lut-explorer) - Qt/C++ tool to visualize color grading LUTs.
+- [LUT Maker](https://github.com/o-l-l-i/lut-maker) - Browser-only WebGL/Three.js GPU-accelerated LUT generator exporting .cube and Unity PNG LUTs, no install needed.
+- [lutgen-rs](https://github.com/ozwaldorf/lutgen-rs) - Rust CLI for blazing-fast interpolated LUT generation/application from palettes or reference images, batch-scriptable.
+- [myLUT](https://github.com/profmitchell/myLUT) - MIT-licensed LUT generator exporting 3D LUTs compatible with major photo/video editors.
+- [Nuke Colortools](https://github.com/jedypod/nuke-colortools) - Nuke color science and ACES toolset including an ACES Output Transform node.
+- [OpenColorIO command-line tools overview](https://opencolorio.readthedocs.io/en/latest/guides/using_ocio/tool_overview.html) - Reference for ociobakelut, ociocheck, ociochecklut, ocioconvert, ociodisplay and ocioarchive - the CLI toolkit for LUT baking and config validation.
+- [OpenColorIO Config ACES](https://github.com/AcademySoftwareFoundation/OpenColorIO-Config-ACES) - Official ACES OpenColorIO config generator (cg-config/studio-config), maintained by the Academy Software Foundation.
+- [OpenColorIO Studio Config for ACES 2.0](https://opencolorio.readthedocs.io/en/latest/configurations/aces_studio.html) - Docs for OCIO's built-in ACES Studio config, referenced by URI with no external LUT files, covering the ACES 2.0 transforms.
+- [OpenColorIO-Configs: ACES 1.0.3 Config](https://github.com/imageworks/OpenColorIO-Configs/tree/master/aces_1.0.3) - Widely-referenced OCIO ACES config with Python colorspace definitions, industry standard for color management pipelines.
+- [Qtff Parameter Editor](https://github.com/bbc/qtff-parameter-editor) - QuickTime file parameter editor for modifying transfer function, colour primary and matrix characteristics.
+- [rawtoaces](https://github.com/AcademySoftwareFoundation/rawtoaces) - Converts camera RAW files to ACES container per SMPTE 2065-1, ASWF-backed.
+- [smol-cube — Compact LUT Binary Format](https://github.com/aras-p/smol-cube) - C++17 compact binary format for Adobe/Resolve .cube LUTs using half-precision floats, aimed at game engines.
+- [Spectral Film LUT](https://github.com/JanLohse/spectral_film_lut) - Generates film-emulation LUTs from real film stock datasheets using a spectral simulation pipeline, Python with GUI.
 - [vapoursynth-tonemap — HDR-to-SDR Tone-Mapping Plugin](https://github.com/ifb/vapoursynth-tonemap) - C VapourSynth plugin tone-mapping HDR video to SDR with Hable/Reinhard/Mobius operators ported from mpv and FFmpeg.
+- [VideoColorGrading (ICCV 2025)](https://github.com/seunghyuns98/VideoColorGrading) - Academic paper and code for video color grading via automated LUT generation, ICCV 2025.
+- [VS Placebo](https://github.com/Lypheo/vs-placebo) - VapourSynth plugin that uses libplacebo for GPU debanding, scaling, and color mapping.
 
 ### Color Science & Histogram Analysis
 
-- [DisplayCAL](https://displaycal.net/) - An open source display calibration and profiling tool. While not directly a video editing tool, calibrating your monitor using DisplayCAL ensures accurate color representation, which is critical for color correction and grading tasks in video production.
+- [A Gamut-Mapping Framework for Color-Accurate Reproduction of HDR Images](https://arxiv.org/abs/1711.08925v1) - Academic paper (Sikudova et al.) proposing a gamut-mapping framework for color-accurate HDR image reproduction.
+- [ACEScct Encoding Specification](https://docs.acescentral.com/encodings/acescct) - Official ACES documentation for the ACEScct log AP1 grading encoding, including the transfer function math and its relationship to ACEScc and ACESproxy.
+- [CICP Code Point Reference (libavif Wiki)](https://github.com/AOMediaCodec/libavif/wiki/CICP) - Practical ITU-T H.273 CICP tables for colour primaries, transfer characteristics and matrix coefficients as used when signalling colour in bitstreams and containers.
+- [Cineon ACES IDT](https://github.com/maxlainz/cineon-aces-idt) - ACES Input Transforms that convert Cineon film scans to ACES2065-1, in LAD and Kodak variants, delivered as an ACES DCTL for DaVinci Resolve and as CLF for OpenColorIO/Nuke.
+- [Color Monitor](https://github.com/norihiro/obs-color-monitor) - Vectorscope, waveform, and histogram monitoring plugin for OBS Studio.
+- [coloria](https://github.com/coloria-dev/coloria) - Python tools and data for color-science research, including color spaces and color-difference experiments.
+- [Colour Science for Python](https://www.colour-science.org) - BSD-3 Python package implementing colour transforms, appearance models and datasets, with an ecosystem including colour-clf-io for CLF parsing and colour-hdri.
+- [colour-science / colour](https://github.com/colour-science/colour) - Comprehensive Python colour science library implementing transfer functions, colourspaces, chromatic adaptation and colour-difference models used in HDR/WCG workflows.
+- [DisplayCAL](https://displaycal.net) - An open source display calibration and profiling tool. While not directly a video editing tool, calibrating your monitor using DisplayCAL ensures accurate color representation, which is critical for color correction and grading tasks in video production.
 - [dovi_meta](https://github.com/saindriches/dovi_meta) - CLI that creates Dolby Vision XML metadata from an encoded deliverable's binary RPU.
-- [hdr-analyze](https://github.com/tinof/hdr-analyze) - Reads raw 10-bit pixels frame-by-frame, computes per-frame luminance, and generates HDR dynamic metadata.bin files with a verifier.
+- [dovi_tool — Dolby Vision RPU Metadata Tool](https://github.com/quietvoid/dovi_tool) - Rust CLI to extract, edit, and generate Dolby Vision RPU metadata (profiles 4/5/7/8) and plot L1/L2/L8 levels.
+- [FFPlay WaveFormMonitor](https://github.com/Baptisteq/FFPlay_WaveFormMonitor) - FFplay-based video scopes that draw YUV and RGB parade, CIE chromaticity, vectorscope, datascope, and frame stats.
+- [gamutthingy](https://github.com/ChthonVII/gamutthingy) - Color gamut conversion tool implementing chromatic adaptation and gamut compression mapping (HLPCM) with quasirandom dithering.
+- [GDC Test Charts 4K](https://github.com/gordasgdc/gdc-test-charts-4k) - Open, CC BY 4.0 set of float32 3840x2160 EXR test charts for validating colour pipelines, reportedly 575 charts across 23 colour configurations and 12 families.
+- [hdr-analyze](https://github.com/tinof/hdr-analyze) - Reads raw 10-bit pixels frame-by-frame, computes per-frame luminance, and generates HDR dynamic metadata .bin files with a verifier.
 - [HDR-Multi-Tool — HDR10+/Dolby Vision Metadata GUI](https://github.com/jessielw/HDR-Multi-Tool) - GUI for parsing HDR10+ and Dolby Vision dynamic metadata from MKV/TS/MP4/HEVC inputs.
-- [IENT/YUView](https://github.com/IENT/YUView) - YUView is a QT based, cross-platform YUV player with an advanced analytic toolset.
+- [hdr10plus_tool — HDR10+ Metadata Extractor](https://github.com/quietvoid/hdr10plus_tool) - Rust CLI to extract HDR10+ dynamic metadata from HEVC to JSON, plot brightness graphs, and compute Samsung scene info.
 - [libplacebo](https://github.com/haasn/libplacebo) - GPU-based video rendering library (from mpv's algorithms) with dynamic HDR tone mapping, scene-change detection, gamut mapping, and native Dolby Vision Profile 5; powers FFmpeg's vf_libplacebo and VLC.
-- [obs-color-monitor](https://github.com/norihiro/obs-color-monitor) - Vectorscope, waveform, and histogram monitoring plugin for OBS Studio.
-- [OpenColorIO](https://opencolorio.org/) - An open source color management solution geared towards motion picture production. Developed by the Academy Software Foundation, OpenColorIO handles color space conversions and is a core part of VFX/animation workflows.
+- [libplacebo Options Reference](https://libplacebo.org/options) - Authoritative option reference for libplacebo's GPU video rendering: BT.2390 tone mapping, gamut mapping, contrast recovery and LUT sizing.
+- [OpenColorIO](https://opencolorio.org) - An open source color management solution geared towards motion picture production. Developed by the Academy Software Foundation, OpenColorIO handles color space conversions and is a core part of VFX/animation workflows.
 - [OpenColorIO (GitHub)](https://github.com/AcademySoftwareFoundation/OpenColorIO) - Academy Software Foundation's industry-standard color management framework for color space transforms and display transforms, used by Nuke, Blender, Krita, and major VFX pipelines.
-- [quietvoid/dovi_tool — Dolby Vision RPU Metadata Tool](https://github.com/quietvoid/dovi_tool) - Rust CLI to extract, edit, and generate Dolby Vision RPU metadata (profiles 4/5/7/8) and plot L1/L2/L8 levels.
-- [quietvoid/hdr10plus_tool — HDR10+ Metadata Extractor](https://github.com/quietvoid/hdr10plus_tool) - Rust CLI to extract HDR10+ dynamic metadata from HEVC to JSON, plot brightness graphs, and compute Samsung scene info.
-- [scopes_plusplus](https://github.com/MindStudioOfficial/scopes_plusplus) - C++23 realtime video waveform/vectorscope/analyzer using ImGui, OpenGL, and OpenCL.
+- [OpenRV Web](https://github.com/lifeart/openrv-web) - Web-based VFX viewer inspired by OpenRV, offering frame-accurate playback, CDL/LUT/curve grading, waveform/vectorscope/histogram, and A/B compare.
+- [QCTools Playback Filters (BAVC)](http://bavc.github.io/qctools/playback_filters.html) - Documentation for QCTools histogram, vectorscope, waveform, and CIE scope filters used in archival video quality control.
+- [Scopes++](https://github.com/MindStudioOfficial/scopes_plusplus) - C++23 realtime video waveform/vectorscope/analyzer using ImGui, OpenGL, and OpenCL.
+- [TrueScope](https://github.com/mh-techart/TrueScope) - Unreal Engine 5 editor video scopes: waveform, RGB parade, vectorscope, and histogram, licensed Apache-2.0.
+- [VideoScopes](https://github.com/tinewewo/VideoScopes) - macOS Metal scopes for Blackmagic DeckLink input: waveform, RGB parade, vectorscope, histogram, and Diamond/Arrowhead gamut.
+- [YUView](https://github.com/IENT/YUView) - A QT based, cross-platform YUV player with an advanced analytic toolset.
 
 ### Conversion & Format Tools
 
-- [EXR Converter](https://github.com/derek-rein/exr-converter) - Desktop app and CLI for EXR to video and video to EXR conversion, built for VFX dailies, review exports, and plate round-trips, with OpenColorIO color management, slates, and camera RAW support.
-- [FootageFix](https://github.com/lelanddutcher/video-file-repair) - Free, open-source app and command-line tool that repairs a corrupted MP4 or MOV file by rebuilding its missing index, with no re-encoding.
-- [ilstam/FF-Multi-Converter: GUI File Format Converter](https://github.com/ilstam/FF-Multi-Converter) - GUI File Format Converter. Contribute to ilstam/FF-Multi-Converter development by creating an account on GitHub.
-- [LEADTOOLS Multimedia SDK](https://www.leadtools.com/sdk/multimedia) - LEADTOOLS Multimedia SDK provides a comprehensive set of DirectShow and Media Foundation filters for audio and video processing. It offers developers tools to implement features such as playback, capture, conversion, and processing of multimedia content within .NET and C/C++ applications.
+- [AV1Converter](https://github.com/framicheli/av1converter) - TUI batch converter to AV1 with hardware encoder auto-detection and VMAF quality verification.
+- [Avidemux2](https://github.com/mean00/avidemux2) - Open-source video cut/filter/encode tool supporting AVI/MP4/MKV/MOV, with GUI and scripting support.
+- [batchtranscode](https://github.com/five82/batchtranscode) - Dockerized bash batch-transcode wrapper around FFmpeg, always outputs MKV, for home-lab library transcode pipelines.
+- [bmx — BBC MXF Read/Write/Transwrap Library](https://github.com/bbc/bmx) - BBC library plus raw2bmx/mxf2raw utilities for SMPTE ST 377-1 MXF creation, inspection and transwrapping, bundling libMXF and libMXF++.
+- [ClairMeta — DCP Probing and Conformance Checking](https://github.com/ClairMeta/ClairMeta) - Python library and CLI validating Digital Cinema Packages: KDM checks, VF-vs-OV verification, SMPTE ST 430-2 signature validation and tunable JSON check profiles.
+- [convert-video-formats](https://github.com/vib795/convert-video-formats) - Go CLI on FFmpeg for batch conversion with quality presets, parallel workers, progress tracking.
+- [DVRemux](https://github.com/erikoey/DVRemux) - MKV to MP4 remux GUI tool fixing Dolby Vision and audio codec playback compatibility on LG WebOS TVs, lossless stream-copy.
+- [EXR Converter](https://github.com/derek-rein/exr-converter) - Desktop app and command-line tool for converting between EXR sequences and video in VFX work. It includes OpenColorIO color management, slates, burn-ins and ProRes export. Signed builds need a free account.
+- [fcpxml-premiere-XML](https://github.com/shenjiayi692-maker/fcpxml-premiere-xml) - Dependency-free JavaScript library that converts Final Cut Pro FCPXML timelines to Premiere Pro XML (FCP7 XMEML) and back: tracks, clip positions, gaps, compound and multicam clips, media links. Runs in the browser or Node; MIT.
+- [FF Multi Converter](https://github.com/ilstam/FF-Multi-Converter) - Graphical desktop application that converts files between formats. The last code change was in December 2021.
+- [ffcvt](https://github.com/suntong/ffcvt) - CLI FFmpeg wrapper with zero-config recommended encode settings, supports recursive batch mode over directories.
+- [FFmpeg-webgui](https://github.com/rendiffdev/ffmpeg-webgui) - Containerized web GUI for FFmpeg with transcode job queue and built-in VMAF quality scoring.
+- [ffmpeg_remuxer](https://github.com/Akagi201/ffmpeg-remuxer) - Remux without re-encode, infers target format from file extension.
+- [FixMyVideos](https://fixmyvideos.com/how-it-works/technical) - Hosted repair for MP4/MOV files with a missing or damaged moov index (interrupted recordings, carved files). Rebuilds the sample table and decoder configuration from the media data, free preview, paid recovery.
+- [FootageFix](https://github.com/lelanddutcher/video-file-repair) - Open-source app and command-line tool that repairs cut-off MP4 and MOV recordings by rebuilding the missing index. It runs locally on Mac and Windows and shows what was lost.
+- [LEADTOOLS Multimedia SDK](https://www.leadtools.com/sdk/multimedia) - A comprehensive set of DirectShow and Media Foundation filters for audio and video processing. It offers developers tools to implement features such as playback, capture, conversion, and processing of multimedia content within .NET and C/C++ applications.
+- [matroska-demuxer (Rust crate)](https://crates.io/crates/matroska-demuxer) - Read-only Matroska and WebM demuxer crate limited to elements common to both formats, dual/tri-licensed Zlib/MIT/Apache-2.0.
 - [media-converter (M1XZG)](https://github.com/M1XZG/media-converter) - Self-hosted web-UI media converter with GPU acceleration (NVENC/AMF/QSV), Docker-ready, supports batch resolution upscaling and audio extraction.
-- [MKVToolNix](https://mkvtoolnix.download/) - A set of tools to create, alter, and inspect Matroska (MKV) files. Includes mkvmerge for muxing streams into MKV and mkvinfo/mkvextract for inspecting and extracting content.
-- [RawCooked](https://mediaarea.net/RawCooked) - A tool that wraps video, audio, and data files (like DPX sequences or WAV) into a Matroska container without loss. Often used in digital archiving to store large raw content more efficiently while preserving all data for exact restoration.
-- [Sharpy EDL and FCPXML Viewer](https://sharpy.live/tools/edl-to-csv) - Free browser tool that reads a CMX 3600 EDL or an FCPXML as a table, exports it to CSV and turns its markers into YouTube chapters, without uploading the file.
-- [unifi-protect-remux](https://github.com/petergeneric/unifi-protect-remux) - Niche true-remux tool converting proprietary Ubiquiti UniFi Protect.ubv camera format to MP4 without re-encoding.
+- [MKV Web](https://github.com/ilian/mkv-web) - Browser-based MKV remuxer using FFmpeg.WebAssembly and web workers, remuxes to MP4/WebM entirely client-side with no server or extension.
+- [mkv2mp4](https://github.com/ryanxedi/mkv2mp4) - Cross-platform Python GUI for batch MKV→MP4 conversion, with fast remux when streams are compatible and auto-transcode fallback plus SRT→mov_text subtitle conversion.
+- [MKVToolNix](https://mkvtoolnix.download) - A set of tools to create, alter, and inspect Matroska (MKV) files. Includes mkvmerge for muxing streams into MKV and mkvinfo/mkvextract for inspecting and extracting content.
+- [mp4-remux](https://github.com/EthanScully/mp4-remux) - Remuxes via FFmpeg C API through CGO (Go binding), not a shell-out script.
+- [OpenConverter](https://github.com/OpenConverterLab/OpenConverter) - Cross-platform media converter (FFmpeg+Qt+BMF) with GUI/CLI, batch queue, and runtime-swappable transcode backends (FFmpeg/FFTool/BMF), lossless remux mode.
+- [OxideAV Workspace](https://github.com/OxideAV/oxideav-workspace) - Pure-Rust media transcoding framework spanning codec, container, and filter workflows, with JSON-based transcode job graphs and no C dependencies.
+- [Python Video Converter](https://github.com/senko/python-video-converter) - Python library wrapping FFmpeg/ffprobe with a declarative Converter().convert() API for scripting format/audio/video conversion pipelines.
+- [r3mux](https://github.com/Deepcuts/r3mux) - Dead-simple batch script that scans a folder and remuxes MKV to MP4 via FFmpeg.
+- [RAWcooked](https://mediaarea.net/RAWcooked) - A tool that wraps video, audio, and data files (like DPX sequences or WAV) into a Matroska container without loss. Often used in digital archiving to store large raw content more efficiently while preserving all data for exact restoration.
+- [ScreenToGif](https://github.com/NickeManarin/ScreenToGif) - An open source tool to record a selected screen area, webcam, or whiteboard and export it as an animated GIF or video. It includes basic editing like frame-by-frame editing and text/brush overlays.
+- [SevenConverter](https://github.com/SevenbytesSoftware/SevenConverter) - Windows GUI FFmpeg-based converter supporting H.265/H.264/MJPEG/XVID/MPEG2 with broad hardware acceleration matrix (NVIDIA/QSV/AMF).
+- [Sharpy EDL and FCPXML Viewer](https://sharpy.live/tools/edl-to-csv) - Free browser tool that shows a CMX 3600 EDL or an FCPXML as a table, exports it to CSV and turns timeline markers into YouTube chapters. Files stay on the device.
+- [Shutter Encoder Documentation](https://www.shutterencoder.com/documentation) - Docs for the professional FFmpeg-based conversion GUI, covering its encode/decode functions, subtitle generation via Whisper, upscaling, and raw FFmpeg argument passthrough.
+- [SPX Videotool](https://github.com/TuomoKu/SPX_Videotool) - Automated batch video conversion utility for Windows built on FFmpeg.
+- [unifi-protect-remux](https://github.com/petergeneric/unifi-protect-remux) - Niche true-remux tool converting proprietary Ubiquiti UniFi Protect .ubv camera format to MP4 without re-encoding.
+- [unmoof — Streaming segments to progressive MP4](https://github.com/LicaRedMoth/unmoof) - Rust library, CLI, and WebAssembly module for remuxing HLS and DASH media segments into progressive MP4 without FFmpeg.
 - [Untrunc](https://github.com/ponchio/untrunc) - A tool to recover and repair corrupted video files (e.g., missing headers) by reconstructing them using a reference file of the same format.
-- [VOCAL Technologies Video Software Library](https://vocal.com/software-modules/video-software/) - VOCAL Technologies provides a comprehensive video software library that includes industry-standard video codecs, multi-channel video frameworks, voice and video over IP solutions, VoIP vocoders, and voice enhancement tools. These resources support a range of video communications applications from surveillance to teleconferencing.
+- [video2hls](https://github.com/vincentbernat/video2hls) - Small Python script preparing video files into HLS-playable segment sets.
+- [video_transcoding](https://github.com/lisamelton/video_transcoding) - Ruby CLI wrapper around HandBrake/FFmpeg for inspecting and transcoding video, actively maintained through 2025.
+- [VOCAL Technologies Video Software Library](https://vocal.com/software-modules/video-software) - VOCAL Technologies provides a comprehensive video software library that includes industry-standard video codecs, multi-channel video frameworks, voice and video over IP solutions, VoIP vocoders, and voice enhancement tools. These resources support a range of video communications applications from surveillance to teleconferencing.
 - [wo-video-converter](https://github.com/thurti/wo-video-converter) - Offline browser-based video converter powered by FFmpeg-WebAssembly, no server upload required.
 
 ### Effects & Compositing Tools
