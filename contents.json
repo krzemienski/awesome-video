@@ -31086,6 +31086,46 @@
         "monitoring",
         "IPTV"
       ]
+    },
+    {
+      "title": "TMPlayer",
+      "homepage": "https://github.com/dracu-lah/TMPlayer",
+      "description": "Unofficial open source Telegram video player for Android TV, phones, Windows, macOS and Linux that streams the videos in your own chats while they download.",
+      "category": [
+        "android"
+      ]
+    },
+    {
+      "title": "OpenSubs",
+      "homepage": "https://github.com/open-subs/opensubs",
+      "description": "Browser-based subtitle generator that runs Whisper locally and exports SRT, VTT or ASS without uploading the video.",
+      "category": [
+        "subtitles-captions"
+      ]
+    },
+    {
+      "title": "DemoForge",
+      "homepage": "https://github.com/DixitRam/Demo-Forge",
+      "description": "An open source tool that records narrated product demo videos from a Playwright script, with auto-zoom on every click, a drawn cursor and a browser editor. Re-running the script regenerates the video after UI changes.",
+      "category": [
+        "media-tools"
+      ]
+    },
+    {
+      "title": "Vodlix",
+      "homepage": "https://www.vodlix.com",
+      "description": "White-label OTT platform for launching branded video streaming services, with VOD and live TV, SVOD/AVOD/TVOD monetization, and apps for web, mobile and Smart TVs.",
+      "category": [
+        "streaming-servers"
+      ]
+    },
+    {
+      "title": "FlowPick M3U8 Playlist Analyzer",
+      "homepage": "https://flowpick.net/tools/m3u8-playlist-analyzer",
+      "description": "Inspect HLS playlists in the browser, including variants, tracks, segments, codecs and encryption metadata.",
+      "category": [
+        "hls"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
