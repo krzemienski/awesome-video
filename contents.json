@@ -366,6 +366,19 @@
   ],
   "projects": [
     {
+      "title": "JLD: Perceptual Distance Through A Jacobian Lens",
+      "description": "Research paper introducing a full-reference perceptual distance from a frozen vision encoder, with image-quality benchmarks and a video extension.",
+      "homepage": "https://arxiv.org/abs/2610.05967",
+      "category": "quality-testing",
+      "tags": [
+        "full-reference",
+        "perceptual-quality",
+        "video-quality",
+        "image-quality",
+        "research"
+      ]
+    },
+    {
       "title": "MPEG Standards Documentation",
       "description": "The official repository of MPEG standards, providing comprehensive documentation on various media coding standards, including MPEG-1, MPEG-2, MPEG-4, and the latest MPEG-I. This resource is essential for developers seeking in-depth understanding and implementation details of MPEG standards.",
       "homepage": "https://www.mpeg.org/standards/",
@@ -10199,7 +10212,7 @@
     {
       "title": "Brightcove Video Cloud",
       "description": "Brightcove Video Cloud is a comprehensive online video platform offering APIs and SDKs for developers to integrate video ingestion, transcoding, content management, and delivery into their applications. It supports live streaming, interactive video, monetization, DRM, and analytics, enabling developers to build robust video solutions.",
-      "homepage": "https://dev.web-origin.brightcove.com/en/online-video-platform/platform-and-apis",
+      "homepage": "https://apis.support.brightcove.com/getting-started/getting-started-brightcove-apis.html",
       "category": [
         "infrastructure-delivery"
       ],
@@ -13663,6 +13676,21 @@
         "metrics",
         "analysis",
         "video-quality"
+      ]
+    },
+    {
+      "title": "jev-subtitle-translator",
+      "description": "Open-source SRT subtitle translator using structured LLM output (OpenRouter); preserves every cue and timestamp, retries missing lines, and runs automatic translation QC.",
+      "homepage": "https://github.com/GeekLinkDev/jev-subtitle-translator",
+      "category": [
+        "subtitles-captions"
+      ],
+      "tags": [
+        "subtitles",
+        "SRT",
+        "translation",
+        "LLM",
+        "python"
       ]
     },
     {
@@ -25916,7 +25944,7 @@
     },
     {
       "title": "OpenPlayerJS",
-      "homepage": "https://openplayerjs.io/",
+      "homepage": "https://www.openplayerjs.com/",
       "description": "A lightweight open source video and audio player for the web. OpenPlayerJS supports modern streaming formats (HLS via hls.js, DASH via dash.js) and provides a clean UI that is easily customizable, aiming to be an easy-to-integrate solution.",
       "tags": [
         "HTML5",
@@ -26220,6 +26248,22 @@
         "streaming",
         "JavaScript",
         "library"
+      ],
+      "category": [
+        "hls"
+      ]
+    },
+    {
+      "title": "m3u8-doctor",
+      "homepage": "https://github.com/romainGouraud/m3u8-doctor",
+      "description": "A CLI and JavaScript library that explains an HLS stream in plain words: separate audio renditions, the real tracks read from the first segment, AES-128 key check, DRM detection, live or VOD, and the matching ffmpeg command.",
+      "tags": [
+        "m3u8",
+        "HLS",
+        "ffmpeg",
+        "cli",
+        "debugging",
+        "JavaScript"
       ],
       "category": [
         "hls"
@@ -27225,6 +27269,20 @@
         "open source",
         "multi-track",
         "gpu acceleration",
+        "cross-platform"
+      ],
+      "category": [
+        "encoding-tools"
+      ]
+    },
+    {
+      "title": "AgentShot",
+      "homepage": "https://github.com/hormuz-labs/agentshot",
+      "description": "An open-source AI video editor for macOS, Windows and Linux. Describe the edit in plain language and point at a frame when something is off; it edits locally and shows a before/after for every change.",
+      "tags": [
+        "video editor",
+        "open source",
+        "ai",
         "cross-platform"
       ],
       "category": [
@@ -30069,6 +30127,19 @@
       ]
     },
     {
+      "title": "icey",
+      "homepage": "https://github.com/auscaster/icey",
+      "description": "C++20 media toolkit for FFmpeg pipelines, WebRTC transport, signalling, and TURN relay.",
+      "category": "infrastructure-delivery",
+      "tags": [
+        "C++",
+        "FFmpeg",
+        "WebRTC",
+        "signalling",
+        "TURN"
+      ]
+    },
+    {
       "title": "Medooze Media Server",
       "homepage": "https://github.com/medooze/media-server",
       "description": "An open source SFU (Selective Forwarding Unit) and MCU for WebRTC that routes and processes real-time video streams, supporting low-latency streaming and conferencing.",
@@ -30840,6 +30911,220 @@
       "description": "Curated list of renderers, agent skills, MCP servers, pipelines, and research for producing video from code written or directed by AI agents.",
       "category": [
         "learning-resources"
+      ]
+    },
+    {
+      "title": "streamtop",
+      "homepage": "https://github.com/Jorji49/streamtop",
+      "description": "Terminal monitor for live HLS, DASH, and IPTV streams with segment wire probes, TR 101 290 checks, SCTE-35 markers, and Prometheus metrics.",
+      "category": [
+        "quality-testing"
+      ],
+      "tags": [
+        "HLS",
+        "DASH",
+        "stream monitoring",
+        "cli",
+        "rust"
+      ]
+    },
+    {
+      "title": "Keep iPhone HDR when cutting and joining videos with ffmpeg",
+      "homepage": "https://tennis-evolution.pages.dev/guides/ffmpeg-iphone-hdr-hlg/",
+      "description": "Why iPhone HEVC 10-bit HLG footage turns grey after an ffmpeg re-encode, and the flags that keep it HDR: colour tags, pix_fmt, hvc1, rotation, the spatial-audio track and Dolby Vision profile 8.4.",
+      "category": [
+        "hevc"
+      ],
+      "tags": [
+        "ffmpeg",
+        "hdr",
+        "hlg",
+        "iphone",
+        "tutorial"
+      ]
+    },
+    {
+      "title": "charliewwdev/OpenMontage",
+      "description": "Self-hosted AI short-drama workstation: script, characters, storyboard, edge-tts voice and FFmpeg edit, deployed with Docker Compose (AGPL-3.0).",
+      "homepage": "https://github.com/charliewwdev/OpenMontage",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "ai video",
+        "ffmpeg",
+        "self-hosted",
+        "short drama",
+        "storyboard"
+      ]
+    },
+    {
+      "title": "halfsize",
+      "homepage": "https://github.com/YKLovePython/halfsize",
+      "description": "A Node.js command-line tool and offline web app that compresses a video to an exact target size, such as 20 MB for Discord or WeChat, and verifies the result with VMAF and SSIM.",
+      "category": [
+        "ffmpeg"
+      ],
+      "tags": [
+        "ffmpeg",
+        "video compression",
+        "target file size",
+        "vmaf",
+        "nodejs",
+        "cli"
+      ]
+    },
+    {
+      "title": "VideoJev",
+      "description": "Open video decision models for temporal grounding and multiple-choice question answering, with cached and joint inference to reuse visual computation.",
+      "homepage": "https://github.com/MCG-NJU/VideoJev",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video analysis",
+        "machine learning",
+        "video understanding",
+        "temporal grounding",
+        "question answering"
+      ]
+    },
+    {
+      "title": "OneStreamer",
+      "description": "Streaming-video LLM framework with timestamped hierarchical caption memory and learned response states for perception, historical QA and proactive responses.",
+      "homepage": "https://github.com/MCG-NJU/OneStreamer",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video analysis",
+        "machine learning",
+        "streaming video",
+        "memory",
+        "question answering"
+      ]
+    },
+    {
+      "title": "JoyAI-VL-Interaction",
+      "description": "Self-hosted real-time vision-language interaction stack with an 8B model that chooses silence, response or delegation and optional ASR, TTS and background-agent services.",
+      "homepage": "https://github.com/jd-opensource/JoyAI-VL-Interaction",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video analysis",
+        "machine learning",
+        "streaming video",
+        "vision-language interaction"
+      ]
+    },
+    {
+      "title": "TimeLens2",
+      "description": "Video temporal-grounding framework with public 2B, 4B and 8B models, SFT/GRPO training and benchmark evaluation for query-guided event localization.",
+      "homepage": "https://github.com/MCG-NJU/TimeLens2",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video analysis",
+        "machine learning",
+        "temporal grounding"
+      ]
+    },
+    {
+      "title": "VideoChat3",
+      "description": "4B video-language model with spatiotemporal I3D-ViT tokenization, training and evaluation code, and offline plus proactive online video-inference examples.",
+      "homepage": "https://github.com/MCG-NJU/VideoChat3",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video analysis",
+        "machine learning",
+        "video understanding",
+        "streaming video"
+      ]
+    },
+    {
+      "title": "Video-o3",
+      "description": "Long-video reasoning training and evaluation framework that interleaves clue seeking with inspection of relevant segments, with released SFT/RL checkpoints.",
+      "homepage": "https://github.com/MCG-NJU/Video-o3",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video analysis",
+        "machine learning",
+        "video reasoning",
+        "long video"
+      ]
+    },
+    {
+      "title": "MoG-VFI",
+      "description": "Optical-flow-guided generative video frame interpolation for real-world and animated scenes, with caption-conditioned inference and public real/animation checkpoints.",
+      "homepage": "https://github.com/MCG-NJU/MoG-VFI",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video processing",
+        "computer vision",
+        "machine learning",
+        "frame interpolation"
+      ]
+    },
+    {
+      "title": "ts_analyze",
+      "description": "Open-source command-line MPEG-TS analyzer that checks UDP/RTP streams (with SMPTE ST 2022-1 FEC and ST 2022-7) and TS files against ETSI TR 101 290, PCR accuracy and the T-STD buffer model, with text, XML and JSON reports and exit codes.",
+      "homepage": "https://github.com/perfect-soft/perfect-streamer-toolkit",
+      "category": [
+        "quality-testing"
+      ],
+      "tags": [
+        "MPEG-TS",
+        "TR 101 290",
+        "monitoring",
+        "IPTV"
+      ]
+    },
+    {
+      "title": "TMPlayer",
+      "homepage": "https://github.com/dracu-lah/TMPlayer",
+      "description": "Unofficial open source Telegram video player for Android TV, phones, Windows, macOS and Linux that streams the videos in your own chats while they download.",
+      "category": [
+        "android"
+      ]
+    },
+    {
+      "title": "OpenSubs",
+      "homepage": "https://github.com/open-subs/opensubs",
+      "description": "Browser-based subtitle generator that runs Whisper locally and exports SRT, VTT or ASS without uploading the video.",
+      "category": [
+        "subtitles-captions"
+      ]
+    },
+    {
+      "title": "DemoForge",
+      "homepage": "https://github.com/DixitRam/Demo-Forge",
+      "description": "An open source tool that records narrated product demo videos from a Playwright script, with auto-zoom on every click, a drawn cursor and a browser editor. Re-running the script regenerates the video after UI changes.",
+      "category": [
+        "media-tools"
+      ]
+    },
+    {
+      "title": "Vodlix",
+      "homepage": "https://www.vodlix.com",
+      "description": "White-label OTT platform for launching branded video streaming services, with VOD and live TV, SVOD/AVOD/TVOD monetization, and apps for web, mobile and Smart TVs.",
+      "category": [
+        "streaming-servers"
+      ]
+    },
+    {
+      "title": "FlowPick M3U8 Playlist Analyzer",
+      "homepage": "https://flowpick.net/tools/m3u8-playlist-analyzer",
+      "description": "Inspect HLS playlists in the browser, including variants, tracks, segments, codecs and encryption metadata.",
+      "category": [
+        "hls"
       ]
     }
   ],
