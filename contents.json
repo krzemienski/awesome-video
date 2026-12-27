@@ -896,21 +896,6 @@
       ]
     },
     {
-      "title": "Popcorn.js",
-      "description": "An open-source JavaScript library for HTML5 media developers. It uses native HTMLMediaElement properties, methods, and events, normalizing them into an API and providing a plugin system. Popcorn.js supports playing non-native media through wrappers and is part of a Mozilla program to promote web video creation via open standards.",
-      "homepage": "http://popcornjs.org/",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "HTML5",
-        "JavaScript",
-        "media library",
-        "open-source",
-        "plugins"
-      ]
-    },
-    {
       "title": "api.video Player SDKs",
       "description": "api.video offers a suite of player SDKs designed for seamless integration of video playback into mobile applications. These SDKs support both VOD and live streaming, provide customizable UI elements, and handle adaptive bitrate streaming to ensure optimal playback quality across various network conditions. They are available for platforms including Flutter, React Native, Android, and iOS.",
       "homepage": "https://api.video/catalog/player-sdk/",
@@ -968,21 +953,6 @@
         "hardware",
         "FOSDEM",
         "video technology"
-      ]
-    },
-    {
-      "title": "Emby",
-      "description": "A media server designed to organize, play, and stream audio and video to a variety of devices. Emby uses a client-server model, with Emby Server available for multiple operating systems and clients for platforms including mobile devices, streaming devices, smart TVs, and gaming consoles. It offers features like live TV, DVR, and cloud sync.",
-      "homepage": "https://emby.media/",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "media server",
-        "streaming",
-        "cross-platform",
-        "live TV",
-        "DVR"
       ]
     },
     {
@@ -1210,21 +1180,6 @@
         "iOS",
         "Android",
         "interactive"
-      ]
-    },
-    {
-      "title": "Muvi Live Streaming SDK",
-      "description": "Muvi offers a live streaming SDK that allows developers to build live streaming applications for web and mobile platforms. It supports HLS and RTMP feeds, provides options for recording live streams, and includes security features like screen recording protection and geo-blocking.",
-      "homepage": "https://www.muvi.com/live/",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "live streaming",
-        "SDK",
-        "HLS",
-        "RTMP",
-        "security"
       ]
     },
     {
@@ -1616,36 +1571,6 @@
       ]
     },
     {
-      "title": "XOS Media Player",
-      "description": "XOS Media Player is an open-source media player designed for displaying fleets of video. It is a Python wrapper around VLC that fetches content and reports playback status to a message broker over the network. Delivered as a Docker image, it is designed to be deployed on a fleet of Raspberry Pi 4s and x86 machines, ensuring scalability and robustness.",
-      "homepage": "https://labs.acmi.net.au/our-open-source-media-player-for-displaying-fleets-of-video-8d518c0c97dc",
-      "category": [
-        "players-clients--embedded-players"
-      ],
-      "tags": [
-        "media player",
-        "open-source",
-        "VLC",
-        "Docker",
-        "Raspberry Pi"
-      ]
-    },
-    {
-      "title": "Sendbird Live SDKs",
-      "description": "Sendbird offers live video SDKs for iOS, Android, and JavaScript, enabling developers to host custom private video streaming events within their applications. These SDKs support features like live video streaming, public chat, and moderation, providing a comprehensive solution for engaging and monetizing audiences directly within your app.",
-      "homepage": "https://sendbird.com/products/live-streaming/sdk",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "live streaming",
-        "video SDK",
-        "iOS",
-        "Android",
-        "JavaScript"
-      ]
-    },
-    {
       "title": "Aniview Mobile Video Player SDKs",
       "description": "Aniview provides native video player SDKs for Android and iOS, allowing developers to integrate high-quality video playback with support for VAST and VPAID ads. The SDKs offer features like pre-roll, mid-roll, and post-roll ad slots, customizable player interfaces, and support for various streaming protocols, enhancing the video experience in mobile applications.",
       "homepage": "https://aniview.com/mobile-sdk/",
@@ -1676,21 +1601,6 @@
       ]
     },
     {
-      "title": "Daily Video SDKs",
-      "description": "Daily provides cross-platform video SDKs for real-time video, live streaming, and recording. With support for JavaScript, React Native, iOS, Android, Python, and Flutter, developers can build scalable and flexible video applications with features like adaptive video codecs, RTMP, media ingest, and real-time transcription.",
-      "homepage": "https://www.daily.co/products/video-sdk/",
-      "category": [
-        "players-clients--frameworks-ui-components"
-      ],
-      "tags": [
-        "video SDK",
-        "real-time video",
-        "live streaming",
-        "cross-platform",
-        "recording"
-      ]
-    },
-    {
       "title": "Muvi Live SDK",
       "description": "Muvi Live SDK enables developers to add live streaming capabilities to existing iOS and Android applications with minimal coding. It offers features like adaptive bitrate streaming, DRM support, and customizable subtitles, providing a comprehensive solution for seamless live video integration.",
       "homepage": "https://www.muvi.com/live/features/live-sdk/",
@@ -1703,51 +1613,6 @@
         "iOS",
         "Android",
         "adaptive bitrate"
-      ]
-    },
-    {
-      "title": "FPGAmp",
-      "description": "FPGAmp is a 720p FPGA-based media player capable of playing Motion JPEG encoded video over HDMI or VGA on commonly available FPGA boards. It features hardware-accelerated JPEG decoding, SD/MMC card interface with FAT16/32 support, MP3 playback, JPEG stills display, and IR remote control. The project serves as an interesting test case for various open-source digital IPs, including a RISC-V CPU and audio/video controllers.",
-      "homepage": "https://github.com/ultraembedded/FPGAmp",
-      "category": [
-        "players-clients--hardware-players"
-      ],
-      "tags": [
-        "FPGA",
-        "media player",
-        "hardware acceleration",
-        "RISC-V",
-        "open-source"
-      ]
-    },
-    {
-      "title": "FPGA-Video-Player",
-      "description": "A fork of the FPGAmp project, offering similar capabilities as a 720p FPGA-based media player. It supports Motion JPEG encoded video playback over HDMI or VGA, hardware-accelerated JPEG decoding, SD/MMC card interface with FAT16/32 support, MP3 playback, JPEG stills display, and IR remote control. The project is designed for use with Digilent Arty A7 and associated peripherals.",
-      "homepage": "https://github.com/sicajc/FPGA-Video-Player",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "FPGA",
-        "media player",
-        "hardware acceleration",
-        "RISC-V",
-        "open-source"
-      ]
-    },
-    {
-      "title": "Hardware Video Streaming",
-      "description": "Hardware Video Streaming is a meta repository encompassing several projects focused on hardware-accelerated video encoding and streaming. It includes components like HVE (Hardware Video Encoder), MLSP (Minimal Latency Streaming Protocol), NHVD (Network Hardware Video Decoder), and NHVE (Network Hardware Video Encoder). These tools facilitate efficient video streaming with low latency, leveraging hardware acceleration for improved performance.",
-      "homepage": "https://github.com/bmegli/hardware-video-streaming",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "hardware video streaming",
-        "video encoding",
-        "low latency",
-        "hardware acceleration",
-        "open-source"
       ]
     },
     {
@@ -1958,21 +1823,6 @@
         "open-source",
         "customizable",
         "alternative"
-      ]
-    },
-    {
-      "title": "MiSTer FPGA",
-      "description": "MiSTer FPGA is an open-source project that aims to recreate various classic computers, game consoles, and arcade machines using modern FPGA-based hardware. It allows software and video game images to run as they would on original hardware, using peripherals such as mice, keyboards, joysticks, and other game controllers. MiSTer provides a versatile platform for enthusiasts interested in retro computing and gaming.",
-      "homepage": "https://github.com/MiSTer-devel/Main_MiSTer",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "FPGA",
-        "retro gaming",
-        "open source",
-        "hardware emulation",
-        "classic computers"
       ]
     },
     {
@@ -2767,21 +2617,6 @@
       ]
     },
     {
-      "title": "Stream Video & Audio SDKs",
-      "description": "Stream provides Video & Audio SDKs that enable developers to implement in-app calling and streaming experiences. Supporting platforms like React, iOS, Android, Flutter, and more, these SDKs facilitate the creation of applications similar to Zoom, Messenger, or Twitch.",
-      "homepage": "https://getstream.io/video/sdk/",
-      "category": [
-        "players-clients--frameworks-ui-components"
-      ],
-      "tags": [
-        "video SDK",
-        "audio SDK",
-        "in-app calling",
-        "live streaming",
-        "cross-platform"
-      ]
-    },
-    {
       "title": "OBS Studio SRT Support",
       "description": "OBS Studio, a popular open-source software for video recording and live streaming, introduced support for SRT output starting from version 25.0. This integration allows users to leverage the benefits of SRT, such as low latency and secure streaming, directly within OBS Studio. The SRT CookBook provides detailed guidance on configuring and using SRT with OBS Studio.",
       "homepage": "https://srtlab.github.io/srt-cookbook/apps/obs-studio.html",
@@ -2989,21 +2824,6 @@
       ]
     },
     {
-      "title": "Kaltura Mobile Video Player SDKs",
-      "description": "Kaltura offers Mobile Video Player SDKs for iOS and Android, enabling developers to embed the Kaltura Video Player into native applications. These SDKs support features like DRM, IMA (DFP), Chromecast, AirPlay, offline mode (including DRM), and Picture-in-Picture (PIP). The architecture allows seamless integration across platforms, providing a consistent user experience.",
-      "homepage": "https://github.com/kaltura/DeveloperPortalDocs/blob/master/documentation/Mobile-Video-Player-SDKs/IntroductionV2.md",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "Kaltura",
-        "mobile SDK",
-        "video player",
-        "iOS",
-        "Android"
-      ]
-    },
-    {
       "title": "OvenPlayer",
       "description": "A JavaScript-based player that supports Low-Latency HLS (LLHLS) and WebRTC playback. Designed for integration with OvenMediaEngine, it offers sub-second latency streaming, making it ideal for applications requiring real-time video delivery.",
       "homepage": "https://github.com/airensoft/ovenplayer",
@@ -3119,51 +2939,6 @@
         "adaptive bitrate",
         "video analytics",
         "scalable infrastructure"
-      ]
-    },
-    {
-      "title": "Rise Vision Media Player Hardware as a Service",
-      "description": "Rise Vision offers a Media Player Hardware as a Service solution that simplifies digital signage by providing managed hardware with regular upgrades and support. This service ensures high performance for demanding schedules and reduces upfront costs by combining software and hardware into scalable subscriptions. It's designed for organizations seeking a hassle-free digital signage experience with predictable budgeting.",
-      "homepage": "https://www.risevision.com/rise-vision-media-player-hardware-as-a-service",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "digital signage",
-        "media player",
-        "hardware as a service",
-        "managed service",
-        "subscription"
-      ]
-    },
-    {
-      "title": "Panopto Certified Video Capture Appliances",
-      "description": "Panopto offers certified video capture appliances that seamlessly integrate with their video platform, providing a comprehensive solution for recording and streaming. These appliances are designed for high-quality video capture and are suitable for various applications, including education and corporate communications. Panopto's hardware solutions ensure reliability and ease of use for content creators.",
-      "homepage": "https://www.panopto.com/features/video-recording/video-capture-hardware/",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "video capture",
-        "streaming",
-        "certified appliances",
-        "education",
-        "corporate communications"
-      ]
-    },
-    {
-      "title": "ComQi Digital Display Players",
-      "description": "ComQi provides a range of digital media players, including the EMP-200, EMP-300, EMP-500, and OPS 400, designed for various content playback needs. These players support resolutions up to 4K and are suitable for applications ranging from simple multi-zone layouts to complex HTML5 applications and interactive touch screen content. ComQi's solutions cater to diverse digital signage requirements.",
-      "homepage": "https://comqi.com/display-hardware/",
-      "category": [
-        "players-clients--embedded-players"
-      ],
-      "tags": [
-        "digital media player",
-        "4K content",
-        "HTML5 applications",
-        "interactive content",
-        "digital signage"
       ]
     },
     {
@@ -3526,21 +3301,6 @@
       ]
     },
     {
-      "title": "mpv",
-      "description": "mpv is a free, open-source, and cross-platform media player that supports a wide variety of media file formats, audio and video codecs, and subtitle types. Designed for the command line, it offers powerful scripting capabilities for extensive customization. mpv provides high-quality video output with support for OpenGL, Vulkan, and D3D11, and leverages hardware decoding APIs for efficient playback.",
-      "homepage": "https://mpv.io/",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "media player",
-        "open-source",
-        "cross-platform",
-        "command-line",
-        "customizable"
-      ]
-    },
-    {
       "title": "Videoplayer by JingOS",
       "description": "Videoplayer is an open-source video player built with Qt/QML on top of libmpv, developed by the JingOS team. It offers features like double-finger sliding to adjust volume and brightness, automatic playback suspension when switching to the background, and a brand-new UI/UE with JingOS-style design. The player supports keyboard, touchpad, mouse, and screen touch inputs, providing a versatile user experience.",
       "homepage": "https://github.com/JingOS-team/videoplayer",
@@ -3688,21 +3448,6 @@
         "video streaming",
         "low latency",
         "protocol"
-      ]
-    },
-    {
-      "title": "Sendbird Live",
-      "description": "APIs and SDKs for building engaging live streaming experiences in web and mobile applications. It provides features like real-time chat, interactive live video, and scalable infrastructure, enabling developers to create interactive live streaming platforms with ease.",
-      "homepage": "https://www.tribuneindia.com/news/impact-feature/top-10-live-streaming-apis-sdks-for-mobile-and-web-apps-590709",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "live streaming",
-        "real-time chat",
-        "interactive video",
-        "API",
-        "SDK"
       ]
     },
     {
@@ -3975,21 +3720,6 @@
       ]
     },
     {
-      "title": "Shaka Player Embedded",
-      "description": "Shaka Player Embedded is a C++ framework that integrates Shaka Player, Google's open-source DASH and HLS player, into native applications. It enables developers to incorporate adaptive streaming capabilities into their applications, supporting various streaming protocols and DRM systems.",
-      "homepage": "https://github.com/shaka-project/shaka-player-embedded",
-      "category": [
-        "players-clients--embedded-players"
-      ],
-      "tags": [
-        "C++",
-        "adaptive streaming",
-        "DASH",
-        "HLS",
-        "DRM"
-      ]
-    },
-    {
       "title": "React Native Media Console",
       "description": "React Native Media Console is a video player component for React Native, built with TypeScript. It provides customizable controls and supports various video formats, offering a flexible solution for integrating media playback into React Native applications.",
       "homepage": "https://github.com/lunatiquecoder/react-native-media-console",
@@ -4017,36 +3747,6 @@
         "Linode",
         "video streaming",
         "tutorial"
-      ]
-    },
-    {
-      "title": "OpenMAX",
-      "description": "A non-proprietary, cross-platform set of C-language programming interfaces that provide abstractions for routines useful in processing audio, video, and still images. OpenMAX is designed for low power and embedded system devices, facilitating efficient multimedia data processing. It offers three layers of interfaces: application layer (AL), integration layer (IL), and development layer (DL), catering to various aspects of media processing.",
-      "homepage": "https://www.khronos.org/openmax/",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "API",
-        "multimedia",
-        "cross-platform",
-        "embedded systems",
-        "Khronos Group"
-      ]
-    },
-    {
-      "title": "FVV Live",
-      "description": "A real-time free-viewpoint video system designed for low-cost and real-time operation using consumer electronics hardware. FVV Live enables high-quality free-viewpoint video using consumer-grade cameras and hardware, making it suitable for immersive event broadcasting or videoconferencing. The system supports an arbitrary number of cameras and capture servers, offering low motion-to-photon and end-to-end delays for seamless free-viewpoint navigation.",
-      "homepage": "https://arxiv.org/abs/2007.00558",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "free-viewpoint video",
-        "real-time",
-        "consumer hardware",
-        "immersive broadcasting",
-        "videoconferencing"
       ]
     },
     {
@@ -4107,21 +3807,6 @@
         "video streaming",
         "protocol",
         "Haivision"
-      ]
-    },
-    {
-      "title": "Bitmovin Video Player SDKs",
-      "description": "Bitmovin provides video player SDKs designed for flawless playback across a wide range of devices. Their SDKs support platforms such as HTML5, Android, iOS, Smart TVs, Roku, gaming consoles, React Native, and Flutter, ensuring high-quality streaming experiences with features like adaptive streaming, DRM, and low latency.",
-      "homepage": "https://bitmovin.com/video-player/",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "video player SDK",
-        "adaptive streaming",
-        "cross-platform",
-        "DRM",
-        "low latency"
       ]
     },
     {
@@ -4200,21 +3885,6 @@
       ]
     },
     {
-      "title": "Clapper",
-      "description": "Clapper is a media player designed for GNOME that utilizes GStreamer for media playback. It supports hardware-accelerated video playback, providing smoother performance and improved efficiency on compatible hardware. Clapper offers a simple and modern user interface, making it a suitable choice for users seeking a native GNOME media player.",
-      "homepage": "https://github.com/Rafostar/clapper",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "GNOME",
-        "media player",
-        "GStreamer",
-        "hardware acceleration",
-        "Linux"
-      ]
-    },
-    {
       "title": "IVB - Interactive Video Builder",
       "description": "IVB is an open-source interactive video builder that supports learning analytics. It allows educators and developers to create interactive video-based learning environments using open-source technologies. IVB integrates with MediaElement, an open-source HTML5 video player, to provide a seamless video playback experience.",
       "homepage": "https://github.com/kleftodimos/IVB-An-interactive-video-builder-that-supports-learning-analytics",
@@ -4242,21 +3912,6 @@
         "Live Streaming",
         "Video Calling",
         "Agora"
-      ]
-    },
-    {
-      "title": "Video SDK Live",
-      "description": "Video SDK Live offers tools to help companies create collaborative products with capabilities like live audio/video, cloud recordings, RTMP/HLS streaming, and interaction APIs. Their GitHub repository provides various SDKs and sample projects for platforms including Android, iOS, React, and Flutter.",
-      "homepage": "https://github.com/videosdk-live",
-      "category": [
-        "players-clients--frameworks-ui-components"
-      ],
-      "tags": [
-        "Video SDK",
-        "Live Streaming",
-        "Video Conferencing",
-        "Cross-Platform",
-        "WebRTC"
       ]
     },
     {
@@ -4302,21 +3957,6 @@
         "camcorders",
         "video capture",
         "community forum"
-      ]
-    },
-    {
-      "title": "MPV Media Player",
-      "description": "A free, open-source, and cross-platform media player designed for the command line. MPV supports a wide variety of media file formats, audio and video codecs, and subtitle types. It offers powerful scripting capabilities for extensive customization, high-quality video output with support for OpenGL, Vulkan, and D3D11, and GPU video decoding across platforms.",
-      "homepage": "https://www.opensourcealternative.to/project/mpv",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "media player",
-        "open-source",
-        "cross-platform",
-        "video playback",
-        "customization"
       ]
     },
     {
@@ -5412,36 +5052,6 @@
       ]
     },
     {
-      "title": "Video SDK",
-      "description": "Video SDK provides real-time video, chat, and audio calling capabilities for web and mobile apps. It offers pre-built integrations and customization options, supporting platforms like JavaScript, React JS, React Native, Android, Flutter, and iOS.",
-      "homepage": "https://www.videosdk.live/",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "video calling",
-        "SDK",
-        "real-time communication",
-        "mobile",
-        "web"
-      ]
-    },
-    {
-      "title": "Mux Video API",
-      "description": "Mux offers a developer-friendly streaming infrastructure with APIs for live and on-demand video. It provides adaptive bitrate streaming, real-time video performance analytics, and scalable infrastructure, suitable for integrating video streaming into mobile applications.",
-      "homepage": "https://www.mux.com/",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "video streaming",
-        "API",
-        "adaptive bitrate",
-        "analytics",
-        "mobile"
-      ]
-    },
-    {
       "title": "Aniview Android Video Player SDK",
       "description": "Aniview's Android Video Player SDK allows developers to integrate video experiences into Android apps, supporting multiple protocols like HLS and MPEG-DASH. It offers features such as subtitle support, customizable player UI, and monetization options through video ads, including support for VAST, VPAID, and VMAP standards.",
       "homepage": "https://aniview.com/mobile-sdk/android-sdk/",
@@ -5514,21 +5124,6 @@
         "real-time processing",
         "VP8",
         "video display"
-      ]
-    },
-    {
-      "title": "GetStream JavaScript Video SDK",
-      "description": "The GetStream JavaScript Video SDK offers a comprehensive solution for integrating video streaming capabilities into web applications. It includes a low-level client for managing call lifecycles, React utilities and hooks for state management, and sample applications to demonstrate platform capabilities, facilitating the development of robust video streaming features.",
-      "homepage": "https://github.com/GetStream/stream-video-js",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "video SDK",
-        "JavaScript",
-        "React",
-        "video streaming",
-        "client"
       ]
     },
     {
@@ -5634,21 +5229,6 @@
         "digital preservation",
         "technical documents",
         "collaborative"
-      ]
-    },
-    {
-      "title": "Vonage Video API (formerly TokBox OpenTok)",
-      "description": "Vonage Video API allows developers to create custom video experiences on any device, including mobile, web, or desktop. Built on WebRTC industry standards, it supports features like group chat, video stream customization, and encrypted recordings.",
-      "homepage": "https://www.vonage.com/communications-apis/video/",
-      "category": [
-        "players-clients"
-      ],
-      "tags": [
-        "video API",
-        "WebRTC",
-        "SDK",
-        "mobile",
-        "Vonage"
       ]
     },
     {
@@ -6042,21 +5622,6 @@
       ]
     },
     {
-      "title": "vPlayer",
-      "description": "vPlayer is an open-source, smartwatch-sized 1.69\" touchscreen device powered by the ESP32-S3. It offers continuous video playback from an SD card, live camera monitoring, and IoT project capabilities. With WiFi, Bluetooth, USB-C, and an SD card slot, it's a versatile tool for various applications.",
-      "homepage": "https://circuitdigest.com/news/vplayer-an-opensource-video-player-that-more-than-just-a-screen",
-      "category": [
-        "players-clients--embedded-players"
-      ],
-      "tags": [
-        "open-source",
-        "video player",
-        "ESP32",
-        "IoT",
-        "touchscreen"
-      ]
-    },
-    {
       "title": "Intel Cloud Streaming",
       "description": "A comprehensive suite of software, drivers, and utilities to set up streaming and video encoding services in the cloud. It enables remote access to Android and Windows cloud instances, providing tools for screen capture, encoding, and streaming.",
       "homepage": "https://github.com/intel/cloud-streaming",
@@ -6334,20 +5899,6 @@
     },
     {
       "category": [
-        "players-clients--hardware-players"
-      ],
-      "description": "Simplified media playback for bigscreen devices.",
-      "homepage": "https://github.com/bbc/bigscreen-player",
-      "title": "bbc/bigscreen-player",
-      "tags": [
-        "bigscreen",
-        "media playback",
-        "device-specific",
-        "hardware player"
-      ]
-    },
-    {
-      "category": [
         "players-clients--mobile-web-players--web-players"
       ],
       "description": "Javascript library which implements a video comparator component: two overlaped and synchronized video players each one playing an independent source. - epiclabs-io/epic-video-comparator",
@@ -6375,20 +5926,6 @@
         "streaming",
         "MPEG-DASH",
         "HLS"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "description": "🎥 Command line video player.",
-      "homepage": "https://github.com/mpv-player/mpv",
-      "title": "mpv-player/mpv",
-      "tags": [
-        "video player",
-        "command-line",
-        "open source",
-        "media playback"
       ]
     },
     {
@@ -6437,51 +5974,6 @@
     },
     {
       "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/anachirino/bifserver",
-      "description": "Server which creates and serves up BIF files for Roku players - anachirino/bifserver",
-      "title": "anachirino/bifserver",
-      "tags": [
-        "roku",
-        "server",
-        "bif",
-        "video-metadata",
-        "streaming-support"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/briandunnington/Redoku",
-      "description": "Redux for Roku.",
-      "title": "briandunnington/Redoku",
-      "tags": [
-        "roku",
-        "development",
-        "redux",
-        "streaming",
-        "hardware-player"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/briandunnington/Roact",
-      "description": "React for Roku",
-      "title": "briandunnington/Roact",
-      "tags": [
-        "roku",
-        "framework",
-        "development",
-        "javascript",
-        "streaming"
-      ]
-    },
-    {
-      "category": [
         "players-clients--mobile-web-players--ios-tvos"
       ],
       "homepage": "https://github.com/BrikerMan/BMPlayer",
@@ -6493,36 +5985,6 @@
         "avplayer",
         "mobile",
         "subtitles"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/CCecilia/roku-suite-desktop",
-      "description": "Tool suite for Roku channel development.",
-      "title": "CCecilia/roku-suite-desktop",
-      "tags": [
-        "roku",
-        "channel development",
-        "streaming",
-        "desktop tool",
-        "sdk"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/chrishoffman/brightscript-json",
-      "description": "JSON parser for Roku's proprietary Brightscript language - chrishoffman/brightscript-json",
-      "title": "chrishoffman/brightscript-json",
-      "tags": [
-        "roku",
-        "json",
-        "parsing",
-        "brightscript",
-        "development"
       ]
     },
     {
@@ -6572,21 +6034,6 @@
     },
     {
       "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/dphang/roku-lib",
-      "description": "Some useful Roku utilities.",
-      "title": "dphang/roku-lib",
-      "tags": [
-        "roku",
-        "hardware",
-        "utilities",
-        "streaming",
-        "sdk"
-      ]
-    },
-    {
-      "category": [
         "protocols-transport--adaptive-streaming--hls"
       ],
       "homepage": "https://github.com/epiclabs-io/hls-analyzer",
@@ -6598,21 +6045,6 @@
         "streaming",
         "protocol",
         "stream-analysis"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/exegersha/network-benchmark",
-      "description": "Proof of concept. Roku app implementing network layer using scene graph nodes. - exegersha/network-benchmark",
-      "title": "exegersha/network-benchmark",
-      "tags": [
-        "roku",
-        "network",
-        "scene graph",
-        "proof of concept",
-        "app development"
       ]
     },
     {
@@ -6643,51 +6075,6 @@
         "fragmented-mp4",
         "streaming",
         "video-delivery"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/gabek/Amplitude-Brightscript",
-      "description": "A Brightscript (Roku) library for submitting analytics to Amplitude - gabek/Amplitude-Brightscript",
-      "title": "gabek/Amplitude-Brightscript",
-      "tags": [
-        "roku",
-        "analytics",
-        "brightscript",
-        "sdk",
-        "platform-specific"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/gabek/SegmentIO-Brightscript",
-      "description": "A BrightScript interface to SegmentIO event tracking - gabek/SegmentIO-Brightscript",
-      "title": "gabek/SegmentIO-Brightscript",
-      "tags": [
-        "roku",
-        "brightscript",
-        "tracking",
-        "sdk",
-        "analytics"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/georgejecook/rooibos",
-      "description": "Simple, flexible, fun brightscript test framework for roku scenegraph apps.",
-      "title": "Rooibos (georgejecook)",
-      "tags": [
-        "roku",
-        "testing",
-        "framework",
-        "brightscript",
-        "scenegraph"
       ]
     },
     {
@@ -6736,20 +6123,6 @@
     },
     {
       "category": [
-        "players-clients--desktop-players"
-      ],
-      "homepage": "https://github.com/iina/iina",
-      "description": "The modern video player for macOS.",
-      "title": "iina/iina",
-      "tags": [
-        "macOS",
-        "video player",
-        "desktop application",
-        "media playback"
-      ]
-    },
-    {
-      "category": [
         "players-clients--mobile-web-players--ios-tvos"
       ],
       "homepage": "https://code.videolan.org/videolan/vlc-ios",
@@ -6761,50 +6134,6 @@
         "ios",
         "tvos",
         "open-source"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/juliomalves/roku-libs",
-      "description": "BrightScript Utility Libraries.",
-      "title": "juliomalves/roku-libs",
-      "tags": [
-        "roku",
-        "brightscript",
-        "utility",
-        "library",
-        "hardware-player"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/karimkawambwa/roku-framework-example",
-      "description": "This is a project to show how the boku-framework by Karim Kawambwa is used - karimkawambwa/roku-framework-example",
-      "title": "karimkawambwa/roku-framework-example",
-      "tags": [
-        "roku",
-        "framework",
-        "tutorial",
-        "hardware-player",
-        "example"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/karimkawambwa/roku-framework",
-      "description": "Roku app framework to make app creation easier and structured. Under construction - karimkawambwa/roku-framework",
-      "title": "karimkawambwa/roku-framework",
-      "tags": [
-        "roku",
-        "framework",
-        "app-development",
-        "streaming-platform"
       ]
     },
     {
@@ -6839,34 +6168,6 @@
     },
     {
       "category": [
-        "players-clients--desktop-players"
-      ],
-      "homepage": "https://github.com/lightspark/lightspark",
-      "description": "An open source flash player implementation.",
-      "title": "lightspark/lightspark",
-      "tags": [
-        "flash",
-        "player",
-        "open source",
-        "video playback"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/MediaBrowser/Emby.Roku",
-      "description": "Emby for Roku. ",
-      "title": "MediaBrowser/Emby.Roku",
-      "tags": [
-        "roku",
-        "media browser",
-        "streaming client",
-        "hardware player"
-      ]
-    },
-    {
-      "category": [
         "protocols-transport--adaptive-streaming--hls"
       ],
       "homepage": "https://github.com/mifi/hls-vod",
@@ -6878,21 +6179,6 @@
         "apple-devices",
         "web-streaming",
         "mobile-streaming"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/mrkjffrsn/RokuFramework",
-      "description": "An opensource Roku framework.",
-      "title": "mrkjffrsn/RokuFramework",
-      "tags": [
-        "roku",
-        "framework",
-        "streaming",
-        "sdk",
-        "open-source"
       ]
     },
     {
@@ -6989,110 +6275,6 @@
     },
     {
       "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/RokuCommunity/brighterscript-formatter",
-      "description": "A code formatter for BrighterScript (and BrightScript) - rokucommunity/brighterscript-formatter",
-      "title": "rokucommunity/brighterscript-formatter",
-      "tags": [
-        "roku",
-        "code-formatter",
-        "development-tool",
-        "brightscript"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/rokucommunity/vscode-brightscript-language",
-      "description": "A Visual Studio Code extension for Roku's BrightScript language - rokucommunity/vscode-brightscript-language",
-      "title": "rokucommunity/vscode-brightscript-language",
-      "tags": [
-        "roku",
-        "vscode",
-        "extension",
-        "brightscript",
-        "development",
-        "hardware-player"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/rokudev/RAF4RSG-sample",
-      "description": "sample demonstrating the Roku Advertising Framework in SceneGraph - rokudev/RAF4RSG-sample",
-      "title": "rokudev/RAF4RSG-sample",
-      "tags": [
-        "roku",
-        "advertising",
-        "scenegraph",
-        "sample",
-        "framework"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/rokudev/samples",
-      "description": "Collection of sample channels for side-loading on your Roku device - rokudev/samples",
-      "title": "rokudev/samples",
-      "tags": [
-        "roku",
-        "sample",
-        "channel",
-        "development",
-        "hardware-player"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/rokudev/SceneGraphDeveloperExtensions",
-      "description": "Contribute to rokudev/SceneGraphDeveloperExtensions development by creating an account on GitHub.",
-      "title": "rokudev/SceneGraphDeveloperExtensions",
-      "tags": [
-        "roku",
-        "scene graph",
-        "developer tools",
-        "hardware players"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/rokudev/unit-testing-framework",
-      "description": "Tool for automating and testing Roku channels.",
-      "title": "rokudev/unit-testing-framework",
-      "tags": [
-        "testing",
-        "automation",
-        "development",
-        "roku",
-        "unit-testing"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/rokudev/videoplayer-channel",
-      "description": "SceneGraph version of the SDK1 VideoPlayer Channel  - rokudev/videoplayer-channel",
-      "title": "rokudev/videoplayer-channel",
-      "tags": [
-        "roku",
-        "sdk",
-        "videoplayer",
-        "scenegraph",
-        "channel development"
-      ]
-    },
-    {
-      "category": [
         "protocols-transport--hls-tools"
       ],
       "homepage": "https://github.com/rounce/nginx-hls-module",
@@ -7125,50 +6307,6 @@
     },
     {
       "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/schtanislau/brightscript-state-machine",
-      "description": "State management for Roku channel.",
-      "title": "Brightscript State Machine",
-      "tags": [
-        "roku",
-        "state-machine",
-        "channel-development",
-        "brightscript"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/sjbarag/brs-testbed",
-      "description": "A simple, buildable Roku channel that executes arbitrary BrightScript files. - sjbarag/brs-testbed",
-      "title": "sjbarag/brs-testbed",
-      "tags": [
-        "roku",
-        "brightscript",
-        "development",
-        "testing",
-        "channel"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/T-Pham/RokuJSONHelperNode",
-      "description": "Roku SceneGraph JSON Helper.",
-      "title": "T-Pham/RokuJSONHelperNode",
-      "tags": [
-        "roku",
-        "sdk",
-        "json",
-        "scenegraph",
-        "helper"
-      ]
-    },
-    {
-      "category": [
         "protocols-transport--adaptive-streaming--hls"
       ],
       "homepage": "https://github.com/tjenkinson/mock-hls-server",
@@ -7196,21 +6334,6 @@
         "video-player",
         "mobile",
         "architecture"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/veeta-tv/jasmine-roku",
-      "description": "Example jasmine tests using node-roku-test for verifying Roku channel behavior - veeta-tv/jasmine-roku",
-      "title": "veeta-tv/jasmine-roku",
-      "tags": [
-        "roku",
-        "testing",
-        "jasmine",
-        "channel-development",
-        "automated-testing"
       ]
     },
     {
@@ -7260,20 +6383,6 @@
     },
     {
       "category": [
-        "players-clients--desktop-players"
-      ],
-      "homepage": "https://github.com/videolan/vlc",
-      "description": "VLC media player - All pull requests are ignored, please follow https://wiki.videolan.org/Sending_Patches_VLC/ - videolan/vlc",
-      "title": "videolan/vlc",
-      "tags": [
-        "media player",
-        "cross-platform",
-        "open-source",
-        "video playback"
-      ]
-    },
-    {
-      "category": [
         "players-clients--mobile-web-players--ios-tvos"
       ],
       "homepage": "https://github.com/vitoziv/VIMediaCache",
@@ -7285,21 +6394,6 @@
         "media-cache",
         "mobile-video",
         "caching"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/willowtreeapps/ukor",
-      "description": "A Roku build tool with support for build flavors.",
-      "title": "willowtreeapps/ukor",
-      "tags": [
-        "roku",
-        "build tool",
-        "development",
-        "streaming",
-        "hardware-player"
       ]
     },
     {
@@ -7345,21 +6439,6 @@
         "hls",
         "adaptive-streaming",
         "video-transport"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--hardware-players--roku"
-      ],
-      "homepage": "https://github.com/zype/zype-roku-scenegraph",
-      "description": "Contribute to zype/zype-roku-scenegraph development by creating an account on GitHub.",
-      "title": "zype/zype-roku-scenegraph",
-      "tags": [
-        "roku",
-        "scenegraph",
-        "video streaming",
-        "hardware player",
-        "sdk"
       ]
     },
     {
@@ -8137,20 +7216,6 @@
     },
     {
       "category": [
-        "players-clients--frameworks-ui-components"
-      ],
-      "homepage": "https://github.com/Eyevinn/channel-engine-multiview",
-      "description": "A multiview frontend for Eyevinn Channel Engine.",
-      "title": "Eyevinn/channel-engine-multiview",
-      "tags": [
-        "frontend",
-        "multiview",
-        "video player",
-        "channel engine"
-      ]
-    },
-    {
-      "category": [
         "protocols-transport--hls-manifest-parsers-generators"
       ],
       "homepage": "https://github.com/Eyevinn/vast-info",
@@ -8400,52 +7465,6 @@
         "video format",
         "interoperability",
         "technical specification"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "homepage": "https://github.com/ruffle-rs/ruffle",
-      "description": "A Flash Player emulator written in Rust.",
-      "title": "ruffle-rs/ruffle",
-      "tags": [
-        "emulator",
-        "player",
-        "legacy",
-        "rust",
-        "flash"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--frameworks-ui-components"
-      ],
-      "homepage": "https://github.com/videolan/LibVLCSharp",
-      "description": "Cross-platform .NET/Mono bindings for LibVLC",
-      "title": "videolan/libvlcsharp",
-      "tags": [
-        "cross-platform",
-        ".NET",
-        "player",
-        "library",
-        "binding",
-        "video playback"
-      ]
-    },
-    {
-      "category": [
-        "players-clients--frameworks-ui-components"
-      ],
-      "homepage": "https://github.com/adrg/libvlc-go",
-      "description": "Go bindings for libVLC and high-level media player interface.",
-      "title": "adrg/libvlc-go",
-      "tags": [
-        "go",
-        "libvlc",
-        "media-player",
-        "bindings",
-        "playback"
       ]
     },
     {
@@ -8902,21 +7921,6 @@
     },
     {
       "category": [
-        "players-clients--frameworks-ui-components"
-      ],
-      "homepage": "https://www.switch.tv/mediahq/universal-player/",
-      "title": "switch media universal player",
-      "description": "A tool or resource for frameworks-ui-components.",
-      "tags": [
-        "player",
-        "ui-component",
-        "universal",
-        "web",
-        "framework"
-      ]
-    },
-    {
-      "category": [
         "standards-industry--specs-standards--mpeg-forums"
       ],
       "title": "MPEG home page",
@@ -9289,21 +8293,6 @@
       ]
     },
     {
-      "description": "A video processing framework with simplicity in mind - vapoursynth/vapoursynth",
-      "title": "vapoursynth/vapoursynth",
-      "homepage": "https://github.com/vapoursynth/vapoursynth",
-      "category": [
-        "players-clients--frameworks-ui-components"
-      ],
-      "tags": [
-        "video processing",
-        "framework",
-        "encoding",
-        "video editing",
-        "post-processing"
-      ]
-    },
-    {
       "description": "The FFV1 lossless video codec specification. ",
       "title": "FFmpeg/FFV1",
       "homepage": "https://github.com/FFmpeg/FFV1",
@@ -9344,21 +8333,6 @@
         "platform development",
         "content strategy",
         "mobile video"
-      ]
-    },
-    {
-      "description": "Hardware Accelerated VP9 Player in macOS 11.0 Big Sur beta 4+ - rinsuki/HWAcceleratedVP9Player",
-      "title": "rinsuki/HWAcceleratedVP9Player",
-      "homepage": "https://github.com/rinsuki/HWAcceleratedVP9Player",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "macOS",
-        "VP9",
-        "hardware acceleration",
-        "video player",
-        "Big Sur"
       ]
     },
     {
@@ -9797,21 +8771,6 @@
       ]
     },
     {
-      "description": "Multi-format stream test tool for the browser. Brings convenience to verifying, inspecting, and troubleshooting adaptive streams and video files. A common interface on top of Shaka Player, HLS.js, and Rx-Player.",
-      "title": "Streamlab",
-      "homepage": "https://vimond.github.io/streamlab/",
-      "category": [
-        "players-clients--frameworks-ui-components"
-      ],
-      "tags": [
-        "web-players",
-        "testing",
-        "stream-verification",
-        "browser",
-        "adaptive-streaming"
-      ]
-    },
-    {
       "category": [
         "protocols-transport--adaptive-streaming--hls"
       ],
@@ -10157,21 +9116,6 @@
       ],
       "category": [
         "players-clients--mobile-web-players"
-      ]
-    },
-    {
-      "title": "Kodi",
-      "homepage": "https://kodi.tv/",
-      "description": "A free and open source media center software that plays videos, music, and more across multiple platforms (formerly XBMC).",
-      "tags": [
-        "media player",
-        "cross-platform",
-        "open source",
-        "video playback",
-        "media center"
-      ],
-      "category": [
-        "players-clients--desktop-players"
       ]
     },
     {
@@ -10527,21 +9471,6 @@
       ],
       "category": [
         "players-clients--web-players"
-      ]
-    },
-    {
-      "title": "Jitsi Meet",
-      "homepage": "https://jitsi.org/jitsi-meet/",
-      "description": "An open source video conferencing platform that you can self-host. Jitsi Meet supports multi-user video calls with screen sharing, encryption, and no account needed.",
-      "tags": [
-        "video conferencing",
-        "web player",
-        "open source",
-        "multi-user",
-        "screen sharing"
-      ],
-      "category": [
-        "players-clients"
       ]
     },
     {
@@ -10914,36 +9843,6 @@
       ]
     },
     {
-      "title": "Media Player Classic - Home Cinema (MPC-HC)",
-      "homepage": "https://github.com/clsid2/mpc-hc",
-      "description": "A lightweight, open source Windows media player modeled after the classic Windows Media Player 6.4. It supports a wide range of formats with GPU acceleration and subtitle support.",
-      "tags": [
-        "media player",
-        "windows",
-        "desktop player",
-        "open source",
-        "video playback"
-      ],
-      "category": [
-        "players-clients--desktop-players"
-      ]
-    },
-    {
-      "title": "Media Player Classic - Black Edition (MPC-BE)",
-      "homepage": "https://sourceforge.net/projects/mpcbe/",
-      "description": "A community fork of MPC-HC with additional features and improvements, offering enhanced audio/video playback and a dark-themed interface.",
-      "tags": [
-        "desktop player",
-        "media player",
-        "video playback",
-        "open source",
-        "community fork"
-      ],
-      "category": [
-        "players-clients--desktop-players"
-      ]
-    },
-    {
       "title": "Academy Color Encoding System (ACES)",
       "homepage": "https://acescentral.com/",
       "description": "A standardized color management and interchange system for motion pictures and television. ACES defines comprehensive workflows for color grading and consistent color reproduction across devices.",
@@ -11052,21 +9951,6 @@
       ]
     },
     {
-      "title": "FreeTube",
-      "homepage": "https://freetubeapp.io/",
-      "description": "A standalone YouTube client for Windows, macOS, and Linux that is open source and privacy-friendly. FreeTube lets users watch YouTube content without ads or tracking.",
-      "tags": [
-        "desktop",
-        "open-source",
-        "privacy",
-        "video-player",
-        "cross-platform"
-      ],
-      "category": [
-        "players-clients--desktop-players"
-      ]
-    },
-    {
       "title": "ijkplayer",
       "homepage": "https://github.com/bilibili/ijkplayer",
       "description": "An open source cross-platform media player library based on FFmpeg. ijkplayer is widely used on Android and iOS for its stable performance and was originally developed by Bilibili.",
@@ -11094,65 +9978,6 @@
         "network streaming",
         "open-source",
         "videolan"
-      ]
-    },
-    {
-      "title": "MPlayer",
-      "homepage": "http://www.mplayerhq.hu/",
-      "description": "One of the original open source media players for UNIX-like systems, known for its wide codec support and command-line interface. MPlayer can play virtually any format and was the basis for mpv and many other players.",
-      "tags": [
-        "open-source",
-        "media-player",
-        "unix",
-        "codec-support",
-        "command-line"
-      ],
-      "category": [
-        "players-clients--desktop-players"
-      ]
-    },
-    {
-      "title": "Kodi (XBMC)",
-      "homepage": "https://kodi.tv/",
-      "description": "A free and open source media center software for playing videos, music, and more. Kodi runs on multiple platforms (TVs, computers) and supports add-ons for streaming services, local library management, and live TV.",
-      "tags": [
-        "media center",
-        "cross-platform",
-        "video player",
-        "open source",
-        "streaming"
-      ],
-      "category": [
-        "players-clients--desktop-players"
-      ]
-    },
-    {
-      "title": "Celluloid (GNOME MPV)",
-      "homepage": "https://github.com/celluloid-player/celluloid",
-      "description": "A simple GTK+ frontend for the mpv player (formerly GNOME MPV). Celluloid provides a lightweight graphical interface to mpv on Linux, integrating features like playlists and settings into a GNOME-friendly UI.",
-      "tags": [
-        "open-source",
-        "linux",
-        "media-player",
-        "gtk",
-        "desktop-application"
-      ],
-      "category": [
-        "players-clients--desktop-players"
-      ]
-    },
-    {
-      "title": "Kodi Add-ons (PVR IPTV Simple Client)",
-      "homepage": "https://kodi.tv/addons",
-      "description": "An example official Kodi add-on that allows playing live TV streams via IPTV. Kodi's rich add-on ecosystem includes clients for various streaming protocols, enabling Kodi to serve as a full-fledged PVR.",
-      "tags": [
-        "media player",
-        "IPTV",
-        "streaming client",
-        "open source"
-      ],
-      "category": [
-        "players-clients--desktop-players"
       ]
     },
     {
@@ -11355,50 +10180,6 @@
       ]
     },
     {
-      "title": "SMPlayer",
-      "homepage": "https://smplayer.sourceforge.io/",
-      "description": "A free, open source media player for Windows and Linux with built-in codecs. SMPlayer provides a graphical front-end for MPlayer and MPV, including features like subtitles and playback speed control.",
-      "tags": [
-        "media player",
-        "open source",
-        "desktop application",
-        "video playback"
-      ],
-      "category": [
-        "players-clients"
-      ]
-    },
-    {
-      "title": "mpv.net",
-      "homepage": "https://github.com/stax76/mpv.net",
-      "description": "A modern Windows user interface for the mpv media player, adding a GUI and settings dialog to the powerful mpv core.",
-      "tags": [
-        "media player",
-        "windows",
-        "gui",
-        "open source",
-        "video playback"
-      ],
-      "category": [
-        "players-clients"
-      ]
-    },
-    {
-      "title": "IINA",
-      "homepage": "https://iina.io/",
-      "description": "A modern, open source macOS media player built on mpv. IINA features a sleek UI, gesture support, and wide format compatibility.",
-      "tags": [
-        "media player",
-        "macOS",
-        "open source",
-        "mpv",
-        "video playback"
-      ],
-      "category": [
-        "players-clients--desktop-players"
-      ]
-    },
-    {
       "title": "MediaElement.js",
       "homepage": "https://github.com/mediaelement/mediaelement",
       "description": "A JavaScript library that provides a consistent HTML5 video and audio player UI across all major browsers, with support for fallback to Flash when needed.",
@@ -11411,21 +10192,6 @@
       ],
       "category": [
         "players-clients--mobile-web-players--web-players"
-      ]
-    },
-    {
-      "title": "TorrentGlide",
-      "homepage": "https://torrentglide.github.io/",
-      "description": "A browser extension for Chrome and Firefox that plays magnet and .torrent links in a player tab while they download, streamed by a local rqbit client. It decodes MKV, HEVC and AVI in the browser with FFmpeg compiled to WebAssembly and WebCodecs.",
-      "tags": [
-        "torrent",
-        "browser extension",
-        "video player",
-        "WebAssembly",
-        "WebCodecs"
-      ],
-      "category": [
-        "players-clients--browser-extensions"
       ]
     },
     {
@@ -11491,35 +10257,6 @@
       ]
     },
     {
-      "title": "SMTube",
-      "homepage": "https://github.com/smplayer-dev/smtube",
-      "description": "A lightweight YouTube browser that allows playing YouTube videos in external media players like SMPlayer or mpv, bypassing the web interface.",
-      "tags": [
-        "youtube",
-        "media player",
-        "video browser",
-        "external player"
-      ],
-      "category": [
-        "players-clients--desktop-players"
-      ]
-    },
-    {
-      "title": "Media Player Classic - Black Edition (MPC-BE)",
-      "homepage": "https://sourceforge.net/projects/mpcbe/",
-      "description": "An enhanced, community-driven fork of the classic MPC-HC for Windows. MPC-BE includes additional features, updated codecs, and bug fixes while maintaining a lightweight footprint.",
-      "tags": [
-        "media player",
-        "windows",
-        "video playback",
-        "open source",
-        "codec"
-      ],
-      "category": [
-        "players-clients--desktop-players"
-      ]
-    },
-    {
       "title": "RTMPDump",
       "homepage": "https://rtmpdump.mplayerhq.hu/",
       "description": "A command-line program for downloading RTMP streaming media. RTMPDump was historically important for saving live streams to disk and has influenced newer tools for stream capture.",
@@ -11532,189 +10269,6 @@
       ],
       "category": [
         "protocols-transport--transport-protocols--rtmp"
-      ]
-    },
-    {
-      "title": "AllPlayer",
-      "homepage": "https://www.allplayer.org/",
-      "description": "A free media player for Windows with support for a wide range of video formats and subtitles.",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "media player",
-        "windows",
-        "video formats",
-        "subtitles",
-        "desktop application"
-      ]
-    },
-    {
-      "title": "Apprentice Video",
-      "homepage": "https://sourceforge.net/projects/apprenticevideo/",
-      "description": "An open source cross-platform media player focusing on high quality playback and unique features like alpha channel preview and timeline looping.",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "media player",
-        "cross-platform",
-        "playback",
-        "open source",
-        "timeline",
-        "alpha channel"
-      ]
-    },
-    {
-      "title": "GOM Player",
-      "homepage": "https://www.gomlab.com/gomplayer-media-player/",
-      "description": "A popular free media player for Windows with built-in support for many codecs and a user-friendly interface.",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "media player",
-        "windows",
-        "codec support",
-        "free software",
-        "video playback"
-      ]
-    },
-    {
-      "title": "KMPlayer",
-      "homepage": "https://www.kmplayer.com/",
-      "description": "A versatile media player for Windows and mobile that supports various video formats and provides advanced playback controls.",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "media player",
-        "video playback",
-        "cross-platform",
-        "multimedia",
-        "windows",
-        "mobile"
-      ]
-    },
-    {
-      "title": "JetAudio",
-      "homepage": "http://www.jetaudio.com/",
-      "description": "An integrated multimedia player for Windows capable of playing video and audio with an array of sound effects and visualization features.",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "desktop player",
-        "multimedia",
-        "audio player",
-        "video player",
-        "Windows"
-      ]
-    },
-    {
-      "title": "JRiver Media Center",
-      "homepage": "https://jriver.com/",
-      "description": "A comprehensive media center application with high-quality video and audio playback, library management, and home theater features.",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "media player",
-        "home theater",
-        "library management",
-        "video playback",
-        "audio playback"
-      ]
-    },
-    {
-      "title": "Banshee",
-      "homepage": "https://bansheemediaplayer.github.io/",
-      "description": "An open source media player for Linux (and other platforms) that can play and organize video and audio, with support for podcasts and device sync.",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "media player",
-        "linux",
-        "open source",
-        "audio",
-        "video",
-        "desktop application"
-      ]
-    },
-    {
-      "title": "GNOME Videos (Totem)",
-      "homepage": "https://apps.gnome.org/Totem/",
-      "description": "The default video player for the GNOME desktop (formerly Totem). It provides simple playback for local and network video streams on Linux.",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "desktop",
-        "linux",
-        "media-player",
-        "open-source"
-      ]
-    },
-    {
-      "title": "MythTV",
-      "homepage": "https://www.mythtv.org/",
-      "description": "An open source DVR and media center that lets you capture broadcast TV, schedule recordings, and play them back on various devices.",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "DVR",
-        "media center",
-        "playback",
-        "open source",
-        "recording"
-      ]
-    },
-    {
-      "title": "MediaPortal",
-      "homepage": "https://www.team-mediaportal.com/",
-      "description": "An open source media center for Windows that turns a PC into a complete home theater hub for playing TV, video, and music.",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "media center",
-        "home theater",
-        "windows",
-        "video player",
-        "media playback"
-      ]
-    },
-    {
-      "title": "Xine",
-      "homepage": "http://xine.sourceforge.net/",
-      "description": "An open source multimedia playback engine and player for Unix-like systems, featuring support for CD/DVD playback and a wide range of codecs.",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "open-source",
-        "multimedia",
-        "player",
-        "unix",
-        "codec-support",
-        "playback-engine"
-      ]
-    },
-    {
-      "title": "OMXPlayer",
-      "homepage": "https://github.com/popcornmix/omxplayer",
-      "description": "A hardware-accelerated command-line video player for the Raspberry Pi that utilizes the Pi’s GPU decoding for smooth playback.",
-      "category": [
-        "players-clients--embedded-players"
-      ],
-      "tags": [
-        "raspberry-pi",
-        "command-line",
-        "video-player",
-        "hardware-acceleration",
-        "gpu-decoding"
       ]
     },
     {
@@ -11841,20 +10395,6 @@
       ]
     },
     {
-      "title": "Light Alloy",
-      "homepage": "https://light-alloy.com/",
-      "description": "A lightweight, freeware media player for Windows known for its fast startup and support of all common video formats with configurable keyboard shortcuts.",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "media player",
-        "windows",
-        "video playback",
-        "freeware"
-      ]
-    },
-    {
       "title": "DVBlast",
       "homepage": "https://www.videolan.org/projects/dvblast.html",
       "description": "A simple and powerful MPEG-2/TS demux and streaming application from the VideoLAN project, often used for broadcasting DVB streams (multicast or unicast) over IP networks.",
@@ -11931,22 +10471,6 @@
       ]
     },
     {
-      "title": "Roku Dev Studio",
-      "homepage": "https://github.com/paramount-engineering/roku-dev-studio",
-      "description": "Cross-platform Desktop Developer productivity tool for Debugging, and Managing Roku applications.",
-      "category": [
-        "players-clients--hardware-players--roku"
-      ]
-    },
-    {
-      "title": "Deckboy",
-      "homepage": "https://github.com/Utopian-Academy/Deckboy",
-      "description": "Native, open-source media playback & show control app with SRT streaming, recording and Blackmagic SDI output.",
-      "category": [
-        "players-clients--desktop-players"
-      ]
-    },
-    {
       "title": "TMPlayer",
       "homepage": "https://github.com/dracu-lah/TMPlayer",
       "description": "Unofficial open source Telegram video player for Android TV, phones, Windows, macOS and Linux that streams the videos in your own chats while they download.",
@@ -11978,29 +10502,6 @@
       ]
     },
     {
-      "title": "videolighting",
-      "homepage": "https://github.com/geosigno/videolighting",
-      "description": "JavaScript library that reads the colors along the edges of a video and uses them for a halo around the player, an ambient background or CSS theme variables.",
-      "category": [
-        "players-clients--frameworks-ui-components"
-      ],
-      "tags": [
-        "html5",
-        "video",
-        "javascript",
-        "react",
-        "ambient"
-      ]
-    },
-    {
-      "title": "Coreplay",
-      "homepage": "https://github.com/imCore-ai/coreplay",
-      "description": "A free, open-source player for movies and image sequences (EXR, DPX, TIFF) made for film and VFX work. It plays at the exact frame rate, manages colour with OpenColorIO, compares two clips (wipe, side by side, difference), grades while playing and exports to ProRes, DNxHR, EXR and more with exact frame counts. Windows, macOS and Linux.",
-      "category": [
-        "players-clients--desktop-players"
-      ]
-    },
-    {
       "title": "m314dev/m314dl",
       "description": "Fast command-line HLS and DASH downloader in one Go binary. Decrypts CENC and cbcs in the same pass as the download, records live streams, downloads IPTV M3U lists and restreams as HLS, MPEG-TS or DASH. - m314dev/m314dl",
       "homepage": "https://github.com/m314dev/m314dl",
@@ -12016,21 +10517,6 @@
         "decryption",
         "cli",
         "golang"
-      ]
-    },
-    {
-      "title": "rpv",
-      "description": "GPL-3.0 local anime video player in Rust and Vulkan 1.3 without FFmpeg, with GPU 2x compression restoration that preserves film grain, camera-pan motion interpolation, and native ASS/PGS subtitles.",
-      "homepage": "https://github.com/pedronalis/rpv",
-      "category": [
-        "players-clients--desktop-players"
-      ],
-      "tags": [
-        "video-player",
-        "vulkan",
-        "rust",
-        "anime",
-        "open-source"
       ]
     },
     {
@@ -12775,14 +11261,6 @@
       ]
     },
     {
-      "title": "Dolby.io Client SDKs",
-      "description": "Dolby.io offers Client SDKs for developers aiming to create applications with streaming capabilities. These SDKs support various platforms, including JavaScript for web applications, React Native, Flutter, and native SDKs for Android, iOS, Mac, Windows, and Linux. They assist in connecting, capturing, publishing, and viewing streams from the Dolby.io Streaming Platform, providing a comprehensive solution for building streaming applications.",
-      "homepage": "https://optiview.dolby.com/docs/millicast/client-sdks",
-      "category": [
-        "players-clients--frameworks-ui-components"
-      ]
-    },
-    {
       "title": "afterglow",
       "description": "An open source HTML5 video player that builds on top of Video.js, offering a simpler integration (just adding data attributes to video tags) and a default aesthetic out-of-the-box. afterglow aims to make including a responsive, skinnable video player on websites quick and easy.",
       "homepage": "https://github.com/moay/afterglow",
@@ -12860,94 +11338,6 @@
       "homepage": "https://github.com/v-novaltd/lcevc-androidx-media",
       "category": [
         "players-clients--mobile-web-players--android"
-      ]
-    },
-    {
-      "title": "BrighterScript",
-      "description": "Superset language of BrightScript adding types, classes, and modern features, compiles to standard BrightScript; also serves as LSP backend for editor tooling.",
-      "homepage": "https://github.com/rokucommunity/brighterscript",
-      "category": [
-        "players-clients--hardware-players--roku"
-      ]
-    },
-    {
-      "title": "BrightWebSocket — WebSocket client for Roku SceneGraph",
-      "description": "RFC 6455 WebSocket client library for Roku SceneGraph, running in a separate task.",
-      "homepage": "https://github.com/SuitestAutomation/BrightWebSocket",
-      "category": [
-        "players-clients--hardware-players--roku"
-      ]
-    },
-    {
-      "title": "brs-engine — BrightScript Simulation Engine",
-      "description": "Run Roku BrightScript/SceneGraph apps in the browser and Node.js, with filesystem/registry/remote simulation and a Micro Debugger.",
-      "homepage": "https://github.com/lvcabral/brs-engine",
-      "category": [
-        "players-clients--hardware-players--roku"
-      ]
-    },
-    {
-      "title": "bslint",
-      "description": "Static-analysis linter for BrightScript/BrighterScript with CLI usage (npx bslint), supports --fix and --checkUsage flags.",
-      "homepage": "https://github.com/rokucommunity/bslint",
-      "category": [
-        "players-clients--hardware-players--roku"
-      ]
-    },
-    {
-      "title": "dd-sdk-roku — Datadog SDK for Roku",
-      "description": "Datadog client-side telemetry SDK for Roku apps (BrightScript + SceneGraph).",
-      "homepage": "https://github.com/DataDog/dd-sdk-roku",
-      "category": [
-        "players-clients--hardware-players--roku"
-      ]
-    },
-    {
-      "title": "eslint-plugin-roku",
-      "description": "ESLint parser and plugin for linting Roku BrightScript source files.",
-      "homepage": "https://github.com/RokuRoad/eslint-plugin-roku",
-      "category": [
-        "players-clients--hardware-players--roku"
-      ]
-    },
-    {
-      "title": "roku-debug",
-      "description": "Debug Adapter Protocol server and socket wrapper around Roku's BrightScript debug protocol, for editor integration.",
-      "homepage": "https://github.com/rokucommunity/roku-debug",
-      "category": [
-        "players-clients--hardware-players--roku"
-      ]
-    },
-    {
-      "title": "roku-deploy",
-      "description": "Node.js npm module for zipping, signing, and deploying Roku channel packages to devices.",
-      "homepage": "https://github.com/rokucommunity/roku-deploy",
-      "category": [
-        "players-clients--hardware-players--roku"
-      ]
-    },
-    {
-      "title": "rooibos",
-      "description": "Unit test framework for BrightScript/SceneGraph apps, a rewrite of Roku's official framework with code coverage support.",
-      "homepage": "https://github.com/rokucommunity/rooibos",
-      "category": [
-        "players-clients--hardware-players--roku"
-      ]
-    },
-    {
-      "title": "TribalScale/rmock — BrightScript Mocking Library",
-      "description": "Mock library for BrightScript that works with the official Roku test framework and others for unit testing.",
-      "homepage": "https://github.com/TribalScale/rmock",
-      "category": [
-        "players-clients--hardware-players--roku"
-      ]
-    },
-    {
-      "title": "Rocute — Roku UI component library",
-      "description": "UI component library for Roku SceneGraph: styled components, animations, screensavers.",
-      "homepage": "https://web.archive.org/web/20250827020057/https://github.com/willowtreeapps/rocute",
-      "category": [
-        "players-clients--frameworks-ui-components"
       ]
     },
     {
@@ -13039,83 +11429,11 @@
       ]
     },
     {
-      "title": "Bitmovin MP4Inspector",
-      "description": "Chrome extension that hooks SourceBuffer.appendBuffer to inspect MP4 bytes pushed into MSE SourceBuffers and surface stream irregularities.",
-      "homepage": "https://github.com/bitmovin/MP4Inspector",
-      "category": [
-        "players-clients--browser-extensions"
-      ]
-    },
-    {
-      "title": "hls-downloader browser extension",
-      "description": "Browser extension that sniffs and downloads HLS streams in-browser using FFmpeg.WebAssembly for segment merging, supports MV2/MV3.",
-      "homepage": "https://github.com/puemos/hls-downloader",
-      "category": [
-        "players-clients--browser-extensions"
-      ]
-    },
-    {
-      "title": "m3u8-video-sniffer",
-      "description": "Desktop tool with browser-extension integration to sniff, parse, and download m3u8/mpd/mp4 streams with multi-engine queue management.",
-      "homepage": "https://github.com/royswift2007/m3u8-video-sniffer",
-      "category": [
-        "players-clients--browser-extensions"
-      ]
-    },
-    {
-      "title": "media-bridge",
-      "description": "Manifest V3 Chromium extension that detects and downloads HLS/DASH/M3U8 streams, records live streams, muxes with FFmpeg.WebAssembly, and decrypts AES-128, with m3u8/mpd parser modules.",
-      "homepage": "https://github.com/jvillegasd/media-bridge",
-      "category": [
-        "players-clients--browser-extensions"
-      ]
-    },
-    {
-      "title": "nas-extension (native adaptive streaming)",
-      "description": "Browser extension that forces native HLS/MPEG-DASH playback by injecting hls.js/dash.js into pages lacking adaptive streaming support.",
-      "homepage": "https://github.com/Palethorn/nas-extension",
-      "category": [
-        "players-clients--browser-extensions"
-      ]
-    },
-    {
-      "title": "stream-detector browser extension",
-      "description": "Firefox/Chrome extension that tracks HLS/HDS/DASH/Smooth Streaming manifests on a page and emits ready-to-use yt-dlp/FFmpeg/streamlink commands.",
-      "homepage": "https://github.com/54ac/stream-detector",
-      "category": [
-        "players-clients--browser-extensions"
-      ]
-    },
-    {
       "title": "vvdecWebPlayer",
       "description": "Fraunhofer HHI WebAssembly VVC/H.266 web player that decodes and plays raw bitstreams, MP4, and DASH-segmented MP4 in-browser.",
       "homepage": "https://github.com/fraunhoferhhi/vvdecWebPlayer",
       "category": [
         "players-clients--web-players"
-      ]
-    },
-    {
-      "title": "KSPlayer",
-      "description": "Swift media player framework for iOS/macOS/tvOS/visionOS on AVPlayer+FFmpeg with HLG, HDR10, HDR10+, Dolby Vision, Dolby Atmos, and text/image subtitle support.",
-      "homepage": "https://github.com/kingslay/KSPlayer",
-      "category": [
-        "players-clients--desktop-players"
-      ]
-    },
-    {
-      "title": "mpv.net (GitHub)",
-      "description": "Modern mpv-based Windows media player with a customizable GUI, themes, and extension support built on the mpv engine.",
-      "homepage": "https://github.com/mpvnet-player/mpv.net",
-      "category": [
-        "players-clients--desktop-players"
-      ]
-    },
-    {
-      "title": "VTM Decoder VLC Plugin",
-      "description": "VVC (H.266) video decoder plugin for VLC Media Player based on a multithreaded VTM decoder implementation. Includes TS demux plugin with VVC stream format support. Enables VVC playback in VLC with configurable threading and hurry-up mode.",
-      "homepage": "https://github.com/InterDigitalInc/VTMDecoder_VLCPlugin",
-      "category": [
-        "players-clients--desktop-players"
       ]
     },
     {
@@ -13156,54 +11474,6 @@
       "homepage": "https://github.com/THEOplayer/samples-google-cast-v3-receiver",
       "category": [
         "players-clients--smart-tv-players--chromecast"
-      ]
-    },
-    {
-      "title": "Gstreamer-on-embedded-devices — RPi/Jetson Examples",
-      "description": "GStreamer examples for Raspberry Pi and Jetson Nano: camera capture, RTSP server, shmsink/shmsrc pipelines.",
-      "homepage": "https://github.com/PhysicsX/Gstreamer-on-embedded-devices",
-      "category": [
-        "players-clients--embedded-players"
-      ]
-    },
-    {
-      "title": "intel/gstreamer-media-SDK — HW-Accel GStreamer Plugins",
-      "description": "Hardware-accelerated GStreamer plugins with zero-copy EGL glimagesink and a Yocto embedded edition for Intel platforms.",
-      "homepage": "https://github.com/intel/gstreamer-media-SDK",
-      "category": [
-        "players-clients--embedded-players"
-      ]
-    },
-    {
-      "title": "libmpv embedding examples",
-      "description": "Official libmpv embedding examples covering Qt widget, QML, render API, and C# integration for building custom embedded video players.",
-      "homepage": "https://github.com/mpv-player/mpv-examples/tree/master/libmpv",
-      "category": [
-        "players-clients--embedded-players"
-      ]
-    },
-    {
-      "title": "libmpv2-rs — Rust Bindings for libmpv 2.0",
-      "description": "Active Rust safe-abstraction over libmpv 2.0 (mpv 0.35+) for embedding a full-featured player, including a rendering implementation.",
-      "homepage": "https://github.com/kohsine/libmpv2-rs",
-      "category": [
-        "players-clients--embedded-players"
-      ]
-    },
-    {
-      "title": "philn/glide — GStreamer+GTK Media Player in Rust",
-      "description": "Minimal cross-platform GStreamer + GTK media player written in Rust, a good base for kiosk/embedded playback of any GStreamer format.",
-      "homepage": "https://github.com/philn/glide",
-      "category": [
-        "players-clients--embedded-players"
-      ]
-    },
-    {
-      "title": "Python-mpv",
-      "description": "Python libmpv wrapper designed for embedding into other applications, disables GUI chrome by default.",
-      "homepage": "https://github.com/jaseg/python-mpv",
-      "category": [
-        "players-clients--embedded-players"
       ]
     },
     {
@@ -54559,6 +52829,3118 @@
         "SSIM",
         "FVD",
         "LPIPS"
+      ]
+    },
+    {
+      "title": "Popcorn.js",
+      "homepage": "https://github.com/mozilla/popcorn-js",
+      "description": "An open-source JavaScript library for HTML5 media developers. It uses native HTMLMediaElement properties, methods, and events, normalizing them into an API and providing a plugin system. Popcorn.js supports playing non-native media through wrappers and is part of a Mozilla program to promote web video creation via open standards.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "HTML5",
+        "JavaScript",
+        "media library",
+        "open-source",
+        "plugin",
+        "plugins"
+      ]
+    },
+    {
+      "title": "Emby",
+      "description": "A media server designed to organize, play, and stream audio and video to a variety of devices. Emby uses a client-server model, with Emby Server available for multiple operating systems and clients for platforms including mobile devices, streaming devices, smart TVs, and gaming consoles. It offers features like live TV, DVR, and cloud sync.",
+      "homepage": "https://emby.media",
+      "category": [
+        "players-clients"
+      ],
+      "tags": [
+        "media server",
+        "streaming",
+        "Cross-platform",
+        "live TV",
+        "DVR"
+      ]
+    },
+    {
+      "title": "Muvi Live Streaming SDK",
+      "description": "Muvi offers a live streaming SDK that allows developers to build live streaming applications for web and mobile platforms. It supports HLS and RTMP feeds, provides options for recording live streams, and includes security features like screen recording protection and geo-blocking.",
+      "homepage": "https://www.muvi.com/live",
+      "category": [
+        "players-clients"
+      ],
+      "tags": [
+        "live streaming",
+        "SDK",
+        "HLS",
+        "RTMP",
+        "security"
+      ]
+    },
+    {
+      "title": "XOS Media Player",
+      "description": "An open-source media player designed for displaying fleets of video. It is a Python wrapper around VLC that fetches content and reports playback status to a message broker over the network. Delivered as a Docker image, it is designed to be deployed on a fleet of Raspberry Pi 4s and x86 machines, ensuring scalability and robustness.",
+      "homepage": "https://labs.acmi.net.au/our-open-source-media-player-for-displaying-fleets-of-video-8d518c0c97dc",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "media player",
+        "open-source",
+        "VLC",
+        "Docker",
+        "Raspberry Pi"
+      ]
+    },
+    {
+      "title": "Sendbird Live SDKs",
+      "homepage": "https://sendbird.com/docs/live",
+      "description": "Sendbird offers live video SDKs for iOS, Android, and JavaScript, enabling developers to host custom private video streaming events within their applications. These SDKs support features like live video streaming, public chat, and moderation, providing a comprehensive solution for engaging and monetizing audiences directly within your app.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "live streaming",
+        "video SDK",
+        "iOS",
+        "Android",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "Daily Video SDKs",
+      "description": "Daily provides cross-platform video SDKs for real-time video, live streaming, and recording. With support for JavaScript, React Native, iOS, Android, Python, and Flutter, developers can build scalable and flexible video applications with features like adaptive video codecs, RTMP, media ingest, and real-time transcription.",
+      "homepage": "https://www.daily.co/products/video-sdk",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "video SDK",
+        "real-time video",
+        "live streaming",
+        "Cross-platform",
+        "recording"
+      ]
+    },
+    {
+      "title": "FPGAmp",
+      "description": "A 720p FPGA-based media player capable of playing Motion JPEG encoded video over HDMI or VGA on commonly available FPGA boards. It features hardware-accelerated JPEG decoding, SD/MMC card interface with FAT16/32 support, MP3 playback, JPEG stills display, and IR remote control. The project serves as an interesting test case for various open-source digital IPs, including a RISC-V CPU and audio/video controllers.",
+      "homepage": "https://github.com/ultraembedded/FPGAmp",
+      "category": [
+        "players-clients--hardware-players"
+      ],
+      "tags": [
+        "FPGA",
+        "media player",
+        "hardware acceleration",
+        "RISC-V",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Hardware Video Streaming",
+      "description": "A meta repository encompassing several projects focused on hardware-accelerated video encoding and streaming. It includes components like HVE (Hardware Video Encoder), MLSP (Minimal Latency Streaming Protocol), NHVD (Network Hardware Video Decoder), and NHVE (Network Hardware Video Encoder). These tools facilitate efficient video streaming with low latency, leveraging hardware acceleration for improved performance.",
+      "homepage": "https://github.com/bmegli/hardware-video-streaming",
+      "category": [
+        "players-clients"
+      ],
+      "tags": [
+        "hardware video streaming",
+        "video encoding",
+        "low latency",
+        "hardware acceleration",
+        "open-source"
+      ]
+    },
+    {
+      "title": "MiSTer FPGA",
+      "description": "An open-source project that aims to recreate various classic computers, game consoles, and arcade machines using modern FPGA-based hardware. It allows software and video game images to run as they would on original hardware, using peripherals such as mice, keyboards, joysticks, and other game controllers. MiSTer provides a versatile platform for enthusiasts interested in retro computing and gaming.",
+      "homepage": "https://github.com/MiSTer-devel/Main_MiSTer",
+      "category": [
+        "players-clients"
+      ],
+      "tags": [
+        "FPGA",
+        "retro gaming",
+        "open-source",
+        "hardware emulation",
+        "classic computers"
+      ]
+    },
+    {
+      "title": "Stream Video & Audio SDKs",
+      "description": "Stream provides Video & Audio SDKs that enable developers to implement in-app calling and streaming experiences. Supporting platforms like React, iOS, Android, Flutter, and more, these SDKs facilitate the creation of applications similar to Zoom, Messenger, or Twitch.",
+      "homepage": "https://getstream.io/video/sdk",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "video SDK",
+        "audio SDK",
+        "in-app calling",
+        "live streaming",
+        "Cross-platform"
+      ]
+    },
+    {
+      "title": "Rise Vision Media Player Hardware as a Service",
+      "homepage": "https://www.risevision.com/hardware/rise-vision-media-player",
+      "description": "Rise Vision offers a Media Player Hardware as a Service solution that simplifies digital signage by providing managed hardware with regular upgrades and support. This service ensures high performance for demanding schedules and reduces upfront costs by combining software and hardware into scalable subscriptions. It's designed for organizations seeking a hassle-free digital signage experience with predictable budgeting.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "digital signage",
+        "media player",
+        "hardware as a service",
+        "managed service",
+        "subscription"
+      ]
+    },
+    {
+      "title": "ComQi Digital Display Players",
+      "description": "ComQi provides a range of digital media players, including the EMP-200, EMP-300, EMP-500, and OPS 400, designed for various content playback needs. These players support resolutions up to 4K and are suitable for applications ranging from simple multi-zone layouts to complex HTML5 applications and interactive touch screen content. ComQi's solutions cater to diverse digital signage requirements.",
+      "homepage": "https://comqi.com/display-hardware",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "digital media player",
+        "4K content",
+        "HTML5 applications",
+        "interactive content",
+        "digital signage"
+      ]
+    },
+    {
+      "title": "mpv",
+      "description": "A free, open-source, and cross-platform media player that supports a wide variety of media file formats, audio and video codecs, and subtitle types. Designed for the command line, it offers powerful scripting capabilities for extensive customization. mpv provides high-quality video output with support for OpenGL, Vulkan, and D3D11, and leverages hardware decoding APIs for efficient playback.",
+      "homepage": "https://mpv.io",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "media player",
+        "open-source",
+        "Cross-platform",
+        "command-line",
+        "customizable"
+      ]
+    },
+    {
+      "title": "Sendbird Live",
+      "homepage": "https://sendbird.com/solutions/chat-for-live-streaming",
+      "description": "APIs and SDKs for building engaging live streaming experiences in web and mobile applications. It provides features like real-time chat, interactive live video, and scalable infrastructure, enabling developers to create interactive live streaming platforms with ease.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "live streaming",
+        "real-time chat",
+        "interactive video",
+        "API",
+        "SDK"
+      ]
+    },
+    {
+      "title": "Dolby.io Client SDKs",
+      "description": "Dolby.io offers Client SDKs for developers aiming to create applications with streaming capabilities. These SDKs support various platforms, including JavaScript for web applications, React Native, Flutter, and native SDKs for Android, iOS, Mac, Windows, and Linux. They assist in connecting, capturing, publishing, and viewing streams from the Dolby.io Streaming Platform, providing a comprehensive solution for building streaming applications.",
+      "homepage": "https://optiview.dolby.com/docs/millicast/client-sdks",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "JavaScript",
+        "React Native",
+        "Flutter",
+        "Android",
+        "iOS"
+      ]
+    },
+    {
+      "title": "Shaka Player Embedded",
+      "description": "A C++ framework that integrates Shaka Player, Google's open-source DASH and HLS player, into native applications. It enables developers to incorporate adaptive streaming capabilities into their applications, supporting various streaming protocols and DRM systems.",
+      "homepage": "https://github.com/shaka-project/shaka-player-embedded",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "C++",
+        "adaptive streaming",
+        "DASH",
+        "HLS",
+        "DRM"
+      ]
+    },
+    {
+      "title": "OpenMAX",
+      "description": "A non-proprietary, cross-platform set of C-language programming interfaces that provide abstractions for routines useful in processing audio, video, and still images. OpenMAX is designed for low power and embedded system devices, facilitating efficient multimedia data processing. It offers three layers of interfaces: application layer (AL), integration layer (IL), and development layer (DL), catering to various aspects of media processing.",
+      "homepage": "https://www.khronos.org/openmax",
+      "category": [
+        "players-clients"
+      ],
+      "tags": [
+        "API",
+        "multimedia",
+        "Cross-platform",
+        "embedded systems",
+        "Khronos Group"
+      ]
+    },
+    {
+      "title": "FVV Live",
+      "description": "A real-time free-viewpoint video system designed for low-cost and real-time operation using consumer electronics hardware. FVV Live enables high-quality free-viewpoint video using consumer-grade cameras and hardware, making it suitable for immersive event broadcasting or videoconferencing. The system supports an arbitrary number of cameras and capture servers, offering low motion-to-photon and end-to-end delays for seamless free-viewpoint navigation.",
+      "homepage": "https://arxiv.org/abs/2007.00558",
+      "category": [
+        "players-clients"
+      ],
+      "tags": [
+        "free-viewpoint video",
+        "real-time",
+        "consumer hardware",
+        "immersive broadcasting",
+        "video conferencing",
+        "videoconferencing"
+      ]
+    },
+    {
+      "title": "Bitmovin Video Player SDKs",
+      "description": "Bitmovin provides video player SDKs designed for flawless playback across a wide range of devices. Their SDKs support platforms such as HTML5, Android, iOS, Smart TVs, Roku, gaming consoles, React Native, and Flutter, ensuring high-quality streaming experiences with features like adaptive streaming, DRM, and low latency.",
+      "homepage": "https://bitmovin.com/video-player",
+      "category": [
+        "players-clients"
+      ],
+      "tags": [
+        "video player SDK",
+        "adaptive streaming",
+        "Cross-platform",
+        "DRM",
+        "low-latency"
+      ]
+    },
+    {
+      "title": "Clapper",
+      "description": "A media player designed for GNOME that utilizes GStreamer for media playback. It supports hardware-accelerated video playback, providing smoother performance and improved efficiency on compatible hardware. Clapper offers a simple and modern user interface, making it a suitable choice for users seeking a native GNOME media player.",
+      "homepage": "https://github.com/Rafostar/clapper",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "GNOME",
+        "media player",
+        "GStreamer",
+        "hardware acceleration",
+        "Linux"
+      ]
+    },
+    {
+      "title": "Video SDK Live",
+      "description": "Tools to help companies create collaborative products with capabilities like live audio/video, cloud recordings, RTMP/HLS streaming, and interaction APIs. Their GitHub repository provides various SDKs and sample projects for platforms including Android, iOS, React, and Flutter.",
+      "homepage": "https://github.com/videosdk-live",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "video SDK",
+        "live streaming",
+        "video conferencing",
+        "Cross-platform",
+        "WebRTC"
+      ]
+    },
+    {
+      "title": "MPV Media Player",
+      "description": "A free, open-source, and cross-platform media player designed for the command line. MPV supports a wide variety of media file formats, audio and video codecs, and subtitle types. It offers powerful scripting capabilities for extensive customization, high-quality video output with support for OpenGL, Vulkan, and D3D11, and GPU video decoding across platforms.",
+      "homepage": "https://opensourcealternative.to/project/mpv",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "media player",
+        "open-source",
+        "Cross-platform",
+        "video playback",
+        "customization"
+      ]
+    },
+    {
+      "title": "Video SDK",
+      "description": "Real-time video, chat, and audio calling capabilities for web and mobile apps. It offers pre-built integrations and customization options, supporting platforms like JavaScript, React JS, React Native, Android, Flutter, and iOS.",
+      "homepage": "https://www.videosdk.live",
+      "category": [
+        "players-clients"
+      ],
+      "tags": [
+        "Video Calling",
+        "SDK",
+        "real-time communication",
+        "mobile",
+        "web"
+      ]
+    },
+    {
+      "title": "Mux Video API",
+      "description": "Mux offers a developer-friendly streaming infrastructure with APIs for live and on-demand video. It provides adaptive bitrate streaming, real-time video performance analytics, and scalable infrastructure, suitable for integrating video streaming into mobile applications.",
+      "homepage": "https://www.mux.com",
+      "category": [
+        "players-clients"
+      ],
+      "tags": [
+        "video streaming",
+        "API",
+        "adaptive bitrate",
+        "analytics",
+        "mobile"
+      ]
+    },
+    {
+      "title": "GetStream JavaScript Video SDK",
+      "description": "A comprehensive solution for integrating video streaming capabilities into web applications. It includes a low-level client for managing call lifecycles, React utilities and hooks for state management, and sample applications to demonstrate platform capabilities, facilitating the development of robust video streaming features.",
+      "homepage": "https://github.com/GetStream/stream-video-js",
+      "category": [
+        "players-clients"
+      ],
+      "tags": [
+        "video SDK",
+        "JavaScript",
+        "React",
+        "video streaming",
+        "client"
+      ]
+    },
+    {
+      "title": "Vonage Video API (formerly TokBox OpenTok)",
+      "description": "Vonage Video API allows developers to create custom video experiences on any device, including mobile, web, or desktop. Built on WebRTC industry standards, it supports features like group chat, video stream customization, and encrypted recordings.",
+      "homepage": "https://www.vonage.com/communications-apis/video",
+      "category": [
+        "players-clients"
+      ],
+      "tags": [
+        "video API",
+        "WebRTC",
+        "SDK",
+        "mobile",
+        "Vonage"
+      ]
+    },
+    {
+      "title": "vPlayer",
+      "description": "An open-source, smartwatch-sized 1.69 touchscreen device powered by the ESP32-S3. It offers continuous video playback from an SD card, live camera monitoring, and IoT project capabilities. With WiFi, Bluetooth, USB-C, and an SD card slot, it's a versatile tool for various applications.",
+      "homepage": "https://circuitdigest.com/news/vplayer-an-opensource-video-player-that-more-than-just-a-screen",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "open-source",
+        "video player",
+        "ESP32",
+        "IoT",
+        "touchscreen"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players"
+      ],
+      "description": "Simplified media playback for bigscreen devices.",
+      "homepage": "https://github.com/bbc/bigscreen-player",
+      "title": "Bigscreen Player",
+      "tags": [
+        "bigscreen",
+        "media playback",
+        "device-specific",
+        "hardware-player",
+        "hardware player"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "description": "Lightweight command-line video player supporting wide format compatibility and advanced playback features.",
+      "homepage": "https://github.com/mpv-player/mpv",
+      "title": "Mpv (GitHub)",
+      "tags": [
+        "video player",
+        "command-line",
+        "open-source",
+        "media playback"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/anachirino/bifserver",
+      "description": "Server which creates and serves up BIF files for Roku players.",
+      "title": "Bifserver",
+      "tags": [
+        "Roku",
+        "server",
+        "bif",
+        "video-metadata",
+        "streaming-support"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/briandunnington/Redoku",
+      "description": "Roku application or development tool by Brian Dunnington for video streaming on Roku devices.",
+      "title": "Redoku",
+      "tags": [
+        "Roku",
+        "development",
+        "redux",
+        "streaming",
+        "hardware-player"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/briandunnington/Roact",
+      "description": "Roku development library by Brian Dunnington for building video streaming channels and applications.",
+      "title": "Roact",
+      "tags": [
+        "Roku",
+        "framework",
+        "development",
+        "JavaScript",
+        "streaming"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/CCecilia/roku-suite-desktop",
+      "description": "Tool suite for Roku channel development.",
+      "title": "Roku Suite Desktop",
+      "tags": [
+        "Roku",
+        "channel development",
+        "streaming",
+        "desktop tool",
+        "SDK"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/chrishoffman/brightscript-json",
+      "description": "JSON parser for Roku's proprietary Brightscript language.",
+      "title": "Brightscript JSON",
+      "tags": [
+        "Roku",
+        "JSON",
+        "parsing",
+        "brightscript",
+        "development"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/dphang/roku-lib",
+      "description": "Collection of utility functions and helpers for Roku channel development and video streaming apps.",
+      "title": "Roku Lib",
+      "tags": [
+        "Roku",
+        "hardware",
+        "utility",
+        "streaming",
+        "SDK",
+        "utilities"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/exegersha/network-benchmark",
+      "description": "Proof of concept. Roku app implementing network layer using scene graph nodes.",
+      "title": "Network Benchmark",
+      "tags": [
+        "Roku",
+        "network",
+        "scene graph",
+        "proof of concept",
+        "app development"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/gabek/Amplitude-Brightscript",
+      "description": "A Brightscript (Roku) library for submitting analytics to Amplitude.",
+      "title": "Amplitude Brightscript",
+      "tags": [
+        "Roku",
+        "analytics",
+        "brightscript",
+        "SDK",
+        "platform-specific"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/gabek/SegmentIO-Brightscript",
+      "description": "A BrightScript interface to SegmentIO event tracking.",
+      "title": "SegmentIO Brightscript",
+      "tags": [
+        "Roku",
+        "brightscript",
+        "tracking",
+        "SDK",
+        "analytics"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "homepage": "https://github.com/iina/iina",
+      "description": "The modern video player for macOS.",
+      "title": "Iina (GitHub)",
+      "tags": [
+        "macOS",
+        "video player",
+        "desktop application",
+        "media playback"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/juliomalves/roku-libs",
+      "description": "BrightScript Utility Libraries.",
+      "title": "Roku Libs",
+      "tags": [
+        "Roku",
+        "brightscript",
+        "utility",
+        "library",
+        "hardware-player"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/karimkawambwa/roku-framework-example",
+      "description": "This is a project to show how the boku-framework by Karim Kawambwa is used.",
+      "title": "Roku Framework Example",
+      "tags": [
+        "Roku",
+        "framework",
+        "tutorial",
+        "hardware-player",
+        "example"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/karimkawambwa/roku-framework",
+      "description": "Roku app framework to make app creation easier and structured. Under construction.",
+      "title": "Roku Framework",
+      "tags": [
+        "Roku",
+        "framework",
+        "app development",
+        "streaming-platform"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "homepage": "https://github.com/lightspark/lightspark",
+      "description": "An open source flash player implementation.",
+      "title": "Lightspark",
+      "tags": [
+        "flash",
+        "player",
+        "open-source",
+        "video playback"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/MediaBrowser/Emby.Roku",
+      "description": "Official Roku client application for the Emby media server platform for streaming personal video libraries.",
+      "title": "Emby Roku",
+      "tags": [
+        "Roku",
+        "media browser",
+        "streaming client",
+        "hardware-player",
+        "hardware player"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/mrkjffrsn/RokuFramework",
+      "description": "Open source framework for developing Roku channels with reusable components for video streaming applications.",
+      "title": "RokuFramework",
+      "tags": [
+        "Roku",
+        "framework",
+        "streaming",
+        "SDK",
+        "open-source"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/RokuCommunity/brighterscript-formatter",
+      "description": "A code formatter for BrighterScript (and BrightScript).",
+      "title": "Brighterscript Formatter",
+      "tags": [
+        "BrightScript",
+        "BrighterScript",
+        "Roku",
+        "code formatting",
+        "npm"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/rokucommunity/vscode-brightscript-language",
+      "description": "A Visual Studio Code extension for Roku's BrightScript language.",
+      "title": "Vscode Brightscript Language",
+      "tags": [
+        "BrightScript",
+        "VS Code",
+        "BrighterScript",
+        "Roku",
+        "debugging"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/rokudev/RAF4RSG-sample",
+      "description": "Sample demonstrating the Roku Advertising Framework in SceneGraph.",
+      "title": "RAF4RSG Sample",
+      "tags": [
+        "Roku Advertising Framework",
+        "SceneGraph",
+        "RAF v2",
+        "showAds",
+        "Task node"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/rokudev/samples",
+      "description": "Sample channels to sideload on a Roku device in developer mode. This GitHub repository is archived and read-only; development has moved to GitLab at GitLab.com/rokudev/samples.",
+      "title": "Roku Sample Channels",
+      "tags": [
+        "Roku",
+        "SceneGraph",
+        "sideloading",
+        "developer mode",
+        "sample channels"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/rokudev/SceneGraphDeveloperExtensions",
+      "description": "A collection of developer sample code called Scene Graph Developer Extensions (SGDEX), with reusable Roku Scene Graph components for full-screen views, a content manager for connecting views to feeds or APIs, and a component controller for managing the screen stack.",
+      "title": "SceneGraphDeveloperExtensions",
+      "tags": [
+        "SceneGraph",
+        "Roku",
+        "content manager",
+        "component controller",
+        "Roku Advertising Framework"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/rokudev/unit-testing-framework",
+      "description": "Tool for automating and testing Roku channels.",
+      "title": "Unit Testing Framework",
+      "tags": [
+        "BrightScript",
+        "unit testing",
+        "JUnit 5",
+        "test runner",
+        "Roku channels"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/rokudev/videoplayer-channel",
+      "description": "SceneGraph version of the SDK1 VideoPlayer Channel.",
+      "title": "Videoplayer Channel",
+      "tags": [
+        "SceneGraph",
+        "VideoPlayer template",
+        "XML feed",
+        "RowList",
+        "SDK migration"
+      ]
+    },
+    {
+      "title": "Brightscript State Machine",
+      "homepage": "https://github.com/apabinc/brightscript-state-machine",
+      "description": "State management for Roku channel.",
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "tags": [
+        "BrightScript",
+        "state machine",
+        "Roku",
+        "callbacks",
+        "event-driven state"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/sjbarag/brs-testbed",
+      "description": "A simple, buildable Roku channel that executes arbitrary BrightScript files.",
+      "title": "Brs Testbed",
+      "tags": [
+        "BrightScript",
+        "Roku",
+        "GNU Make",
+        "BRS interpreter",
+        "developer mode"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/T-Pham/RokuJSONHelperNode",
+      "description": "SceneGraph component library for parsing and handling JSON data in Roku channel development.",
+      "title": "RokuJSONHelperNode",
+      "tags": [
+        "Roku SceneGraph",
+        "JSON parsing",
+        "RoSGNode",
+        "callFunc",
+        "Roku channel development"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/veeta-tv/jasmine-roku",
+      "description": "Example Jasmine tests using node-roku-test for verifying Roku channel behavior.",
+      "title": "Jasmine Roku",
+      "tags": [
+        "Jasmine",
+        "node-roku-test",
+        "Roku channel testing",
+        "ROKU_DEV_TARGET",
+        "automated tests"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "homepage": "https://github.com/videolan/vlc",
+      "description": "Media player - All pull requests are ignored, please follow HTTPS://wiki.videolan.org/Sending_Patches_VLC/.",
+      "title": "VLC",
+      "tags": [
+        "libVLC",
+        "GPLv2",
+        "LGPLv2",
+        "transcoding",
+        "multimedia engine"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/willowtreeapps/ukor",
+      "description": "A Roku build tool with support for build flavors.",
+      "title": "Ukor",
+      "tags": [
+        "Roku",
+        "BrightScript",
+        "npm",
+        "build flavors",
+        "ukor.properties"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "homepage": "https://github.com/zype/zype-roku-scenegraph",
+      "description": "Legacy open source Roku app template built on the Roku SceneGraph API and Zype API, with playlists, search, live and VOD playback, WebVTT and SRT subtitles, and VAST ads. Zype no longer supports this template.",
+      "title": "Zype Roku Scenegraph",
+      "tags": [
+        "Roku SceneGraph",
+        "Zype API",
+        "VAST",
+        "WebVTT",
+        "SVOD"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "homepage": "https://github.com/Eyevinn/channel-engine-multiview",
+      "description": "A multiview frontend for Eyevinn Channel Engine.",
+      "title": "Channel Engine Multiview",
+      "tags": [
+        "HLS",
+        "multiview",
+        "Eyevinn Channel Engine",
+        "npm"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "homepage": "https://github.com/ruffle-rs/ruffle",
+      "description": "A Flash Player emulator written in Rust.",
+      "title": "Ruffle",
+      "tags": [
+        "ActionScript",
+        "SWF",
+        "Rust",
+        "WebAssembly",
+        "Flash emulation"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "homepage": "https://github.com/videolan/LibVLCSharp",
+      "description": "Cross-platform .NET/Mono bindings for LibVLC.",
+      "title": "Libvlcsharp",
+      "tags": [
+        ".NET",
+        "Mono",
+        "LibVLC",
+        "Android",
+        "iOS"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "homepage": "https://github.com/adrg/libvlc-go",
+      "description": "Go bindings for libVLC and high-level media player interface.",
+      "title": "Libvlc Go",
+      "tags": [
+        "libVLC",
+        "Go",
+        "Go modules",
+        "GTK 3",
+        "bindings"
+      ]
+    },
+    {
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "homepage": "https://switch.tv/mediahq/universal-player",
+      "title": "switch media universal player",
+      "description": "Switch Media's customizable video player framework and UI components for web and mobile applications.",
+      "tags": [
+        "Universal Player",
+        "multi-platform player",
+        "connected TV",
+        "web player"
+      ]
+    },
+    {
+      "description": "A video processing framework with simplicity in mind.",
+      "title": "Vapoursynth (GitHub)",
+      "homepage": "https://github.com/vapoursynth/vapoursynth",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "video processing",
+        "build from source",
+        "Linux",
+        "OS X",
+        "Windows"
+      ]
+    },
+    {
+      "description": "Hardware Accelerated VP9 Player in macOS 11.0 Big Sur beta 4+.",
+      "title": "HWAcceleratedVP9Player",
+      "homepage": "https://github.com/rinsuki/HWAcceleratedVP9Player",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "VP9",
+        "VideoToolbox",
+        "hardware decoding",
+        "macOS",
+        "MP4"
+      ]
+    },
+    {
+      "description": "Multi-format stream test tool for the browser. Brings convenience to verifying, inspecting, and troubleshooting adaptive streams and video files. A common interface on top of Shaka Player, HLS.js, and Rx-Player.",
+      "title": "Streamlab",
+      "homepage": "https://vimond.github.io/streamlab",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "Shaka Player",
+        "HLS.js",
+        "Rx-Player",
+        "adaptive streaming",
+        "stream testing"
+      ]
+    },
+    {
+      "title": "Kodi",
+      "homepage": "https://kodi.tv",
+      "description": "A free and open source media center software that plays videos, music, and more across multiple platforms (formerly XBMC).",
+      "tags": [
+        "media player",
+        "Cross-platform",
+        "open-source",
+        "video playback",
+        "media center"
+      ],
+      "category": [
+        "players-clients--desktop-players"
+      ]
+    },
+    {
+      "title": "Jitsi Meet",
+      "homepage": "https://jitsi.org/jitsi-meet",
+      "description": "An open source video conferencing platform that you can self-host. Jitsi Meet supports multi-user video calls with screen sharing, encryption, and no account needed.",
+      "tags": [
+        "video conferencing",
+        "web player",
+        "open-source",
+        "multi-user",
+        "screen sharing"
+      ],
+      "category": [
+        "players-clients"
+      ]
+    },
+    {
+      "title": "Media Player Classic - Home Cinema (MPC-HC)",
+      "homepage": "https://github.com/clsid2/mpc-hc",
+      "description": "A lightweight, open source Windows media player modeled after the classic Windows Media Player 6.4. It supports a wide range of formats with GPU acceleration and subtitle support.",
+      "tags": [
+        "DirectShow",
+        "LAV Filters",
+        "Windows",
+        "third-party filters",
+        "internal codecs"
+      ],
+      "category": [
+        "players-clients--desktop-players"
+      ]
+    },
+    {
+      "title": "Media Player Classic - Black Edition (MPC-BE)",
+      "homepage": "https://sourceforge.net/projects/mpcbe",
+      "description": "A community fork of MPC-HC with additional features and improvements, offering enhanced audio/video playback and a dark-themed interface.",
+      "tags": [
+        "desktop player",
+        "media player",
+        "video playback",
+        "open-source",
+        "community fork"
+      ],
+      "category": [
+        "players-clients--desktop-players"
+      ]
+    },
+    {
+      "title": "FreeTube",
+      "homepage": "https://freetubeapp.io",
+      "description": "A standalone YouTube client for Windows, macOS, and Linux that is open source and privacy-friendly. FreeTube lets users watch YouTube content without ads or tracking.",
+      "tags": [
+        "desktop",
+        "open-source",
+        "privacy",
+        "video player",
+        "Cross-platform"
+      ],
+      "category": [
+        "players-clients--desktop-players"
+      ]
+    },
+    {
+      "title": "MPlayer",
+      "homepage": "http://www.mplayerhq.hu",
+      "description": "One of the original open source media players for UNIX-like systems, known for its wide codec support and command-line interface. MPlayer can play virtually any format and was the basis for mpv and many other players. Note: the official site is served over plain HTTP - the host does not support HTTPS.",
+      "tags": [
+        "open-source",
+        "media player",
+        "unix",
+        "codec support",
+        "command-line"
+      ],
+      "category": [
+        "players-clients--desktop-players"
+      ]
+    },
+    {
+      "title": "Celluloid (GNOME MPV)",
+      "homepage": "https://github.com/celluloid-player/celluloid",
+      "description": "A simple GTK+ frontend for the mpv player (formerly GNOME MPV). Celluloid provides a lightweight graphical interface to mpv on Linux, integrating features like playlists and settings into a GNOME-friendly UI.",
+      "tags": [
+        "mpv",
+        "GTK",
+        "libmpv",
+        "GNOME",
+        "Linux"
+      ],
+      "category": [
+        "players-clients--desktop-players"
+      ]
+    },
+    {
+      "title": "Kodi Add-ons (PVR IPTV Simple Client)",
+      "homepage": "https://kodi.tv/addons",
+      "description": "An example official Kodi add-on that allows playing live TV streams via IPTV. Kodi's rich add-on ecosystem includes clients for various streaming protocols, enabling Kodi to serve as a full-fledged PVR.",
+      "tags": [
+        "Kodi",
+        "IPTV",
+        "PVR",
+        "add-ons",
+        "live TV"
+      ],
+      "category": [
+        "players-clients--desktop-players"
+      ]
+    },
+    {
+      "title": "SMPlayer",
+      "homepage": "https://www.smplayer.info",
+      "description": "A free, open source media player for Windows and Linux with built-in codecs. SMPlayer provides a graphical front-end for MPlayer and MPV, including features like subtitles and playback speed control.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "media player",
+        "open-source",
+        "desktop application",
+        "video playback"
+      ]
+    },
+    {
+      "title": "IINA",
+      "homepage": "https://iina.io",
+      "description": "A modern, open source macOS media player built on mpv. IINA features a sleek UI, gesture support, and wide format compatibility.",
+      "tags": [
+        "media player",
+        "macOS",
+        "open-source",
+        "mpv",
+        "video playback"
+      ],
+      "category": [
+        "players-clients--desktop-players"
+      ]
+    },
+    {
+      "title": "SMTube",
+      "homepage": "https://github.com/smplayer-dev/smtube",
+      "description": "A lightweight YouTube browser that allows playing YouTube videos in external media players like SMPlayer or mpv, bypassing the web interface.",
+      "tags": [
+        "YouTube",
+        "SMPlayer",
+        "mpv",
+        "external player",
+        "video browsing"
+      ],
+      "category": [
+        "players-clients--desktop-players"
+      ]
+    },
+    {
+      "title": "AllPlayer",
+      "homepage": "https://www.allplayer.org",
+      "description": "A free media player for Windows with support for a wide range of video formats and subtitles.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "media player",
+        "Windows",
+        "video format",
+        "subtitle",
+        "desktop application",
+        "subtitles",
+        "video formats"
+      ]
+    },
+    {
+      "title": "Apprentice Video",
+      "homepage": "https://sourceforge.net/projects/apprenticevideo",
+      "description": "An open source cross-platform media player focusing on high quality playback and unique features like alpha channel preview and timeline looping.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "media player",
+        "Cross-platform",
+        "playback",
+        "open-source",
+        "timeline",
+        "alpha channel"
+      ]
+    },
+    {
+      "title": "GOM Player",
+      "homepage": "https://www.gomlab.com/gomplayer-media-player",
+      "description": "A popular free media player for Windows with built-in support for many codecs and a user-friendly interface.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "media player",
+        "Windows",
+        "codec support",
+        "free software",
+        "video playback"
+      ]
+    },
+    {
+      "title": "KMPlayer",
+      "homepage": "https://www.kmplayer.com",
+      "description": "A versatile media player for Windows and mobile that supports various video formats and provides advanced playback controls.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "media player",
+        "video playback",
+        "Cross-platform",
+        "multimedia",
+        "Windows",
+        "mobile"
+      ]
+    },
+    {
+      "title": "JetAudio",
+      "homepage": "https://www.jetaudio.com",
+      "description": "An integrated multimedia player for Windows capable of playing video and audio with an array of sound effects and visualization features.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "desktop player",
+        "multimedia",
+        "audio player",
+        "video player",
+        "Windows"
+      ]
+    },
+    {
+      "title": "JRiver Media Center",
+      "homepage": "https://jriver.com",
+      "description": "A comprehensive media center application with high-quality video and audio playback, library management, and home theater features.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "media player",
+        "home theater",
+        "library management",
+        "video playback",
+        "audio playback"
+      ]
+    },
+    {
+      "title": "Banshee",
+      "homepage": "https://bansheemediaplayer.github.io",
+      "description": "An open source media player for Linux (and other platforms) that can play and organize video and audio, with support for podcasts and device sync.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "media player",
+        "Linux",
+        "open-source",
+        "audio",
+        "video",
+        "desktop application"
+      ]
+    },
+    {
+      "title": "GNOME Videos (Totem)",
+      "homepage": "https://apps.gnome.org/Totem",
+      "description": "The default video player for the GNOME desktop (formerly Totem). It provides simple playback for local and network video streams on Linux.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "desktop",
+        "Linux",
+        "media player",
+        "open-source"
+      ]
+    },
+    {
+      "title": "MythTV",
+      "homepage": "https://www.mythtv.org",
+      "description": "An open source DVR and media center that lets you capture broadcast TV, schedule recordings, and play them back on various devices.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "DVR",
+        "media center",
+        "playback",
+        "open-source",
+        "recording"
+      ]
+    },
+    {
+      "title": "MediaPortal",
+      "homepage": "https://www.team-mediaportal.com",
+      "description": "An open source media center for Windows that turns a PC into a complete home theater hub for playing TV, video, and music.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "media center",
+        "home theater",
+        "Windows",
+        "video player",
+        "media playback"
+      ]
+    },
+    {
+      "title": "Xine",
+      "homepage": "https://xine.sourceforge.net",
+      "description": "An open source multimedia playback engine and player for Unix-like systems, featuring support for CD/DVD playback and a wide range of codecs.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "open-source",
+        "multimedia",
+        "player",
+        "unix",
+        "codec support",
+        "playback-engine"
+      ]
+    },
+    {
+      "title": "OMXPlayer",
+      "homepage": "https://github.com/popcornmix/omxplayer",
+      "description": "A hardware-accelerated command-line video player for the Raspberry Pi that utilizes the Pi's GPU decoding for smooth playback.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "OpenMAX",
+        "Raspberry Pi",
+        "GPU hardware decoding",
+        "command-line playback"
+      ]
+    },
+    {
+      "title": "Light Alloy",
+      "homepage": "https://light-alloy.com",
+      "description": "A lightweight, freeware media player for Windows known for its fast startup and support of all common video formats with configurable keyboard shortcuts.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "media player",
+        "Windows",
+        "video playback",
+        "freeware"
+      ]
+    },
+    {
+      "title": "VTM Decoder VLC Plugin",
+      "description": "VVC (H.266) video decoder plugin for VLC Media Player based on a multithreaded VTM decoder implementation. Includes TS demux plugin with VVC stream format support. Enables VVC playback in VLC with configurable threading and hurry-up mode.",
+      "homepage": "https://github.com/InterDigitalInc/VTMDecoder_VLCPlugin",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "VVC",
+        "H.266",
+        "VTM",
+        "VLC",
+        "MPEG-TS demux"
+      ]
+    },
+    {
+      "title": "bslint",
+      "description": "Static-analysis linter for BrightScript/BrighterScript with CLI usage (npx bslint), supports --fix and --checkUsage flags.",
+      "homepage": "https://github.com/rokucommunity/bslint",
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "tags": [
+        "BrightScript",
+        "BrighterScript",
+        "linting",
+        "static analysis",
+        "npx"
+      ]
+    },
+    {
+      "title": "Rooibos",
+      "description": "Unit test framework for BrightScript/SceneGraph apps, a rewrite of Roku's official framework with code coverage support.",
+      "homepage": "https://github.com/rokucommunity/rooibos",
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "tags": [
+        "Roku",
+        "brightscript",
+        "framework",
+        "scene graph",
+        "testing"
+      ]
+    },
+    {
+      "title": "roku-deploy",
+      "description": "Node.js npm module for zipping, signing, and deploying Roku channel packages to devices.",
+      "homepage": "https://github.com/rokucommunity/roku-deploy",
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "tags": [
+        "Node.js",
+        "npm",
+        "Roku packages",
+        "package signing",
+        "deployment"
+      ]
+    },
+    {
+      "title": "roku-debug",
+      "description": "Debug Adapter Protocol server and socket wrapper around Roku's BrightScript debug protocol, for editor integration.",
+      "homepage": "https://github.com/rokucommunity/roku-debug",
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "tags": [
+        "Debug Adapter Protocol",
+        "BrightScript",
+        "Roku debug protocol",
+        "VSCode",
+        "Neovim"
+      ]
+    },
+    {
+      "title": "BrighterScript",
+      "description": "Superset language of BrightScript adding types, classes, and modern features, compiles to standard BrightScript; also serves as LSP backend for editor tooling.",
+      "homepage": "https://github.com/rokucommunity/brighterscript",
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "tags": [
+        "BrightScript",
+        "BrighterScript",
+        "compiler",
+        "LSP",
+        "type annotations"
+      ]
+    },
+    {
+      "title": "nas-extension (native adaptive streaming)",
+      "description": "Browser extension that forces native HLS/MPEG-DASH playback by injecting hls.js/dash.js into pages lacking adaptive streaming support.",
+      "homepage": "https://github.com/Palethorn/nas-extension",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "HLS",
+        "MPEG-DASH",
+        "hls.js",
+        "dash.js",
+        "browser extension"
+      ]
+    },
+    {
+      "title": "hls-downloader browser extension",
+      "description": "Browser extension that sniffs and downloads HLS streams in-browser using FFmpeg.WebAssembly for segment merging, supports MV2/MV3.",
+      "homepage": "https://github.com/puemos/hls-downloader",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "HLS",
+        "chrome-extension",
+        "downloader",
+        "streaming",
+        "video-tools"
+      ]
+    },
+    {
+      "title": "stream-detector browser extension",
+      "description": "Firefox/Chrome extension that tracks HLS/HDS/DASH/Smooth Streaming manifests on a page and emits ready-to-use yt-dlp/FFmpeg/streamlink commands.",
+      "homepage": "https://github.com/54ac/stream-detector",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "HLS",
+        "DASH",
+        "yt-dlp",
+        "Smooth Streaming",
+        "HDS"
+      ]
+    },
+    {
+      "title": "Python-mpv",
+      "description": "Python libmpv wrapper designed for embedding into other applications, disables GUI chrome by default.",
+      "homepage": "https://github.com/jaseg/python-mpv",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "python-mpv",
+        "libmpv",
+        "ctypes",
+        "mpv",
+        "Python bindings"
+      ]
+    },
+    {
+      "title": "libmpv embedding examples",
+      "description": "Official libmpv embedding examples covering Qt widget, QML, render API, and C# integration for building custom embedded video players.",
+      "homepage": "https://github.com/mpv-player/mpv-examples/tree/master/libmpv",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "libmpv",
+        "render API",
+        "Qt widget",
+        "QML",
+        "C# integration"
+      ]
+    },
+    {
+      "title": "rmock — BrightScript Mocking Library",
+      "description": "Mock library for BrightScript that works with the official Roku test framework and others for unit testing.",
+      "homepage": "https://github.com/TribalScale/rmock",
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "tags": [
+        "BrightScript",
+        "Roku",
+        "unit testing",
+        "mocking",
+        "Roku Unit Test Framework"
+      ]
+    },
+    {
+      "title": "brs-engine — BrightScript Simulation Engine",
+      "description": "Run Roku BrightScript/SceneGraph apps in the browser and Node.js, with filesystem/registry/remote simulation and a Micro Debugger.",
+      "homepage": "https://github.com/lvcabral/brs-engine",
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "tags": [
+        "BrightScript",
+        "Roku SceneGraph",
+        "Node.js",
+        "Micro Debugger",
+        "HTML5 Canvas"
+      ]
+    },
+    {
+      "title": "libmpv2-rs — Rust Bindings for libmpv 2.0",
+      "description": "Active Rust safe-abstraction over libmpv 2.0 (mpv 0.35+) for embedding a full-featured player, including a rendering implementation.",
+      "homepage": "https://github.com/kohsine/libmpv2-rs",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "libmpv",
+        "Rust",
+        "mpv",
+        "OpenGL"
+      ]
+    },
+    {
+      "title": "GStreamer-media-SDK — HW-Accel GStreamer Plugins",
+      "description": "Hardware-accelerated GStreamer plugins with zero-copy EGL glimagesink and a Yocto embedded edition for Intel platforms.",
+      "homepage": "https://github.com/intel/gstreamer-media-SDK",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "GStreamer",
+        "Intel Media SDK",
+        "H.264",
+        "HEVC",
+        "VP9"
+      ]
+    },
+    {
+      "title": "GStreamer-on-embedded-devices — RPi/Jetson Examples",
+      "description": "GStreamer examples for Raspberry Pi and Jetson Nano: camera capture, RTSP server, shmsink/shmsrc pipelines.",
+      "homepage": "https://github.com/PhysicsX/Gstreamer-on-embedded-devices",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "GStreamer",
+        "gst-launch",
+        "Raspberry Pi",
+        "Jetson Nano",
+        "videotestsrc"
+      ]
+    },
+    {
+      "title": "glide — GStreamer+GTK Media Player in Rust",
+      "description": "Minimal cross-platform GStreamer + GTK media player written in Rust, a good base for kiosk/embedded playback of any GStreamer format.",
+      "homepage": "https://github.com/philn/glide",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "GStreamer",
+        "GTK",
+        "Rust",
+        "media player",
+        "Cargo"
+      ]
+    },
+    {
+      "title": "eslint-plugin-roku",
+      "description": "ESLint parser and plugin for linting Roku BrightScript source files.",
+      "homepage": "https://github.com/RokuRoad/eslint-plugin-roku",
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "tags": [
+        "BrightScript",
+        "ESLint",
+        "linting",
+        "parser",
+        "TypeScript"
+      ]
+    },
+    {
+      "title": "Media Bridge",
+      "description": "Manifest V3 Chromium extension that detects and downloads HLS/DASH/M3U8 streams, records live streams, muxes with FFmpeg.WebAssembly, and decrypts AES-128, with m3u8/mpd parser modules.",
+      "homepage": "https://github.com/jvillegasd/media-bridge",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "HLS",
+        "MPEG-DASH",
+        "FFmpeg.wasm",
+        "AES-128",
+        "Chromium extension"
+      ]
+    },
+    {
+      "title": "KSPlayer",
+      "description": "Swift media player framework for iOS/macOS/tvOS/visionOS on AVPlayer+FFmpeg with HLG, HDR10, HDR10+, Dolby Vision, Dolby Atmos, and text/image subtitle support.",
+      "homepage": "https://github.com/kingslay/KSPlayer",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "AVPlayer",
+        "FFmpeg",
+        "Dolby Vision",
+        "HDR10+",
+        "Swift"
+      ]
+    },
+    {
+      "title": "mpv.net (GitHub)",
+      "description": "Modern mpv-based Windows media player with a customizable GUI, themes, and extension support built on the mpv engine.",
+      "homepage": "https://github.com/mpvnet-player/mpv.net",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "mpv",
+        "libmpv",
+        "Lua scripting",
+        "DXVA2",
+        "HDR"
+      ]
+    },
+    {
+      "title": "m3u8-video-sniffer",
+      "description": "Desktop tool with browser-extension integration to sniff, parse, and download m3u8/mpd/mp4 streams with multi-engine queue management.",
+      "homepage": "https://github.com/royswift2007/m3u8-video-sniffer",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "HLS",
+        "DASH",
+        "Playwright",
+        "PyQt6",
+        "stream downloading"
+      ]
+    },
+    {
+      "title": "Bitmovin MP4Inspector",
+      "description": "Chrome extension that hooks SourceBuffer.appendBuffer to inspect MP4 bytes pushed into MSE SourceBuffers and surface stream irregularities.",
+      "homepage": "https://github.com/bitmovin/MP4Inspector",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "MP4",
+        "Media Source Extensions",
+        "SourceBuffer.appendBuffer",
+        "Chrome DevTools",
+        "segment comparison"
+      ]
+    },
+    {
+      "title": "BrightWebSocket — WebSocket client for Roku SceneGraph",
+      "description": "RFC 6455 WebSocket client library for Roku SceneGraph, running in a separate task.",
+      "homepage": "https://github.com/SuitestAutomation/BrightWebSocket",
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "tags": [
+        "WebSocket",
+        "RFC 6455",
+        "BrightScript",
+        "SceneGraph",
+        "Roku"
+      ]
+    },
+    {
+      "title": "Rocute — Roku UI component library",
+      "description": "UI component library for Roku SceneGraph: styled components, animations, screensavers.",
+      "homepage": "https://web.archive.org/web/20250827020057/https://github.com/willowtreeapps/rocute",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "Roku",
+        "SceneGraph",
+        "UI components",
+        "animations",
+        "screensavers"
+      ]
+    },
+    {
+      "title": "dd-sdk-roku — Datadog SDK for Roku",
+      "description": "Datadog client-side telemetry SDK for Roku apps (BrightScript + SceneGraph).",
+      "homepage": "https://github.com/DataDog/dd-sdk-roku",
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "tags": [
+        "Datadog",
+        "RUM",
+        "BrightScript",
+        "Roku",
+        "telemetry"
+      ]
+    },
+    {
+      "title": "webOS OSE uMediaClient API Reference",
+      "homepage": "https://www.webosose.org/docs/reference/umediaclient-api/umediaclient-api-reference",
+      "description": "Reference for webOS's native media server (uMS) pipeline API - the layer beneath the browser that drives hardware decode on webOS devices.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "uMediaClient",
+        "webOS",
+        "Luna API",
+        "uMS",
+        "LS2"
+      ]
+    },
+    {
+      "title": "WPE WebKit — Embedded WebKit Port FAQ",
+      "homepage": "https://wpewebkit.org/about/faq.html",
+      "description": "Official docs for WPE WebKit, the embedded WebKit port used in TVs/STBs: GStreamer media backend, DMABuf zero-copy video decode, EGL/GLES2 requirements.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "WPE WebKit",
+        "GStreamer",
+        "DMABuf",
+        "EGL",
+        "GLES2"
+      ]
+    },
+    {
+      "title": "Igalia — WPE WebKit Project Page",
+      "homepage": "https://www.igalia.com/project/wpe",
+      "description": "Maintainer overview of WPE WebKit for embedded devices: the Cog launcher, backend options (fdo vs DRM/GBM), and set-top box deployment considerations.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "WPE WebKit",
+        "embedded browsers",
+        "Cog launcher",
+        "DRM/GBM",
+        "Wayland"
+      ]
+    },
+    {
+      "title": "Vidstack Player Documentation",
+      "homepage": "https://vidstack.io/docs/player",
+      "description": "Docs for a headless, customizable web player UI library exposing media state via HTML attributes and CSS properties, with default and Plyr-style layouts.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "Vidstack Player",
+        "web components",
+        "React",
+        "Plyr",
+        "Video.js"
+      ]
+    },
+    {
+      "title": "mpv Manual (stable)",
+      "homepage": "https://mpv.io/manual/stable",
+      "description": "Canonical mpv reference covering all playback/decode options, Lua/JavaScript scripting and C plugin APIs, and libmpv embedding guidance.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "mpv",
+        "command interface",
+        "input.conf",
+        "Lua scripting",
+        "MPlayer"
+      ]
+    },
+    {
+      "title": "Clapper — GTK4/GStreamer Player and Reusable Libraries",
+      "homepage": "https://rafostar.github.io/clapper",
+      "description": "Project docs for the Clapper player and its LGPL clapper/clapper-gtk libraries with GObject Introspection bindings for embedding playback in GTK apps.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "GTK4",
+        "GStreamer",
+        "GObject Introspection",
+        "Flatpak",
+        "GNOME"
+      ]
+    },
+    {
+      "title": "awesome-mpv — mpv Scripts, Frontends and Tooling",
+      "homepage": "https://github.com/stax76/awesome-mpv",
+      "description": "Curated index of mpv scripts, GUI frontends, shaders and companion tools for building custom playback experiences.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "mpv",
+        "Lua scripts",
+        "Shaders",
+        "VapourSynth",
+        "Media player frontends"
+      ]
+    },
+    {
+      "title": "Jellyfin Media Player",
+      "homepage": "https://github.com/jellyfin/jellyfin-desktop",
+      "description": "Desktop client combining the jellyfin-web UI with an embedded MPV playback core, including documentation for web-to-native playback integration.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "Qt WebEngine",
+        "libmpv",
+        "Hardware decoding",
+        "jellyfin-web",
+        "Audio passthrough"
+      ]
+    },
+    {
+      "title": "Lightning (LightningJS) — WebGL UI framework for TV apps",
+      "homepage": "https://lightningjs.io",
+      "description": "Official site and docs for Lightning and Blits, the WebGL-based UI framework from Metrological/RDK used to build performant streaming apps on low-powered set-top boxes and smart TVs.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "Lightning 3",
+        "Blits",
+        "WebGL",
+        "TV app framework",
+        "Lightning renderer"
+      ]
+    },
+    {
+      "title": "hls-dash-extension — in-browser HLS/DASH playback harness",
+      "homepage": "https://github.com/dh0001/hls-dash-extension",
+      "description": "Browser extension that intercepts .m3u8/.mpd URLs and plays them in extension pages running hls.js or dash.js, giving a quick manifest test harness.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "hls.js",
+        "dash.js",
+        "HLS",
+        "MPEG-DASH",
+        "browser extension"
+      ]
+    },
+    {
+      "title": "tauri-plugin-libmpv",
+      "homepage": "https://github.com/nini22P/tauri-plugin-libmpv",
+      "description": "Tauri v2 plugin embedding libmpv for hardware-accelerated video playback inside Rust/web desktop apps.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "Tauri",
+        "libmpv",
+        "mpv",
+        "Rust",
+        "embedded video playback"
+      ]
+    },
+    {
+      "title": "Tauri Media Player",
+      "homepage": "https://github.com/Newish0/tauri-media-player",
+      "description": "Cross-platform desktop media player built on Tauri, React and MPV as the playback backend.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "Tauri",
+        "MPV",
+        "Rust FFI",
+        "React",
+        "libmpv"
+      ]
+    },
+    {
+      "title": "meta-webkit — Yocto layer for WPE WebKit on embedded devices",
+      "homepage": "https://github.com/Igalia/meta-webkit",
+      "description": "Igalia's Yocto/OpenEmbedded recipes for wpewebkit, libwpe and cog, the browser stack used for HTML5 video UIs on set-top boxes and TVs.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "WPE WebKit",
+        "Yocto",
+        "OpenEmbedded",
+        "libwpe",
+        "Cog"
+      ]
+    },
+    {
+      "title": "Lightning JS Documentation",
+      "homepage": "https://lightningjs.io/docs",
+      "description": "Docs for Lightning, the WebGL-based TV UI framework used by Comcast X1/RDK devices, including Lightning 3 and the Blits successor framework.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "Lightning",
+        "WebGL",
+        "Blits",
+        "Comcast X1",
+        "RDK"
+      ]
+    },
+    {
+      "title": "Media Chrome Documentation",
+      "homepage": "https://www.media-chrome.org/docs/en/get-started",
+      "description": "Docs for Media Chrome, a web-component player UI kit that skins fully customizable controls over any media element or playback engine.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "web components",
+        "media controls",
+        "theming",
+        "accessibility",
+        "media-controller"
+      ]
+    },
+    {
+      "title": "mpv HDR Guide 2026: HDR10, HDR10+, Dolby Vision and Tone Mapping",
+      "homepage": "https://cfelicio.com/mpv-hdr-guide-2026",
+      "description": "Current practical guide to configuring mpv for HDR10, HDR10+ and Dolby Vision playback, including libplacebo tone-mapping and target-peak settings.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "mpv",
+        "HDR10+",
+        "Dolby Vision",
+        "libplacebo",
+        "tone mapping"
+      ]
+    },
+    {
+      "title": "OpenPLi",
+      "homepage": "https://openpli.org",
+      "description": "Enigma2-based Linux firmware for Dreambox/VU+/Xtrend DVB set-top receivers, long-running open-source community STB OS.",
+      "category": [
+        "players-clients--hardware-players"
+      ],
+      "tags": [
+        "Enigma2",
+        "DVB",
+        "set-top box",
+        "Linux firmware",
+        "Dreambox"
+      ]
+    },
+    {
+      "title": "CoreELEC",
+      "homepage": "https://github.com/CoreELEC/CoreELEC",
+      "description": "LibreELEC fork focused on Amlogic hardware (S905/S912 TV boxes), active community-maintained Kodi-based media player OS.",
+      "category": [
+        "players-clients--hardware-players"
+      ],
+      "tags": [
+        "Kodi",
+        "LibreELEC",
+        "Amlogic",
+        "Linux distribution",
+        "S905"
+      ]
+    },
+    {
+      "title": "Garlic Player / Garlic Hub",
+      "homepage": "https://github.com/garlic-signage",
+      "description": "SMIL-compliant open-source digital signage player with swappable CMS backend, actively maintained v3 rewrite.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "SMIL",
+        "digital signage",
+        "CMS",
+        "garlic-player",
+        "kiosk launcher"
+      ]
+    },
+    {
+      "title": "raspberry-mpv-kiosk",
+      "homepage": "https://git.sr.ht/~jmaibaum/raspberry-mpv-kiosk",
+      "description": "Mpv-based kiosk video looper for modern Raspberry Pi, replaces deprecated omxplayer, scriptable and remote-controllable.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "mpv",
+        "Raspberry Pi",
+        "kiosk",
+        "omxplayer",
+        "socat"
+      ]
+    },
+    {
+      "title": "videodownloader (Chrome extension)",
+      "homepage": "https://github.com/ChiefInnovator/videodownloader",
+      "description": "Chrome extension detecting and downloading HTML5/HLS/DASH/AES-128 streams including cross-origin iframe embeds (Vimeo, Mux, Wistia, Brightcove), no telemetry.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "HLS",
+        "DASH",
+        "AES-128",
+        "Chrome extension",
+        "cross-origin iframe"
+      ]
+    },
+    {
+      "title": "OpenVideo",
+      "homepage": "https://openvideofs.github.io",
+      "description": "Ad-free streaming browser extension that detects video on streaming sites and plays it via its own player.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "browser extension",
+        "video detection",
+        "ad-free playback",
+        "streaming sites"
+      ]
+    },
+    {
+      "title": "luci-app-amlogic",
+      "homepage": "https://github.com/ophub/luci-app-amlogic",
+      "description": "OpenWrt firmware/kernel manager for Amlogic/Allwinner/Rockchip streaming boxes with install/backup/snapshot kernel management.",
+      "category": [
+        "players-clients--hardware-players"
+      ],
+      "tags": [
+        "OpenWrt",
+        "LuCI",
+        "Amlogic",
+        "Rockchip",
+        "kernel management"
+      ]
+    },
+    {
+      "title": "Limeplay",
+      "homepage": "https://github.com/winoffrg/limeplay",
+      "description": "Headless React UI library for HTML5/Shaka Player providing accessible unstyled media-player primitives.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "React",
+        "Shaka Player",
+        "shadcn/ui",
+        "HLS",
+        "DASH"
+      ]
+    },
+    {
+      "title": "THEOplayer web-ui",
+      "homepage": "https://github.com/theoplayer/web-ui",
+      "description": "Web Components control-bar/skin library for composing custom video player UIs from parts.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "THEOplayer",
+        "Web Components",
+        "CSS custom properties",
+        "video.js",
+        "player UI"
+      ]
+    },
+    {
+      "title": "Bitmovin Player UI",
+      "homepage": "https://github.com/bitmovin/bitmovin-player-ui",
+      "description": "Modularized skin/control layer over Bitmovin player API, add/reorder UI components declaratively.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "Bitmovin Player",
+        "UI components",
+        "skinning",
+        "NPM",
+        "CDN"
+      ]
+    },
+    {
+      "title": "react-native-video-controls",
+      "homepage": "https://github.com/itsnubix/react-native-video-controls",
+      "description": "Control-bar component set for react-native-video: seekbar, volume, fullscreen, error states.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "react-native-video",
+        "React Native",
+        "seekbar",
+        "fullscreen",
+        "video controls"
+      ]
+    },
+    {
+      "title": "mediabox (avbox)",
+      "homepage": "https://github.com/avbox/mediabox",
+      "description": "Linux media player for embedded systems with HTTP/uPnP/BitTorrent streaming and hardware decode drivers for VideoCore IV (RPi), DirectFB, minimal footprint.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "uPnP",
+        "BitTorrent",
+        "VideoCore IV",
+        "DirectFB",
+        "Raspberry Pi"
+      ]
+    },
+    {
+      "title": "Media-Info-Extension",
+      "homepage": "https://github.com/pampas93/Media-Info-Extension",
+      "description": "Chrome extension overlaying media debug/stats info on video, \"stats for nerds\" for arbitrary sites.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "Chrome extension",
+        "video metrics",
+        "dropped frames",
+        "video resolution",
+        "viewport size"
+      ]
+    },
+    {
+      "title": "M3U8 Stream Downloader Browser Extension",
+      "homepage": "https://github.com/needyamin/M3U8-Stream-Downloader-Browser-Extension",
+      "description": "Chrome/Firefox extension auto-detecting M3U8/MPD/ISM/F4V/F4A streams via XHR/Fetch/WebSocket/MediaSource monitoring, one-click download.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "M3U8",
+        "MPEG-DASH",
+        "Chrome extension",
+        "XHR monitoring",
+        "MediaSource"
+      ]
+    },
+    {
+      "title": "Media Downloader Unleashed",
+      "homepage": "https://github.com/helloyanis/media-downloader-unleashed",
+      "description": "Firefox/Chrome extension grabbing f4f/f4m/m3u8/mpd/smil manifests with header/referrer spoofing for protected sites.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "m3u8",
+        "MPEG-DASH",
+        "f4m",
+        "Firefox extension",
+        "HLS"
+      ]
+    },
+    {
+      "title": "React AV",
+      "homepage": "https://github.com/Wykerd/react-av",
+      "description": "Headless, hooks-based, declarative media player framework for React.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "React",
+        "HLS",
+        "DASH",
+        "WebVTT",
+        "Shaka Player"
+      ]
+    },
+    {
+      "title": "Accessible Media Player",
+      "homepage": "https://github.com/nomensa/Accessible-Media-Player",
+      "description": "Purpose-built accessible HTML5 media player focused on a11y compliance.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "HTML5 video",
+        "WCAG accessibility",
+        "YouTube API",
+        "Vimeo",
+        "JW Player"
+      ]
+    },
+    {
+      "title": "MediaPi",
+      "homepage": "https://github.com/JKorf/MediaPi",
+      "description": "Embedded media player built specifically for Raspberry Pi 3.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "Raspberry Pi 3",
+        "embedded playback",
+        "media playback"
+      ]
+    },
+    {
+      "title": "m3u8 Downloader",
+      "homepage": "https://github.com/zamgi/m3u8",
+      "description": "Library with Chrome/Firefox extensions and native messaging host app.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "m3u8",
+        "HLS",
+        "Chrome extension",
+        "Firefox add-on",
+        "native messaging"
+      ]
+    },
+    {
+      "title": "M3U8 Downloader (SERP Apps)",
+      "homepage": "https://github.com/serpapps/m3u8-downloader",
+      "description": "Site-agnostic HLS browser extension, no FFmpeg/terminal needed, handles encrypted streams.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "HLS",
+        "M3U8",
+        "browser extension",
+        "MP4 export",
+        "encrypted streams"
+      ]
+    },
+    {
+      "title": "Tauri Plugin mpv",
+      "homepage": "https://github.com/nini22P/tauri-plugin-mpv",
+      "description": "Tauri plugin embedding mpv via JSON IPC for desktop video player apps.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "Tauri",
+        "mpv",
+        "JSON IPC",
+        "libmpv",
+        "window transparency"
+      ]
+    },
+    {
+      "title": "QtAVPlayer",
+      "homepage": "https://github.com/valbok/QtAVPlayer",
+      "description": "Qt/FFmpeg media player library for Linux/Windows/macOS/iOS/Android with hardware acceleration and copy-free rendering.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "Qt",
+        "FFmpeg",
+        "hardware-accelerated decoding",
+        "OpenGL rendering",
+        "QVideoFrame"
+      ]
+    },
+    {
+      "title": "LibreELEC",
+      "homepage": "https://github.com/LibreELEC/LibreELEC.tv",
+      "description": "\"Just enough OS\" Linux distro for Kodi, minimal build tailored for dedicated media-player hardware.",
+      "category": [
+        "players-clients--hardware-players"
+      ],
+      "tags": [
+        "Kodi",
+        "Linux distribution",
+        "media centre hardware",
+        "build system",
+        "package.mk"
+      ]
+    },
+    {
+      "title": "Streambox",
+      "homepage": "https://github.com/caiotbc/streambox",
+      "description": "Open hardware platform (Raspberry Pi + bill of materials) for a low-cost video streaming device.",
+      "category": [
+        "players-clients--hardware-players"
+      ],
+      "tags": [
+        "Raspberry Pi",
+        "Raspbian",
+        "live streaming",
+        "tele-ultrasound",
+        "microSD flashing"
+      ]
+    },
+    {
+      "title": "THEOplayer Android UI",
+      "homepage": "https://github.com/THEOplayer/android-ui",
+      "description": "Official UI component library for THEOplayer's Android SDK, for building embedded native video player interfaces.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "THEOplayer",
+        "Jetpack Compose",
+        "Android SDK",
+        "video player UI"
+      ]
+    },
+    {
+      "title": "Demuxed Podcast Ep.4: The Long Road to Video.js 6.0",
+      "homepage": "https://www.heavybit.com/library/podcasts/demuxed/ep-4-the-long-road-to-videojs-6",
+      "description": "Demuxed podcast episode discussing the architecture evolution and engineering decisions behind Video.js 6.0.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "Video.js",
+        "Demuxed",
+        "OGV.js",
+        "middleware",
+        "HTML5 video"
+      ]
+    },
+    {
+      "title": "HDMI2USB",
+      "homepage": "https://github.com/timvideos/HDMI2USB",
+      "description": "Open hardware HDMI/DisplayPort capture device and firmware, records/streams video, runs on Numato Opsis FPGA board.",
+      "category": [
+        "players-clients--hardware-players"
+      ],
+      "tags": [
+        "HDMI capture",
+        "DisplayPort",
+        "FPGA",
+        "open hardware",
+        "Numato Opsis"
+      ]
+    },
+    {
+      "title": "Garlic Player",
+      "homepage": "https://github.com/garlic-signage/garlic-player",
+      "description": "SMIL-based digital signage media player, actively maintained embedded playback application.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "SMIL",
+        "Digital Signage",
+        "C++23",
+        "Android",
+        "REST API"
+      ]
+    },
+    {
+      "title": "Rockchip Docs",
+      "homepage": "https://github.com/as-jackson/Rockchip-Docs",
+      "description": "Documentation for the Rockchip Buildroot/Debian/Yocto multimedia stack: vpu_service → MPP → GStreamer/rockit hardware video pipeline.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "Rockchip",
+        "MPP",
+        "GStreamer",
+        "vpu_service",
+        "Yocto"
+      ]
+    },
+    {
+      "title": "Svelte Video Player Kit",
+      "homepage": "https://github.com/basaran/svelte-video-player-kit",
+      "description": "SSR-safe Svelte/SvelteKit video player component with keyboard navigation support.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "Svelte",
+        "SvelteKit",
+        "SSR",
+        "keyboard navigation",
+        "HTML5 video"
+      ]
+    },
+    {
+      "title": "FFmpeg Video Player Rust Slint",
+      "homepage": "https://github.com/JeninSutradhar/ffmpeg-VideoPlayer-Rust_Slint",
+      "description": "Video player built with Rust, FFmpeg, and the Slint UI toolkit, with hardware-accelerated decode and broad codec/container support.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "Rust",
+        "FFmpeg",
+        "Slint",
+        "Hardware Decoding",
+        "audio video sync"
+      ]
+    },
+    {
+      "title": "Rust AV",
+      "homepage": "https://github.com/rust-av/rust-av",
+      "description": "Pure-Rust multimedia toolkit providing demux/decode libraries as embeddable building blocks, not tied to any OS/graphics/audio backend.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "Rust",
+        "Demuxer",
+        "Muxer",
+        "Codecs",
+        "Cargo"
+      ]
+    },
+    {
+      "title": "ComposeMediaPlayer",
+      "homepage": "https://github.com/kdroidFilter/ComposeMediaPlayer",
+      "description": "Compose Multiplatform video player with per-platform backends (GStreamer/Media Foundation/AVPlayer/Media3/HTML5) covering Android/macOS/Windows/Linux/iOS/WebAssembly.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "Compose Multiplatform",
+        "Kotlin Multiplatform",
+        "HLS",
+        "MPEG-DASH"
+      ]
+    },
+    {
+      "title": "Vime",
+      "homepage": "https://github.com/vime-js/vime",
+      "description": "Web-component video player core with framework bindings for React/Vue/Svelte/Stencil/Angular, predecessor project to Vidstack.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "web components",
+        "HTML5",
+        "Vidstack",
+        "Video.js",
+        "React"
+      ]
+    },
+    {
+      "title": "oplayer",
+      "homepage": "https://github.com/shiyiya/oplayer",
+      "description": "Small, framework-agnostic HTML5 video player core.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "HTML5",
+        "hls.js",
+        "dash.js",
+        "Chromecast",
+        "picture-in-picture"
+      ]
+    },
+    {
+      "title": "HPlayer",
+      "homepage": "https://github.com/Hemisphere-Project/HPlayer",
+      "description": "GPU-accelerated Raspberry Pi player combining OMXPlayer and OpenFrameworks, with OpenGL shader support and OSC remote control.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "OMXPlayer",
+        "OpenFrameworks",
+        "OpenGL shaders",
+        "OSC",
+        "Raspberry Pi"
+      ]
+    },
+    {
+      "title": "video-player (Pi 5 KMSDRM)",
+      "homepage": "https://github.com/benoitliard/video-player",
+      "description": "4K Raspberry Pi 5 video player using KMSDRM hardware acceleration with WebSocket control and A/V sync.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "KMSDRM",
+        "Raspberry Pi 5",
+        "HEVC",
+        "WebSocket",
+        "FFmpeg"
+      ]
+    },
+    {
+      "title": "Pi Player",
+      "homepage": "https://github.com/IMAGINARY/pi-player",
+      "description": "Raspberry Pi 4 + LibreELEC based autoplay signage-style embedded video player.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "LibreELEC",
+        "Raspberry Pi 4",
+        "Kodi",
+        "Samba",
+        "autoplay"
+      ]
+    },
+    {
+      "title": "LIVI (Linux In-Vehicle Infotainment)",
+      "homepage": "https://livi.f-io.dev",
+      "description": "Open-source standalone CarPlay/Android Auto head unit for ARM boards (Raspberry Pi 4/5) with a zero-copy GStreamer pipeline keeping hardware decode on the GPU end-to-end.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "CarPlay",
+        "Android Auto",
+        "GStreamer",
+        "Rust",
+        "Slint"
+      ]
+    },
+    {
+      "title": "ngw (Nano GStreamer Wrapper)",
+      "homepage": "https://github.com/3p3r/ngw",
+      "description": "Minimal C++11 embeddable GStreamer wrapper for game engines and interactive frameworks; single-threaded, lock-free, cross-platform.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "GStreamer",
+        "C++11",
+        "Game Engines",
+        "Media Playback",
+        "ABI Stable"
+      ]
+    },
+    {
+      "title": "TV Wall Mapper",
+      "homepage": "https://github.com/cyberboy666/tv_wall_mapper",
+      "description": "Cross-platform synchronized TV-wall installation app with per-screen video output, NDI support, and configurable layout mapping.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "NDI",
+        "Video Wall",
+        "Raspberry Pi",
+        "Orange Pi",
+        "Multi-Monitor Output"
+      ]
+    },
+    {
+      "title": "videowall (info-beamer)",
+      "homepage": "https://github.com/info-beamer/videowall",
+      "description": "Master/client Python setup for showing distinct fullscreen video per screen, e.g. one per Raspberry Pi, for signage installations.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "info-beamer",
+        "Raspberry Pi",
+        "H.264",
+        "Video Wall",
+        "Fullscreen Playback"
+      ]
+    },
+    {
+      "title": "Accessible HTML5 Video Player",
+      "homepage": "https://github.com/weboverhauls/accessible-html5-video-player",
+      "description": "Lightweight, dependency-free HTML5 video player with native form controls for volume/progress, screen-reader and keyboard accessible; PayPal-origin project.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "HTML5 Video",
+        "WebVTT Captions",
+        "Screen Reader Accessibility",
+        "Vanilla JavaScript",
+        "Keyboard Navigation"
+      ]
+    },
+    {
+      "title": "mediaplayer (Unity)",
+      "homepage": "https://github.com/adrenak/mediaplayer",
+      "description": "Unity standardized IVideoPlayer interface with SRT subtitle parser and SubtitleDisplayer for engine-agnostic playback abstraction.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "Unity",
+        "IVideoPlayer",
+        "SRT subtitles",
+        "SubtitleDisplayer",
+        "video playback abstraction"
+      ]
+    },
+    {
+      "title": "Simple Video Player with Unity UI Toolkit",
+      "homepage": "https://github.com/mrarashiyan/Simple-Video-Player-with-Unity-UI-Toolkit",
+      "description": "Unity UI Toolkit video player with seek, play/pause, volume, fullscreen, and captions.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "Unity",
+        "UI Toolkit",
+        "Video Player",
+        "Captions",
+        "USS"
+      ]
+    },
+    {
+      "title": "Mediaplayer UE",
+      "homepage": "https://github.com/MrEluzium/Mediaplayer-UE",
+      "description": "Unreal Engine 5 interactive video player built for exhibitions and kiosk installations.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "Unreal Engine 5",
+        "interactive video",
+        "kiosk installations",
+        "exhibitions",
+        "video player"
+      ]
+    },
+    {
+      "title": "Omakase Player",
+      "homepage": "https://github.com/byomakase/omakase-player",
+      "description": "Open-source JS framework for building frame-accurate video review experiences: marker list, timeline, audio VU meter, chromeless theming.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "JavaScript",
+        "hls.js",
+        "ES6 modules",
+        "TypeScript",
+        "timeline"
+      ]
+    },
+    {
+      "title": "OpenRV",
+      "homepage": "https://github.com/AcademySoftwareFoundation/OpenRV",
+      "description": "Academy Software Foundation's open-sourced Sci-Tech-award-winning frame-accurate media review/playback software, standard in VFX/animation pipelines.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "frame-accurate playback",
+        "image sequence",
+        "media review",
+        "VFX pipelines",
+        "OpenRV"
+      ]
+    },
+    {
+      "title": "DJV",
+      "homepage": "https://github.com/grizzlypeak3d/DJV",
+      "description": "High-bit-depth image-sequence player for film/VFX/animation pipelines, used for frame-accurate dailies and shot review.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "EXR",
+        "OpenTimelineIO",
+        "OpenColorIO",
+        "A/B comparison",
+        "image sequence playback"
+      ]
+    },
+    {
+      "title": "WidevineProxy2",
+      "homepage": "https://github.com/DevLARLEY/WidevineProxy2",
+      "description": "Browser extension proxy intercepting/modifying Widevine and ClearKey EME license challenges/responses for DRM testing and analysis.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "Widevine",
+        "ClearKey",
+        "EME",
+        "License interception",
+        "Remote CDM"
+      ]
+    },
+    {
+      "title": "Manifest Viewer (DASH/HLS) — Firefox Add-on",
+      "homepage": "https://addons.mozilla.org/en-US/firefox/addon/manifest-viewer-dash-hls",
+      "description": "Firefox extension providing syntax-highlighted DASH/HLS manifest viewer that auto-opens on .m3u8/.mpd URLs, includes MP4 atom analysis.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "DASH",
+        "HLS",
+        "Firefox extension",
+        "Manifest viewer",
+        "MP4 atom analysis"
+      ]
+    },
+    {
+      "title": "StreamDetectorPro Chrome Extension",
+      "homepage": "https://github.com/muzahirabbas/StreamDetectorPro_ChromeExtension",
+      "description": "Network-traffic-based stream URL sniffer capturing .mp4/.m3u8/.mpd/.webm streams across sites for developers and researchers.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "Stream URL sniffing",
+        "MutationObserver",
+        "HLS",
+        "DASH",
+        "chrome-extension"
+      ]
+    },
+    {
+      "title": "ChromeVideoCapture",
+      "homepage": "https://github.com/ste82/ChromeVideoCapture",
+      "description": "Chrome extension capturing video-tag MediaStream, saving to file or transcoding via a local FFmpeg helper server.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "MediaStream",
+        "FFmpeg",
+        "HLS",
+        "WebM",
+        "nodejs"
+      ]
+    },
+    {
+      "title": "EchoPlayer",
+      "homepage": "https://github.com/amachronic/echoplayer",
+      "description": "Open-hardware music/media player (KiCAD PCB design, CERN-OHL-S license) running Rockbox firmware.",
+      "category": [
+        "players-clients--hardware-players"
+      ],
+      "tags": [
+        "Rockbox",
+        "KiCAD",
+        "CERN-OHL-S",
+        "open hardware",
+        "PCB design"
+      ]
+    },
+    {
+      "title": "Vimeo player.js",
+      "homepage": "https://github.com/vimeo/player.js",
+      "description": "Official SDK to control embedded Vimeo player instances via postMessage API.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "postMessage API",
+        "npm",
+        "Vimeo",
+        "RequireJS",
+        "iframe"
+      ]
+    },
+    {
+      "title": "vvDecPlayer",
+      "homepage": "https://github.com/bitmovin/vvDecPlayer",
+      "description": "Qt desktop player wrapping Fraunhofer VVdeC (H.266/VVC) decoder with a 4-thread pipeline for HTTP segment download, bitstream parse, decode, and YUV→RGB conversion, real-time UHD capable.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "VVC",
+        "H.266",
+        "desktop player",
+        "Qt",
+        "hardware acceleration"
+      ]
+    },
+    {
+      "title": "WebRTC Internals Exporter",
+      "homepage": "https://github.com/vpalmisano/webrtc-internals-exporter",
+      "description": "Chromium extension exporting WebRTC stats to Prometheus PushGateway with an included Grafana dashboard.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "WebRTC",
+        "Prometheus",
+        "monitoring",
+        "metrics collection",
+        "Grafana"
+      ]
+    },
+    {
+      "title": "WebRTC Externals",
+      "homepage": "https://github.com/fippo/webrtc-externals",
+      "description": "WebExtension replicating the chrome://WebRTC-internals workflow cross-browser (Firefox/Edge included).",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "WebRTC",
+        "browser extension",
+        "debugging",
+        "monitoring",
+        "cross-browser"
+      ]
+    },
+    {
+      "title": "Frame Player",
+      "homepage": "https://github.com/frameplayer/frame-player",
+      "description": "A free, open-source desktop video player for Windows and macOS built on libmpv. It plays a magnet link while the torrent is still downloading, sends a file to a Chromecast or a DLNA television without re-encoding the video, and keeps several viewers on one shared timeline.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "media player",
+        "mpv",
+        "open-source",
+        "cross-platform",
+        "torrent streaming",
+        "Chromecast",
+        "DLNA"
+      ]
+    },
+    {
+      "title": "PPPlayer",
+      "homepage": "https://ppplayer.com",
+      "description": "A free, open-source, cross-platform music and video player built with Flutter. It brings local media, YouTube playback, internet radio, and network streams together in one modern, easy-to-use application. Designed for Windows, macOS, Linux, Android, and iOS, PPPlayer supports multiple audio and video formats, playlists, playback queues, background playback, and customizable media controls. Its goal is to provide a powerful, lightweight, and completely free alternative to traditional media players, with no subscriptions and a community-driven development approach.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "Music Player",
+        "Video Player",
+        "open-source",
+        "Flutter",
+        "Media Player",
+        "YouTube",
+        "Internet Radio",
+        "Cross-Platform",
+        "Desktop"
+      ]
+    },
+    {
+      "title": "Deckboy",
+      "homepage": "https://github.com/Utopian-Academy/Deckboy",
+      "description": "Cue-based media playback and show control for live video. Build a list of clips, slides, web pages and live sources, take each one to air with fades and loops, and stream over SRT while recording. Driven from a Stream Deck, Bitfocus Companion, OSC or MIDI. Free and open source (GPL-3.0) for Windows, macOS and Linux.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "playout",
+        "show-control",
+        "live video",
+        "srt",
+        "recording",
+        "open-source"
+      ]
+    },
+    {
+      "title": "FlipReel",
+      "homepage": "https://github.com/Flipatic/flip-reel",
+      "description": "Free open-source Lit web component carousel of vertical short-form videos for news sites. Shadow DOM embed, any JSON feed of MP4s, article deep-links, optional Google Ad Manager ad adapter. Maintained by Flipatic / Autentika.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "Lit",
+        "Web Components",
+        "Shadow DOM",
+        "vertical video",
+        "Google Ad Manager"
+      ]
+    },
+    {
+      "title": "Owncast Roku channel",
+      "homepage": "https://github.com/owncast/roku",
+      "description": "Official Roku channel for browsing the Owncast directory and watching self-hosted live streams on Roku devices.",
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "tags": [
+        "Roku",
+        "Owncast",
+        "smart TV",
+        "live streams",
+        "self-hosted"
+      ]
+    },
+    {
+      "title": "Playbridge",
+      "homepage": "https://github.com/playbridgeapp/playbridge",
+      "description": "Open-source casting suite for sending media from mobile devices to Android TV, Apple TV, desktop, or DLNA televisions over a local network.",
+      "category": [
+        "players-clients--hardware-players"
+      ],
+      "tags": [
+        "casting",
+        "android tv",
+        "Apple-TV",
+        "DLNA",
+        "media-streaming"
+      ]
+    },
+    {
+      "title": "TorrentGlide",
+      "homepage": "https://torrentglide.github.io",
+      "description": "A browser extension for Chrome and Firefox that plays magnet and.torrent links in a player tab while they download, streamed by a local rqbit client. It decodes MKV, HEVC and AVI in the browser with FFmpeg compiled to WebAssembly and WebCodecs.",
+      "tags": [
+        "torrent",
+        "browser extension",
+        "video player",
+        "WebAssembly",
+        "WebCodecs"
+      ],
+      "category": [
+        "players-clients--browser-extensions"
+      ]
+    },
+    {
+      "title": "FastStream",
+      "homepage": "https://github.com/Andrews54757/FastStream",
+      "description": "Browser extension video player that replaces in-page players for streamed media and uses automatic fragmentation and parallel requests to speed up loading and downloading.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "browser extension",
+        "HLS",
+        "DASH",
+        "MP4",
+        "OpenSubtitles"
+      ]
+    },
+    {
+      "title": "ManifestHawk",
+      "homepage": "https://github.com/istiakrahman15/ManifestHawk",
+      "description": "Chrome extension that detects and inspects HLS, DASH, MP4 and audio media requests live, with preview, filtering and export.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "chrome-extension",
+        "HLS",
+        "DASH",
+        "RTMP",
+        "hls.js"
+      ]
+    },
+    {
+      "title": "rpv",
+      "description": "Open-source video player for Windows and Linux that uses the GPU to clean up compression damage while keeping film grain. It also upscales anime 2x in real time and interpolates frames on camera pans.",
+      "homepage": "https://github.com/pedronalis/rpv",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "video player",
+        "upscaling",
+        "frame interpolation"
+      ]
+    },
+    {
+      "title": "Plays",
+      "homepage": "https://github.com/velocityzen/Plays",
+      "description": "Open-source video and audio player for macOS and Linux that plays many files side by side. It also opens HLS, DASH, RTMP and RTSP streams.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "video player",
+        "macos",
+        "linux",
+        "rust"
+      ]
+    },
+    {
+      "title": "videolighting",
+      "homepage": "https://github.com/geosigno/videolighting",
+      "description": "JavaScript library that reads the colors along the edges of a playing video and uses them for a glow around the player, an ambient background or CSS variables. It has no dependencies and includes optional React components.",
+      "category": [
+        "players-clients--frameworks-ui-components"
+      ],
+      "tags": [
+        "javascript",
+        "html5 video",
+        "react"
+      ]
+    },
+    {
+      "title": "Coreplay",
+      "homepage": "https://github.com/imCore-ai/coreplay",
+      "description": "Free, open-source player for film and VFX work that opens movies and image sequences such as EXR, DPX and TIFF. It plays at the exact frame rate without dropping frames and manages color with OpenColorIO.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "vfx",
+        "exr",
+        "opencolorio",
+        "image sequences"
+      ]
+    },
+    {
+      "title": "Roku Dev Studio",
+      "homepage": "https://github.com/paramount-engineering/roku-dev-studio",
+      "description": "Open-source desktop app from Paramount for developing on Roku devices. It combines remote control, app sideloading, network inspection and automation, with a command-line tool and MCP server.",
+      "category": [
+        "players-clients--hardware-players--roku"
+      ],
+      "tags": [
+        "roku",
+        "developer tools",
+        "debugging"
+      ]
+    },
+    {
+      "title": "Next Video",
+      "homepage": "https://github.com/muxinc/next-video",
+      "description": "React component from Mux for adding video to Next.js applications. It provides an embeddable player and a workflow for handling video assets.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": [
+        "React",
+        "Next.js",
+        "Mux",
+        "Video Optimization",
+        "CDN"
+      ]
+    },
+    {
+      "title": "LLPlayer",
+      "homepage": "https://github.com/umlx5h/LLPlayer",
+      "description": "Desktop video player that builds real-time automatic subtitle generation (OpenAI Whisper) into playback for any video or audio, with optional subtitle translation.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "Whisper",
+        "real-time subtitles",
+        "yt-dlp",
+        "OCR",
+        "dual-subtitles"
+      ]
+    },
+    {
+      "title": "MediaGo",
+      "homepage": "https://github.com/mediago-dev/mediago",
+      "description": "A streaming-video downloader with a browser extension. The extension detects video resources on a page automatically, shows how many it found on the toolbar badge, and passes them to the downloader.",
+      "category": [
+        "players-clients--browser-extensions"
+      ],
+      "tags": [
+        "m3u8",
+        "HLS sniffing",
+        "yt-dlp",
+        "browser extension",
+        "HTTP API"
       ]
     }
   ],
