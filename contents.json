@@ -821,21 +821,6 @@
       ]
     },
     {
-      "title": "NAB Show 2025",
-      "description": "The NAB Show 2025, themed 'Welcome to the Future,' is a pivotal event in the media and entertainment industry, showcasing the integration of advanced technologies like AI and cloud computing. It features over 500 speakers and exhibits emphasizing trends such as artificial intelligence, cloud virtualization, the creator economy, sports, and streaming. Highlights include a Sports Summit, hands-on activities with tech giants, and insights into emerging streaming monetization models.",
-      "homepage": "https://www.tvtechnology.com/features/welcome-to-the-2025-nab-show-where-the-future-is-now",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "NAB Show",
-        "media technology",
-        "AI",
-        "cloud computing",
-        "streaming"
-      ]
-    },
-    {
       "title": "Future of Video: Business of Streaming",
       "description": "Scheduled for November 18-20, 2025, in Marina del Rey, California, this conference covers key topics in connected entertainment and video services. It includes an interactive research workshop on consumer viewing habits and offers multiple sponsorship opportunities for brand promotion within the streaming video industry.",
       "homepage": "https://www.parksassociates.com/event/future-of-video",
@@ -866,36 +851,6 @@
       ]
     },
     {
-      "title": "VideoTech 2025",
-      "description": "A conference for video technology enthusiasts scheduled for September 2025 in Moscow and online. It covers topics from video production to distribution, including encoding, decoding, delivery, and the application of ML and AI in video technologies. The event aims to develop a professional community of engineers in the field.",
-      "homepage": "https://vtconf.com/en/",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "video technology",
-        "conference",
-        "ML",
-        "AI",
-        "video production"
-      ]
-    },
-    {
-      "title": "TwitchCon 2025",
-      "description": "TwitchCon is a semi-annual convention organized by Twitch Interactive, focusing on livestreaming, entertainment, esports, and internet culture. The 2025 events are scheduled for May 31 - June 1 in Rotterdam and October 17-19 in San Diego, marking the 10th anniversary of TwitchCon. The convention allows community members to meet streamers, discover new products, and trial upcoming games.",
-      "homepage": "https://en.wikipedia.org/wiki/TwitchCon",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "TwitchCon",
-        "livestreaming",
-        "esports",
-        "internet culture",
-        "community"
-      ]
-    },
-    {
       "title": "2025 NAB Show: CineCentral",
       "description": "The 2025 NAB Show's CineCentral focuses on the interplay between tools and techniques in storytelling across media formats. It offers hands-on education through live demos, expert-led training, and interactive workshops, covering topics like scene blocking, emotional camera work, and technical skills essential for video production.",
       "homepage": "https://www.tvtechnology.com/features/2025-nab-show-cinecentral-fuses-tools-and-technique",
@@ -908,81 +863,6 @@
         "workshops",
         "training",
         "media formats"
-      ]
-    },
-    {
-      "title": "BOS Video Technology Meetup",
-      "description": "The BOS Video Technology meetup in Boston is for individuals interested in the technology behind video playback, storage, and delivery. Topics include HTML5 video, streaming, transcoding, codecs, advertising, open standards, and CDNs. The group focuses on the engineering aspects of video technology.",
-      "homepage": "https://www.meetup.com/bos-video-technology/",
-      "category": [
-        "community-events--community-groups--slack-meetups"
-      ],
-      "tags": [
-        "video technology",
-        "streaming",
-        "transcoding",
-        "codecs",
-        "engineering"
-      ]
-    },
-    {
-      "title": "SF Video Technology Meetup",
-      "description": "The SF Video Technology meetup in San Francisco caters to those interested in the technology behind video and video publishing. Discussions cover HTML5 video, streaming, transcoding, codecs, advertising, and open standards, with a focus on engineering rather than creative aspects.",
-      "homepage": "https://www.meetup.com/sf-video-technology/",
-      "category": [
-        "community-events--community-groups--slack-meetups"
-      ],
-      "tags": [
-        "video technology",
-        "streaming",
-        "transcoding",
-        "codecs",
-        "engineering"
-      ]
-    },
-    {
-      "title": "Denver Video Technology Meetup",
-      "description": "The Denver Video Technology meetup is for individuals interested in the technology behind video and video publishing, focusing on software development. Topics include video streaming, transcoding, codecs, and open standards, emphasizing the software aspects of video technology.",
-      "homepage": "https://www.meetup.com/Denver-Digital-Video/",
-      "category": [
-        "community-events--community-groups--slack-meetups"
-      ],
-      "tags": [
-        "video technology",
-        "streaming",
-        "transcoding",
-        "codecs",
-        "software development"
-      ]
-    },
-    {
-      "title": "Video Tech NYC",
-      "description": "A meetup group in New York City for individuals interested in the technology behind video and online video publishing, covering topics like HTML5 video, streaming, transcoding, codecs, advertising, open standards, video testing pipelines, VR/360, and analytics. The focus is on the engineering aspects, though creatives are also welcome.",
-      "homepage": "https://www.meetup.com/video-tech-nyc/",
-      "category": [
-        "community-events--community-groups--slack-meetups"
-      ],
-      "tags": [
-        "video technology",
-        "streaming",
-        "transcoding",
-        "codecs",
-        "analytics"
-      ]
-    },
-    {
-      "title": "MonteVIDEO Tech Meetup",
-      "description": "A community of engineers, developers, and enthusiasts passionate about video technology. The meetup offers events like 'Mate Talks' and 'Summer Camp,' focusing on collaboration, knowledge sharing, and cultural exchange within the video tech community. Topics include video engineering, product design, and development.",
-      "homepage": "https://montevideotech.dev/",
-      "category": [
-        "community-events--community-groups--slack-meetups"
-      ],
-      "tags": [
-        "video engineering",
-        "product design",
-        "development",
-        "collaboration",
-        "knowledge sharing"
       ]
     },
     {
@@ -2286,66 +2166,6 @@
       ]
     },
     {
-      "title": "InfoComm 2025",
-      "description": "A premier event for audiovisual professionals, featuring a wide range of sessions and exhibits on topics such as automated conference and collaboration solutions, integrating pro video and audio management solutions, and optimizing Zoom Room deployments with Logitech hardware. The event provides opportunities for hands-on education, networking, and exploring the latest innovations in the AV industry.",
-      "homepage": "https://www.infocommshow.org/infocomm-2025",
-      "category": [
-        "community-events--events-conferences"
-      ],
-      "tags": [
-        "audiovisual",
-        "conference",
-        "collaboration",
-        "AV industry",
-        "technology"
-      ]
-    },
-    {
-      "title": "Silicon Valley Video Summit 2025",
-      "description": "The Silicon Valley Video Summit 2025 is an annual exchange of enterprise media know-how, focusing on how video is transforming enterprise communication. The event features sessions on topics like live television production, AI in media creation, virtual production, and immersive experiences. It brings together corporate video producers, technologists, and industry leaders to discuss the latest trends and technologies in video production.",
-      "homepage": "https://svgplay.sportsvideo.org/silicon-valley-video-summit-2025",
-      "category": [
-        "community-events--events-conferences"
-      ],
-      "tags": [
-        "video summit",
-        "enterprise media",
-        "AI",
-        "virtual production",
-        "immersive experiences"
-      ]
-    },
-    {
-      "title": "Creative COW",
-      "description": "Creative COW is a website of support communities for digital video, video editing, and media production professionals in broadcasting, motion graphics, visual effects, and film. It provides over 60 online support discussion forums spanning a wide range of professional video tools and software, along with over 1,000 free text and video tutorials, podcasts, and other resources for video professionals.",
-      "homepage": "https://creativecow.net/",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "video editing",
-        "media production",
-        "broadcasting",
-        "motion graphics",
-        "visual effects"
-      ]
-    },
-    {
-      "title": "Hybrid Meetup Platform",
-      "description": "An open-source project designed to host and run hybrid meetups for the video community. Built by video developers for video developers, it leverages WebRTC technology to facilitate seamless virtual and in-person interactions.",
-      "homepage": "https://github.com/montevideo-tech/hybrid-meetup-platform",
-      "category": [
-        "community-events--community-groups--slack-meetups"
-      ],
-      "tags": [
-        "WebRTC",
-        "hybrid meetups",
-        "video technology",
-        "open-source",
-        "developer tools"
-      ]
-    },
-    {
       "title": "Awesome Tech Communities",
       "description": "A curated list of tech communities across various regions, including those focused on video technology. This resource helps developers find and connect with local and global tech groups, fostering collaboration and knowledge sharing.",
       "homepage": "https://github.com/MartinRosenberg/Awesome-Tech-Communities",
@@ -2373,21 +2193,6 @@
         "cloud computing",
         "video technology",
         "developer conference"
-      ]
-    },
-    {
-      "title": "Microsoft Build 2025",
-      "description": "An annual conference by Microsoft aimed at software engineers and web developers, covering topics including video technology. The 2025 event offers sessions on Windows, Azure, and other Microsoft technologies pertinent to video streaming and encoding.",
-      "homepage": "https://build.microsoft.com/",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "Microsoft Build",
-        "developer conference",
-        "video technology",
-        "Azure",
-        "software development"
       ]
     },
     {
@@ -2961,21 +2766,6 @@
       ]
     },
     {
-      "title": "VidCon",
-      "description": "VidCon is an annual convention for influencers, fans, executives, and online brands, primarily featuring prominent video stars from across the internet. Founded by veteran YouTube creators John and Hank Green, VidCon has expanded internationally with events in Singapore, Abu Dhabi, Mexico City, Australia, and São Paulo. The convention includes panels, workshops, and meet-and-greets, focusing on online video content creation and community building.",
-      "homepage": "https://vidcon.com",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "online video",
-        "content creation",
-        "influencers",
-        "convention",
-        "community"
-      ]
-    },
-    {
       "title": "µPlayer",
       "description": "µPlayer is a simple GTK4-based video player application that leverages the latest version of GStreamer to support hardware-accelerated video playback. It's available as a Flatpak and can be installed on devices like the Librem 5 and potentially other Linux phones, providing an efficient and user-friendly media playback experience.",
       "homepage": "https://liliputing.com/hardware-accelerated-video-playback-now-possible-on-the-pinephon/",
@@ -3048,36 +2838,6 @@
         "transcoding",
         "AWS",
         "pipeline"
-      ]
-    },
-    {
-      "title": "r/Videography",
-      "description": "r/Videography is a subreddit dedicated to videography discussions, where members share insights, ask questions, and provide feedback on video projects. It's a dynamic community suitable for developers interested in video streaming and encoding tools, offering real-world experiences and advice.",
-      "homepage": "https://www.reddit.com/r/Videography/",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "videography",
-        "video production",
-        "community",
-        "forums",
-        "discussion"
-      ]
-    },
-    {
-      "title": "Digital Video Information Network (DVinfo.net)",
-      "description": "DVinfo.net is a platform offering forums and resources focused on digital video technology, including discussions on video cameras, editing software, and production techniques. It's a valuable resource for developers seeking information on video streaming and encoding technologies.",
-      "homepage": "https://www.dvinfo.net/",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "digital video",
-        "video technology",
-        "forums",
-        "resources",
-        "community"
       ]
     },
     {
@@ -3666,21 +3426,6 @@
       ]
     },
     {
-      "title": "Los Angeles Video Technology",
-      "description": "A Los Angeles-based meetup for those interested in the technology behind video and video publishing, covering topics like HTML5 video, streaming, transcoding, codecs, advertising, open standards, virtual reality, 360-degree video, and HDR. The group focuses on the engineering side, offering a platform for developers to exchange ideas and knowledge.",
-      "homepage": "https://www.meetup.com/los-angeles-video-technology/",
-      "category": [
-        "community-events--community-groups"
-      ],
-      "tags": [
-        "video technology",
-        "streaming",
-        "transcoding",
-        "codecs",
-        "virtual reality"
-      ]
-    },
-    {
       "title": "CompressAI",
       "description": "CompressAI is a PyTorch library and evaluation platform for end-to-end compression research. It provides custom operations, layers, models, and tools to research, develop, and evaluate image and video compression codecs. CompressAI includes pre-trained models and evaluation tools to compare learned methods with traditional codecs, facilitating advancements in compression technology.",
       "homepage": "https://arxiv.org/abs/2011.03029",
@@ -3888,66 +3633,6 @@
         "multimedia",
         "search",
         "metadata"
-      ]
-    },
-    {
-      "title": "ConferenceXP",
-      "description": "ConferenceXP is an open-source video conferencing and collaboration platform developed by Microsoft Research. It supports low-latency, high-fidelity conferencing applications and is optimized for multicast networks, making it suitable for academic, government, and research networks.",
-      "homepage": "https://github.com/conferencexp/conferencexp",
-      "category": [
-        "community-events--community-groups"
-      ],
-      "tags": [
-        "video conferencing",
-        "collaboration",
-        "open-source",
-        "Microsoft Research",
-        "multicast"
-      ]
-    },
-    {
-      "title": "Wowza Community",
-      "description": "The Wowza Community is a comprehensive forum for users of Wowza's streaming solutions, including Wowza Streaming Engine and Wowza Video. It offers sections for troubleshooting, developer discussions, and product announcements, making it a valuable resource for developers working with Wowza's tools.",
-      "homepage": "https://community.wowza.com/",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "Wowza",
-        "streaming",
-        "developer forum",
-        "video encoding",
-        "troubleshooting"
-      ]
-    },
-    {
-      "title": "Twitch Developer Forums",
-      "description": "The Twitch Developer Forums provide a platform for developers to discuss and collaborate on Twitch's API, Extensions, and other developer products. It includes categories for announcements, API discussions, and game development integrations, serving as a central hub for developers building on the Twitch platform.",
-      "homepage": "https://discuss.dev.twitch.com/",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "Twitch",
-        "API",
-        "developer forum",
-        "game development",
-        "extensions"
-      ]
-    },
-    {
-      "title": "Doom9's Forum",
-      "description": "Doom9's Forum is a longstanding community dedicated to digital audio and video manipulation. It hosts discussions on various video encoding tools and codecs, including x264, AviSynth, and MeGUI. The forum is frequented by developers and enthusiasts, making it a rich resource for technical insights and support.",
-      "homepage": "https://forum.doom9.org/",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "video encoding",
-        "x264",
-        "AviSynth",
-        "MeGUI",
-        "developer forum"
       ]
     },
     {
@@ -4427,21 +4112,6 @@
         "video art",
         "remastering",
         "media conservation"
-      ]
-    },
-    {
-      "title": "Streaming Video Technology Alliance (SVTA) Events",
-      "description": "The SVTA organizes meetings, webinars, and events focused on improving streaming video technologies. Their calendar includes various sessions on topics like Common Media Library Roadmap and dash.js, providing valuable resources for professionals in the streaming industry.",
-      "homepage": "https://www.svta.org/svta-calendar/",
-      "category": [
-        "community-events--events-conferences--podcasts-webinars"
-      ],
-      "tags": [
-        "streaming video",
-        "technology",
-        "webinars",
-        "meetings",
-        "SVTA"
       ]
     },
     {
@@ -5131,21 +4801,6 @@
       ]
     },
     {
-      "title": "Movie Studio Zen Forum - Technology Forums",
-      "description": "The Technology Forums on Movie Studio Zen provide discussions about computer hardware and electronic equipment used in video production, such as graphics cards, CPUs, cameras, and microphones. It's a community-driven platform for sharing knowledge and troubleshooting video technology-related issues.",
-      "homepage": "https://www.moviestudiozen.com/forum/technology-forums",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "video production",
-        "hardware",
-        "forums",
-        "community",
-        "technology"
-      ]
-    },
-    {
       "title": "Bitmovin Community Site",
       "description": "Bitmovin's community site offers a wealth of public projects, open and solved questions, forums, and hundreds of resources for video technology developers. It's an excellent location to exchange information with peers and share opinions about Bitmovin's products and video streaming technologies.",
       "homepage": "https://bitmovin.com/blog/video-technology-developers/",
@@ -5158,21 +4813,6 @@
         "forums",
         "resources",
         "Bitmovin"
-      ]
-    },
-    {
-      "title": "SVTA STREAMups",
-      "description": "Streaming Video Technology Alliance (SVTA) organizes STREAMups, which are industry meetups bringing together professionals to discuss critical technical challenges in video streaming. These events foster collaboration and innovation within the video technology community.",
-      "homepage": "https://www.svta.org/streaming-video-alliance-streamups-and-meetups/",
-      "category": [
-        "community-events--events-conferences"
-      ],
-      "tags": [
-        "video streaming",
-        "industry meetups",
-        "technical challenges",
-        "collaboration",
-        "innovation"
       ]
     },
     {
@@ -5671,21 +5311,6 @@
       ]
     },
     {
-      "title": "Streaming Video Technology Alliance (SVTA) Special Events",
-      "description": "SVTA organizes special events such as networking parties and workshops during member meetings, focusing on streaming video technologies. These events provide opportunities for professionals to network, learn about new technologies, and discuss industry challenges.",
-      "homepage": "https://www.svta.org/svta-special-events/",
-      "category": [
-        "community-events--events-conferences"
-      ],
-      "tags": [
-        "SVTA",
-        "streaming video",
-        "networking",
-        "workshops",
-        "technology"
-      ]
-    },
-    {
       "title": "The Video Consortium Gatherings and Workshops",
       "description": "The Video Consortium hosts industry screenings, happy hours, and professional development workshops for filmmakers. These gatherings are designed to foster community, provide learning opportunities, and support filmmakers in their professional growth.",
       "homepage": "https://videoconsortium.org/events",
@@ -5698,21 +5323,6 @@
         "workshops",
         "networking",
         "professional development"
-      ]
-    },
-    {
-      "title": "SMPTE Events",
-      "description": "The Society of Motion Picture and Television Engineers (SMPTE) offers a range of events including webcasts, courses, and conferences focused on media and entertainment technology. These events cover topics like high dynamic range, imaging system fundamentals, and the latest industry standards.",
-      "homepage": "https://www.smpte.org/events",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "SMPTE",
-        "media technology",
-        "courses",
-        "conferences",
-        "standards"
       ]
     },
     {
@@ -5800,36 +5410,6 @@
         "WebRTC",
         "low-latency",
         "streaming"
-      ]
-    },
-    {
-      "title": "VideoHelp Forum",
-      "description": "The VideoHelp Forum is a comprehensive platform covering a wide range of topics related to video technology, including video conversion, editing, authoring, and capturing. It serves as a valuable resource for developers and enthusiasts seeking advice, tutorials, and discussions on various video-related tools and techniques.",
-      "homepage": "https://forum.videohelp.com/",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "video conversion",
-        "video editing",
-        "authoring",
-        "capturing",
-        "developer forum"
-      ]
-    },
-    {
-      "title": "DV Info Net Forums",
-      "description": "DV Info Net Forums is a community dedicated to digital video production, covering topics such as camera systems, editing software, and production techniques. It provides a platform for professionals and enthusiasts to share knowledge, ask questions, and discuss the latest developments in video technology.",
-      "homepage": "https://www.dvinfo.net/forum/",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "digital video",
-        "production",
-        "camera systems",
-        "editing software",
-        "video technology"
       ]
     },
     {
@@ -6101,21 +5681,6 @@
       ]
     },
     {
-      "title": "VidCon 2025",
-      "description": "VidCon is an annual convention for influencers, fans, executives, and online brands, featuring prominent video stars from across the internet. The 2025 event is scheduled for June 19–21 at the Anaheim Convention Center in California, offering a platform for networking and learning about online video trends.",
-      "homepage": "https://en.wikipedia.org/wiki/VidCon",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "online video",
-        "influencers",
-        "networking",
-        "conference",
-        "entertainment"
-      ]
-    },
-    {
       "title": "PallyCon DRM CLI Packager",
       "description": "A command-line tool that packages original content into encrypted streaming content with Multi-DRM support. It facilitates the integration of DRM services into your platform, ensuring secure content distribution.",
       "homepage": "https://pallycon.com/docs/en/multidrm/getting-started/downloads/",
@@ -6203,21 +5768,6 @@
         "Python",
         "library",
         "subtitles"
-      ]
-    },
-    {
-      "title": "Doom9",
-      "description": "Doom9 is a website featuring information on digital audio and video manipulation, including DVD ripping and video encoding tools. It serves as a main discussion forum for major video encoding tools such as x264, AviSynth, and MeGUI. Doom9 is a valuable resource for developers and enthusiasts interested in video streaming and encoding technologies.",
-      "homepage": "https://forum.doom9.org",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "video encoding",
-        "forums",
-        "DVD ripping",
-        "x264",
-        "AviSynth"
       ]
     },
     {
@@ -6446,36 +5996,6 @@
       ]
     },
     {
-      "title": "Digital Video Forum – The Digital FAQ",
-      "description": "The Digital Video Forum on The Digital FAQ website offers discussions on DVD and Blu-ray creation, video hardware repair, videography, and blank media. It includes sub-forums for project planning, workflows, capturing, editing, encoding, and authoring, providing a comprehensive resource for developers and professionals in video streaming and encoding.",
-      "homepage": "https://www.digitalfaq.com/forum/video/",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "video streaming",
-        "video encoding",
-        "video hardware",
-        "developer forum",
-        "video technology"
-      ]
-    },
-    {
-      "title": "Canon Video Forums",
-      "description": "Provide a platform for discussions related to Canon's video products, including camcorders, professional video equipment, and video accessories. Users can seek advice, share experiences, and discuss technical aspects, making it a valuable community for developers and professionals working with Canon's video technology.",
-      "homepage": "https://community.usa.canon.com/t5/Video/ct-p/videosolutions",
-      "category": [
-        "community-events--community-groups"
-      ],
-      "tags": [
-        "video technology",
-        "Canon",
-        "developer forum",
-        "video equipment",
-        "video accessories"
-      ]
-    },
-    {
       "title": "Advanced Video Coding (AVC) - H.264/MPEG-4 Part 10",
       "description": "An in-depth overview of the H.264/MPEG-4 Part 10 standard, also known as Advanced Video Coding (AVC). This resource provides detailed information on the features, design, and applications of AVC, which is widely used for video compression in various media formats.",
       "homepage": "https://en.wikipedia.org/wiki/Advanced_Video_Coding",
@@ -6518,36 +6038,6 @@
         "best practices",
         "media tracing",
         "token standards"
-      ]
-    },
-    {
-      "title": "Streaming+ at NATPE Global 2025",
-      "description": "Streaming+ is a dedicated conference strand at NATPE Global 2025 that delves into pressing issues and challenges surrounding the OTT business, content, and consumer experience. The event features keynotes, panel discussions, and networking opportunities with thought leaders and changemakers transforming the streaming industry.",
-      "homepage": "https://global.natpe.com/2025/streamingplus/",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "Streaming+",
-        "NATPE Global",
-        "OTT",
-        "content",
-        "consumer experience"
-      ]
-    },
-    {
-      "title": "Streaming Video Technology Alliance Q1 2025 Member Meeting",
-      "description": "The Streaming Video Technology Alliance (SVTA) convened for its Q1 2025 Member Meeting in Tucson, Arizona. The event featured working group sessions, industry presentations, and networking opportunities. Notably, a special project was launched to support NASA’s streaming from the moon and beyond, and new members including BBC, EBU, NASA, and Setplex were announced.",
-      "homepage": "https://www.svta.org/2025/03/07/streaming-video-technology-alliance-tucson-first-quarterly-member-meeting-2025/",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "SVTA",
-        "streaming video",
-        "NASA",
-        "BBC",
-        "EBU"
       ]
     },
     {
@@ -6970,36 +6460,6 @@
       ]
     },
     {
-      "title": "ACM Mile-High Video 2025",
-      "description": "The ACM Mile-High Video 2025 conference features a comprehensive technical program covering topics such as CDN-based video streaming, content-adaptive encoding, video enhancement, AI-generated content, and film grain technology. It includes presentations, panels, and discussions led by industry experts.",
-      "homepage": "https://www.mile-high.video/technical-program",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "ACM",
-        "Mile-High Video",
-        "conference",
-        "video streaming",
-        "AI"
-      ]
-    },
-    {
-      "title": "TwitchCon",
-      "description": "TwitchCon is a semi-annual convention organized by Twitch Interactive, focusing on the culture of livestreaming, entertainment, esports, and internet culture. It provides opportunities for industry professionals, streamers, and fans to meet, discover new products, and trial upcoming games.",
-      "homepage": "http://www.twitchcon.com/",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "TwitchCon",
-        "livestreaming",
-        "convention",
-        "esports",
-        "internet culture"
-      ]
-    },
-    {
       "title": "AMF (Advanced Media Framework)",
       "description": "AMF is a comprehensive framework by AMD that provides developers with access to hardware-accelerated video encoding, decoding, and processing capabilities. It supports both C and C++ interfaces, allowing for flexible integration into various applications. The framework includes detailed guides and code samples to assist developers in implementing efficient video encoding solutions.",
       "homepage": "https://github.com/GPUOpen-LibrariesAndSDKs/AMF/wiki/Guide-for-Video-CODEC-Encoder-App-Developers",
@@ -7414,66 +6874,6 @@
         "MPEG-DASH",
         "DRM",
         "customizable UI"
-      ]
-    },
-    {
-      "title": "Streaming Media Connect 2023",
-      "description": "Streaming Media Connect 2023 was a virtual conference held from November 13 to 16, 2023, featuring industry experts discussing topics such as cloud workflows, live streaming optimization, and codec developments. The event provided valuable insights into the latest trends and technologies in the streaming media industry.",
-      "homepage": "https://www.streamingmediaglobal.com/Articles/ReadArticle.aspx?ArticleID=161593",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "streaming media",
-        "virtual conference",
-        "video technology",
-        "live streaming",
-        "cloud workflows"
-      ]
-    },
-    {
-      "title": "Brightcove Global Streaming Technology Summit 2023",
-      "description": "The Brightcove Global Streaming Technology Summit 2023, held on December 14, 2023, focused on how media companies in South Korea can expand their global footprint using the latest streaming technologies. The event featured discussions on the global FAST market, choosing the right streaming solutions, and the importance of streaming technology for global success.",
-      "homepage": "https://webinar.brightcovegallery.com/bcovkorea2023-en",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "streaming technology",
-        "global expansion",
-        "FAST market",
-        "media companies",
-        "video streaming"
-      ]
-    },
-    {
-      "title": "VideoTech 2023 Conference",
-      "description": "VideoTech 2023 was a conference on video technologies held online from November 16–17 and in Moscow from November 20–21, 2023. The event featured a diverse lineup of speakers from companies like VK, Yandex, and Huawei, covering topics related to video technology advancements and industry trends.",
-      "homepage": "https://vtconf.com/en/archive/2023/",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "video technology",
-        "conference",
-        "industry trends",
-        "VK",
-        "Yandex"
-      ]
-    },
-    {
-      "title": "Digital Video Talk Forum on DPReview",
-      "description": "The Digital Video Talk Forum on DPReview is a community where videographers and video editors discuss topics related to videography, video editing, and equipment. It's a valuable platform for sharing knowledge and seeking advice on video production.",
-      "homepage": "https://www.dpreview.com/forums/1009",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "videography",
-        "video editing",
-        "forums",
-        "video production",
-        "community"
       ]
     },
     {
@@ -8181,21 +7581,6 @@
       ]
     },
     {
-      "title": "Demuxed 2024",
-      "description": "Demuxed is a conference for video engineers focusing on video technology, encompassing topics from encoding to delivery and playback. Originating from the SF Video Technology meetup, it aims to create a community for engineers building the technology powering video. The event features discussions on various aspects of video engineering and is organized by a community-led group with support from Mux.",
-      "homepage": "https://2024.demuxed.com/",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "video engineering",
-        "conference",
-        "encoding",
-        "delivery",
-        "playback"
-      ]
-    },
-    {
       "title": "PyTorchVideo",
       "description": "PyTorchVideo is a deep learning library designed for video understanding tasks. It offers modular and efficient components for video classification, detection, and self-supervised learning, facilitating the development of advanced video analysis models.",
       "homepage": "https://pytorchvideo.org/",
@@ -8674,21 +8059,6 @@
       ]
     },
     {
-      "title": "Streaming Media Conferences",
-      "description": "Streaming Media organizes multiple conferences and exhibitions annually, serving as the industry's meeting place for streaming media professionals. These events cover a wide range of topics, including audio and video on the Internet, content delivery, and emerging technologies in streaming media.",
-      "homepage": "https://www.streamingmedia.com/conferences/",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "Streaming Media",
-        "streaming conferences",
-        "online video",
-        "content delivery",
-        "media technology"
-      ]
-    },
-    {
       "title": "RIST Forum Events",
       "description": "The RIST Forum hosts various events showcasing and demonstrating RIST interoperability and benefits. These events include webinars, conferences, and exhibitions focused on the Reliable Internet Stream Transport (RIST) protocol, which is essential for secure and reliable transportation of live video over unmanaged networks.",
       "homepage": "https://www.rist.tv/events",
@@ -8701,36 +8071,6 @@
         "RIST protocol",
         "live video",
         "networking"
-      ]
-    },
-    {
-      "title": "Streaming Video Industry Events Calendar",
-      "description": "The Streaming Video Technology Alliance provides a comprehensive calendar of streaming video industry events, including conferences, meetups, and more. This resource helps professionals stay informed about upcoming events related to online video, networking opportunities, and industry trends.",
-      "homepage": "https://www.svta.org/streaming-video-industry-events/",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "Streaming Video Technology Alliance",
-        "streaming events",
-        "video industry",
-        "networking",
-        "online video"
-      ]
-    },
-    {
-      "title": "Doom9's Forum - Video Encoding Section",
-      "description": "An online forum dedicated to discussions on digital audio and video manipulation, including video encoding. It serves as a hub for major video encoding tools and technologies, offering a wealth of information and community support.",
-      "homepage": "https://forum.doom9.org/forumdisplay.php?f=17",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "video encoding",
-        "forum",
-        "digital video",
-        "codecs",
-        "streaming"
       ]
     },
     {
@@ -8791,21 +8131,6 @@
         "hardware acceleration",
         "video encoding",
         "video decoding"
-      ]
-    },
-    {
-      "title": "Kaltura Community Forums",
-      "description": "The Kaltura Community Forums provide a platform for developers and users to discuss various aspects of Kaltura's video technology, including APIs, SDKs, and server management. It's a valuable resource for troubleshooting, sharing best practices, and staying updated on Kaltura's offerings.",
-      "homepage": "https://forum.kaltura.org/c/community-forums/21",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "Kaltura",
-        "video technology",
-        "developer support",
-        "APIs",
-        "SDKs"
       ]
     },
     {
@@ -9593,21 +8918,6 @@
       ]
     },
     {
-      "title": "GITEX Asia 2025",
-      "description": "GITEX Asia 2025 is a technology conference and exhibition tailored to the Asian market, bringing together businesses, governments, and innovators to explore new technologies influencing the digital world. The event features over 500 speakers addressing topics such as AI, machine learning, 5G, and smart cities.",
-      "homepage": "https://gitexasia.com/",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "technology conference",
-        "AI",
-        "machine learning",
-        "5G",
-        "smart cities"
-      ]
-    },
-    {
       "title": "Adaptive Streaming with MPEG-DASH and HLS using AWS",
       "description": "A comprehensive guide detailing the process of setting up adaptive streaming using MPEG-DASH and HLS with AWS services. It covers S3 bucket configuration, Elastic Transcoder usage, and integration with Video.js for playback.",
       "homepage": "https://gist.github.com/PaulRosset/7bf10bf53895b1a53630bc947c8b1834",
@@ -10102,21 +9412,6 @@
       ]
     },
     {
-      "title": "OBS Forums",
-      "description": "The OBS Forums are dedicated to discussions around Open Broadcaster Software (OBS), a popular open-source software for video recording and live streaming. The forums include topics on video encoding, hardware compatibility, and troubleshooting, providing a collaborative space for developers and users to share knowledge and solutions.",
-      "homepage": "https://obsproject.com/forum/",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "OBS",
-        "video recording",
-        "live streaming",
-        "video encoding",
-        "open-source software"
-      ]
-    },
-    {
       "title": "Level1Techs Forums - Encoding/Compression Video and Audio Mega Thread",
       "description": "This mega thread on the Level1Techs Forums is dedicated to discussions about video and audio encoding/compression. It covers various topics, including tools, techniques, and best practices, serving as a valuable resource for developers interested in video streaming and encoding technologies.",
       "homepage": "https://forum.level1techs.com/t/encoding-compression-video-and-audio-mega-thread/210653",
@@ -10588,21 +9883,6 @@
         "libass",
         "HTML5 video",
         "browser"
-      ]
-    },
-    {
-      "title": "Videomaker Community",
-      "description": "Videomaker's community offers forums and resources for videographers of all skill levels. It provides discussions on video production techniques, equipment reviews, and post-production tips, serving as a valuable platform for learning and networking.",
-      "homepage": "https://www.videomaker.com/l/connect/",
-      "category": [
-        "community-events--community-groups"
-      ],
-      "tags": [
-        "videography",
-        "video production",
-        "equipment reviews",
-        "post-production",
-        "networking"
       ]
     },
     {
@@ -11085,21 +10365,6 @@
       ]
     },
     {
-      "title": "DVXuser Forums",
-      "description": "DVXuser is a forum community focused on digital video production, covering topics from camera equipment to editing software. It's a valuable resource for developers interested in video streaming and encoding, offering discussions and insights from industry professionals.",
-      "homepage": "https://www.dvxuser.com/",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "digital video production",
-        "camera equipment",
-        "editing software",
-        "forums",
-        "industry professionals"
-      ]
-    },
-    {
       "title": "BlazingCDN Integration Best Practices",
       "description": "BlazingCDN offers a detailed blog post outlining best practices for integrating CDNs with existing IT systems. The article emphasizes seamless integration and configuration, including DNS setup, cache rules, load balancing, and security measures. This resource is beneficial for developers aiming to enhance video streaming services through effective CDN integration.",
       "homepage": "https://blog.blazingcdn.com/en-us/best-practices-for-cdn-integration-with-existing-it-systems",
@@ -11127,21 +10392,6 @@
         "video standards",
         "H.261",
         "H.265"
-      ]
-    },
-    {
-      "title": "SIGGRAPH 2025",
-      "description": "SIGGRAPH 2025 is an annual conference on computer graphics and interactive techniques, featuring presentations on the latest research, technologies, and applications in the field. It includes a trade show, educational courses, and panel discussions relevant to video technology professionals.",
-      "homepage": "https://www.siggraph.org/",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "tags": [
-        "computer graphics",
-        "interactive techniques",
-        "video technology",
-        "conference",
-        "trade show"
       ]
     },
     {
@@ -11519,21 +10769,6 @@
       ]
     },
     {
-      "title": "MacRumors Forums - Digital Video Section",
-      "description": "The MacRumors Forums host a dedicated section for digital video discussions, where users share tips, resources, and experiences related to video technology, including forums for learning about video technologies and recommended forums for digital video.",
-      "homepage": "https://forums.macrumors.com/forums/digital-video.80/",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ],
-      "tags": [
-        "digital video",
-        "forums",
-        "video technology",
-        "community",
-        "Mac"
-      ]
-    },
-    {
       "title": "Kaltura Player SDK for Android",
       "description": "Kaltura's Player SDK for Android provides a comprehensive solution for integrating video playback into Android applications. It supports various streaming protocols and offers features like DRM support, analytics, and customization options to enhance the video playback experience.",
       "homepage": "https://developer.kaltura.com/player/android/getting-started-android/",
@@ -11711,21 +10946,6 @@
         "platform integration",
         "real-time transcription",
         "collaboration tools"
-      ]
-    },
-    {
-      "title": "Apple Developer Forums - Media Technologies",
-      "description": "Apple's Developer Forums offer a dedicated section for Media Technologies, including streaming. Developers can engage in discussions about HTTP Live Streaming (HLS), AVFoundation, and other Apple media technologies, making it a crucial resource for those developing on Apple platforms.",
-      "homepage": "https://developer.apple.com/forums/topics/media-technologies/streaming",
-      "category": [
-        "community-events--community-groups"
-      ],
-      "tags": [
-        "Apple",
-        "developer forum",
-        "media technologies",
-        "HLS",
-        "AVFoundation"
       ]
     },
     {
@@ -12957,35 +12177,6 @@
     },
     {
       "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "homepage": "https://www.youtube.com/playlist?list=PLkyaYNWEKcOf98lZxnCcL6y7ZIVU3oSYO",
-      "description": "2022 Demuxed talks & presentations",
-      "title": "Demuxed 2022",
-      "tags": [
-        "conference",
-        "video",
-        "talks",
-        "technology",
-        "streaming"
-      ]
-    },
-    {
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "homepage": "https://www.youtube.com/playlist?list=PLkyaYNWEKcOfD1GYFxFbZXDP03XM-cZPg",
-      "description": "2021 Demuxed talks & presentations",
-      "title": "Demuxed 2021",
-      "tags": [
-        "conference",
-        "talks",
-        "video technology",
-        "presentations"
-      ]
-    },
-    {
-      "category": [
         "intro-learning--learning-resources"
       ],
       "homepage": "https://www.youtube.com/playlist?list=PLkyaYNWEKcOcDlGjEbpxBe4woCJGHrarN",
@@ -13001,48 +12192,6 @@
     },
     {
       "category": [
-        "community-events--events-conferences"
-      ],
-      "homepage": "https://m.youtube.com/playlist?list=PLkyaYNWEKcOf_C_6W45abNvXMb40xUUqh",
-      "description": "2019 Demuxed talks & presentations.",
-      "title": "Demuxed 2019",
-      "tags": [
-        "conference",
-        "video technology",
-        "talks",
-        "presentations"
-      ]
-    },
-    {
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "homepage": "https://www.youtube.com/watch?v=bfK_f7GBA8s&list=PLkyaYNWEKcOfARqEht42i1P4kBemzEV2V",
-      "title": "Demuxed 2018",
-      "description": "2018  Demuxed talks & presentations",
-      "tags": [
-        "conference",
-        "video technology",
-        "talks",
-        "presentations"
-      ]
-    },
-    {
-      "category": [
-        "community-events--events-conferences--conferences"
-      ],
-      "homepage": "https://www.youtube.com/watch?v=PSdhW-R9u6s&list=PLkyaYNWEKcOfntbMd6KtHhF7qpL9hj6of",
-      "title": "Demuxed 2017",
-      "description": "2017 Demuxed talks & presentations",
-      "tags": [
-        "conference",
-        "video technology",
-        "presentations",
-        "talks"
-      ]
-    },
-    {
-      "category": [
         "intro-learning--learning-resources"
       ],
       "homepage": "https://www.youtube.com/watch?v=kEo2TrXm7F4&list=PLkyaYNWEKcOekC2m9Na77G40Lmhb1bnsK",
@@ -13054,21 +12203,6 @@
         "video technology",
         "learning",
         "presentations"
-      ]
-    },
-    {
-      "category": [
-        "community-events--events-conferences--podcasts-webinars"
-      ],
-      "homepage": "https://www.heavybit.com/library/podcasts/demuxed",
-      "description": "Demuxed is a podcast made for and by engineers working with video. Brought to you by Heavybit.",
-      "title": "Demuxed Podcast",
-      "tags": [
-        "podcast",
-        "engineering",
-        "video",
-        "community",
-        "learning"
       ]
     },
     {
@@ -23825,21 +22959,6 @@
       ]
     },
     {
-      "title": "Reddit r/videostreaming",
-      "homepage": "https://www.reddit.com/r/videostreaming/",
-      "description": "A subreddit dedicated to video streaming technology. Community members share knowledge, ask questions, and discuss streaming protocols, encoding settings, and tools.",
-      "tags": [
-        "community",
-        "forum",
-        "discussion",
-        "streaming",
-        "technology"
-      ],
-      "category": [
-        "community-events--community-groups--online-forums"
-      ]
-    },
-    {
       "title": "Stack Exchange – Video Production",
       "homepage": "https://video.stackexchange.com/",
       "description": "A Q&A community for video production and post-production. Topics often include editing, codecs, formats, and troubleshooting video workflows (knowledge base format).",
@@ -27343,21 +26462,6 @@
       ],
       "category": [
         "media-tools--scene-detection-segmentation"
-      ]
-    },
-    {
-      "title": "Doom9 Forums",
-      "homepage": "http://forum.doom9.org/",
-      "description": "A long-standing forum community dedicated to digital video discussion, including codec development, DVD backup, video encoding techniques, and troubleshooting.",
-      "tags": [
-        "community",
-        "forum",
-        "video encoding",
-        "codec",
-        "discussion"
-      ],
-      "category": [
-        "community-events--community-groups--online-forums"
       ]
     },
     {
@@ -33007,30 +32111,6 @@
       ]
     },
     {
-      "title": "SEGMENTS:2023 by Streaming Video Technology Alliance",
-      "description": "SEGMENTS:2023, introduced by the Streaming Video Technology Alliance, was a one-day public conference held on May 16, 2023, in New Orleans. The event provided a comprehensive walkthrough of the streaming video workflow, covering topics from content ingestion to analytics, and featured speakers from over 25 companies discussing challenges and best practices in operating streaming services.",
-      "homepage": "https://web.archive.org/web/20230521170721/https://www.businesswire.com/news/home/20230516005279/en/Streaming-Video-Technology-Alliance-Introduces-New-Industry-Conference-SEGMENTS2023",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ]
-    },
-    {
-      "title": "Demuxed Podcast",
-      "description": "Podcast for video engineers run by Heavybit, 22+ episodes covering DASH, HLS, RTMP, hls.js, Shaka Player, and low-latency streaming with guests from Bitmovin, Vimeo, VideoLAN, and Livepeer.",
-      "homepage": "https://www.demuxed.com",
-      "category": [
-        "community-events--events-conferences--podcasts-webinars"
-      ]
-    },
-    {
-      "title": "SVTA Webinars (SVTA University)",
-      "description": "Streaming Video Technology Alliance's recurring monthly webinar series featuring member-company experts on streaming security, CDN, and playback best practices.",
-      "homepage": "https://university.svta.org/svta-webinars",
-      "category": [
-        "community-events--events-conferences--podcasts-webinars"
-      ]
-    },
-    {
       "title": "The Video Insiders — codec/encoding podcast",
       "description": "Podcast on video codecs, encoding and compression featuring industry experts (Jan Ozer et al.), covering codec futures and WebRTC.",
       "homepage": "https://podcasts.apple.com/us/podcast/the-video-insiders/id1444571837",
@@ -33039,67 +32119,11 @@
       ]
     },
     {
-      "title": "The Video Insiders Podcast",
-      "description": "Beamr's ongoing podcast hosted by Mark Donnigan and Dror Gill covering codecs, encoding, transcoding, and streaming industry trends, with guests like Jan Ozer and Guido Meardi.",
-      "homepage": "https://thevideoinsiders.simplecast.com",
-      "category": [
-        "community-events--events-conferences--podcasts-webinars"
-      ]
-    },
-    {
-      "title": "Voices of Video (NETINT) — video engineering podcast",
-      "description": "Live video-engineering podcast with deep hardware/silicon focus (VPU vs GPU/CPU, ASICs, codecs), hosted by Mark Donnigan and Jan Ozer.",
-      "homepage": "https://voicesofvideo.netint.com/join-the-conversation",
-      "category": [
-        "community-events--events-conferences--podcasts-webinars"
-      ]
-    },
-    {
-      "title": "ACM Mile-High Video",
-      "description": "Conference in Denver covering video coding and streaming research with peer-reviewed talks and an engineer tutorial track (AV2/VVC/AV1).",
-      "homepage": "https://www.mile-high.video",
-      "category": [
-        "community-events--events-conferences--conferences"
-      ]
-    },
-    {
-      "title": "FFmpeg Mailing Lists & IRC (Official)",
-      "description": "Official FFmpeg community channels: FFmpeg-devel (patch review), FFmpeg-user (help), libav-user mailing lists, plus IRC channel info.",
-      "homepage": "https://ffmpeg.org/mailing-list-faq.html",
-      "category": [
-        "community-events--community-groups--online-forums"
-      ]
-    },
-    {
       "title": "SVT-AV1 GitHub Discussions",
       "description": "De facto community hub for SVT-AV1 encoder development, tuning, and troubleshooting discussion.",
       "homepage": "https://gitlab.com/AOMediaCodec/SVT-AV1",
       "category": [
         "community-events--community-groups"
-      ]
-    },
-    {
-      "title": "Video Dev — video engineers community hub",
-      "description": "Community hub for video engineers with an open-source focus, gateway to the video-dev Slack and events like Demuxed.",
-      "homepage": "https://www.video-dev.org",
-      "category": [
-        "community-events--community-groups--slack-meetups"
-      ]
-    },
-    {
-      "title": "FFmpeg IRC channels (#FFmpeg, #FFmpeg-devel on Libera.Chat)",
-      "description": "Official FFmpeg real-time community channels: #FFmpeg for user support, #FFmpeg-devel for development discussion, logged and active.",
-      "homepage": "https://ffmpeg.org/contact.html",
-      "category": [
-        "community-events--community-groups--slack-meetups"
-      ]
-    },
-    {
-      "title": "r/AV1 Subreddit",
-      "description": "Active community for AV1 codec news, encoder benchmarks, and settings discussion.",
-      "homepage": "https://www.reddit.com/r/AV1",
-      "category": [
-        "community-events--community-groups--online-forums"
       ]
     },
     {
@@ -33556,6 +32580,1676 @@
       "homepage": "https://ottverse.com/optimising-cdn-cost-and-enhancing-video-quality-zee5",
       "category": [
         "intro-learning--case-studies-whitepapers"
+      ]
+    },
+    {
+      "title": "NAB Show 2025",
+      "description": "Themed 'Welcome to the Future,' is a pivotal event in the media and entertainment industry, showcasing the integration of advanced technologies like AI and cloud computing. It features over 500 speakers and exhibits emphasizing trends such as artificial intelligence, cloud virtualization, the creator economy, sports, and streaming. Highlights include a Sports Summit, hands-on activities with tech giants, and insights into emerging streaming monetization models.",
+      "homepage": "https://www.tvtechnology.com/features/welcome-to-the-2025-nab-show-where-the-future-is-now",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "NAB Show",
+        "media technology",
+        "AI",
+        "cloud computing",
+        "streaming"
+      ]
+    },
+    {
+      "title": "VideoTech 2025",
+      "description": "A conference for video technology enthusiasts scheduled for September 2025 in Moscow and online. It covers topics from video production to distribution, including encoding, decoding, delivery, and the application of ML and AI in video technologies. The event aims to develop a professional community of engineers in the field.",
+      "homepage": "https://vtconf.com/en",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "video technology",
+        "conference",
+        "ML",
+        "AI",
+        "video production"
+      ]
+    },
+    {
+      "title": "TwitchCon 2025",
+      "description": "TwitchCon is a semi-annual convention organized by Twitch Interactive, focusing on livestreaming, entertainment, esports, and internet culture. The 2025 events are scheduled for May 31 - June 1 in Rotterdam and October 17-19 in San Diego, marking the 10th anniversary of TwitchCon. The convention allows community members to meet streamers, discover new products, and trial upcoming games.",
+      "homepage": "https://en.wikipedia.org/wiki/TwitchCon",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "TwitchCon",
+        "live streaming",
+        "esports",
+        "internet culture",
+        "community",
+        "livestreaming"
+      ]
+    },
+    {
+      "title": "BOS Video Technology Meetup",
+      "description": "In Boston is for individuals interested in the technology behind video playback, storage, and delivery. Topics include HTML5 video, streaming, transcoding, codecs, advertising, open standards, and CDNs. The group focuses on the engineering aspects of video technology.",
+      "homepage": "https://www.meetup.com/bos-video-technology",
+      "category": [
+        "community-events--community-groups--slack-meetups"
+      ],
+      "tags": [
+        "video technology",
+        "streaming",
+        "transcoding",
+        "codec",
+        "engineering",
+        "codecs"
+      ]
+    },
+    {
+      "title": "SF Video Technology Meetup",
+      "description": "In San Francisco caters to those interested in the technology behind video and video publishing. Discussions cover HTML5 video, streaming, transcoding, codecs, advertising, and open standards, with a focus on engineering rather than creative aspects.",
+      "homepage": "https://www.meetup.com/sf-video-technology",
+      "category": [
+        "community-events--community-groups--slack-meetups"
+      ],
+      "tags": [
+        "video technology",
+        "streaming",
+        "transcoding",
+        "codec",
+        "engineering",
+        "codecs"
+      ]
+    },
+    {
+      "title": "Denver Video Technology Meetup",
+      "description": "For individuals interested in the technology behind video and video publishing, focusing on software development. Topics include video streaming, transcoding, codecs, and open standards, emphasizing the software aspects of video technology.",
+      "homepage": "https://www.meetup.com/denver-digital-video",
+      "category": [
+        "community-events--community-groups--slack-meetups"
+      ],
+      "tags": [
+        "video technology",
+        "streaming",
+        "transcoding",
+        "codec",
+        "software development",
+        "codecs"
+      ]
+    },
+    {
+      "title": "Video Tech NYC",
+      "description": "A meetup group in New York City for individuals interested in the technology behind video and online video publishing, covering topics like HTML5 video, streaming, transcoding, codecs, advertising, open standards, video testing pipelines, VR/360, and analytics. The focus is on the engineering aspects, though creatives are also welcome.",
+      "homepage": "https://www.meetup.com/video-tech-nyc",
+      "category": [
+        "community-events--community-groups--slack-meetups"
+      ],
+      "tags": [
+        "video technology",
+        "streaming",
+        "transcoding",
+        "codec",
+        "analytics",
+        "codecs"
+      ]
+    },
+    {
+      "title": "MonteVIDEO Tech Meetup",
+      "description": "A community of engineers, developers, and enthusiasts passionate about video technology. The meetup offers events like 'Mate Talks' and 'Summer Camp,' focusing on collaboration, knowledge sharing, and cultural exchange within the video tech community. Topics include video engineering, product design, and development.",
+      "homepage": "https://montevideotech.dev",
+      "category": [
+        "community-events--community-groups--slack-meetups"
+      ],
+      "tags": [
+        "video engineering",
+        "product design",
+        "development",
+        "collaboration",
+        "knowledge sharing"
+      ]
+    },
+    {
+      "title": "Silicon Valley Video Summit 2025",
+      "description": "An annual exchange of enterprise media know-how, focusing on how video is transforming enterprise communication. The event features sessions on topics like live television production, AI in media creation, virtual production, and immersive experiences. It brings together corporate video producers, technologists, and industry leaders to discuss the latest trends and technologies in video production.",
+      "homepage": "https://svgplay.sportsvideo.org/silicon-valley-video-summit-2025",
+      "category": [
+        "community-events--events-conferences"
+      ],
+      "tags": [
+        "video summit",
+        "enterprise media",
+        "AI",
+        "virtual production",
+        "immersive experiences"
+      ]
+    },
+    {
+      "title": "Creative COW",
+      "description": "A website of support communities for digital video, video editing, and media production professionals in broadcasting, motion graphics, visual effects, and film. It provides over 60 online support discussion forums spanning a wide range of professional video tools and software, along with over 1,000 free text and video tutorials, podcasts, and other resources for video professionals.",
+      "homepage": "https://creativecow.net",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "video editing",
+        "media production",
+        "broadcasting",
+        "motion graphics",
+        "visual effects"
+      ]
+    },
+    {
+      "title": "Hybrid Meetup Platform",
+      "description": "An open-source project designed to host and run hybrid meetups for the video community. Built by video developers for video developers, it leverages WebRTC technology to facilitate seamless virtual and in-person interactions.",
+      "homepage": "https://github.com/montevideo-tech/hybrid-meetup-platform",
+      "category": [
+        "community-events--community-groups--slack-meetups"
+      ],
+      "tags": [
+        "WebRTC",
+        "hybrid meetups",
+        "video technology",
+        "open-source",
+        "developer tool",
+        "developer tools"
+      ]
+    },
+    {
+      "title": "Microsoft Build 2025",
+      "description": "An annual conference by Microsoft aimed at software engineers and web developers, covering topics including video technology. The 2025 event offers sessions on Windows, Azure, and other Microsoft technologies pertinent to video streaming and encoding.",
+      "homepage": "https://build.microsoft.com",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "Microsoft Build",
+        "developer conference",
+        "video technology",
+        "Azure",
+        "software development"
+      ]
+    },
+    {
+      "title": "VidCon",
+      "description": "An annual convention for influencers, fans, executives, and online brands, primarily featuring prominent video stars from across the internet. Founded by veteran YouTube creators John and Hank Green, VidCon has expanded internationally with events in Singapore, Abu Dhabi, Mexico City, Australia, and São Paulo. The convention includes panels, workshops, and meet-and-greets, focusing on online video content creation and community building.",
+      "homepage": "https://www.vidcon.com",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "online video",
+        "content creation",
+        "influencers",
+        "convention",
+        "community"
+      ]
+    },
+    {
+      "title": "Videography",
+      "description": "R/Videography is a subreddit dedicated to videography discussions, where members share insights, ask questions, and provide feedback on video projects. It's a dynamic community suitable for developers interested in video streaming and encoding tools, offering real-world experiences and advice.",
+      "homepage": "https://www.reddit.com/r/Videography",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "videography",
+        "video production",
+        "community",
+        "forum",
+        "discussion",
+        "forums"
+      ]
+    },
+    {
+      "title": "Digital Video Information Network (DVinfo.net)",
+      "description": "DVinfo.net is a platform offering forums and resources focused on digital video technology, including discussions on video cameras, editing software, and production techniques. It's a valuable resource for developers seeking information on video streaming and encoding technologies.",
+      "homepage": "https://www.dvinfo.net",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "digital video",
+        "video technology",
+        "forum",
+        "resources",
+        "community",
+        "forums"
+      ]
+    },
+    {
+      "title": "Los Angeles Video Technology",
+      "description": "A Los Angeles-based meetup for those interested in the technology behind video and video publishing, covering topics like HTML5 video, streaming, transcoding, codecs, advertising, open standards, virtual reality, 360-degree video, and HDR. The group focuses on the engineering side, offering a platform for developers to exchange ideas and knowledge.",
+      "homepage": "https://www.meetup.com/los-angeles-video-technology",
+      "category": [
+        "community-events--community-groups"
+      ],
+      "tags": [
+        "video technology",
+        "streaming",
+        "transcoding",
+        "codec",
+        "virtual reality",
+        "codecs"
+      ]
+    },
+    {
+      "title": "ConferenceXP",
+      "description": "An open-source video conferencing and collaboration platform developed by Microsoft Research. It supports low-latency, high-fidelity conferencing applications and is optimized for multicast networks, making it suitable for academic, government, and research networks.",
+      "homepage": "https://github.com/conferencexp/conferencexp",
+      "category": [
+        "community-events--community-groups"
+      ],
+      "tags": [
+        "video conferencing",
+        "collaboration",
+        "open-source",
+        "Microsoft Research",
+        "multicast"
+      ]
+    },
+    {
+      "title": "Wowza Community",
+      "description": "A comprehensive forum for users of Wowza's streaming solutions, including Wowza Streaming Engine and Wowza Video. It offers sections for troubleshooting, developer discussions, and product announcements, making it a valuable resource for developers working with Wowza's tools.",
+      "homepage": "https://community.wowza.com",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "Wowza",
+        "streaming",
+        "developer forum",
+        "video encoding",
+        "troubleshooting"
+      ]
+    },
+    {
+      "title": "Twitch Developer Forums",
+      "description": "Provide a platform for developers to discuss and collaborate on Twitch's API, Extensions, and other developer products. It includes categories for announcements, API discussions, and game development integrations, serving as a central hub for developers building on the Twitch platform.",
+      "homepage": "https://discuss.dev.twitch.com",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "Twitch",
+        "API",
+        "developer forum",
+        "game development",
+        "extensions"
+      ]
+    },
+    {
+      "title": "Doom9's Forum",
+      "description": "A longstanding community dedicated to digital audio and video manipulation. It hosts discussions on various video encoding tools and codecs, including x264, AviSynth, and MeGUI. The forum is frequented by developers and enthusiasts, making it a rich resource for technical insights and support.",
+      "homepage": "https://forum.doom9.org",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "video encoding",
+        "x264",
+        "AviSynth",
+        "MeGUI",
+        "developer forum"
+      ]
+    },
+    {
+      "title": "Streaming Video Technology Alliance (SVTA) Events",
+      "description": "The SVTA organizes meetings, webinars, and events focused on improving streaming video technologies. Their calendar includes various sessions on topics like Common Media Library Roadmap and dash.js, providing valuable resources for professionals in the streaming industry.",
+      "homepage": "https://www.svta.org/svta-calendar",
+      "category": [
+        "community-events--events-conferences--podcasts-webinars"
+      ],
+      "tags": [
+        "streaming video",
+        "technology",
+        "webinars",
+        "meetings",
+        "SVTA"
+      ]
+    },
+    {
+      "title": "Movie Studio Zen Forum - Technology Forums",
+      "description": "The Technology Forums on Movie Studio Zen provide discussions about computer hardware and electronic equipment used in video production, such as graphics cards, CPUs, cameras, and microphones. It's a community-driven platform for sharing knowledge and troubleshooting video technology-related issues.",
+      "homepage": "https://www.moviestudiozen.com/forum/technology-forums",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "video production",
+        "hardware",
+        "forum",
+        "community",
+        "technology",
+        "forums"
+      ]
+    },
+    {
+      "title": "Bitmovin Community Site",
+      "homepage": "https://community.bitmovin.com",
+      "description": "Bitmovin's community site offers a wealth of public projects, open and solved questions, forums, and hundreds of resources for video technology developers. It's an excellent location to exchange information with peers and share opinions about Bitmovin's products and video streaming technologies.",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "video technology",
+        "developer community",
+        "forum",
+        "resources",
+        "Bitmovin",
+        "forums"
+      ]
+    },
+    {
+      "title": "SVTA STREAMups",
+      "description": "Streaming Video Technology Alliance (SVTA) organizes STREAMups, which are industry meetups bringing together professionals to discuss critical technical challenges in video streaming. These events foster collaboration and innovation within the video technology community.",
+      "homepage": "https://www.svta.org/streaming-video-alliance-streamups-and-meetups",
+      "category": [
+        "community-events--events-conferences"
+      ],
+      "tags": [
+        "video streaming",
+        "industry meetups",
+        "technical challenges",
+        "collaboration",
+        "innovation"
+      ]
+    },
+    {
+      "title": "Streaming Video Technology Alliance (SVTA) Special Events",
+      "description": "SVTA organizes special events such as networking parties and workshops during member meetings, focusing on streaming video technologies. These events provide opportunities for professionals to network, learn about new technologies, and discuss industry challenges.",
+      "homepage": "https://www.svta.org/svta-special-events",
+      "category": [
+        "community-events--events-conferences"
+      ],
+      "tags": [
+        "SVTA",
+        "streaming video",
+        "networking",
+        "workshops",
+        "technology"
+      ]
+    },
+    {
+      "title": "SMPTE Events",
+      "description": "The Society of Motion Picture and Television Engineers (SMPTE) offers a range of events including webcasts, courses, and conferences focused on media and entertainment technology. These events cover topics like high dynamic range, imaging system fundamentals, and the latest industry standards.",
+      "homepage": "https://www.smpte.org/events",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "SMPTE",
+        "media technology",
+        "courses",
+        "conference",
+        "standard",
+        "conferences",
+        "standards"
+      ]
+    },
+    {
+      "title": "VideoHelp Forum",
+      "description": "A comprehensive platform covering a wide range of topics related to video technology, including video conversion, editing, authoring, and capturing. It serves as a valuable resource for developers and enthusiasts seeking advice, tutorials, and discussions on various video-related tools and techniques.",
+      "homepage": "https://forum.videohelp.com",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "video conversion",
+        "video editing",
+        "authoring",
+        "capturing",
+        "developer forum"
+      ]
+    },
+    {
+      "title": "DV Info Net Forums",
+      "description": "A community dedicated to digital video production, covering topics such as camera systems, editing software, and production techniques. It provides a platform for professionals and enthusiasts to share knowledge, ask questions, and discuss the latest developments in video technology.",
+      "homepage": "https://www.dvinfo.net/forum",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "digital video",
+        "production",
+        "camera systems",
+        "editing software",
+        "video technology"
+      ]
+    },
+    {
+      "title": "VidCon 2025",
+      "description": "VidCon is an annual convention for influencers, fans, executives, and online brands, featuring prominent video stars from across the internet. The 2025 event is scheduled for June 19-21 at the Anaheim Convention Center in California, offering a platform for networking and learning about online video trends.",
+      "homepage": "https://en.wikipedia.org/wiki/VidCon",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "online video",
+        "influencers",
+        "networking",
+        "conference",
+        "entertainment"
+      ]
+    },
+    {
+      "title": "Digital Video Forum – The Digital FAQ",
+      "description": "The Digital Video Forum on The Digital FAQ website offers discussions on DVD and Blu-ray creation, video hardware repair, videography, and blank media. It includes sub-forums for project planning, workflows, capturing, editing, encoding, and authoring, providing a comprehensive resource for developers and professionals in video streaming and encoding.",
+      "homepage": "https://www.digitalfaq.com/forum/video",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "video streaming",
+        "video encoding",
+        "video hardware",
+        "developer forum",
+        "video technology"
+      ]
+    },
+    {
+      "title": "Canon Video Forums",
+      "homepage": "https://community.usa.canon.com/s/topic/0TOPg000000nweOOAQ/video",
+      "description": "Provide a platform for discussions related to Canon's video products, including camcorders, professional video equipment, and video accessories. Users can seek advice, share experiences, and discuss technical aspects, making it a valuable community for developers and professionals working with Canon's video technology.",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "video technology",
+        "Canon",
+        "developer forum",
+        "video equipment",
+        "video accessories"
+      ]
+    },
+    {
+      "title": "Streaming+ at NATPE Global 2025",
+      "description": "Streaming+ is a dedicated conference strand at NATPE Global 2025 that delves into pressing issues and challenges surrounding the OTT business, content, and consumer experience. The event features keynotes, panel discussions, and networking opportunities with thought leaders and changemakers transforming the streaming industry.",
+      "homepage": "https://global.natpe.com/2025/streamingplus",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "Streaming+",
+        "NATPE Global",
+        "OTT",
+        "content",
+        "consumer experience"
+      ]
+    },
+    {
+      "title": "Streaming Video Technology Alliance Q1 2025 Member Meeting",
+      "description": "The Streaming Video Technology Alliance (SVTA) convened for its Q1 2025 Member Meeting in Tucson, Arizona. The event featured working group sessions, industry presentations, and networking opportunities. Notably, a special project was launched to support NASA's streaming from the moon and beyond, and new members including BBC, EBU, NASA, and Setplex were announced.",
+      "homepage": "https://www.svta.org/2025/03/07/streaming-video-technology-alliance-tucson-first-quarterly-member-meeting-2025",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "SVTA",
+        "streaming video",
+        "NASA",
+        "BBC",
+        "EBU"
+      ]
+    },
+    {
+      "title": "ACM Mile-High Video 2025",
+      "description": "Conference features a comprehensive technical program covering topics such as CDN-based video streaming, content-adaptive encoding, video enhancement, AI-generated content, and film grain technology. It includes presentations, panels, and discussions led by industry experts.",
+      "homepage": "https://www.mile-high.video/technical-program",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "ACM",
+        "Mile-High Video",
+        "conference",
+        "video streaming",
+        "AI"
+      ]
+    },
+    {
+      "title": "TwitchCon",
+      "description": "A semi-annual convention organized by Twitch Interactive, focusing on the culture of livestreaming, entertainment, esports, and internet culture. It provides opportunities for industry professionals, streamers, and fans to meet, discover new products, and trial upcoming games.",
+      "homepage": "https://www.twitchcon.com",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "TwitchCon",
+        "live streaming",
+        "convention",
+        "esports",
+        "internet culture",
+        "livestreaming"
+      ]
+    },
+    {
+      "title": "Streaming Media Connect 2023",
+      "description": "A virtual conference held from November 13 to 16, 2023, featuring industry experts discussing topics such as cloud workflows, live streaming optimization, and codec developments. The event provided valuable insights into the latest trends and technologies in the streaming media industry.",
+      "homepage": "https://www.streamingmediaglobal.com/Articles/ReadArticle.aspx?ArticleID=161593",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "streaming media",
+        "virtual conference",
+        "video technology",
+        "live streaming",
+        "cloud workflows"
+      ]
+    },
+    {
+      "title": "Brightcove Global Streaming Technology Summit 2023",
+      "description": "Held on December 14, 2023, focused on how media companies in South Korea can expand their global footprint using the latest streaming technologies. The event featured discussions on the global FAST market, choosing the right streaming solutions, and the importance of streaming technology for global success.",
+      "homepage": "https://webinar.brightcovegallery.com/bcovkorea2023-en",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "streaming technology",
+        "global expansion",
+        "FAST market",
+        "media companies",
+        "video streaming"
+      ]
+    },
+    {
+      "title": "SEGMENTS:2023 by Streaming Video Technology Alliance",
+      "description": "SEGMENTS:2023, introduced by the Streaming Video Technology Alliance, was a one-day public conference held on May 16, 2023, in New Orleans. The event provided a comprehensive walkthrough of the streaming video workflow, covering topics from content ingestion to analytics, and featured speakers from over 25 companies discussing challenges and best practices in operating streaming services.",
+      "homepage": "https://web.archive.org/web/20230521170721/https://www.businesswire.com/news/home/20230516005279/en/Streaming-Video-Technology-Alliance-Introduces-New-Industry-Conference-SEGMENTS2023",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "streaming video",
+        "conference",
+        "video workflow",
+        "analytics",
+        "best practices"
+      ]
+    },
+    {
+      "title": "VideoTech 2023 Conference",
+      "description": "VideoTech 2023 was a conference on video technologies held online from November 16-17 and in Moscow from November 20-21, 2023. The event featured a diverse lineup of speakers from companies like VK, Yandex, and Huawei, covering topics related to video technology advancements and industry trends.",
+      "homepage": "https://vtconf.com/en/archive/2023",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "video technology",
+        "conference",
+        "industry trends",
+        "VK",
+        "Yandex"
+      ]
+    },
+    {
+      "title": "Digital Video Talk Forum on DPReview",
+      "description": "A community where videographers and video editors discuss topics related to videography, video editing, and equipment. It's a valuable platform for sharing knowledge and seeking advice on video production.",
+      "homepage": "https://www.dpreview.com/forums/1009",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "videography",
+        "video editing",
+        "forum",
+        "video production",
+        "community",
+        "forums"
+      ]
+    },
+    {
+      "title": "Demuxed 2024",
+      "description": "Demuxed is a conference for video engineers focusing on video technology, encompassing topics from encoding to delivery and playback. Originating from the SF Video Technology meetup, it aims to create a community for engineers building the technology powering video. The event features discussions on various aspects of video engineering and is organized by a community-led group with support from Mux.",
+      "homepage": "https://2024.demuxed.com",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "video engineering",
+        "conference",
+        "encoding",
+        "delivery",
+        "playback"
+      ]
+    },
+    {
+      "title": "Streaming Media Conferences",
+      "description": "Streaming Media organizes multiple conferences and exhibitions annually, serving as the industry's meeting place for streaming media professionals. These events cover a wide range of topics, including audio and video on the Internet, content delivery, and emerging technologies in streaming media.",
+      "homepage": "https://www.streamingmedia.com/conferences",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "streaming media",
+        "streaming conferences",
+        "online video",
+        "content delivery",
+        "media technology"
+      ]
+    },
+    {
+      "title": "Streaming Video Industry Events Calendar",
+      "description": "The Streaming Video Technology Alliance provides a comprehensive calendar of streaming video industry events, including conferences, meetups, and more. This resource helps professionals stay informed about upcoming events related to online video, networking opportunities, and industry trends.",
+      "homepage": "https://www.svta.org/streaming-video-industry-events",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "Streaming Video Technology Alliance",
+        "streaming events",
+        "video industry",
+        "networking",
+        "online video"
+      ]
+    },
+    {
+      "title": "Doom9's Forum - Video Encoding Section",
+      "description": "An online forum dedicated to discussions on digital audio and video manipulation, including video encoding. It serves as a hub for major video encoding tools and technologies, offering a wealth of information and community support.",
+      "homepage": "https://forum.doom9.org/forumdisplay.php?f=17",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "video encoding",
+        "forum",
+        "digital video",
+        "codec",
+        "streaming",
+        "codecs"
+      ]
+    },
+    {
+      "title": "Kaltura Community Forums",
+      "description": "Provide a platform for developers and users to discuss various aspects of Kaltura's video technology, including APIs, SDKs, and server management. It's a valuable resource for troubleshooting, sharing best practices, and staying updated on Kaltura's offerings.",
+      "homepage": "https://forum.kaltura.org/c/community-forums/21",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "Kaltura",
+        "video technology",
+        "developer support",
+        "API",
+        "SDK",
+        "apis",
+        "sdks"
+      ]
+    },
+    {
+      "title": "GITEX Asia 2025",
+      "description": "A technology conference and exhibition tailored to the Asian market, bringing together businesses, governments, and innovators to explore new technologies influencing the digital world. The event features over 500 speakers addressing topics such as AI, machine learning, 5G, and smart cities.",
+      "homepage": "https://gitexasia.com",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "technology conference",
+        "AI",
+        "machine-learning",
+        "5G",
+        "smart cities"
+      ]
+    },
+    {
+      "title": "OBS Forums",
+      "description": "Dedicated to discussions around Open Broadcaster Software (OBS), a popular open-source software for video recording and live streaming. The forums include topics on video encoding, hardware compatibility, and troubleshooting, providing a collaborative space for developers and users to share knowledge and solutions.",
+      "homepage": "https://obsproject.com/forum",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "OBS",
+        "video recording",
+        "live streaming",
+        "video encoding",
+        "open-source software"
+      ]
+    },
+    {
+      "title": "Videomaker Community",
+      "description": "Videomaker's community offers forums and resources for videographers of all skill levels. It provides discussions on video production techniques, equipment reviews, and post-production tips, serving as a valuable platform for learning and networking.",
+      "homepage": "https://www.videomaker.com/l/connect",
+      "category": [
+        "community-events--community-groups"
+      ],
+      "tags": [
+        "videography",
+        "video production",
+        "equipment reviews",
+        "post-production",
+        "networking"
+      ]
+    },
+    {
+      "title": "DVXuser Forums",
+      "description": "DVXuser is a forum community focused on digital video production, covering topics from camera equipment to editing software. It's a valuable resource for developers interested in video streaming and encoding, offering discussions and insights from industry professionals.",
+      "homepage": "https://www.dvxuser.com",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "digital video production",
+        "camera equipment",
+        "editing software",
+        "forum",
+        "industry professionals",
+        "forums"
+      ]
+    },
+    {
+      "title": "SIGGRAPH 2025",
+      "description": "An annual conference on computer graphics and interactive techniques, featuring presentations on the latest research, technologies, and applications in the field. It includes a trade show, educational courses, and panel discussions relevant to video technology professionals.",
+      "homepage": "https://www.siggraph.org",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "computer graphics",
+        "interactive techniques",
+        "video technology",
+        "conference",
+        "trade show"
+      ]
+    },
+    {
+      "title": "MacRumors Forums - Digital Video Section",
+      "description": "The MacRumors Forums host a dedicated section for digital video discussions, where users share tips, resources, and experiences related to video technology, including forums for learning about video technologies and recommended forums for digital video.",
+      "homepage": "https://forums.macrumors.com/forums/digital-video.80",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "digital video",
+        "forum",
+        "video technology",
+        "community",
+        "Mac",
+        "forums"
+      ]
+    },
+    {
+      "title": "Apple Developer Forums - Media Technologies",
+      "description": "Apple's Developer Forums offer a dedicated section for Media Technologies, including streaming. Developers can engage in discussions about HTTP Live Streaming (HLS), AVFoundation, and other Apple media technologies, making it a crucial resource for those developing on Apple platforms.",
+      "homepage": "https://developer.apple.com/forums/topics/media-technologies/streaming",
+      "category": [
+        "community-events--community-groups"
+      ],
+      "tags": [
+        "Apple",
+        "developer forum",
+        "media technology",
+        "HLS",
+        "AVFoundation",
+        "media technologies"
+      ]
+    },
+    {
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "homepage": "https://www.youtube.com/playlist?list=PLkyaYNWEKcOf98lZxnCcL6y7ZIVU3oSYO",
+      "description": "2022 Demuxed talks & presentations.",
+      "title": "Demuxed 2022",
+      "tags": [
+        "conference",
+        "video",
+        "talks",
+        "technology",
+        "streaming"
+      ]
+    },
+    {
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "homepage": "https://www.youtube.com/playlist?list=PLkyaYNWEKcOfD1GYFxFbZXDP03XM-cZPg",
+      "description": "2021 Demuxed talks & presentations.",
+      "title": "Demuxed 2021",
+      "tags": [
+        "conference",
+        "talks",
+        "video technology",
+        "presentations"
+      ]
+    },
+    {
+      "title": "Demuxed 2019",
+      "homepage": "https://www.youtube.com/playlist?list=PLkyaYNWEKcOf_C_6W45abNvXMb40xUUqh",
+      "description": "2019 Demuxed talks & presentations.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "conference",
+        "video technology",
+        "talks",
+        "presentations"
+      ]
+    },
+    {
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "homepage": "https://www.youtube.com/watch?v=bfK_f7GBA8s&list=PLkyaYNWEKcOfARqEht42i1P4kBemzEV2V",
+      "title": "Demuxed 2018",
+      "description": "2018 Demuxed talks & presentations.",
+      "tags": [
+        "conference",
+        "video technology",
+        "talks",
+        "presentations"
+      ]
+    },
+    {
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "homepage": "https://www.youtube.com/watch?v=PSdhW-R9u6s&list=PLkyaYNWEKcOfntbMd6KtHhF7qpL9hj6of",
+      "title": "Demuxed 2017",
+      "description": "2017 Demuxed talks & presentations.",
+      "tags": [
+        "conference",
+        "video technology",
+        "presentations",
+        "talks"
+      ]
+    },
+    {
+      "title": "Reddit r/videostreaming",
+      "homepage": "https://www.reddit.com/r/videostreaming",
+      "description": "A subreddit dedicated to video streaming technology. Community members share knowledge, ask questions, and discuss streaming protocols, encoding settings, and tools.",
+      "tags": [
+        "community",
+        "forum",
+        "discussion",
+        "streaming",
+        "technology"
+      ],
+      "category": [
+        "community-events--community-groups--online-forums"
+      ]
+    },
+    {
+      "title": "SVTA Webinars (SVTA University)",
+      "homepage": "https://www.svta.org/svta-university/webinars",
+      "description": "Streaming Video Technology Alliance's recurring monthly webinar series featuring member-company experts on streaming security, CDN, and playback best practices.",
+      "category": [
+        "community-events--events-conferences--podcasts-webinars"
+      ],
+      "tags": [
+        "adaptive bitrate streaming",
+        "CMAF",
+        "per-title encoding",
+        "DRM",
+        "CDN"
+      ]
+    },
+    {
+      "title": "Demuxed Podcast",
+      "description": "Podcast for video engineers run by Heavybit, 22+ episodes covering DASH, HLS, RTMP, hls.js, Shaka Player, and low-latency streaming with guests from Bitmovin, Vimeo, VideoLAN, and Livepeer.",
+      "homepage": "https://www.demuxed.com",
+      "category": [
+        "community-events--events-conferences--podcasts-webinars"
+      ],
+      "tags": [
+        "DASH",
+        "HLS",
+        "low-latency streaming",
+        "hls.js",
+        "Shaka Player"
+      ]
+    },
+    {
+      "title": "The Video Insiders Podcast",
+      "description": "Beamr's ongoing podcast hosted by Mark Donnigan and Dror Gill covering codecs, encoding, transcoding, and streaming industry trends, with guests like Jan Ozer and Guido Meardi.",
+      "homepage": "https://thevideoinsiders.simplecast.com",
+      "category": [
+        "community-events--events-conferences--podcasts-webinars"
+      ],
+      "tags": [
+        "codecs",
+        "transcoding",
+        "video compression",
+        "streaming workflows",
+        "encoding"
+      ]
+    },
+    {
+      "title": "FFmpeg Mailing Lists & IRC (Official)",
+      "description": "Official FFmpeg community channels: FFmpeg-devel (patch review), FFmpeg-user (help), libav-user mailing lists, plus IRC channel info.",
+      "homepage": "https://ffmpeg.org/mailing-list-faq.html",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "FFmpeg",
+        "ffmpeg-devel",
+        "mailing list",
+        "IRC"
+      ]
+    },
+    {
+      "title": "r/AV1 Subreddit",
+      "description": "Active community for AV1 codec news, encoder benchmarks, and settings discussion.",
+      "homepage": "https://www.reddit.com/r/AV1",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "AV1",
+        "encoder benchmarks",
+        "encoder settings",
+        "Reddit"
+      ]
+    },
+    {
+      "title": "Video Dev — video engineers community hub",
+      "description": "Community hub for video engineers with an open-source focus, gateway to the video-dev Slack and events like Demuxed.",
+      "homepage": "https://www.video-dev.org",
+      "category": [
+        "community-events--community-groups--slack-meetups"
+      ],
+      "tags": [
+        "video-dev",
+        "Slack",
+        "Discord",
+        "Demuxed",
+        "open source"
+      ]
+    },
+    {
+      "title": "ACM Mile-High Video",
+      "description": "Conference in Denver covering video coding and streaming research with peer-reviewed talks and an engineer tutorial track (AV2/VVC/AV1).",
+      "homepage": "https://www.mile-high.video",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "AV2",
+        "VVC",
+        "AV1",
+        "video coding research",
+        "streaming conference"
+      ]
+    },
+    {
+      "title": "Voices of Video (NETINT) — video engineering podcast",
+      "description": "Live video-engineering podcast with deep hardware/silicon focus (VPU vs GPU/CPU, ASICs, codecs), hosted by Mark Donnigan and Jan Ozer.",
+      "homepage": "https://voicesofvideo.netint.com/join-the-conversation",
+      "category": [
+        "community-events--events-conferences--podcasts-webinars"
+      ],
+      "tags": [
+        "VPU encoding",
+        "ASIC transcoding",
+        "live video podcast",
+        "CPU vs GPU",
+        "NETINT"
+      ]
+    },
+    {
+      "title": "FFmpeg IRC channels (#FFmpeg, #FFmpeg-devel on Libera.Chat)",
+      "description": "Official FFmpeg real-time community channels: #FFmpeg for user support, #FFmpeg-devel for development discussion, logged and active.",
+      "homepage": "https://ffmpeg.org/contact.html",
+      "category": [
+        "community-events--community-groups--slack-meetups"
+      ],
+      "tags": [
+        "IRC",
+        "Libera.Chat",
+        "FFmpeg",
+        "ffmpeg-devel",
+        "mailing lists"
+      ]
+    },
+    {
+      "title": "ACM NOSSDAV 2026 — Workshop on Network and OS Support for Digital A/V",
+      "homepage": "https://nossdav.org/2026",
+      "description": "36th edition of the long-running ACM workshop on network/OS support for digital audio and video: immersive media delivery, ML for streaming, cloud-based coding.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "NOSSDAV",
+        "immersive media",
+        "ML for streaming",
+        "cloud-based coding"
+      ]
+    },
+    {
+      "title": "EBU Production Technology Seminar 2026",
+      "homepage": "https://tech.ebu.ch/events/pts2026",
+      "description": "EBU's annual Geneva seminar on broadcast/streaming production tech: software-defined studios, Dynamic Media Facility, MXL, cloud sovereignty; slides and recordings published.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "MXL",
+        "Dynamic Media Facility",
+        "software-defined studios",
+        "cloud sovereignty",
+        "C2PA"
+      ]
+    },
+    {
+      "title": "SMPTE Media Technology Summit 2026",
+      "homepage": "https://summit.smpte.org/2026",
+      "description": "SMPTE's annual technical summit (Nov 2026, Pasadena) covering color science, compression, and media infrastructure, with papers feeding the SMPTE Motion Imaging Journal.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "SMPTE",
+        "color science",
+        "compression",
+        "Motion Imaging Journal"
+      ]
+    },
+    {
+      "title": "compress.cafe — Encoding Community Resources",
+      "homepage": "https://compress.cafe",
+      "description": "Curated index of active video-encoding Discord communities and practitioner guides from the SVT-AV1-PSY / HDR encoding scene.",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "Discord",
+        "SVT-AV1-PSY",
+        "HDR encoding",
+        "video encoding"
+      ]
+    },
+    {
+      "title": "ACM MMSys 2026 — Call for Papers",
+      "homepage": "https://2026.acmmmsys.org/call-for-papers",
+      "description": "Multimedia Systems Conference CFP detailing research, open dataset, and open-source software tracks - the main academic venue for streaming systems work.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "MMSys",
+        "multimedia systems",
+        "open datasets",
+        "streaming systems research"
+      ]
+    },
+    {
+      "title": "Demuxed 2025 (London) — Schedule",
+      "homepage": "https://2025.demuxed.com/live",
+      "description": "Official site for the 11th Demuxed, the first held outside the US, with the full two-day video-engineering talk schedule.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "Demuxed 2025",
+        "Video engineering",
+        "Conference schedule",
+        "London",
+        "Talks"
+      ]
+    },
+    {
+      "title": "FOSDEM 2026 Open Media Devroom Schedule",
+      "homepage": "https://archive.fosdem.org/2026/schedule/track/open-media-devroom",
+      "description": "Full talk schedule for FOSDEM's open media track covering codecs, FFmpeg/GStreamer, and open streaming stacks, with recordings released after the event.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "FOSDEM 2026",
+        "FFmpeg",
+        "GStreamer",
+        "WebRTC",
+        "Open media"
+      ]
+    },
+    {
+      "title": "FOMS 2025 — Foundations of Open Media Standards and Software workshop",
+      "homepage": "https://www.foms-workshop.org/foms2025",
+      "description": "Official page for FOMS 2025 in London, a developer workshop run as an un-conference where open source media developers, browser vendors and media standards developers meet. It shows the session schedule and links to past editions.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "FOMS",
+        "open media software",
+        "Media over QUIC",
+        "WebCodecs",
+        "WebVTT"
+      ]
+    },
+    {
+      "title": "FOMS 2024 session notes — Common Media Library",
+      "homepage": "https://foms-workshop.org/foms2024/Notes/CommonMediaLibrary.html",
+      "description": "Verbatim developer session notes from FOMS 2024 on the Common Media Library effort: shared CMCD/CMSD, ID3, and CEA-608 caption handling code across hls.js and dash.js.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "CMCD",
+        "CMSD",
+        "CEA-608",
+        "ID3",
+        "hls.js"
+      ]
+    },
+    {
+      "title": "Proceedings of the 4th ACM Mile-High Video Conference (MHV '25)",
+      "homepage": "https://dl.acm.org/doi/proceedings/10.1145/3715675",
+      "description": "Full ACM proceedings of Mile-High Video 2025, the leading industry-plus-academia venue for streaming papers spanning production, encoding, packaging, delivery and playback.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "ACM",
+        "Mile-High Video",
+        "streaming research",
+        "encoding",
+        "packaging"
+      ]
+    },
+    {
+      "title": "Demuxed 2025 — program and talk archive",
+      "homepage": "https://2025.demuxed.com",
+      "description": "Demuxed 2025 conference site with the full talk lineup and abstracts, covering Chromium native HLS, BFI FFV1/Matroska archival workflows, CMSD-based failure detection, and media-first CDN caching.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "Chromium native HLS",
+        "CMSD",
+        "FFV1",
+        "Matroska",
+        "media CDN caching"
+      ]
+    },
+    {
+      "title": "Proceedings of the 5th ACM Mile-High Video Conference (2026)",
+      "homepage": "https://dl.acm.org/doi/proceedings/10.1145/3789239",
+      "description": "Full open-access proceedings of MHV 2026 with 50+ peer-reviewed papers on video delivery, encoding, packaging and player engineering.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "video delivery",
+        "encoding",
+        "packaging",
+        "player engineering",
+        "MHV 2026"
+      ]
+    },
+    {
+      "title": "Proceedings of ACM MMSys 2026",
+      "homepage": "https://dl.acm.org/doi/proceedings/10.1145/3793853",
+      "description": "ACM Multimedia Systems Conference 2026 proceedings including the open datasets and software track relevant to streaming systems research.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "ACM MMSys 2026",
+        "conference proceedings",
+        "open datasets",
+        "software track",
+        "streaming systems"
+      ]
+    },
+    {
+      "title": "ACM MMSys 2026",
+      "homepage": "https://2026.acmmmsys.org",
+      "description": "Official site for the 17th ACM Multimedia Systems Conference with co-located NOSSDAV and MMVE workshops on streaming and networked video.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "ACM MMSys 2026",
+        "multimedia systems",
+        "NOSSDAV",
+        "MMVE workshop",
+        "streaming research"
+      ]
+    },
+    {
+      "title": "Paris Video Tech",
+      "homepage": "https://www.parisvideotech.com",
+      "description": "Quarterly video technology meetup in Paris covering players, encoding, packaging and analytics, with recorded talks and slides published per event.",
+      "category": [
+        "community-events--community-groups--slack-meetups"
+      ],
+      "tags": [
+        "video players",
+        "encoding",
+        "packaging",
+        "analytics",
+        "meetup"
+      ]
+    },
+    {
+      "title": "Demuxed — Global video engineering meetups index",
+      "homepage": "https://2017.demuxed.com/meetups",
+      "description": "Index of video-engineering meetups worldwide affiliated with Demuxed, spanning SF, London, NYC and other cities.",
+      "category": [
+        "community-events--community-groups--slack-meetups"
+      ],
+      "tags": [
+        "video engineering",
+        "meetups",
+        "Demuxed",
+        "Slack"
+      ]
+    },
+    {
+      "title": "Doom9 — Encoder tuning: 2nd generation guide to aomenc-av1",
+      "homepage": "https://forum.doom9.org/showthread.php?t=183906",
+      "description": "Canonical long-form community thread on tuning aomenc AV1 parameters, with detailed test results and rationale for each setting.",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "aomenc",
+        "AV1",
+        "encoder tuning",
+        "psycho-visual optimization"
+      ]
+    },
+    {
+      "title": "GStreamer Discourse Forum",
+      "homepage": "https://discourse.gstreamer.org",
+      "description": "Official GStreamer community forum where developers discuss pipeline construction, plugin APIs, hardware decode and latency tuning.",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "GStreamer",
+        "pipeline construction",
+        "plugin API",
+        "hardware decode",
+        "latency tuning"
+      ]
+    },
+    {
+      "title": "Kodi Community Forum",
+      "homepage": "https://forum.kodi.tv",
+      "description": "Large community forum covering playback engineering topics: video renderers, hardware decode paths, refresh-rate switching and audio passthrough on media devices.",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "Kodi",
+        "hardware decode",
+        "refresh-rate switching",
+        "audio passthrough",
+        "video playback"
+      ]
+    },
+    {
+      "title": "Picture Coding Symposium — Complete Paper Index (dblp)",
+      "homepage": "https://dblp.org/db/conf/pcs/index.html",
+      "description": "Paywall-free per-edition index of all Picture Coding Symposium papers, the longest-running conference dedicated to image and video coding.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "Picture Coding Symposium",
+        "image coding",
+        "video coding",
+        "conference papers",
+        "paper index"
+      ]
+    },
+    {
+      "title": "video-dev Slack Community",
+      "homepage": "https://www.svta.org/svta-university/industry-resources/video-dev-slack",
+      "description": "Slack community for streaming/video engineers covering HLS, DASH, players, and encoding, listed via SVTA University.",
+      "category": [
+        "community-events--community-groups--slack-meetups"
+      ],
+      "tags": [
+        "video-dev Slack",
+        "HLS",
+        "DASH",
+        "video players",
+        "video encoding"
+      ]
+    },
+    {
+      "title": "Demuxed Conference",
+      "homepage": "https://www.demuxed.com/about",
+      "description": "Engineer-run video-tech conference feeding the video-dev Slack community and city meetups.",
+      "category": [
+        "community-events--community-groups--slack-meetups"
+      ],
+      "tags": [
+        "video developers",
+        "conference",
+        "meetups",
+        "Slack",
+        "video engineering"
+      ]
+    },
+    {
+      "title": "OTT.X Webinars",
+      "homepage": "https://www.ottx.org/webinars",
+      "description": "Ongoing free webinar series on OTT/CTV/digital media research and strategy.",
+      "category": [
+        "community-events--events-conferences--podcasts-webinars"
+      ],
+      "tags": [
+        "OTT",
+        "CTV",
+        "streaming industry",
+        "on-demand webinars",
+        "microdrama"
+      ]
+    },
+    {
+      "title": "RTC.ON Conference",
+      "homepage": "https://rtcon.swmansion.com",
+      "description": "Real-time multimedia engineering conference covering WebRTC at scale, MoQ in production, and edge AI media (Kraków).",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "WebRTC",
+        "MoQ",
+        "QUIC",
+        "edge AI",
+        "streaming"
+      ]
+    },
+    {
+      "title": "CommCon",
+      "homepage": "https://commcon.xyz",
+      "description": "Open-source real-time communications community conference covering FreeSWITCH, Asterisk, Janus, Jitsi, Kamailio, and WebRTC stack.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "FreeSWITCH",
+        "Asterisk",
+        "Janus",
+        "Jitsi",
+        "Kamailio"
+      ]
+    },
+    {
+      "title": "Streaming Tech Sweden",
+      "homepage": "https://streamingtech.se/index.html",
+      "description": "Vendor-independent single-day streaming tech conference by Eyevinn Technology covering OTT, live streaming, DRM, ad tech, cloud broadcast infra (Stockholm).",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "OTT",
+        "live streaming",
+        "DRM",
+        "MoQ",
+        "ad tech"
+      ]
+    },
+    {
+      "title": "VidTrans (Video Services Forum)",
+      "homepage": "https://vsf.tv/events",
+      "description": "Annual Video Services Forum conference on video/audio transport interoperability, hosted in NYC.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "IP for broadcast",
+        "IPMX",
+        "RIST",
+        "video transport",
+        "VSF"
+      ]
+    },
+    {
+      "title": "IEEE ICIP AOMedia Industry Workshop",
+      "homepage": "https://2025.ieeeicip.org/aomedia-industry-workshop",
+      "description": "Codec/compression research workshop affiliated with AOMedia, covering AV1/AV2 and machine learning for video coding.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "AV1",
+        "AVM",
+        "AV2",
+        "video coding tools",
+        "machine learning"
+      ]
+    },
+    {
+      "title": "Demuxed 2025 Lightning Talks",
+      "homepage": "https://www.youtube.com/watch?v=6bgPl4DFzzg",
+      "description": "Demuxed 2025 lightning-talk block including Clément Cordier's Pikimov web video engineering talk.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "Demuxed 2025",
+        "web video",
+        "video engineering",
+        "lightning talks"
+      ]
+    },
+    {
+      "title": "VidTrans Conference (VSF)",
+      "homepage": "https://vidtrans.org",
+      "description": "Video Services Forum's annual media transport/IP conference, official site.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "VidTrans",
+        "media-transport",
+        "IP video",
+        "live demos",
+        "Video Services Forum"
+      ]
+    },
+    {
+      "title": "VSF VidTrans Conference",
+      "homepage": "https://vsf.tv/vidtrans26",
+      "description": "Page of the Video Services Forum for its annual VidTrans conference in Redondo Beach, California. It now takes presentation proposals for VidTrans27 in February 2027.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "VSF TR-06",
+        "RIST",
+        "MXL",
+        "hybrid delivery",
+        "VidTrans"
+      ]
+    },
+    {
+      "title": "encode.moe Encoding Guide",
+      "homepage": "https://guide.encode.moe/encoding/preparation.html",
+      "description": "Community-maintained deep encoding guide (VapourSynth, x264/x265/aom, audio codecs) from the anime fansubbing/encoding community.",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "VapourSynth",
+        "AviSynth",
+        "x264",
+        "x265",
+        "fansubbing"
+      ]
+    },
+    {
+      "title": "Wowza Community Slack",
+      "homepage": "https://community.wowza.com/t/the-wowza-livestreaming-slack-group/95725",
+      "description": "Community Slack group for live streaming developers and engineers hosted by Wowza.",
+      "category": [
+        "community-events--community-groups--slack-meetups"
+      ],
+      "tags": [
+        "Wowza Streaming Engine",
+        "live streaming",
+        "Wowza Forums",
+        "Slack"
+      ]
+    },
+    {
+      "title": "FOSDEM 2026: Decentralized Public Broadcast with Streamplace",
+      "homepage": "https://archive.fosdem.org/2026/schedule/event/PN7WCS-decentralized_public_broadcast_with_streamplace",
+      "description": "FOSDEM open-media devroom talk on Streamplace, a decentralized public-broadcast streaming project/standard.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "Streamplace",
+        "AT Protocol",
+        "C2PA",
+        "decentralized broadcast",
+        "MP4"
+      ]
+    },
+    {
+      "title": "Video Services Forum (VSF)",
+      "homepage": "https://en.wikipedia.org/wiki/Video_Services_Forum",
+      "description": "Industry association for media transport/interop standards, runs VidTrans conference and interoperability testing programs.",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "VSF",
+        "SMPTE ST 2110",
+        "interoperability testing",
+        "VidTrans",
+        "professional video over IP"
+      ]
+    },
+    {
+      "title": "Tech Community Slacks (curated list)",
+      "homepage": "https://github.com/thisdot/tech-community-slacks",
+      "description": "Curated repo listing active tech community Slack workspaces, including video/streaming engineering communities.",
+      "category": [
+        "community-events--community-groups--slack-meetups"
+      ],
+      "tags": [
+        "Slack",
+        "developer communities",
+        "curated list",
+        "meetups",
+        "tech communities"
+      ]
+    },
+    {
+      "title": "Lex Fridman Podcast #496 — FFmpeg/VLC Engineers",
+      "homepage": "https://lexfridman.com/ffmpeg-transcript",
+      "description": "Deep-dive podcast interview with FFmpeg and VLC engineers covering codec and streaming internals.",
+      "category": [
+        "community-events--events-conferences--podcasts-webinars"
+      ],
+      "tags": [
+        "FFmpeg",
+        "VLC",
+        "x264",
+        "video containers"
+      ]
+    },
+    {
+      "title": "Demuxed Meetups Directory",
+      "homepage": "https://www.demuxed.com/meetups",
+      "description": "Live directory of independently-run video-tech meetups worldwide (SF Video Tech, Paris Video Tech, Stockholm, Portland, etc).",
+      "category": [
+        "community-events--community-groups--slack-meetups"
+      ],
+      "tags": [
+        "Demuxed",
+        "video developer meetups",
+        "meetup directory",
+        "community events"
+      ]
+    },
+    {
+      "title": "FOMS Workshop",
+      "homepage": "https://www.foms-workshop.org",
+      "description": "Foundations of Open Media Software workshop site with engineer sessions on open codecs, players, and media software.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "Open Media Software",
+        "Open Codecs",
+        "Media Players",
+        "Engineering Sessions",
+        "open-source"
+      ]
+    },
+    {
+      "title": "VideoLAN Forums",
+      "homepage": "https://forum.videolan.org",
+      "description": "Official VideoLAN community forums for VLC, libVLC, codecs, and streaming playback issues.",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "VLC",
+        "libVLC",
+        "codecs",
+        "video playback",
+        "forums"
+      ]
+    },
+    {
+      "title": "IBC Show",
+      "homepage": "https://show.ibc.org",
+      "description": "Official site of IBC, the major European broadcast, media, and streaming technology conference and exhibition.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "broadcast",
+        "streaming",
+        "media technology",
+        "trade show",
+        "IBC"
+      ]
+    },
+    {
+      "title": "NAB Show",
+      "homepage": "https://www.nabshow.com",
+      "description": "Official site of NAB Show, the major North American broadcast and media-technology conference with streaming and production tracks.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "broadcast",
+        "streaming",
+        "media technology",
+        "trade show",
+        "NAB"
+      ]
+    },
+    {
+      "title": "PeerTube Plugin Livechat",
+      "homepage": "https://github.com/JohnXLivingston/peertube-plugin-livechat",
+      "description": "PeerTube plugin that adds live chat to live and VOD videos.",
+      "category": [
+        "community-events--community-groups--online-forums"
+      ],
+      "tags": [
+        "PeerTube",
+        "live chat",
+        "plugin",
+        "community engagement",
+        "VOD"
+      ]
+    },
+    {
+      "title": "Demuxed Conference Website",
+      "homepage": "https://github.com/demuxed/demuxed.com",
+      "description": "Official source repository for demuxed.com, the site for the Demuxed video-engineering conference, including talk/session info for the premier video-tech conference.",
+      "category": [
+        "community-events--events-conferences--conferences"
+      ],
+      "tags": [
+        "conference",
+        "video engineering",
+        "community",
+        "events",
+        "demuxed"
       ]
     }
   ],

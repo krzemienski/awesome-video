@@ -15,8 +15,6 @@ def address_key(address)
   query = uri.query.to_s.split('&').reject { |pair| pair.empty? || TRACKING_PARAMS.include?(pair.split('=').first.to_s.downcase) }
   path = uri.path.to_s.sub(%r{/+\z}, '')
   "#{host}#{path}#{query.empty? ? '' : "?#{query.join('&')}"}".downcase
-rescue URI::Error
-  abort "Malformed address #{address.inspect}"
 end
 
 # Each entry is listed once, under its first category. When two entries share an
@@ -44,7 +42,14 @@ end
 
 def check_address(project)
   address = project['homepage']
-  return if address.is_a?(String) && address.strip =~ %r{\Ahttps?://[^\s/<>]+\.[^\s<>]+\z}
+  if address.is_a?(String) && address.strip =~ %r{\Ahttps?://[^\s/<>]+\.[^\s<>]+\z}
+    begin
+      address_key(address) # URI.parse rejects a bad port or percent escape
+      return
+    rescue URI::Error
+      # reported below, with the entry's name
+    end
+  end
 
   abort "Missing or malformed address #{address.inspect} for entry #{project['title'].inspect}"
 end
