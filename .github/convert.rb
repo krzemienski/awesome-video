@@ -15,6 +15,8 @@ def address_key(address)
   query = uri.query.to_s.split('&').reject { |pair| pair.empty? || TRACKING_PARAMS.include?(pair.split('=').first.to_s.downcase) }
   path = uri.path.to_s.sub(%r{/+\z}, '')
   "#{host}#{path}#{query.empty? ? '' : "?#{query.join('&')}"}".downcase
+rescue URI::Error
+  abort "Malformed address #{address.inspect}"
 end
 
 # Each entry is listed once, under its first category. When two entries share an
@@ -26,6 +28,7 @@ def entries_by_category(data)
     id = Array(project['category']).first
     abort "Unknown category #{id.inspect} for #{project['homepage']}" unless known.include?(id)
 
+    check_address(project)
     key = address_key(project['homepage'])
     next if seen[key]
 
@@ -34,10 +37,22 @@ def entries_by_category(data)
   end
 end
 
+# Line breaks and repeated spaces would split or distort the one-line entry.
+def one_line(text)
+  text.to_s.gsub(/\s+/, ' ').strip
+end
+
+def check_address(project)
+  address = project['homepage']
+  return if address.is_a?(String) && address.strip =~ %r{\Ahttps?://[^\s/<>]+\.[^\s<>]+\z}
+
+  abort "Missing or malformed address #{address.inspect} for entry #{project['title'].inspect}"
+end
+
 def format_entry(project)
-  title = project['title'].strip.tr('[]', '()')
+  title = one_line(project['title']).tr('[]', '()')
   address = project['homepage'].strip.gsub('(', '%28').gsub(')', '%29')
-  description = project['description'].to_s.strip
+  description = one_line(project['description'])
   "- [#{title}](#{address})#{description.empty? ? '' : " - #{description}"}\n"
 end
 
