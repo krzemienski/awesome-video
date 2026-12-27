@@ -23711,6 +23711,20 @@
       ]
     },
     {
+      "title": "XXF HLS Test Streams",
+      "homepage": "https://xxf.app/guides/hls-test-streams/",
+      "category": [
+        "hls"
+      ],
+      "description": "Test seeking and adaptive playback with a 13-second HLS clip, aligned 180p and 360p playlists and a one-second final segment.",
+      "tags": [
+        "hls",
+        "test-streams",
+        "adaptive-streaming",
+        "playback"
+      ]
+    },
+    {
       "title": "Mux HLS Streams",
       "homepage": "https://test-streams.mux.dev/",
       "category": [
@@ -27717,6 +27731,21 @@
       ]
     },
     {
+      "title": "fframes",
+      "homepage": "https://fframes.studio/",
+      "description": "A Rust framework for animating SVG scenes, previewing frames in real time and exporting MP4 videos on the CPU or GPU.",
+      "tags": [
+        "video-generation",
+        "rust",
+        "programmatic-video",
+        "svg",
+        "mp4-export"
+      ],
+      "category": [
+        "media-tools"
+      ]
+    },
+    {
       "title": "Remotion",
       "homepage": "https://www.remotion.dev/",
       "description": "A framework for creating videos programmatically using React. Developers can use web technologies to render dynamic video content (with animations, data, etc.) and export it as MP4 videos.",
@@ -31341,6 +31370,191 @@
       "description": "A free, open-source player for movies and image sequences (EXR, DPX, TIFF) made for film and VFX work. It plays at the exact frame rate, manages colour with OpenColorIO, compares two clips (wipe, side by side, difference), grades while playing and exports to ProRes, DNxHR, EXR and more with exact frame counts. Windows, macOS and Linux.",
       "category": [
         "media-tools"
+      ]
+    },
+    {
+      "title": "OmniShotCut",
+      "description": "NeurIPS 2026 shot boundary detector that also finds gradual transitions and sudden jumps, for any video including anime.",
+      "homepage": "https://github.com/UVA-Computer-Vision-Lab/OmniShotCut",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "shot boundary detection",
+        "scene detection",
+        "video segmentation",
+        "deep learning",
+        "anime"
+      ]
+    },
+    {
+      "title": "RIXL Media Cloud",
+      "homepage": "https://rixl.com",
+      "description": "Video hosting, adaptive HLS transcoding, image optimization, content feeds, and playback analytics with developer SDKs and global delivery.",
+      "category": [
+        "cloud-platforms"
+      ],
+      "tags": [
+        "video",
+        "hls",
+        "transcoding",
+        "api",
+        "streaming"
+      ]
+    },
+    {
+      "title": "m314dev/m314dl",
+      "description": "Fast command-line HLS and DASH downloader in one Go binary. Decrypts CENC and cbcs in the same pass as the download, records live streams, downloads IPTV M3U lists and restreams as HLS, MPEG-TS or DASH. - m314dev/m314dl",
+      "homepage": "https://github.com/m314dev/m314dl",
+      "category": [
+        "hls"
+      ],
+      "tags": [
+        "downloader",
+        "hls",
+        "dash",
+        "m3u8",
+        "mpd",
+        "decryption",
+        "cli",
+        "golang"
+      ]
+    },
+    {
+      "title": "masis-dub",
+      "description": "Dubs a video into another language in the original speakers' voices, keeping the music and effects. Runs locally with Whisper and OmniVoice.",
+      "homepage": "https://github.com/masis-ai/masis-dub",
+      "category": [
+        "audio"
+      ],
+      "tags": [
+        "dubbing",
+        "voice cloning",
+        "translation",
+        "open source"
+      ]
+    },
+    {
+      "title": "rpv",
+      "description": "GPL-3.0 local anime video player in Rust and Vulkan 1.3 without FFmpeg, with GPU 2x compression restoration that preserves film grain, camera-pan motion interpolation, and native ASS/PGS subtitles.",
+      "homepage": "https://github.com/pedronalis/rpv",
+      "category": [
+        "players-clients"
+      ],
+      "tags": [
+        "video-player",
+        "vulkan",
+        "rust",
+        "anime",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Why your live stream is 10 to 20 seconds behind",
+      "homepage": "https://quicly.live/blog/why-is-my-stream-delayed",
+      "description": "A measurement of where an HLS live stream's delay comes from, with ffmpeg and hls.js: 19.2 s with 6-second segments, 4.2 s with 1-second segments.",
+      "category": [
+        "hls"
+      ],
+      "tags": [
+        "hls",
+        "latency",
+        "live streaming",
+        "hls.js"
+      ]
+    },
+    {
+      "title": "SRT latency in OBS, vMix and ffmpeg: what to set",
+      "homepage": "https://quicly.live/blog/srt-latency",
+      "description": "What the SRT latency value does, which unit OBS, vMix and ffmpeg expect, and which value holds up under packet loss, measured over a simulated bad link.",
+      "category": [
+        "srt"
+      ],
+      "tags": [
+        "srt",
+        "latency",
+        "obs",
+        "vmix",
+        "ffmpeg"
+      ]
+    },
+    {
+      "title": "VocalStack for OBS",
+      "homepage": "https://vocalstack.com/obs-studio-transcription-plugin/",
+      "description": "An open-source (GPL-2.0) OBS Studio plugin that adds live captions to a stream: drawn into the scene, sent as closed captions to YouTube and Twitch, saved as SRT beside recordings, and translated into up to 10 languages for viewers. Transcription runs on the VocalStack cloud service.",
+      "category": [
+        "subtitles-captions"
+      ],
+      "tags": [
+        "obs",
+        "live-captions",
+        "closed-captions",
+        "subtitles",
+        "translation",
+        "live-streaming"
+      ]
+    },
+    {
+      "title": "YAMS Analyzer",
+      "homepage": "https://github.com/Leonezz/media-server",
+      "description": "Inspect frame timing, reference pictures and the original bits of codec fields in recordings and live streams.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "bitstream analysis",
+        "MP4",
+        "HLS",
+        "DASH",
+        "Rust"
+      ]
+    },
+    {
+      "title": "BitMatch",
+      "homepage": "https://bitmatchapp.github.io/",
+      "description": "Copies a camera card to multiple drives on macOS and verifies each copy against the source using SHA-256. Can export transfer reports and ASC MHL inventories.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "camera cards",
+        "file transfer",
+        "checksums",
+        "media management",
+        "macos"
+      ]
+    },
+    {
+      "title": "Sharpy EDL and FCPXML Viewer",
+      "homepage": "https://sharpy.live/tools/edl-to-csv",
+      "description": "Free browser tool that reads a CMX 3600 EDL or an FCPXML as a table, exports it to CSV and turns its markers into YouTube chapters, without uploading the file.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "edl",
+        "fcpxml",
+        "timecode",
+        "csv",
+        "browser"
+      ]
+    },
+    {
+      "title": "NukeAV",
+      "homepage": "https://github.com/AnarchByte0/NukeAV",
+      "description": "Free open-source Rust and FFmpeg 9.1 importer and exporter plugin for Adobe Premiere Pro, After Effects, Media Encoder, and Audition supporting MKV, AV1, VP9, VP8, H.264, HEVC, ProRes, and multi-track audio with hardware acceleration.",
+      "category": [
+        "ffmpeg",
+        "media-tools"
+      ],
+      "tags": [
+        "ffmpeg",
+        "rust",
+        "premiere-pro",
+        "after-effects",
+        "av1",
+        "vp9",
+        "mkv"
       ]
     }
   ],
