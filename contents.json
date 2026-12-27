@@ -31334,6 +31334,14 @@
         "react",
         "ambient"
       ]
+    },
+    {
+      "title": "Coreplay",
+      "homepage": "https://github.com/imCore-ai/coreplay",
+      "description": "A free, open-source player for movies and image sequences (EXR, DPX, TIFF) made for film and VFX work. It plays at the exact frame rate, manages colour with OpenColorIO, compares two clips (wipe, side by side, difference), grades while playing and exports to ProRes, DNxHR, EXR and more with exact frame counts. Windows, macOS and Linux.",
+      "category": [
+        "media-tools"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
