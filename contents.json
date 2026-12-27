@@ -24440,6 +24440,21 @@
       ]
     },
     {
+      "title": "Prime Cut Pro",
+      "description": "Prime Cut Pro is an open-source motion graphics and video editor for Windows, with Mac and Linux builds in beta. It works with layers, keyframes, templates and automatic subtitles, exports with FFmpeg, and includes an MCP server and CLI so AI agents can build and edit projects.",
+      "homepage": "https://primecutpro.app/en",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video editor",
+        "motion-graphics",
+        "open source",
+        "ffmpeg",
+        "mcp"
+      ]
+    },
+    {
       "title": "Natron",
       "homepage": "https://natron.fr/",
       "description": "A free and open source node-based compositing software, similar to After Effects or Nuke, for visual effects and motion graphics.",
