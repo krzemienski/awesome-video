@@ -569,6 +569,7 @@
 - [Cloud Transcoder](https://github.com/xyk2/cloud-transcoder) - Transcoding long (>1 hour) videos quickly and cost-effectively on GCP to adaptive HLS and MP4 mezzanine files. Up to 40x $ savings.
 - [Gcloud Node Video Transcoding](https://github.com/diego3g/gcloud-node-video-transcoding) - Transcode Google Cloud Storage video files with Node.js and FFmpeg.
 - [Hybrik Samples](https://github.com/hybrik/hybrik-samples) - Sample job JSON files and API integration scripts for Dolby Hybrik, a cloud-based media transcoding and QC platform. The repo demonstrates transcode presets, analysis/QC jobs, and workflow automation against the Hybrik API.
+- [Hyperserve](https://hyperserve.io/) - Video backend API that accepts any format your users upload, transcodes it to MP4, and delivers it globally over a CDN.
 - [Running FFmpeg on AWS Lambda for 1.9% the cost of AWS Elastic Transcoder](https://intoli.com/blog/transcoding-on-aws-lambda) - A guide to building a transcoder using Exodus, FFmpeg, and AWS Lambda.
 - [Server-less Just-in-Time Packaging with AWS Fargate and Unified Origin by Unified Streaming](https://medium.com/@eyevinntechnology/server-less-just-in-time-packaging-with-aws-fargate-and-unified-origin-by-unified-streaming-c1682dc051ca?source=userActivityShare-94bccb50d11-1559724204&_branch_match_id=664738392430917730) - In this blog article Jonas Rydholm Birmé describes how he created a server-less just-in-time packaging origin, using AWS ECS Fargate tasks.
 - [Server-less Video Backend](https://medium.com/@eyevinntechnology/server-less-video-backend-1a142d1d2ba) - In this blog post by Jonas Rydholm Birmé he describes how a completely server-less video backend on AWS would look like.
@@ -675,6 +676,7 @@
 - [Radiant Media Player](https://www.radiantmediaplayer.com/docs/v9/video-ads-documentation.html) - A comprehensive media player that offers built-in support for video ads using the Google IMA HTML5 SDK, facilitating seamless ad integration.
 - [RawCooked](https://mediaarea.net/RawCooked) - A tool that wraps video, audio, and data files (like DPX sequences or WAV) into a Matroska container without loss. Often used in digital archiving to store large raw content more efficiently while preserving all data for exact restoration.
 - [Remotion](https://www.remotion.dev) - A framework for creating videos programmatically using React. Developers can use web technologies to render dynamic video content (with animations, data, etc.) and export it as MP4 videos.
+- [RemotionUI](https://remotionui.com) - Production-ready motion for Remotion. Source you own.
 - [Renee Video Editor Pro](https://www.reneelab.com/add-subtitles-to-video.html) - A comprehensive video editing software that allows users to add subtitles and text to videos effortlessly. It supports various video formats and provides multiple editing tools, including cutting, merging, cropping, rotating, and transforming videos. Users can change and add background music, subtitles, and remove watermarks from videos. The software also supports format conversion, enabling users to convert videos and audios into different formats. Additionally, it offers screen recording capabilities, allowing users to record screen and webcam activities on Windows computers. The intuitive interface and diverse functionalities make it suitable for both beginners and professionals.
 - [Rev.com](https://www.rev.com) - Professional captioning services that combine AI and human editing to provide accurate subtitles. It supports various video formats and platforms, making it a reliable tool for integrating high-quality subtitles into video content.
 - [ScreenToGif](https://www.screentogif.com) - An open source tool to record a selected screen area, webcam, or whiteboard and export it as an animated GIF or video. It includes basic editing like frame-by-frame editing and text/brush overlays.
@@ -698,6 +700,7 @@
 - [Subtitle Workshop](https://www.uruworks.net) - A free subtitle editor with a user-friendly interface and support for multiple subtitle formats. It offers features like spell checking, translation mode, and subtitle synchronization tools, making it suitable for both beginners and experienced users.
 - [swiftsubtitles](https://github.com/dagronf/swiftsubtitles) - A Swift package for reading and writing various subtitle formats, including SRT, SBV, SUB, VTT, CSV, LRC, and Podcast Index. It enables iOS and macOS developers to integrate subtitle functionalities into their applications.
 - [Syncplay](https://syncplay.pl) - A tool that synchronizes media playback across multiple computers over the internet. Syncplay allows friends to watch the same video file or stream in lockstep with a shared experience (works with MPC-HC, mpv, VLC).
+- [SoulCut](https://github.com/0xhappyboy/SoulCut) - A free non-linear audio and video editing system featuring built-in transitions, filters, VFX, and camera movement effects, as well as support for anchor points, timestamps, and linear keyframe animation.
 - [Tartube](https://github.com/axcore/tartube) - A GUI front-end for YouTube-dl/yt-dlp on Linux and Windows that helps manage video downloads, subscriptions to channels/playlists, and metadata for offline viewing.
 - [Tero Subtitler](https://github.com/URUWorks/TeroSubtitler) - An open-source, cross-platform, and free subtitle editing software with a user-friendly interface. It offers fully-fledged editing with SMPTE and MEDIA modes, support for various subtitle formats, multi-level undo/redo, search and replace, auto-backup, source and transcription modes, translation memory, audiovisual preview, timeline with waveform visualizer, manipulation tools, formatting options, quality control features, translation and transcription capabilities, validation tools, automation for correcting errors, and more. The tool utilizes powerful multimedia playback engines like mpv, advanced audio/video manipulation tools like FFmpeg, tools for automatic transcription like whisper.cpp/Faster-Whisper, auto-translation API like Google Translate, and ElevenLabs TTS for video dubbing.
 - [Text2Video-Zero](https://github.com/Picsart-AI-Research/Text2Video-Zero) - An AI model (ICCV 2023) for zero-shot text-to-video generation using image diffusion models. It allows generating short video clips from text prompts without training on video data.
@@ -987,9 +990,12 @@
 
 - [Ad Insertion Sample (GitHub)](https://github.com/OpenVisualCloud/Ad-Insertion-Sample) - The ad-insertion reference pipeline shows how to integrate various media building blocks, with analytics powered by the OpenVINO™ Toolkit, for intelligent server-side ad insertion.
 - [Audio Transcriber](https://github.com/shinobizero/audio_transcriber) - Transcodes audio & video files to text, supports MP3, M4A, WAV, MP4, MKV, AVI, MPG & MPEG. No Online API's. Python 3.
+- [Awesome Video as Code](https://github.com/voidforall/awesome-video-as-code) - Curated list of renderers, agent skills, MCP servers, pipelines, and research for producing video from code written or directed by AI agents.
 - [FGVC](https://github.com/vt-vl-lab/FGVC) - (ECCV 2020) Flow-edge Guided Video Completion.
 - [FlashVSR](https://github.com/OpenImagingLab/FlashVSR) - CVPR 2026 real-time diffusion-based streaming video super-resolution using one-step, locality-constrained sparse attention with a tiny conditional decoder.
+- [modelscope/FunClip](https://github.com/modelscope/FunClip) - Open-source tool for AI-assisted video clipping and subtitle generation with FunASR transcription, SRT export, and LLM-assisted clip selection.
 - [Jukebox](https://github.com/openai/jukebox) - Code for the paper "Jukebox: A Generative Model for Music".
+- [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) - Local-first TypeScript CLI and MCP toolkit for coding-agent-driven video composition, editing, generation, and automatic assembly using editable `plan.json` timelines.
 - [SimpleVQA](https://github.com/sunwei925/SimpleVQA) - Deep-learning no-reference video quality assessment for user-generated content, in PyTorch with SlowFast feature extraction.
 - [Smart City Sample](https://github.com/OpenVisualCloud/Smart-City-Sample) - The smart city reference pipeline shows how to integrate various media building blocks, with analytics powered by the OpenVINO™ Toolkit, for traffic or stadium sensing, analytics and management tas..
 - [Upscale-A-Video](https://github.com/sczhou/Upscale-A-Video) - CVPR 2024 temporal-consistent diffusion model for real-world video super-resolution.
@@ -1040,6 +1046,7 @@
 
 ### Quality Analysis & Metrics
 
+- [PostMicroTools Delivery Spec Validator](https://www.postmicrotools.com/deliveryspec/) - Free browser tool that checks measured loudness, true peak, codec, resolution and colour space against EBU R128, ATSC A/85, Netflix and YouTube delivery specs — a pre-flight reference rather than automated QC.
 - [QCTools Documentation](https://bavc.github.io/qctools) - QCTools (Quality Control Tools for Video Preservation) is a free and open source software tool that helps users analyze and understand their digitized video files through use of audiovisual analytics and filtering. QCTools is funded by the National Endowment for the Humanities and the Knight Foundation, and is developed by the Bay Area Video Coalition.
 - [Quality of Experience in Streaming](https://medium.com/@eyevinntechnology/quality-of-experience-in-streaming-5c25355a4111?source=userActivityShare-94bccb50d11-1559724940&_branch_match_id=664741478927428385) - In Eyevinn Technology's ambition to broader our sharing of knowledge we now expand this with addressing quality.
 - [Software Tools](https://github.com/VQEG/software-tools) - VQEG's Software and Tools Website.
@@ -1694,6 +1701,7 @@
 
 ### Desktop Players
 
+- [Deckboy](https://github.com/Utopian-Academy/Deckboy) - Native, open-source media playback & show control app with SRT streaming, recording and Blackmagic SDI output.
 - [HWAcceleratedVP9Player](https://github.com/rinsuki/HWAcceleratedVP9Player) - Hardware Accelerated VP9 Player in macOS 11.0 Big Sur beta 4+.
 - [KSPlayer](https://github.com/kingslay/KSPlayer) - Swift media player framework for iOS/macOS/tvOS/visionOS on AVPlayer+FFmpeg with HLG, HDR10, HDR10+, Dolby Vision, Dolby Atmos, and text/image subtitle support.
 - [mpv.net (GitHub)](https://github.com/mpvnet-player/mpv.net) - Modern mpv-based Windows media player with a customizable GUI, themes, and extension support built on the mpv engine.
@@ -1959,6 +1967,7 @@
 
 - [Chrome Media Internals](https://developer.chrome.com/docs/devtools/media-panel) - A built-in Chrome tool that provides detailed logs and diagnostics for media playback and streaming issues.
 - [Man in the Middle Proxy](https://github.com/mitmproxy/mitmproxy) - An interactive HTTPS proxy that allows inspection, modification, and debugging of network traffic, useful for video streaming analysis.
+- [Roku Dev Studio](https://github.com/paramount-engineering/roku-dev-studio) - Cross-platform Desktop Developer productivity tool for Debugging, and Managing Roku applications.
 - [Video Containers Debugging Tools](https://github.com/leandromoreira/video-containers-debugging-tools) - A set of command lines to debug video streaming files like mp4 (MPEG-4 Part 14), ts (MPEG-2 Part 1), fmp4 in Dash, HLS, or MSS, with or without DRM.
 
 ### Build Scripts & Automation
@@ -2735,6 +2744,7 @@
 - [Video and containers](https://neurocline.github.io/dev/2016/07/28/video-and-containers.html) - NALU, Annex B, and Start Codes.
 - [Video Coding Basics - How is this so efficient?](https://youtu.be/LDeL7-49qm4) - An introduction to the basics of video coding.
 - [Video Encoding — Compression and Resolutions](https://medium.com/@eyevinntechnology/chessboard-for-beginners-video-encoding-compression-and-resolutions-bcefe04fa639) - Written by: Boris Asadanin, Streaming Media Consultant at Eyevinn Technology.
+- [WebCodecs vs ffmpeg.wasm: What We Measured](https://videocompress.dev/webcodecs-vs-ffmpeg-wasm) - Measured comparison of the two browser-side encoding paths on identical clips: WebCodecs runs 7.5-10.1x faster, while ffmpeg.wasm's CRF rate control sometimes produces the smaller file. Also covers per-file routing, passthrough thresholds, and the 5x throughput spread between hardware and software WebCodecs encoders.
 
 ### Books & Courses
 
@@ -2829,4 +2839,3 @@ Visit [https://awesome.video](https://awesome.video) to:
 
 ### Via GitHub
 Please read the [contribution guidelines](CONTRIBUTING.md) first.
-

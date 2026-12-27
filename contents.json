@@ -13310,6 +13310,19 @@
     },
     {
       "category": [
+        "ffmpeg"
+      ],
+      "description": "Media processing API where running FFmpeg commands is one of several features, alongside captions, watermarking, transcoding, and metadata extraction. Runs over REST with a Node SDK and CLI.",
+      "homepage": "https://rendobar.com/ffmpeg",
+      "title": "Rendobar",
+      "tags": [
+        "ffmpeg",
+        "api",
+        "transcoding"
+      ]
+    },
+    {
+      "category": [
         "encoding-tools"
       ],
       "description": "FFME: The Advanced WPF MediaElement (based on FFmpeg) - unosquare/ffmediaelement",
@@ -14328,6 +14341,24 @@
       "title": "imsanthosh/HLS-Stream-health-monitoring-tool",
       "tags": [
         "HLS",
+        "stream monitoring",
+        "health check",
+        "reporting",
+        "performance"
+      ]
+    },
+    {
+      "category": [
+        "quality-testing"
+      ],
+      "homepage": "https://pulse.beon.live",
+      "description": "Free agentless web checker for live-stream delivery. Paste an HLS, DASH or WHEP URL and it grades live-edge latency, throughput, bitrate-ladder health and rebuffering from a viewer's perspective.",
+      "title": "Pulse",
+      "tags": [
+        "HLS",
+        "DASH",
+        "WebRTC",
+        "latency",
         "stream monitoring",
         "health check",
         "reporting",
@@ -23560,6 +23591,25 @@
       ]
     },
     {
+      "title": "Basis Video GOP Structure Test Streams",
+      "homepage": "https://basisvideo.com/video-encoding/free-h-264-test-streams-ffmpeg-recipes-gop-bitrate",
+      "category": [
+        "adaptive-streaming",
+        "players-clients",
+        "codecs"
+      ],
+      "description": "A curated reference suite of H.264 test streams isolating GOP structures, keyframing, and rate-control parameters for decoder compliance and ABR testing.",
+      "tags": [
+        "h264",
+        "test streams",
+        "gop",
+        "ffmpeg",
+        "abr",
+        "video encoding",
+        "streaming"
+      ]
+    },
+    {
       "title": "Eyevinn Stream Corruptor",
       "homepage": "https://github.com/Eyevinn/streaming-onboarding/blob/master/Stream-Corruptor.md",
       "category": [
@@ -30618,6 +30668,178 @@
         "compliance",
         "video standards",
         "encoding"
+      ]
+    },
+    {
+      "title": "wabiloo/mpd-inspector",
+      "homepage": "https://github.com/wabiloo/mpd-inspector",
+      "description": "MPEG-DASH MPD parser and inspector for Python",
+      "category": [
+        "dash"
+      ],
+      "tags": [
+        "mpd",
+        "dash",
+        "parser",
+        "python"
+      ]
+    },
+    {
+      "title": "M3U8/HLS in VS Code",
+      "homepage": "https://marketplace.visualstudio.com/items?itemName=wabiloo.m3u8-hls-vscode",
+      "description": "Visual Studio Code extension for syntax highlighting and tools to work with M3U8 files (HLS)",
+      "category": [
+        "hls"
+      ],
+      "tags": [
+        "m3u8",
+        "hls",
+        "vs code",
+        "vscode",
+        "extension"
+      ]
+    },
+    {
+      "category": [
+        "hls"
+      ],
+      "description": "Parser and generator of M3U8-playlists for Apple HLS. Library for Go language. :cinema: - eyevinn/hls-m3u8",
+      "homepage": "https://github.com/Eyevinn/hls-m3u8",
+      "title": "eyevinn/hls-m3u8",
+      "tags": [
+        "library",
+        "go",
+        "playlist",
+        "streaming",
+        "parser",
+        "generator"
+      ]
+    },
+    {
+      "title": "WhisperSubs",
+      "description": "Jellyfin plugin for local AI-powered subtitle generation using Whisper, with all processing on your server.",
+      "homepage": "https://github.com/GeiserX/whisper-subs",
+      "category": [
+        "subtitles-captions"
+      ],
+      "tags": [
+        "subtitles",
+        "Whisper",
+        "AI",
+        "Jellyfin",
+        "speech-to-text"
+      ]
+    },
+    {
+      "title": "jellyfin-encoder",
+      "description": "Docker-based automatic 720p HEVC/AV1 transcoding service for Jellyfin libraries with NVIDIA and Intel hardware acceleration.",
+      "homepage": "https://github.com/GeiserX/jellyfin-encoder",
+      "category": [
+        "ffmpeg"
+      ],
+      "tags": [
+        "FFmpeg",
+        "transcoding",
+        "HEVC",
+        "AV1",
+        "Jellyfin",
+        "Docker",
+        "hardware acceleration"
+      ]
+    },
+    {
+      "title": "OpenShorts",
+      "homepage": "https://github.com/mutonby/openshorts",
+      "description": "An open source AI clip generator that turns long-form video into vertical 9:16 short clips. It detects the moments worth clipping, reframes them with face tracking, burns in word-level subtitles and can dub the result into other languages. Built on Python, FFmpeg, faster-whisper and YOLOv8, and self-hostable with Docker Compose.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "video editing",
+        "short-form video",
+        "subtitles",
+        "machine learning",
+        "ffmpeg"
+      ]
+    },
+    {
+      "title": "RemotionUI",
+      "homepage": "https://remotionui.com",
+      "description": "Production-ready motion for Remotion. Source you own.",
+      "category": [
+        "general-tools"
+      ]
+    },
+    {
+      "title": "modelscope/FunClip",
+      "homepage": "https://github.com/modelscope/FunClip",
+      "description": "Open-source tool for AI-assisted video clipping and subtitle generation with FunASR transcription, SRT export, and LLM-assisted clip selection.",
+      "category": [
+        "media-tools"
+      ]
+    },
+    {
+      "title": "OrkasVideoStudio",
+      "homepage": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+      "description": "Local-first TypeScript CLI and MCP toolkit for coding-agent-driven video composition, editing, generation, and automatic assembly using editable `plan.json` timelines.",
+      "category": [
+        "media-tools"
+      ]
+    },
+    {
+      "title": "PostMicroTools Delivery Spec Validator",
+      "homepage": "https://www.postmicrotools.com/deliveryspec/",
+      "description": "Free browser tool that checks measured loudness, true peak, codec, resolution and colour space against EBU R128, ATSC A/85, Netflix and YouTube delivery specs — a pre-flight reference rather than automated QC.",
+      "category": [
+        "quality-testing"
+      ]
+    },
+    {
+      "title": "Hyperserve",
+      "homepage": "https://hyperserve.io/",
+      "description": "Video backend API that accepts any format your users upload, transcodes it to MP4, and delivers it globally over a CDN.",
+      "category": [
+        "encoding-tools"
+      ]
+    },
+    {
+      "title": "Roku Dev Studio",
+      "homepage": "https://github.com/paramount-engineering/roku-dev-studio",
+      "description": "Cross-platform Desktop Developer productivity tool for Debugging, and Managing Roku applications.",
+      "category": [
+        "roku"
+      ]
+    },
+    {
+      "title": "Deckboy",
+      "homepage": "https://github.com/Utopian-Academy/Deckboy",
+      "description": "Native, open-source media playback & show control app with SRT streaming, recording and Blackmagic SDI output.",
+      "category": [
+        "players-clients"
+      ]
+    },
+    {
+      "title": "WebCodecs vs ffmpeg.wasm: What We Measured",
+      "homepage": "https://videocompress.dev/webcodecs-vs-ffmpeg-wasm",
+      "description": "Measured comparison of the two browser-side encoding paths on identical clips: WebCodecs runs 7.5-10.1x faster, while ffmpeg.wasm's CRF rate control sometimes produces the smaller file. Also covers per-file routing, passthrough thresholds, and the 5x throughput spread between hardware and software WebCodecs encoders.",
+      "category": [
+        "tutorials-case-studies"
+      ]
+    },
+    {
+      "title": "SoulCut",
+      "homepage": "https://github.com/0xhappyboy/SoulCut",
+      "description": "A free non-linear audio and video editing system featuring built-in transitions, filters, VFX, and camera movement effects, as well as support for anchor points, timestamps, and linear keyframe animation.",
+      "category": [
+        "media-tools"
+      ]
+    },
+    {
+      "title": "Awesome Video as Code",
+      "homepage": "https://github.com/voidforall/awesome-video-as-code",
+      "description": "Curated list of renderers, agent skills, MCP servers, pipelines, and research for producing video from code written or directed by AI agents.",
+      "category": [
+        "learning-resources"
       ]
     }
   ],
