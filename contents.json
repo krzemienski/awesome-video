@@ -31216,6 +31216,20 @@
         "vfx",
         "video-converter"
       ]
+    },
+    {
+      "title": "SpeakerEject 5.1 and 7.1 Channel Test MP4s",
+      "description": "Short CC BY 4.0 H.264 MP4 fixtures with 5.1 or 7.1 AAC-LC audio and spoken and on-screen channel labels for testing playback routing.",
+      "homepage": "https://speakereject.com/surround-sound-test/#voice-announced-files",
+      "category": [
+        "general-tools"
+      ],
+      "tags": [
+        "testing",
+        "sample-streams",
+        "test-content",
+        "audio"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
