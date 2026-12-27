@@ -30619,6 +30619,23 @@
         "video standards",
         "encoding"
       ]
+    },
+    {
+      "title": "StreamKit",
+      "homepage": "https://github.com/saftman/streamkit",
+      "description": "A local, open-source dashboard and setup helper for OBS Studio and MediaMTX relays with RTMP/SRT ingest parsing, OBS WebSocket probing, bitrate monitoring and standalone BRB/offline HTML overlays for OBS Browser Sources. (Alpha; OBS and MediaMTX are not bundled.)",
+      "tags": [
+        "streaming",
+        "obs",
+        "mediamtx",
+        "rtmp",
+        "srt",
+        "overlay",
+        "self-hosted"
+      ],
+      "category": [
+        "media-tools"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
