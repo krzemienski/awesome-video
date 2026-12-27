@@ -1046,21 +1046,6 @@
       ]
     },
     {
-      "title": "libVLC",
-      "description": "libVLC is the core engine and interface of the VLC media player, providing a modular framework for multimedia applications. It supports a wide range of media formats and streaming protocols, enabling developers to integrate powerful video playback and streaming capabilities into their applications.",
-      "homepage": "https://www.videolan.org/vlc/libvlc.html",
-      "category": [
-        "encoding-codecs"
-      ],
-      "tags": [
-        "multimedia",
-        "streaming",
-        "playback",
-        "open-source",
-        "library"
-      ]
-    },
-    {
       "title": "Libavcodec",
       "description": "Libavcodec is a free and open-source library of codecs for encoding and decoding video and audio data. It is an integral part of many open-source multimedia applications and frameworks, providing implementations for a wide range of codecs. Libavcodec is known for its portability and performance, offering optimized implementations of common multimedia processing tasks.",
       "homepage": "https://ffmpeg.org/libavcodec.html",
@@ -2077,20 +2062,6 @@
       ]
     },
     {
-      "title": "dav1d",
-      "description": "dav1d is an open-source AV1 decoder developed by the VideoLAN and FFmpeg communities. It is designed for speed and efficiency, making it suitable for a wide range of devices and applications.",
-      "homepage": "https://www.videolan.org/projects/dav1d.html",
-      "category": [
-        "encoding-codecs--codecs"
-      ],
-      "tags": [
-        "AV1",
-        "video decoding",
-        "open-source",
-        "high performance"
-      ]
-    },
-    {
       "title": "AMD Advanced Media Acceleration (AMA) SDK",
       "description": "A comprehensive SDK from AMD that provides source codes for various elements of media acceleration, including sample codes, third-party integrations, and utilities. It is particularly useful for developers looking to leverage AMD hardware for efficient video encoding and decoding.",
       "homepage": "https://amd.github.io/ama-sdk/latest/git_hub.html",
@@ -2661,51 +2632,6 @@
       ]
     },
     {
-      "title": "libvpx: VP8/VP9 Codec SDK",
-      "description": "libvpx is the official WebM project library for VP8 and VP9 video codec implementations. It provides developers with the tools to encode and decode VP8 and VP9 video streams, facilitating high-quality video compression and playback.",
-      "homepage": "https://chromium.googlesource.com/webm/libvpx/",
-      "category": [
-        "encoding-codecs--codecs"
-      ],
-      "tags": [
-        "VP8",
-        "VP9",
-        "video codec",
-        "encoding",
-        "decoding"
-      ]
-    },
-    {
-      "title": "libwebm: WebM File Parser",
-      "description": "libwebm is a library for parsing WebM files, enabling developers to read and write WebM container files. It supports the WebM multimedia format, which is designed for web video streaming.",
-      "homepage": "https://chromium.googlesource.com/webm/libwebm/",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "tags": [
-        "WebM",
-        "file parser",
-        "video container",
-        "multimedia",
-        "streaming"
-      ]
-    },
-    {
-      "title": "webm-tools: WebM Utilities",
-      "description": "webm-tools is a collection of utilities for working with WebM files, including tools for handling alpha channels, encryption, and streaming-related tasks. These tools assist developers in managing and processing WebM video content.",
-      "homepage": "https://chromium.googlesource.com/webm/webm-tools/",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "tags": [
-        "WebM",
-        "utilities",
-        "alpha channel",
-        "encryption",
-        "streaming"
-      ]
-    },
-    {
       "title": "webmdshow: DirectShow Filters for WebM",
       "description": "webmdshow provides DirectShow filters for WebM, allowing developers to integrate WebM playback and encoding capabilities into Windows applications using the DirectShow framework.",
       "homepage": "https://chromium.googlesource.com/webm/webmdshow/",
@@ -2808,36 +2734,6 @@
         "MPEG-4",
         "AVC",
         "compression"
-      ]
-    },
-    {
-      "title": "libaom: AV1 Codec Library",
-      "description": "libaom is the official AOMedia video codec library for AV1. It provides the tools necessary for encoding and decoding AV1 video streams, offering a royalty-free alternative to other codecs with improved compression efficiency.",
-      "homepage": "https://aomedia.googlesource.com/aom",
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ],
-      "tags": [
-        "AV1",
-        "video codec",
-        "encoding",
-        "decoding",
-        "compression"
-      ]
-    },
-    {
-      "title": "Bento",
-      "description": "Bento is an open-source, high-speed serverless video transcoding pipeline designed for deployment on Amazon Web Services (AWS). It offers a fast and simple solution for individuals and small businesses needing efficient video transcoding capabilities.",
-      "homepage": "https://github.com/bento-video/bento",
-      "category": [
-        "encoding-codecs--cloud-based-encoding-solutions"
-      ],
-      "tags": [
-        "serverless",
-        "video",
-        "transcoding",
-        "AWS",
-        "pipeline"
       ]
     },
     {
@@ -4427,21 +4323,6 @@
       ]
     },
     {
-      "title": "Bitrate Viewer",
-      "description": "A free Windows application that allows users to analyze the bitrate of H.264 encoded video files. It provides a graphical representation of bitrate distribution, aiding in the assessment of video quality and encoding efficiency.",
-      "homepage": "https://www.winhoros.de/docs/bitrate-viewer/",
-      "category": [
-        "encoding-codecs"
-      ],
-      "tags": [
-        "bitrate analysis",
-        "H.264",
-        "video quality",
-        "Windows",
-        "freeware"
-      ]
-    },
-    {
       "title": "Open Source Media Framework",
       "description": "Intel's Open Source Media Framework provides tools and libraries to increase the speed and performance of video decoding, encoding, processing, and transcoding on compressed digital video and imaging. It supports workload offloading from the CPU to the GPU.",
       "homepage": "https://www.intel.com/content/www/us/en/developer/topic-technology/open/opensource-media-framework/overview.html",
@@ -5026,21 +4907,6 @@
       ]
     },
     {
-      "title": "QCTools (Quality Control Tools for Video Preservation)",
-      "description": "QCTools is a free, open-source software developed by BAVC Media in collaboration with Dave Rice and the Dance Heritage Coalition. It enables conservators and archivists to inspect video signal characteristics for batches of digital media, facilitating quality control, error detection, and increased trust in video digitization efforts.",
-      "homepage": "https://bavc.org/programs/preservation/preservation-tools/",
-      "category": [
-        "encoding-codecs"
-      ],
-      "tags": [
-        "video preservation",
-        "quality control",
-        "open-source",
-        "video analysis",
-        "digitization"
-      ]
-    },
-    {
       "title": "Moscow State University Video Quality Measurement Tool (VQMT)",
       "description": "VQMT is a tool that computes VMAF, SSIM, and PSNR, displaying the scores in a graph. It allows users to view the frames in the video, making it useful for measuring video quality metrics.",
       "homepage": "https://streaminglearningcenter.com/learning/free-must-have-apps-for-video-engineers.html",
@@ -5293,21 +5159,6 @@
         "video processing",
         "video encoding",
         "video decoding"
-      ]
-    },
-    {
-      "title": "Video Processing Project",
-      "description": "The Video Processing Project offers a collection of C++ source code for various video processing algorithms and tools used in software media pipelines. It includes DirectShow Filters such as H.264 encoder/decoder, RTSP sink/source filters, and more, providing essential components for developers working on video streaming and encoding solutions.",
-      "homepage": "https://sourceforge.net/projects/vpp/",
-      "category": [
-        "encoding-codecs"
-      ],
-      "tags": [
-        "video processing",
-        "C++",
-        "DirectShow Filters",
-        "H.264",
-        "RTSP"
       ]
     },
     {
@@ -6683,21 +6534,6 @@
       ]
     },
     {
-      "title": "FastPix Cloud Transcoding",
-      "description": "FastPix provides a cloud-based transcoding solution that converts video files into multiple resolutions, bitrates, and formats optimized for playback across devices and networks. Key benefits include scalability to handle peak traffic, cost-efficiency with pay-as-you-go models, and accessibility through powerful APIs for automation and dynamic workflows. FastPix supports modern codecs like AV1 and legacy ones like H.264, ensuring compatibility across various platforms.",
-      "homepage": "https://www.fastpix.io/blog/cloud-transcoding-choosing-the-right-solution-for-your-video-centric-product",
-      "category": [
-        "encoding-codecs"
-      ],
-      "tags": [
-        "cloud transcoding",
-        "video encoding",
-        "API integration",
-        "scalability",
-        "cost-efficiency"
-      ]
-    },
-    {
       "title": "ORI Encoding Guidelines",
       "description": "The Open Review Initiative (ORI) Encoding Guidelines, part of the Academy Software Foundation, aim to establish best practices for encoding video media, particularly for VFX and animation media review. The guidelines provide detailed instructions on HDR encoding, including PQ10 and HLG formats, and offer practical examples using tools like FFmpeg. This resource is essential for developers looking to implement HDR encoding in their workflows.",
       "homepage": "https://academysoftwarefoundation.github.io/EncodingGuidelines/",
@@ -7311,21 +7147,6 @@
       ]
     },
     {
-      "title": "video-transcoding-API",
-      "description": "An HTTP API for transcoding media files into different formats using pluggable providers. It supports multiple transcoding services, offering flexibility and scalability for developers integrating video transcoding into their applications.",
-      "homepage": "https://pkg.go.dev/github.com/video-dev/video-transcoding-api/v2",
-      "category": [
-        "encoding-codecs"
-      ],
-      "tags": [
-        "API",
-        "transcoding",
-        "media files",
-        "Go",
-        "pluggable providers"
-      ]
-    },
-    {
       "title": "Bitmovin Video Player SDKs",
       "description": "Bitmovin provides video player SDKs designed for flawless playback across a wide range of devices. Their SDKs support platforms such as HTML5, Android, iOS, Smart TVs, Roku, gaming consoles, React Native, and Flutter, ensuring high-quality streaming experiences with features like adaptive streaming, DRM, and low latency.",
       "homepage": "https://bitmovin.com/video-player/",
@@ -7699,21 +7520,6 @@
       ]
     },
     {
-      "title": "xvc",
-      "description": "xvc is a modern and flexible open-source video codec that offers high compression performance at reasonable encoding and decoding complexity. It is based on technologies from standards like AVC/H.264 and HEVC, and includes additional advancements to enhance video compression efficiency.",
-      "homepage": "https://xvc.io/",
-      "category": [
-        "encoding-codecs--codecs"
-      ],
-      "tags": [
-        "video codec",
-        "compression",
-        "encoding",
-        "decoding",
-        "open source"
-      ]
-    },
-    {
       "title": "Theora",
       "description": "Theora is a free and open video compression format developed by the Xiph.Org Foundation. Derived from the VP3 codec, Theora offers a royalty-free alternative for video compression, making it suitable for developers seeking open standards for video streaming and encoding.",
       "homepage": "https://www.theora.org/",
@@ -7876,21 +7682,6 @@
         "FFmpeg frontend",
         "batch processing",
         "network stream recording"
-      ]
-    },
-    {
-      "title": "Simple Binary Encoding (SBE)",
-      "description": "SBE is a high-performance message codec designed for low-latency applications. It provides efficient encoding and decoding of messages, making it suitable for real-time video streaming and encoding scenarios.",
-      "homepage": "https://github.com/real-logic/simple-binary-encoding",
-      "category": [
-        "encoding-codecs"
-      ],
-      "tags": [
-        "message codec",
-        "low-latency",
-        "high-performance",
-        "encoding",
-        "decoding"
       ]
     },
     {
@@ -10305,21 +10096,6 @@
       ]
     },
     {
-      "title": "Vantage Gateway",
-      "description": "Vantage Gateway, formerly known as Encoding.com, is a cloud-based media processing platform that offers comprehensive transcoding, packaging, quality control, and content protection services. It supports a wide range of video formats and provides an API for seamless integration into existing workflows, making it a robust solution for video streaming and encoding needs.",
-      "homepage": "https://www.encoding.com/",
-      "category": [
-        "encoding-codecs--cloud-based-encoding-solutions"
-      ],
-      "tags": [
-        "transcoding",
-        "cloud-based",
-        "video processing",
-        "API",
-        "content protection"
-      ]
-    },
-    {
       "title": "Vantage Transcode",
       "description": "By Telestream provides deep and broad support for all major professional video and audio formats, containers, and packages. It offers faster-than-real-time support, automation of conversion workflows, support for the latest UHD+ and HDR standards, and the ability to work in Vantage Cloud. Vantage Transcode simplifies media processing with dynamic workflows, making it a reliable solution for video streaming and encoding.",
       "homepage": "https://www.telestream.com/vantage/transcode/",
@@ -11581,19 +11357,6 @@
     },
     {
       "category": [
-        "encoding-codecs--cloud-based-encoding-solutions"
-      ],
-      "description": "Media processing API where running FFmpeg commands is one of several features, alongside captions, watermarking, transcoding, and metadata extraction. Runs over REST with a Node SDK and CLI.",
-      "homepage": "https://rendobar.com/ffmpeg",
-      "title": "Rendobar",
-      "tags": [
-        "ffmpeg",
-        "api",
-        "transcoding"
-      ]
-    },
-    {
-      "category": [
         "encoding-codecs--encoding-tools"
       ],
       "description": "FFME: The Advanced WPF MediaElement (based on FFmpeg) - unosquare/ffmediaelement",
@@ -11665,21 +11428,6 @@
         "web-app",
         "video-editing",
         "streaming-tools"
-      ]
-    },
-    {
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ],
-      "description": "Working with the AV1 Codec Kevin Staunton-Lambert Solutions Architect R&D @kevleyski www.switch.tv",
-      "homepage": "https://docs.google.com/presentation/d/12_Vewc0SDpB1FycflfT4us9eipRCy0HWJVSaDMDifRs/edit?usp=sharing",
-      "title": "AV1 Codec",
-      "tags": [
-        "codec",
-        "video compression",
-        "AV1",
-        "open source",
-        "streaming technology"
       ]
     },
     {
@@ -13084,21 +12832,6 @@
     },
     {
       "category": [
-        "encoding-codecs--cloud-based-encoding-solutions"
-      ],
-      "homepage": "https://medium.com/@eyevinntechnology/server-less-video-backend-1a142d1d2ba",
-      "description": "In this blog post by Jonas Rydholm Birmé he describes how a completely server-less video backend on AWS would look like.",
-      "title": "Server-less Video Backend",
-      "tags": [
-        "serverless",
-        "aws",
-        "backend",
-        "cloud",
-        "infrastructure"
-      ]
-    },
-    {
-      "category": [
         "general-tools--docker-containerization-tools"
       ],
       "homepage": "https://github.com/silencecorner/jre-ffmpeg-apline",
@@ -13199,21 +12932,6 @@
         "ssim",
         "psnr",
         "vmaf"
-      ]
-    },
-    {
-      "category": [
-        "encoding-codecs--cloud-based-encoding-solutions"
-      ],
-      "homepage": "https://github.com/snickers/snickers",
-      "description": ":chocolate_bar: An open source alternative to the video cloud encoding services. - snickers/snickers",
-      "title": "snickers/snickers",
-      "tags": [
-        "encoding",
-        "cloud",
-        "open-source",
-        "video processing",
-        "transcoding"
       ]
     },
     {
@@ -13532,20 +13250,6 @@
     },
     {
       "category": [
-        "encoding-codecs--cloud-based-encoding-solutions"
-      ],
-      "homepage": "https://github.com/hybrik/hybrik-samples",
-      "description": "Hybrik Samples.",
-      "title": "hybrik/hybrik-samples",
-      "tags": [
-        "samples",
-        "encoding",
-        "hybrik",
-        "video processing"
-      ]
-    },
-    {
-      "category": [
         "protocols-transport--adaptive-streaming--dash"
       ],
       "homepage": "https://github.com/Eyevinn/docker-dash-packager",
@@ -13699,23 +13403,6 @@
     },
     {
       "category": [
-        "encoding-codecs--comparative-analysis-of-codecs"
-      ],
-      "homepage": "https://medium.com/netflix-techblog/a-large-scale-comparison-of-x264-x265-and-libvpx-a-sneak-peek-2e81e88f8b0f",
-      "description": "a Sneak Peek",
-      "title": "A Large-Scale Comparison of x264, x265, and libvpx",
-      "tags": [
-        "codec",
-        "comparison",
-        "encoding",
-        "x264",
-        "x265",
-        "libvpx",
-        "video compression"
-      ]
-    },
-    {
-      "category": [
         "protocols-transport--adaptive-streaming--hls"
       ],
       "homepage": "https://developer.apple.com/videos/play/wwdc2017/504/",
@@ -13772,21 +13459,6 @@
         "adaptive-streaming",
         "rfc",
         "standards"
-      ]
-    },
-    {
-      "category": [
-        "encoding-codecs--codecs--hevc"
-      ],
-      "homepage": "https://go.buydrm.com/thedrmblog/hevc-drm-market-update",
-      "description": "Since time eternal, the streaming industry has toiled with and extolled the virtues of CODECs and their key enablement of the entire digital video experience. Now comes the latest candy in the increasingly large bowl, H.265 (MPEG-H Part 2) or as it’s more commonly known. HEVC.",
-      "title": "HEVC DRM Market Update",
-      "tags": [
-        "codec",
-        "H.265",
-        "streaming technology",
-        "video compression",
-        "market trends"
       ]
     },
     {
@@ -13876,21 +13548,6 @@
         "hevc",
         "mkv",
         "transcoding"
-      ]
-    },
-    {
-      "category": [
-        "encoding-codecs--cloud-based-encoding-solutions"
-      ],
-      "homepage": "https://github.com/video-dev/video-transcoding-api",
-      "description": "Agnostic API to transcode media assets across different cloud services. - video-dev/video-transcoding-api",
-      "title": "video-dev/video-transcoding-api",
-      "tags": [
-        "transcoding",
-        "cloud",
-        "api",
-        "media-processing",
-        "video-encoding"
       ]
     },
     {
@@ -14325,23 +13982,6 @@
     },
     {
       "category": [
-        "encoding-codecs--cloud-based-encoding-solutions"
-      ],
-      "homepage": "https://medium.com/@eyevinntechnology/server-less-just-in-time-packaging-with-aws-fargate-and-unified-origin-by-unified-streaming-c1682dc051ca?source=userActivityShare-94bccb50d11-1559724204&_branch_match_id=664738392430917730",
-      "description": "In this blog article Jonas Rydholm Birmé describes how he created a server-less just-in-time packaging origin, using AWS ECS Fargate tasks.",
-      "title": "Server-less Just-in-Time Packaging with AWS Fargate and Unified Origin by Unified Streaming",
-      "tags": [
-        "serverless",
-        "aws",
-        "fargate",
-        "origin",
-        "packaging",
-        "cloud",
-        "infrastructure"
-      ]
-    },
-    {
-      "category": [
         "encoding-codecs--encoding-tools--ffmpeg"
       ],
       "homepage": "https://videoblerg.wordpress.com/2017/11/10/ffmpeg-and-how-to-use-it-wrong/",
@@ -14678,20 +14318,6 @@
     },
     {
       "category": [
-        "encoding-codecs--codecs--hevc"
-      ],
-      "homepage": "https://youtu.be/p6dLZfs0jTY",
-      "description": "Jens-Rainer Ohm, Institute of Communication Engineering, RWTH Aachen University, DE.",
-      "title": "Standardization of High Efficiency Video Coding (HEVC)",
-      "tags": [
-        "codec",
-        "video compression",
-        "standardization",
-        "H.265"
-      ]
-    },
-    {
-      "category": [
         "intro-learning--case-studies-whitepapers"
       ],
       "homepage": "https://www.streamingmedia.com/Articles/ReadArticle.aspx?ArticleID=101310",
@@ -14810,22 +14436,6 @@
         "streaming",
         "tools",
         "adaptive-streaming"
-      ]
-    },
-    {
-      "title": "Bento4",
-      "homepage": "https://www.bento4.com/",
-      "description": "A C++ library and tools for parsing, modifying, and creating MP4 files. Bento4 includes command-line utilities (mp4encrypt, mp4dash, etc.) for packaging and encrypting media for DASH and HLS.",
-      "tags": [
-        "mp4",
-        "encryption",
-        "packaging",
-        "dash",
-        "hls",
-        "media-processing"
-      ],
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
       ]
     },
     {
@@ -15519,21 +15129,6 @@
     },
     {
       "category": [
-        "encoding-codecs--containerization-packaging-tools--origin-servers"
-      ],
-      "homepage": "https://github.com/Eyevinn/docker-jit-capture",
-      "description": "A Docker container for an open source Just-In-Time Capture Origin - Eyevinn/docker-jit-capture",
-      "title": "Eyevinn/docker-jit-capture",
-      "tags": [
-        "docker",
-        "streaming",
-        "origin",
-        "capture",
-        "container"
-      ]
-    },
-    {
-      "category": [
         "media-tools--metadata-extraction-management"
       ],
       "homepage": "https://github.com/Eyevinn/srt-metadata-extractor",
@@ -15560,21 +15155,6 @@
         "DASH",
         "multiview",
         "streaming"
-      ]
-    },
-    {
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "homepage": "https://github.com/Eyevinn/docker-hevc",
-      "description": "Docker container to create HEVC streaming packages - Eyevinn/docker-hevc",
-      "title": "Eyevinn/docker-hevc",
-      "tags": [
-        "docker",
-        "hevc",
-        "encoding",
-        "streaming",
-        "packaging"
       ]
     },
     {
@@ -16012,21 +15592,6 @@
     },
     {
       "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "homepage": "https://medium.com/netflix-techblog/the-netflix-imf-workflow-f45dd72ed700?source=userActivityShare-94bccb50d11-1568773157&_branch_match_id=702692448596112473",
-      "description": "Interesting architectural implications.",
-      "title": "The Netflix IMF Workflow",
-      "tags": [
-        "netflix",
-        "workflow",
-        "infrastructure",
-        "content-delivery",
-        "architecture"
-      ]
-    },
-    {
-      "category": [
         "general-tools--cross-platform-media-tools"
       ],
       "homepage": "https://github.com/mar10/wsgidav",
@@ -16235,21 +15800,6 @@
     },
     {
       "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "homepage": "https://github.com/DSRCorporation/imf-conversion",
-      "description": "NF IMF media conversion utility allows to handle flat file creation from a specified CPL within the IMF package - DSRCorporation/imf-conversion",
-      "title": "DSRCorporation/imf-conversion",
-      "tags": [
-        "IMF",
-        "media conversion",
-        "utility",
-        "encoding",
-        "video processing"
-      ]
-    },
-    {
-      "category": [
         "encoding-codecs--encoding-tools--ffmpeg"
       ],
       "homepage": "https://stackoverflow.com/questions/3169910/can-ffmpeg-extract-closed-caption-data",
@@ -16367,22 +15917,6 @@
         "protocol",
         "library",
         "mpeg"
-      ]
-    },
-    {
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "homepage": "https://github.com/realeyes-media/alpine-node-video-multitool",
-      "description": "Contribute to realeyes-media/alpine-node-video-multitool development by creating an account on GitHub.",
-      "title": "realeyes-media/alpine-node-video-multitool",
-      "tags": [
-        "docker",
-        "alpine",
-        "node",
-        "video-processing",
-        "multitool",
-        "encoding"
       ]
     },
     {
@@ -16533,21 +16067,6 @@
         "HLS",
         "streaming",
         "open-source"
-      ]
-    },
-    {
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "homepage": "https://github.com/Comcast/gots",
-      "description": "MPEG Transport Stream handling in Go.",
-      "title": "Comcast/gots",
-      "tags": [
-        "transport",
-        "mpeg",
-        "go",
-        "streaming",
-        "protocol"
       ]
     },
     {
@@ -17064,36 +16583,6 @@
     },
     {
       "category": [
-        "encoding-codecs--codecs--hevc"
-      ],
-      "homepage": "https://www.linkedin.com/pulse/market-significance-apples-adopting-hevc-heres-what-i-jan-ozer",
-      "description": "At the recent World Wide Developer's Conference (WWDC), Apple announced that the next versions of Safari, iOS, and tvOS will support HLS with HEVC encoded video. This puts Apple firmly in the HEVC camp, with the Alliance for Open Media camp (Amazon, Cisco, Intel, Google, Microsoft, Mozilla, Netflix,",
-      "title": "The Market Significance of Apple's Adopting HEVC: Here's What I Think",
-      "tags": [
-        "codec",
-        "apple",
-        "HEVC",
-        "H.265",
-        "video compression"
-      ]
-    },
-    {
-      "category": [
-        "encoding-codecs--codecs--hevc"
-      ],
-      "homepage": "https://www.techspot.com/article/1131-hevc-h256-enconding-playback/",
-      "description": "HEVC's main advantage over H.264 is that it offers roughly double the compression ratio for the same quality. This means that a video file encoded with HEVC can occupy half the space of its H.264 equivalent with no noticeable change in quality, or the same amount of space with improved quality.",
-      "title": "Guide to HEVC/H.265 Encoding and Playback",
-      "tags": [
-        "codec",
-        "compression",
-        "encoding",
-        "h265",
-        "video technology"
-      ]
-    },
-    {
-      "category": [
         "protocols-transport--adaptive-streaming--hls"
       ],
       "homepage": "https://www.theoplayer.com/blog/content-protection-for-hls-with-aes-128-encryption",
@@ -17135,51 +16624,6 @@
         "fMP4",
         "streaming",
         "encoding"
-      ]
-    },
-    {
-      "category": [
-        "encoding-codecs--codecs--hevc"
-      ],
-      "homepage": "https://www.youtube.com/watch?v=V6a1AW5xyAw&feature=youtu.be",
-      "description": "Dr. Dan Grois, Benjamin Bross, Dr. Detlev Marpe and Karsten Sühring HEVC/H.265 Video Coding Standart including the Range Extensions Scalable Extensions and M...",
-      "title": "HEVC/H.265 Video Coding Standard: Part 2",
-      "tags": [
-        "codec",
-        "video compression",
-        "h.265",
-        "technical specification",
-        "video coding"
-      ]
-    },
-    {
-      "category": [
-        "encoding-codecs--codecs--hevc"
-      ],
-      "homepage": "https://www.youtube.com/watch?v=TLNkK5C1KN8&feature=youtu.be",
-      "description": "Dr. Dan Grois, Benjamin Bross, Dr. Detlev Marpe and Karsten Sühring HEVC/H.265 Video Coding Standart including the Range Extensions Scalable Extensions and M...",
-      "title": "HEVC/H.265 Video Coding Standard: Part 1",
-      "tags": [
-        "codec",
-        "video compression",
-        "h.265",
-        "range extensions",
-        "scalable extensions"
-      ]
-    },
-    {
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ],
-      "homepage": "https://medium.com/netflix-techblog/introducing-svt-av1-a-scalable-open-source-av1-framework-c726cce3103a",
-      "description": "by Andrey Norkin, Joel Sole, Kyle Swanson, Mariana Afonso, Anush Moorthy, Anne Aaron",
-      "title": "Introducing SVT-AV1: a scalable open-source AV1 framework",
-      "tags": [
-        "codec",
-        "open-source",
-        "video encoding",
-        "AV1",
-        "streaming technology"
       ]
     },
     {
@@ -18289,21 +17733,6 @@
       ]
     },
     {
-      "description": "ts2mpa is a simple tool to extract MPEG Audio from a MPEG-2 Transport Stream. - njh/ts2mpa",
-      "title": "njh/ts2mpa",
-      "homepage": "https://github.com/njh/ts2mpa",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "tags": [
-        "audio",
-        "extraction",
-        "transport-stream",
-        "mpeg",
-        "media-tool"
-      ]
-    },
-    {
       "description": "dvbshout takes an MPEG transport stream from a DVB card, extracts audio channels from stream, and sends the audio to an Icecast / Shoutcast server and/or a RTP multicast packet stream. - njh/dvbshout",
       "title": "njh/dvbshout",
       "homepage": "https://github.com/njh/dvbshout",
@@ -18571,21 +18000,6 @@
         "windows",
         "media-tools",
         "build-helper"
-      ]
-    },
-    {
-      "description": "tsMuxer is a transport stream muxer for remuxing/muxing elementary streams, EVO/VOB/MPG, MKV/MKA, MP4/MOV, TS, M2TS to TS to M2TS. Supported video codecs H.264/AVC, H.265/HEVC, VC-1, MPEG2. Support...",
-      "title": "justdan96/tsMuxer",
-      "homepage": "https://github.com/justdan96/tsMuxer",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "tags": [
-        "muxer",
-        "remux",
-        "video-encoding",
-        "codec-conversion",
-        "stream-processing"
       ]
     },
     {
@@ -19040,36 +18454,6 @@
       ]
     },
     {
-      "description": "Media transcoding is a key function for live video broadcasting, streaming, and video on demand use cases in a CDN network. The CDN Transcode sample (not a finished product) provides a reference pi...",
-      "title": "OpenVisualCloud/CDN-Transcode-Sample",
-      "homepage": "https://github.com/OpenVisualCloud/CDN-Transcode-Sample",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "tags": [
-        "transcoding",
-        "CDN",
-        "encoding",
-        "video processing",
-        "media transformation"
-      ]
-    },
-    {
-      "description": "OpenFaaS transcode pipeline. ",
-      "title": "cpitkin/openfaas-transcode",
-      "homepage": "https://github.com/cpitkin/openfaas-transcode",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "tags": [
-        "transcoding",
-        "serverless",
-        "openfaas",
-        "ffmpeg",
-        "video processing"
-      ]
-    },
-    {
       "description": "A collection of video players with vaguely simple GUIs for video engineers.",
       "title": "Phils Players",
       "homepage": "https://github.com/GeneticGenesis/phils-players",
@@ -19495,20 +18879,6 @@
       ]
     },
     {
-      "description": "Description of the AV1 decoder model.",
-      "title": "AV1 decoder model",
-      "homepage": "https://norkin.org/research/av1_decoder_model/",
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ],
-      "tags": [
-        "codec",
-        "decoder",
-        "video compression",
-        "AV1"
-      ]
-    },
-    {
       "description": "So, I received an email from an acquaintance that read, “I was curious if there is actually any benefit to a “threads=” type custom command in x264. Specifically many streamers are buying 8 core/16 thread CPUs to encode as a standalone client capturing information from a video capture device.” I had an article on FFmpeg…",
       "title": "FFmpeg Threads Command: How it Affects Quality and Performance",
       "homepage": "https://streaminglearningcenter.com/blogs/ffmpeg-command-threads-how-it-affects-quality-and-performance.html",
@@ -19807,21 +19177,6 @@
       ]
     },
     {
-      "description": "",
-      "title": "aom - Git at Google",
-      "homepage": "https://aomedia.googlesource.com/aom/",
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ],
-      "tags": [
-        "codec",
-        "open-source",
-        "video-encoding",
-        "av1",
-        "google"
-      ]
-    },
-    {
       "description": "Authored by Chirag Oswal, Solution Architect, AWS, and Vikas Tiwari, Solution Architect Manager, AWS Video has become the primary means of Information sharing and learning. Customers are investing in innovative solutions to tap into the e-learning and video space. Video content is their IP and needs to be protected and securely delivered. Online video is a […]",
       "title": "Creating a secure video-on-demand (VOD) platform using AWS",
       "homepage": "https://aws.amazon.com/blogs/media/creating-a-secure-video-on-demand-vod-platform-using-aws/",
@@ -19850,21 +19205,6 @@
         "lambda",
         "encoding",
         "video-processing"
-      ]
-    },
-    {
-      "description": "A guide to building a transcoder using Exodus, FFmpeg, and AWS Lambda.",
-      "title": "Running FFmpeg on AWS Lambda for 1.9% the cost of AWS Elastic Transcoder",
-      "homepage": "https://intoli.com/blog/transcoding-on-aws-lambda/",
-      "category": [
-        "encoding-codecs--cloud-based-encoding-solutions"
-      ],
-      "tags": [
-        "ffmpeg",
-        "aws",
-        "lambda",
-        "transcoding",
-        "cost-optimization"
       ]
     },
     {
@@ -19909,21 +19249,6 @@
         "video-transcoding",
         "subtitle-processing",
         "media-streaming"
-      ]
-    },
-    {
-      "description": "AWS S3 + Lambda + Transcode. ",
-      "title": "andressspinetti/video-transcoder",
-      "homepage": "https://github.com/andressspinetti/video-transcoder",
-      "category": [
-        "encoding-codecs--cloud-based-encoding-solutions"
-      ],
-      "tags": [
-        "transcoding",
-        "aws",
-        "lambda",
-        "s3",
-        "encoding"
       ]
     },
     {
@@ -20090,22 +19415,6 @@
       ]
     },
     {
-      "description": "Transcoding long (>1 hour) videos quickly and cost-effectively on GCP to adaptive HLS and MP4 mezzanine files. Up to 40x $ savings. - xyk2/cloud-transcoder",
-      "title": "xyk2/cloud-transcoder",
-      "homepage": "https://github.com/xyk2/cloud-transcoder",
-      "category": [
-        "encoding-codecs--cloud-based-encoding-solutions"
-      ],
-      "tags": [
-        "transcoding",
-        "cloud",
-        "GCP",
-        "HLS",
-        "MP4",
-        "adaptive streaming"
-      ]
-    },
-    {
       "description": "Unattended video transcoder to H265 and ACC codecs, in MKV containers. - amaurypm/transcode2H265",
       "title": "amaurypm/transcode2H265",
       "homepage": "https://github.com/amaurypm/transcode2H265",
@@ -20161,36 +19470,6 @@
         "transcoder",
         "node.js",
         "offline-encoding",
-        "video-processing"
-      ]
-    },
-    {
-      "description": "Docker container to transcode videos in mounted volume to H265 using FFMPEG - Vilsol/Transcoder",
-      "title": "Vilsol/Transcoder",
-      "homepage": "https://github.com/Vilsol/Transcoder",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "tags": [
-        "docker",
-        "ffmpeg",
-        "transcoding",
-        "h265",
-        "video-encoding"
-      ]
-    },
-    {
-      "description": "📹🔥 Transcode Google Cloud Storage video files with Node.js and FFmpeg - diego3g/gcloud-node-video-transcoding",
-      "title": "diego3g/gcloud-node-video-transcoding",
-      "homepage": "https://github.com/diego3g/gcloud-node-video-transcoding",
-      "category": [
-        "encoding-codecs--cloud-based-encoding-solutions"
-      ],
-      "tags": [
-        "ffmpeg",
-        "transcoding",
-        "nodejs",
-        "google-cloud",
         "video-processing"
       ]
     },
@@ -20279,21 +19558,6 @@
         "hls",
         "video encoding",
         "streaming"
-      ]
-    },
-    {
-      "description": "by Andrey Norkin, Joel Sole, Mariana Afonso, Kyle Swanson, Agata Opalach, Anush Moorthy, Anne Aaron",
-      "title": "SVT-AV1: an open-source AV1 encoder and decoder",
-      "homepage": "https://netflixtechblog.com/svt-av1-an-open-source-av1-encoder-and-decoder-ad295d9b5ca2",
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ],
-      "tags": [
-        "codec",
-        "open-source",
-        "encoding",
-        "decoding",
-        "video compression"
       ]
     },
     {
@@ -20581,21 +19845,6 @@
       ]
     },
     {
-      "description": "Runs FFmpeg transcoding processes simultaneously and measures CPU performance - 2501world/transcoding-performance-trial",
-      "title": "2501world/transcoding-performance-trial: Runs FFmpeg transcoding processes simultaneously and measures CPU performance",
-      "homepage": "https://github.com/2501world/transcoding-performance-trial",
-      "category": [
-        "encoding-codecs--benchmarking-performance-tools-for-codecs"
-      ],
-      "tags": [
-        "ffmpeg",
-        "transcoding",
-        "performance",
-        "cpu",
-        "benchmark"
-      ]
-    },
-    {
       "description": "分布式FFMpeg转码集群。A FFMpeg transcoding cluster runs in variable CPUs, including ARM, x86, and others which can run linux. You can use it to run a RaspberryPi cluster. - chn-lee-yumi/distributed_ffmpeg_...",
       "title": "chn-lee-yumi/distributed_ffmpeg_transcoding_cluster: 分布式FFMpeg转码集群。A FFMpeg transcoding cluster runs in variable CPUs, including ARM, x86, and others which can run linux. You can use it to run a RaspberryPi cluster.",
       "homepage": "https://github.com/chn-lee-yumi/distributed_ffmpeg_transcoding_cluster",
@@ -20717,22 +19966,6 @@
     },
     {
       "description": "",
-      "title": "H.264 profiles and levels | Inside & Outside MediaCoder",
-      "homepage": "http://blog.mediacoderhq.com/h264-profiles-and-levels",
-      "category": [
-        "encoding-codecs"
-      ],
-      "tags": [
-        "h264",
-        "codec",
-        "video encoding",
-        "profiles",
-        "levels",
-        "technical documentation"
-      ]
-    },
-    {
-      "description": "",
       "title": "Dash-Industry-Forum/Ingest",
       "homepage": "https://github.com/Dash-Industry-Forum/Ingest",
       "category": [
@@ -20803,21 +20036,6 @@
         "file-analysis",
         "iso-14496-12",
         "media-inspection"
-      ]
-    },
-    {
-      "description": "A Java API to read, write and create MP4 files. Contribute to sannies/mp4parser development by creating an account on GitHub.",
-      "title": "sannies/mp4parser: A Java API to read, write and create MP4 files",
-      "homepage": "https://github.com/sannies/mp4parser",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "tags": [
-        "mp4",
-        "java",
-        "file-parsing",
-        "video-processing",
-        "library"
       ]
     },
     {
@@ -20983,22 +20201,6 @@
       ]
     },
     {
-      "description": "",
-      "title": "DolbyLaboratories/dolby_vision_professional_decoder_plugin",
-      "homepage": "https://github.com/DolbyLaboratories/dolby_vision_professional_decoder_plugin",
-      "category": [
-        "encoding-codecs--codecs"
-      ],
-      "tags": [
-        "dolby",
-        "vision",
-        "decoder",
-        "professional",
-        "codec",
-        "plugin"
-      ]
-    },
-    {
       "description": "Contribute to DolbyLaboratories/dolby-encoding-engine development by creating an account on GitHub.",
       "title": "dolby-encoding-engine/plugins at master · DolbyLaboratories/dolby-encoding-engine",
       "homepage": "https://github.com/DolbyLaboratories/dolby-encoding-engine/tree/master/plugins",
@@ -21029,21 +20231,6 @@
       ]
     },
     {
-      "description": "The Dolby MP4 streaming muxer (dlb_mp4base) is a software implementation of a muxer of fragmented or unfragmented ISO base media file format (mp4). It supports muxing of Dolby Digital (AC-3), Dolby...",
-      "title": "DolbyLaboratories/dlb_mp4base: The Dolby MP4 streaming muxer (dlb_mp4base) is a software implementation of a muxer of fragmented or unfragmented ISO base media file format (mp4). It supports muxing of Dolby Digital (AC-3), Dolby Digital Plus (E-AC-3), and",
-      "homepage": "https://github.com/DolbyLaboratories/dlb_mp4base",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "tags": [
-        "muxer",
-        "mp4",
-        "dolby",
-        "audio-encoding",
-        "streaming"
-      ]
-    },
-    {
       "description": "Audio Metadata Viewer. Contribute to DolbyLaboratories/AM-Viewer development by creating an account on GitHub.",
       "title": "DolbyLaboratories/AM-Viewer: Audio Metadata Viewer",
       "homepage": "https://github.com/DolbyLaboratories/AM-Viewer",
@@ -21055,37 +20242,6 @@
         "metadata",
         "viewer",
         "tools"
-      ]
-    },
-    {
-      "description": "Community mirror of dlb_mp4demux, the Dolby MP4 streaming demuxer for fragmented and unfragmented ISO base media files.",
-      "title": "Dlb Mp4demux (ShaoWeiguo)",
-      "homepage": "https://github.com/ShaoWeiguo/dlb_mp4demux",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "tags": [
-        "demuxer",
-        "mp4",
-        "codec",
-        "audio",
-        "dolby",
-        "streaming"
-      ]
-    },
-    {
-      "description": "The Dolby MP4 streaming demuxer (dlb_mp4demux) is a software implementation of a demuxer of fragmented or unfragmented ISO base media file format (mp4). It supports demuxing of Dolby Digital (AC-3)...",
-      "title": "DolbyLaboratories/dlb_mp4demux: The Dolby MP4 streaming demuxer (dlb_mp4demux) is a software implementation of a demuxer of fragmented or unfragmented ISO base media file format (mp4). It supports demuxing of Dolby Digital (AC-3), Dolby Digital Plus (E-AC",
-      "homepage": "https://github.com/DolbyLaboratories/dlb_mp4demux",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "tags": [
-        "demuxer",
-        "mp4",
-        "audio-codec",
-        "dolby-digital",
-        "streaming"
       ]
     },
     {
@@ -21553,21 +20709,6 @@
       ]
     },
     {
-      "title": "GPAC MP4Box",
-      "homepage": "https://github.com/gpac/gpac/wiki/mp4box",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "description": "MP4Box is a multimedia packager from the GPAC framework, used for encoding and packaging media files.",
-      "tags": [
-        "packaging",
-        "multimedia",
-        "encoding",
-        "mp4",
-        "gpac"
-      ]
-    },
-    {
       "title": "Dashif Conformance",
       "homepage": "https://conformance.dashif.org/",
       "category": [
@@ -21685,21 +20826,6 @@
         "video compression",
         "ISO standard",
         "technical specification"
-      ]
-    },
-    {
-      "title": "HEVC/h265 Video Coding Standard - ISO/IEC 23008-2",
-      "homepage": "https://www.iso.org/standard/85457.html",
-      "category": [
-        "encoding-codecs--codecs--hevc"
-      ],
-      "description": "Defines the compressed video format HEVC/h265",
-      "tags": [
-        "codec",
-        "video compression",
-        "h265",
-        "iso standard",
-        "video encoding"
       ]
     },
     {
@@ -22697,21 +21823,6 @@
       ]
     },
     {
-      "title": "Cisco OpenH264",
-      "homepage": "https://github.com/cisco/openh264",
-      "description": "An open source H.264 (AVC) encoder and decoder library by Cisco, provided under a license that allows free use (Cisco covers MPEG LA licensing for binaries).",
-      "tags": [
-        "h264",
-        "codec",
-        "encoder",
-        "decoder",
-        "open source"
-      ],
-      "category": [
-        "encoding-codecs--codecs"
-      ]
-    },
-    {
       "title": "x264 (H.264/AVC Encoder)",
       "homepage": "https://code.videolan.org/videolan/x264",
       "description": "The most widely used open source H.264/AVC video encoder, known for its high quality and efficiency across many profiles and presets.",
@@ -22742,21 +21853,6 @@
       ]
     },
     {
-      "title": "SVT-AV1",
-      "homepage": "https://github.com/AOMediaCodec/SVT-AV1",
-      "description": "An open-source AV1 encoder and decoder from the Scalable Video Technology project. SVT-AV1 is optimized for performance and multi-threading, enabling faster AV1 encoding.",
-      "tags": [
-        "codec",
-        "open-source",
-        "encoding",
-        "performance",
-        "multi-threading"
-      ],
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ]
-    },
-    {
       "title": "VVenC (Fraunhofer Versatile Video Encoder)",
       "homepage": "https://github.com/fraunhoferhhi/vvenc",
       "description": "An open source H.266/VVC encoder implementation by Fraunhofer HHI, designed to be fast and efficient while supporting all features of the VVC standard.",
@@ -22770,22 +21866,6 @@
       ],
       "category": [
         "encoding-codecs--next-generation-codecs-av1-vvc"
-      ]
-    },
-    {
-      "title": "libvpx (VP8/VP9 Codec Library)",
-      "homepage": "https://github.com/webmproject/libvpx",
-      "description": "The reference implementation of VP8 and VP9 video codecs (WebM Project). libvpx provides encoding and decoding for VP8/VP9, which are open and royalty-free codecs.",
-      "tags": [
-        "codec",
-        "VP8",
-        "VP9",
-        "WebM",
-        "open-source",
-        "royalty-free"
-      ],
-      "category": [
-        "encoding-codecs--codecs"
       ]
     },
     {
@@ -23021,22 +22101,6 @@
       ],
       "category": [
         "intro-learning--learning-resources"
-      ]
-    },
-    {
-      "title": "Per-Title Encode Optimization – Netflix TechBlog",
-      "homepage": "https://netflixtechblog.com/per-title-encode-optimization-7e99442b62a2",
-      "description": "Netflix’s seminal whitepaper on Per-Title Encoding Optimization, describing how they determine optimal encoding settings for each content title to maximize quality and minimize bitrate.",
-      "tags": [
-        "encoding",
-        "optimization",
-        "bitrate",
-        "quality",
-        "netflix",
-        "video processing"
-      ],
-      "category": [
-        "encoding-codecs"
       ]
     },
     {
@@ -23438,36 +22502,6 @@
       ]
     },
     {
-      "title": "Optimized Shot-Based Encodes for 4K: Now Streaming!",
-      "homepage": "https://netflixtechblog.com/optimized-shot-based-encodes-for-4k-now-streaming-9e4236f07f0d",
-      "description": "Netflix Tech Blog article on Netflix's rollout of shot-based encoding for 4K titles. It explains how splitting content by scene (shot) and encoding with per-shot parameters improved quality.",
-      "tags": [
-        "encoding",
-        "4K",
-        "netflix",
-        "video quality",
-        "scene-based encoding"
-      ],
-      "category": [
-        "encoding-codecs"
-      ]
-    },
-    {
-      "title": "Improving Our Video Encodes for Legacy Devices",
-      "homepage": "https://netflixtechblog.com/improving-our-video-encodes-for-legacy-devices-9f39f7774850",
-      "description": "A Netflix Tech Blog post describing techniques to ensure Netflix content remains compatible and efficient on older or less powerful devices, through specialized encoding profiles and optimizations.",
-      "tags": [
-        "encoding",
-        "device compatibility",
-        "optimization",
-        "legacy devices",
-        "netflix"
-      ],
-      "category": [
-        "encoding-codecs"
-      ]
-    },
-    {
       "title": "Streaming Video Experimentation at Netflix",
       "homepage": "https://netflixtechblog.com/streaming-video-experimentation-at-netflix-visualizing-practical-optimization-834152da60a5",
       "description": "Netflix Tech Blog article explaining how Netflix conducts A/B testing and experimentation on streaming video quality and features to optimize QoE for its users at scale.",
@@ -23526,20 +22560,6 @@
       ],
       "category": [
         "media-tools--metadata-extraction-management"
-      ]
-    },
-    {
-      "title": "More Efficient Mobile Encodes for Netflix Downloads",
-      "homepage": "https://netflixtechblog.com/more-efficient-mobile-encodes-for-netflix-downloads-625d44b2daef",
-      "description": "Netflix Tech Blog post summarizing improvements in Netflix’s encoding for mobile downloads, targeting low-bandwidth scenarios. It discusses techniques like per-title optimizations for mobile.",
-      "tags": [
-        "mobile encoding",
-        "bandwidth optimization",
-        "per-title encoding",
-        "video compression"
-      ],
-      "category": [
-        "encoding-codecs"
       ]
     },
     {
@@ -24172,37 +23192,6 @@
       ]
     },
     {
-      "title": "Kvazaar HEVC Encoder",
-      "homepage": "https://github.com/ultravideo/kvazaar",
-      "description": "An open source HEVC encoder developed by Tampere University. Kvazaar is aimed at academic research and ultra HD content encoding, offering a modular codebase for experimentation with HEVC encoding algorithms while achieving competitive performance.",
-      "tags": [
-        "encoder",
-        "codec",
-        "research",
-        "academic",
-        "open-source",
-        "ultra-hd"
-      ],
-      "category": [
-        "encoding-codecs--codecs--hevc"
-      ]
-    },
-    {
-      "title": "OpenHEVC Decoder",
-      "homepage": "https://github.com/OpenHEVC/openHEVC",
-      "description": "An open source high-performance HEVC decoder. OpenHEVC was developed to provide a fast HEVC/H.265 software decoding solution and has been integrated into projects like VLC. It supports real-time decoding of 1080p and higher resolutions on typical PC hardware.",
-      "tags": [
-        "codec",
-        "decoder",
-        "open-source",
-        "h265",
-        "video-decoding"
-      ],
-      "category": [
-        "encoding-codecs--codecs--hevc"
-      ]
-    },
-    {
       "title": "Cisco Thor Video Codec",
       "homepage": "https://tools.ietf.org/html/draft-fuldseth-netvc-thor-00",
       "description": "Thor was an experimental video codec developed by Cisco as a candidate for the NETVC (Next-Gen Video) initiative. While Thor itself is not used as-is, some of its technology contributed to the development of AV1. It's a piece of codec research history with source available for study.",
@@ -24215,36 +23204,6 @@
       ],
       "category": [
         "encoding-codecs"
-      ]
-    },
-    {
-      "title": "XVC Codec (Divideon)",
-      "homepage": "https://github.com/divideon/xvc",
-      "description": "XVC is a proprietary but openly documented video codec by Divideon that claims high compression efficiency. An open source evaluation implementation was released for research purposes. XVC serves as a modern codec design to compare against standards like HEVC and AV1 in compression efficiency research.",
-      "tags": [
-        "codec",
-        "research",
-        "compression",
-        "video encoding",
-        "open source"
-      ],
-      "category": [
-        "encoding-codecs--codecs"
-      ]
-    },
-    {
-      "title": "Daala Codec (Xiph)",
-      "homepage": "https://xiph.org/daala/",
-      "description": "An experimental video codec from the Xiph.Org Foundation that aimed to achieve next-generation compression (the effort preceded and influenced AV1). Daala introduced novel techniques like lapped transforms and per-pixel entropy coding. Its codebase is open and served as a sandbox for ideas that made it into AV1.",
-      "tags": [
-        "codec",
-        "compression",
-        "open-source",
-        "experimental",
-        "video-encoding"
-      ],
-      "category": [
-        "encoding-codecs--codecs"
       ]
     },
     {
@@ -24275,23 +23234,6 @@
       ],
       "category": [
         "encoding-codecs--encoding-tools"
-      ]
-    },
-    {
-      "title": "AV1 vs HEVC – Bitmovin Compression Efficiency Results",
-      "homepage": "https://bitmovin.com/av1-showing-greater-compression-efficiency-than-hevc/",
-      "description": "A Bitmovin blog post that discusses internal testing results comparing AV1 and HEVC encoders. It provides charts and analysis of bitrate savings, encoding speed, and visual quality, contributing practical data to the conversation about next-gen codec adoption.",
-      "tags": [
-        "codec",
-        "compression",
-        "AV1",
-        "HEVC",
-        "bitrate",
-        "encoding",
-        "comparison"
-      ],
-      "category": [
-        "encoding-codecs--comparative-analysis-of-codecs"
       ]
     },
     {
@@ -24578,23 +23520,6 @@
       ]
     },
     {
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "homepage": "https://www.bento4.com/",
-      "title": "Bento4 | Fast, Modern Tools and C++ Class Library for all your MP4 and DASH media format needs",
-      "description": "A tool or resource for containerization-packaging-tools.",
-      "tags": [
-        "mp4",
-        "dash",
-        "containerization",
-        "packaging",
-        "media-processing",
-        "c++",
-        "library"
-      ]
-    },
-    {
       "title": "LAV Filters",
       "homepage": "https://github.com/Nevcairiel/LAVFilters",
       "description": "An open source set of DirectShow filters based on FFmpeg that allow the playback of virtually any audio/video format on Windows (often used within media players like MPC-HC).",
@@ -24669,38 +23594,6 @@
       ],
       "category": [
         "encoding-codecs--encoding-tools--ffmpeg"
-      ]
-    },
-    {
-      "title": "libaom (AV1 Reference Codec)",
-      "homepage": "https://aomedia.googlesource.com/aom/",
-      "description": "The reference implementation of the AV1 video codec by the Alliance for Open Media. libaom provides both encoding and decoding capabilities for AV1 streams.",
-      "tags": [
-        "codec",
-        "encoding",
-        "open-source",
-        "video compression",
-        "AV1"
-      ],
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ]
-    },
-    {
-      "title": "VVdeC (Fraunhofer VVC Decoder)",
-      "homepage": "https://github.com/fraunhoferhhi/vvdec",
-      "description": "An open source Versatile Video Coding (H.266/VVC) software decoder by Fraunhofer HHI. VVdeC supports Main10 profile and can decode 4K/8K content in real-time with optimizations.",
-      "tags": [
-        "VVC",
-        "H.266",
-        "decoder",
-        "codec",
-        "4K",
-        "8K",
-        "real-time"
-      ],
-      "category": [
-        "encoding-codecs--codecs"
       ]
     },
     {
@@ -25281,21 +24174,6 @@
       ]
     },
     {
-      "title": "libde265",
-      "homepage": "https://github.com/strukturag/libde265",
-      "description": "An open source H.265/HEVC video decoder written in C. libde265 can be used to decode HEVC bitstreams in software and is often integrated into players or frameworks needing HEVC support.",
-      "tags": [
-        "hevc",
-        "decoder",
-        "codec",
-        "open-source",
-        "video-decoding"
-      ],
-      "category": [
-        "encoding-codecs--codecs--hevc"
-      ]
-    },
-    {
       "title": "MPlayer",
       "homepage": "http://www.mplayerhq.hu/",
       "description": "One of the original open source media players for UNIX-like systems, known for its wide codec support and command-line interface. MPlayer can play virtually any format and was the basis for mpv and many other players.",
@@ -25523,39 +24401,6 @@
       ],
       "category": [
         "encoding-codecs--open-source-encoder-projects"
-      ]
-    },
-    {
-      "title": "SVT-HEVC",
-      "homepage": "https://github.com/OpenVisualCloud/SVT-HEVC",
-      "description": "An open source high-performance HEVC encoder from Intel (Scalable Video Technology for HEVC). SVT-HEVC is optimized for speed and latency, allowing real-time encoding of HD/UHD content on multi-core CPUs.",
-      "tags": [
-        "codec",
-        "encoder",
-        "intel",
-        "high-performance",
-        "real-time",
-        "multi-core"
-      ],
-      "category": [
-        "encoding-codecs--codecs--hevc"
-      ]
-    },
-    {
-      "title": "SVT-VP9",
-      "homepage": "https://github.com/OpenVisualCloud/SVT-VP9",
-      "description": "Intel's Scalable Video Technology implementation of the VP9 codec. SVT-VP9 is an open source VP9 encoder/decoder designed to leverage multi-core processors for faster encoding of VP9 videos.",
-      "tags": [
-        "codec",
-        "encoder",
-        "decoder",
-        "open source",
-        "intel",
-        "multi-core",
-        "video compression"
-      ],
-      "category": [
-        "encoding-codecs--codecs--vp9"
       ]
     },
     {
@@ -26708,21 +25553,6 @@
       ]
     },
     {
-      "title": "Fraunhofer VVdeC (VVC Decoder)",
-      "homepage": "https://github.com/fraunhoferhhi/vvdec",
-      "description": "An open source decoder for the Versatile Video Coding (H.266/VVC) standard, released by Fraunhofer HHI for research and development purposes.",
-      "tags": [
-        "VVC",
-        "H.266",
-        "decoder",
-        "open source",
-        "codec implementation"
-      ],
-      "category": [
-        "encoding-codecs--codecs"
-      ]
-    },
-    {
       "title": "Livestreamer",
       "homepage": "https://github.com/chrippa/livestreamer",
       "description": "The precursor to Streamlink, a command-line utility that extracted streams from various services to feed into a media player. (No longer maintained, replaced by Streamlink.)",
@@ -27496,52 +26326,6 @@
       ]
     },
     {
-      "title": "CineForm SDK",
-      "homepage": "https://gopro.github.io/cineform-sdk/",
-      "description": "GoPro’s CineForm codec SDK, open-sourced, providing tools and libraries for the CineForm HD wavelet-based video codec used for high-fidelity video compression.",
-      "category": [
-        "encoding-codecs--codecs"
-      ],
-      "tags": [
-        "codec",
-        "sdk",
-        "compression",
-        "video-encoding",
-        "gopro"
-      ]
-    },
-    {
-      "title": "Lagarith Lossless Codec",
-      "homepage": "https://lags.leetcode.net/codec.html",
-      "description": "A lossless video codec for Windows that offers high compression ratios. Useful for archival and intermediate video editing workflows where quality must be preserved (open source).",
-      "category": [
-        "encoding-codecs--codecs"
-      ],
-      "tags": [
-        "codec",
-        "lossless",
-        "compression",
-        "windows",
-        "open-source",
-        "archival"
-      ]
-    },
-    {
-      "title": "FFV1 Codec",
-      "homepage": "https://ffmpeg.org/~michael/ffv1.html",
-      "description": "FFmpeg’s FFV1 is a lossless intra-frame video codec. It’s open, extremely efficient for archiving video, and is defined in an ongoing standardization (supported by archival institutions).",
-      "category": [
-        "encoding-codecs--codecs"
-      ],
-      "tags": [
-        "lossless",
-        "archival",
-        "ffmpeg",
-        "codec",
-        "video compression"
-      ]
-    },
-    {
       "title": "ButtleOFX",
       "homepage": "https://github.com/ButtleOFX/ButtleOFX",
       "description": "An open source nodal video compositing software built on top of OpenFX. It provides a user-friendly interface to apply and connect video effects (an experimental alternative to commercial compositors).",
@@ -27659,23 +26443,6 @@
         "action recognition",
         "video analysis",
         "AI"
-      ]
-    },
-    {
-      "title": "Bento4",
-      "homepage": "https://www.bento4.com/",
-      "description": "A full-featured C++ toolkit for reading, writing, and processing MP4 files. Bento4 is often used for packaging content for MPEG-DASH and HLS, including encryption and manifest generation.",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ],
-      "tags": [
-        "mp4",
-        "packaging",
-        "encryption",
-        "manifest-generation",
-        "c++",
-        "dash",
-        "hls"
       ]
     },
     {
@@ -27889,14 +26656,6 @@
       "description": "Free browser tool that checks measured loudness, true peak, codec, resolution and colour space against EBU R128, ATSC A/85, Netflix and YouTube delivery specs — a pre-flight reference rather than automated QC.",
       "category": [
         "media-tools--ads-qoe--quality-testing"
-      ]
-    },
-    {
-      "title": "Hyperserve",
-      "homepage": "https://hyperserve.io/",
-      "description": "Video backend API that accepts any format your users upload, transcodes it to MP4, and delivers it globally over a CDN.",
-      "category": [
-        "encoding-codecs--cloud-based-encoding-solutions"
       ]
     },
     {
@@ -28326,21 +27085,6 @@
       ]
     },
     {
-      "title": "RIXL Media Cloud",
-      "homepage": "https://rixl.com",
-      "description": "Video hosting, adaptive HLS transcoding, image optimization, content feeds, and playback analytics with developer SDKs and global delivery.",
-      "category": [
-        "encoding-codecs--cloud-based-encoding-solutions"
-      ],
-      "tags": [
-        "video",
-        "hls",
-        "transcoding",
-        "api",
-        "streaming"
-      ]
-    },
-    {
       "title": "m314dev/m314dl",
       "description": "Fast command-line HLS and DASH downloader in one Go binary. Decrypts CENC and cbcs in the same pass as the download, records live streams, downloads IPTV M3U lists and restreams as HLS, MPEG-TS or DASH. - m314dev/m314dl",
       "homepage": "https://github.com/m314dev/m314dl",
@@ -28500,14 +27244,6 @@
       "homepage": "https://www.mainconcept.com/codecs",
       "category": [
         "encoding-codecs--software-codecs"
-      ]
-    },
-    {
-      "title": "UT Video Codec Suite",
-      "description": "An open source lossless video codec from Umezawa that provides fast encoding/decoding and is often used for lossless video compression on Windows (supports RGB and YUV formats).",
-      "homepage": "https://github.com/umezawatakeshi/utvideo",
-      "category": [
-        "encoding-codecs--codecs"
       ]
     },
     {
@@ -28727,243 +27463,11 @@
       ]
     },
     {
-      "title": "aom-av1-lavish — tuned aomenc fork",
-      "description": "Fork of libaom/aomenc hyper-tuned for perceptual fidelity using butteraugli, VMAF and SSIMULACRA2 rate-distortion optimization.",
-      "homepage": "https://github.com/Clybius/aom-av1-lavish",
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ]
-    },
-    {
-      "title": "grav1synth — AV1 Grain Synthesis Analyzer/Editor",
-      "description": "Rust tool to extract, strip, and estimate film-grain synthesis tables from encoded AV1 files by comparing source vs denoised diffs.",
-      "homepage": "https://github.com/rust-av/grav1synth",
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ]
-    },
-    {
-      "title": "Jean-Marc Valin — Core Coding Tools in AV1 (paper)",
-      "description": "Free technical paper on AV1 core coding tools (partition trees, MV referencing) by the Opus/Daala codec engineer.",
-      "homepage": "https://www.jmvalin.ca/papers/AV1_tools.pdf",
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ]
-    },
-    {
-      "title": "rav1d — memory-safe AV1 decoder in Rust",
-      "description": "A Rust port of the dav1d AV1 decoder by ISRG/Prossimo, providing a memory-safe, performance-competitive decoder for the AV1 codec.",
-      "homepage": "https://github.com/memorysafety/rav1d",
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ]
-    },
-    {
-      "title": "rav1e_js",
-      "description": "JavaScript/WebAssembly bindings for the rav1e AV1 encoder, enabling in-browser AV1 encoding.",
-      "homepage": "https://github.com/rust-av/rav1e_js",
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ]
-    },
-    {
-      "title": "SVT-AV1-PSY — psychovisual SVT-AV1 fork",
-      "description": "Community fork of SVT-AV1 adding psychovisual fidelity enhancements (perceptual tuning, metrics) that are being upstreamed to the mainline encoder.",
-      "homepage": "https://github.com/psy-ex/svt-av1-psy",
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ]
-    },
-    {
-      "title": "SVT-AV1-PSYEX",
-      "description": "Actively-maintained fork of SVT-AV1 with psychovisual tuning; improves default perceptual quality settings. Successor to the discontinued psy-ex fork.",
-      "homepage": "https://github.com/BlueSwordM/svt-av1-psyex",
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ]
-    },
-    {
-      "title": "VersatileFilmGrain (InterDigital)",
-      "description": "Software model of hardware-friendly film grain synthesis supporting MPEG FGC SEI and AOM/AV1 parameters, from InterDigital R&D.",
-      "homepage": "https://github.com/InterDigitalInc/VersatileFilmGrain",
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ]
-    },
-    {
-      "title": "wav1c — Wondrous AV1 Coder",
-      "description": "Spec-compliant AV1 encoder written from scratch in safe Rust with zero dependencies; usable as a library, via C FFI, WebAssembly, or as an FFmpeg plugin, with HDR10/10-bit support.",
-      "homepage": "https://github.com/rafaelcaricio/wav1c",
-      "category": [
-        "encoding-codecs--codecs--av1"
-      ]
-    },
-    {
-      "title": "ASWF Encoding Guidelines: Encode VP9",
-      "description": "Academy Software Foundation's community encoding guide for VP9, including 10-bit/HDR workflow guidance.",
-      "homepage": "https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeVP9.html",
-      "category": [
-        "encoding-codecs--codecs--vp9"
-      ]
-    },
-    {
-      "title": "Google: VP9 Settings for VOD",
-      "description": "Google's per-resolution bitrate/CRF/tile-columns recommendation table for VP9 VOD encoding.",
-      "homepage": "https://developers.google.com/media/vp9/settings/vod",
-      "category": [
-        "encoding-codecs--codecs--vp9"
-      ]
-    },
-    {
-      "title": "WebM Project: VP9 Encoding Guide (FFmpeg)",
-      "description": "Official WebM project wiki guide to encoding VP9 via FFmpeg, covering CQ/CBR modes, tiling, and row-mt options.",
-      "homepage": "https://wiki.webmproject.org/ffmpeg/vp9-encoding-guide",
-      "category": [
-        "encoding-codecs--codecs--vp9"
-      ]
-    },
-    {
-      "title": "Audio Codec Benchmark",
-      "description": "Comprehensive Python-based quantitative comparison tool for lossless and lossy audio codecs. Benchmarks compression ratio, bitrate, encoding/decoding speed across multiple formats including FLAC, Opus, Vorbis, AAC, and more.",
-      "homepage": "https://github.com/cmpute/audio-codec-benchmark",
-      "category": [
-        "encoding-codecs--comparative-analysis-of-codecs"
-      ]
-    },
-    {
-      "title": "Benchmarking Conventional and Learned Video Codecs (Low-Delay)",
-      "description": "Academic study benchmarking VVC VTM, JVET ECM, libaom AV1, AVM and neural DCVC codecs in low-delay config with BD-rate on PSNR/SSIM/VMAF.",
-      "homepage": "https://arxiv.org/abs/2408.05042",
-      "category": [
-        "encoding-codecs--comparative-analysis-of-codecs"
-      ]
-    },
-    {
-      "title": "Block-Partitioning Strategies for Accelerated Multi-rate Encoding in Adaptive VVC Streaming",
-      "description": "2025 arXiv paper on VVC encoder speed/efficiency techniques specifically for adaptive bitrate streaming ladders.",
-      "homepage": "https://arxiv.org/pdf/2510.14645",
-      "category": [
-        "encoding-codecs--comparative-analysis-of-codecs"
-      ]
-    },
-    {
-      "title": "codec-compare (WebM Project)",
-      "description": "Official WebM Project static front-end visualization framework for aggregating and presenting codec performance comparison data (AV1/AVIF/WebP).",
-      "homepage": "https://github.com/webmproject/codec-compare",
-      "category": [
-        "encoding-codecs--comparative-analysis-of-codecs"
-      ]
-    },
-    {
-      "title": "codec-comparisons (Kim2091)",
-      "description": "Active repo testing NVENC, QuickSync, AMF, and CPU encoders at matched bitrates for visual quality comparison.",
-      "homepage": "https://github.com/Kim2091/codec-comparisons",
-      "category": [
-        "encoding-codecs--comparative-analysis-of-codecs"
-      ]
-    },
-    {
-      "title": "codec-eval",
-      "description": "Rust codec comparison harness computing SSIMULACRA2 and Butteraugli for dual-metric artifact analysis across encoders.",
-      "homepage": "https://github.com/imazen/codec-eval",
-      "category": [
-        "encoding-codecs--comparative-analysis-of-codecs"
-      ]
-    },
-    {
       "title": "Evaluation of Hardware-based Video Encoders on Modern GPUs for UHD Live-Streaming",
       "description": "2025 paper benchmarking NVENC, QuickSync, and AMF hardware encoders on modern GPUs for UHD live streaming.",
       "homepage": "https://arxiv.org/html/2511.18686v1",
       "category": [
         "encoding-codecs--comparative-analysis-of-codecs"
-      ]
-    },
-    {
-      "title": "Performance Comparison of VVC, AV1, HEVC, and AVC for High Resolutions",
-      "description": "Open-access 2024 journal paper with direct BD-rate/complexity comparison of VVC, AV1, HEVC, and AVC at high resolutions.",
-      "homepage": "https://www.mdpi.com/2079-9292/13/5/953",
-      "category": [
-        "encoding-codecs--comparative-analysis-of-codecs"
-      ]
-    },
-    {
-      "title": "Reducing AV1 Decoder Complexity and Energy Consumption via Encoder Parameter Tuning",
-      "description": "2025 empirical study (Google/YouTube-backed) on tuning AV1 encoder parameters to reduce decoder-side complexity and energy use.",
-      "homepage": "https://arxiv.org/html/2510.12380",
-      "category": [
-        "encoding-codecs--comparative-analysis-of-codecs"
-      ]
-    },
-    {
-      "title": "SINRG-Lab/Video-Codec-Evaluation",
-      "description": "FFmpeg pipeline computing MS-SSIM/PSNR/VMAF for H264/H265/VP9/AV1 with RD-plot analysis via a plotter script.",
-      "homepage": "https://github.com/SINRG-Lab/Video-Codec-Evaluation",
-      "category": [
-        "encoding-codecs--comparative-analysis-of-codecs"
-      ]
-    },
-    {
-      "title": "aom_analyzer",
-      "description": "CLI AV1 bitstream analyzer for inspecting sequence, frame, tile, and superblock structure of AOM AV1 streams.",
-      "homepage": "https://github.com/rainliu/aom_analyzer",
-      "category": [
-        "encoding-codecs--benchmarking-performance-tools-for-codecs"
-      ]
-    },
-    {
-      "title": "av1parser",
-      "description": "Rust AV1 bitstream parser that dissects OBU/header structure for low-level stream inspection (not a full decoder).",
-      "homepage": "https://github.com/yohhoy/av1parser",
-      "category": [
-        "encoding-codecs--benchmarking-performance-tools-for-codecs"
-      ]
-    },
-    {
-      "title": "FAU-LMS/bjontegaard — BD-Rate Python Library",
-      "description": "Pip-installable BD-rate calculator with cubic-spline/PCHIP/Akima interpolation plus RCD plots; PCHIP matches Excel to 10 decimals.",
-      "homepage": "https://github.com/FAU-LMS/bjontegaard",
-      "category": [
-        "encoding-codecs--benchmarking-performance-tools-for-codecs"
-      ]
-    },
-    {
-      "title": "IENT/RDPlot — Rate-Distortion Plotting Tool",
-      "description": "Qt GUI that parses encoder logs from reference software (HM/VTM/etc) and plots rate-distortion curves.",
-      "homepage": "https://github.com/IENT/RDPlot",
-      "category": [
-        "encoding-codecs--benchmarking-performance-tools-for-codecs"
-      ]
-    },
-    {
-      "title": "Proryanator/encoder-benchmark — Realtime HW Encode Benchmark",
-      "description": "Rust tool benchmarking real-time hardware encode fps, with permutor-cli automating bitrate/resolution/fps/quality permutation testing.",
-      "homepage": "https://github.com/Proryanator/encoder-benchmark",
-      "category": [
-        "encoding-codecs--benchmarking-performance-tools-for-codecs"
-      ]
-    },
-    {
-      "title": "tdaede/rd_tool — AWCY Encode Backend",
-      "description": "Encode/decode/metrics job-distribution backend for Are We Compressed Yet, distributing codec RD tests over worker cores.",
-      "homepage": "https://github.com/tdaede/rd_tool",
-      "category": [
-        "encoding-codecs--benchmarking-performance-tools-for-codecs"
-      ]
-    },
-    {
-      "title": "Video Processing Benchmarks and Research",
-      "description": "Comprehensive video codec benchmarking and research platform with ML-based optimization methods, stereoscopic quality assessment, and codec comparison studies. Includes research on x264/x265 preset optimization and video quality metrics analysis.",
-      "homepage": "https://videoprocessing.github.io",
-      "category": [
-        "encoding-codecs--benchmarking-performance-tools-for-codecs"
-      ]
-    },
-    {
-      "title": "xiph/awcy — Are We Compressed Yet?",
-      "description": "Distributed encode/decode + BD-rate + VMAF codec comparison harness used by AOM for AV1 (libaom, SVT-AV1, rav1e), with comparative reports and dataset management.",
-      "homepage": "https://github.com/xiph/awcy",
-      "category": [
-        "encoding-codecs--benchmarking-performance-tools-for-codecs"
       ]
     },
     {
@@ -29140,30 +27644,6 @@
       "homepage": "https://github.com/Xilinx/video-sdk",
       "category": [
         "encoding-codecs--hardware-codecs-acceleration"
-      ]
-    },
-    {
-      "title": "lieff/minimp4 — Single-Header C MP4 Mux/Demux",
-      "description": "Minimalistic single-header C library for MP4 mux/demux with fragmented-MP4 mode.",
-      "homepage": "https://github.com/lieff/minimp4",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ]
-    },
-    {
-      "title": "muxide — Pure-Rust MP4 Muxer",
-      "description": "Pure-Rust zero-dependency MP4 muxer (no FFmpeg) supporting H.264/H.265/AV1/AAC/Opus with fragment mode.",
-      "homepage": "https://github.com/Michael-A-Kuykendall/muxide",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
-      ]
-    },
-    {
-      "title": "shiguredo/mp4-rs — Sans-I/O Rust MP4 Mux/Demux",
-      "description": "Zero-dependency, sans-I/O Rust MP4 mux/demux with Fmp4SegmentMuxer and Demuxer, no_std capable; actively maintained.",
-      "homepage": "https://github.com/shiguredo/mp4-rs",
-      "category": [
-        "encoding-codecs--containerization-packaging-tools"
       ]
     },
     {
@@ -32119,14 +30599,6 @@
       ]
     },
     {
-      "title": "SVT-AV1 GitHub Discussions",
-      "description": "De facto community hub for SVT-AV1 encoder development, tuning, and troubleshooting discussion.",
-      "homepage": "https://gitlab.com/AOMediaCodec/SVT-AV1",
-      "category": [
-        "community-events--community-groups"
-      ]
-    },
-    {
       "title": "cdnselector — Multi-CDN Switching/Failover Server",
       "description": "Deployable multi-CDN switch/failover server for HTTP streaming, routing by geo/network/response-time/device with instant failover and backup CDN warming.",
       "homepage": "https://github.com/cdnexperts/cdnselector",
@@ -34250,6 +32722,3175 @@
         "community",
         "events",
         "demuxed"
+      ]
+    },
+    {
+      "title": "libVLC",
+      "description": "The core engine and interface of the VLC media player, providing a modular framework for multimedia applications. It supports a wide range of media formats and streaming protocols, enabling developers to integrate powerful video playback and streaming capabilities into their applications.",
+      "homepage": "https://www.videolan.org/vlc/libvlc.html",
+      "category": [
+        "encoding-codecs"
+      ],
+      "tags": [
+        "multimedia",
+        "streaming",
+        "playback",
+        "open-source",
+        "library"
+      ]
+    },
+    {
+      "title": "dav1d",
+      "description": "An open-source AV1 decoder developed by the VideoLAN and FFmpeg communities. It is designed for speed and efficiency, making it suitable for a wide range of devices and applications.",
+      "homepage": "https://www.videolan.org/projects/dav1d.html",
+      "category": [
+        "encoding-codecs--codecs"
+      ],
+      "tags": [
+        "AV1",
+        "video decoding",
+        "open-source",
+        "high-performance",
+        "high performance"
+      ]
+    },
+    {
+      "title": "libvpx: VP8/VP9 Codec SDK",
+      "description": "Libvpx is the official WebM project library for VP8 and VP9 video codec implementations. It provides developers with the tools to encode and decode VP8 and VP9 video streams, facilitating high-quality video compression and playback.",
+      "homepage": "https://chromium.googlesource.com/webm/libvpx",
+      "category": [
+        "encoding-codecs--codecs"
+      ],
+      "tags": [
+        "VP8",
+        "VP9",
+        "video codec",
+        "encoding",
+        "decoding"
+      ]
+    },
+    {
+      "title": "libwebm: WebM File Parser",
+      "description": "Libwebm is a library for parsing WebM files, enabling developers to read and write WebM container files. It supports the WebM multimedia format, which is designed for web video streaming.",
+      "homepage": "https://chromium.googlesource.com/webm/libwebm",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "WebM",
+        "file parser",
+        "video container",
+        "multimedia",
+        "streaming"
+      ]
+    },
+    {
+      "title": "webm-tools: WebM Utilities",
+      "description": "Webm-tools is a collection of utilities for working with WebM files, including tools for handling alpha channels, encryption, and streaming-related tasks. These tools assist developers in managing and processing WebM video content.",
+      "homepage": "https://chromium.googlesource.com/webm/webm-tools",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "WebM",
+        "utility",
+        "alpha channel",
+        "encryption",
+        "streaming",
+        "utilities"
+      ]
+    },
+    {
+      "title": "libaom: AV1 Codec Library",
+      "description": "Libaom is the official AOMedia video codec library for AV1. It provides the tools necessary for encoding and decoding AV1 video streams, offering a royalty-free alternative to other codecs with improved compression efficiency.",
+      "homepage": "https://aomedia.googlesource.com/aom",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "AV1",
+        "video codec",
+        "encoding",
+        "decoding",
+        "compression"
+      ]
+    },
+    {
+      "title": "Bento",
+      "description": "An open-source, high-speed serverless video transcoding pipeline designed for deployment on Amazon Web Services (AWS). It offers a fast and simple solution for individuals and small businesses needing efficient video transcoding capabilities.",
+      "homepage": "https://github.com/bento-video/bento",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "serverless",
+        "video",
+        "transcoding",
+        "AWS",
+        "pipeline"
+      ]
+    },
+    {
+      "title": "QCTools (Quality Control Tools for Video Preservation)",
+      "description": "QCTools is a free, open-source software developed by BAVC Media in collaboration with Dave Rice and the Dance Heritage Coalition. It enables conservators and archivists to inspect video signal characteristics for batches of digital media, facilitating quality control, error detection, and increased trust in video digitization efforts.",
+      "homepage": "https://bavc.org/programs/preservation/preservation-tools",
+      "category": [
+        "encoding-codecs"
+      ],
+      "tags": [
+        "video preservation",
+        "quality control",
+        "open-source",
+        "video analysis",
+        "digitization"
+      ]
+    },
+    {
+      "title": "Video Processing Project",
+      "description": "A collection of C++ source code for various video processing algorithms and tools used in software media pipelines. It includes DirectShow Filters such as H.264 encoder/decoder, RTSP sink/source filters, and more, providing essential components for developers working on video streaming and encoding solutions.",
+      "homepage": "https://sourceforge.net/projects/vpp",
+      "category": [
+        "encoding-codecs"
+      ],
+      "tags": [
+        "video processing",
+        "C++",
+        "DirectShow Filters",
+        "H.264",
+        "RTSP"
+      ]
+    },
+    {
+      "title": "FastPix Cloud Transcoding",
+      "homepage": "https://fastpix.com/blog/cloud-transcoding-choosing-the-right-solution-for-your-video-centric-product",
+      "description": "FastPix provides a cloud-based transcoding solution that converts video files into multiple resolutions, bitrates, and formats optimized for playback across devices and networks. Key benefits include scalability to handle peak traffic, cost-efficiency with pay-as-you-go models, and accessibility through powerful APIs for automation and dynamic workflows. FastPix supports modern codecs like AV1 and legacy ones like H.264, ensuring compatibility across various platforms.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "cloud transcoding",
+        "video encoding",
+        "API integration",
+        "scalability",
+        "cost-efficiency"
+      ]
+    },
+    {
+      "title": "xvc",
+      "description": "A modern and flexible open-source video codec that offers high compression performance at reasonable encoding and decoding complexity. It is based on technologies from standards like AVC/H.264 and HEVC, and includes additional advancements to enhance video compression efficiency.",
+      "homepage": "https://xvc.io",
+      "category": [
+        "encoding-codecs--codecs"
+      ],
+      "tags": [
+        "video codec",
+        "compression",
+        "encoding",
+        "decoding",
+        "open-source"
+      ]
+    },
+    {
+      "title": "Simple Binary Encoding (SBE)",
+      "homepage": "https://github.com/aeron-io/simple-binary-encoding",
+      "description": "SBE is a high-performance message codec designed for low-latency applications. It provides efficient encoding and decoding of messages, making it suitable for real-time video streaming and encoding scenarios.",
+      "category": [
+        "encoding-codecs"
+      ],
+      "tags": [
+        "message codec",
+        "low latency",
+        "high-performance",
+        "encoding",
+        "decoding",
+        "low-latency"
+      ]
+    },
+    {
+      "title": "Vantage Gateway",
+      "description": "Formerly known as Encoding.com, is a cloud-based media processing platform that offers comprehensive transcoding, packaging, quality control, and content protection services. It supports a wide range of video formats and provides an API for seamless integration into existing workflows, making it a robust solution for video streaming and encoding needs.",
+      "homepage": "https://www.encoding.com",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "transcoding",
+        "cloud-based",
+        "video processing",
+        "API",
+        "content protection"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "description": "Conference talk deck on working with the AV1 codec - encoding workflows, tooling and practical adoption notes for video engineers.",
+      "homepage": "https://docs.google.com/presentation/d/12_Vewc0SDpB1FycflfT4us9eipRCy0HWJVSaDMDifRs/edit?usp=sharing",
+      "title": "AV1 Codec",
+      "tags": [
+        "codec",
+        "video compression",
+        "AV1",
+        "open-source",
+        "streaming technology"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "homepage": "https://medium.com/@eyevinntechnology/server-less-video-backend-1a142d1d2ba",
+      "description": "In this blog post by Jonas Rydholm Birmé he describes how a completely server-less video backend on AWS would look like.",
+      "title": "Server-less Video Backend",
+      "tags": [
+        "AWS",
+        "serverless",
+        "video backend",
+        "cloud architecture",
+        "blog post"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "homepage": "https://github.com/snickers/snickers",
+      "description": "An open source alternative to the video cloud encoding services.",
+      "title": "Snickers",
+      "tags": [
+        "HTTP API",
+        "FFmpeg",
+        "MongoDB",
+        "video transcoding",
+        "Go"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "homepage": "https://github.com/hybrik/hybrik-samples",
+      "description": "Sample job JSON files and API integration scripts for Dolby Hybrik, a cloud-based media transcoding and QC platform. The repo demonstrates transcode presets, analysis/QC jobs, and workflow automation against the Hybrik API.",
+      "title": "Hybrik Samples",
+      "tags": [
+        "Hybrik",
+        "JSON job files",
+        "transcode presets",
+        "QC analysis",
+        "Hybrik API"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "homepage": "https://medium.com/netflix-techblog/a-large-scale-comparison-of-x264-x265-and-libvpx-a-sneak-peek-2e81e88f8b0f",
+      "description": "Netflix's technical analysis comparing encoding efficiency and performance across x264, x265, and libvpx codecs.",
+      "title": "A Large-Scale Comparison of x264, x265, and libvpx",
+      "tags": [
+        "x264",
+        "x265",
+        "libvpx",
+        "encoding efficiency",
+        "codec comparison"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "homepage": "https://go.buydrm.com/thedrmblog/hevc-drm-market-update",
+      "description": "Since time eternal, the streaming industry has toiled with and extolled the virtues of CODECs and their key enablement of the entire digital video experience. Now comes the latest candy in the increasingly large bowl, H.265 (MPEG-H Part 2) or as it's more commonly known. HEVC.",
+      "title": "HEVC DRM Market Update",
+      "tags": [
+        "HEVC",
+        "DRM",
+        "H.265",
+        "AV1",
+        "Alliance for Open Media"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "homepage": "https://github.com/video-dev/video-transcoding-api",
+      "description": "Agnostic API to transcode media assets across different cloud services.",
+      "title": "Video Transcoding API",
+      "tags": [
+        "Bitmovin",
+        "Elemental Conductor",
+        "MediaConvert",
+        "Zencoder",
+        "Encoding.com"
+      ]
+    },
+    {
+      "title": "Server-less Just-in-Time Packaging with AWS Fargate and Unified Origin by Unified Streaming",
+      "homepage": "https://medium.com/@eyevinntechnology/server-less-just-in-time-packaging-with-aws-fargate-and-unified-origin-by-unified-streaming-c1682dc051ca",
+      "description": "In this blog article Jonas Rydholm Birmé describes how he created a server-less just-in-time packaging origin, using AWS ECS Fargate tasks.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "serverless packaging",
+        "just-in-time packaging",
+        "AWS Fargate",
+        "Unified Origin",
+        "ECS"
+      ]
+    },
+    {
+      "title": "Standardization of High Efficiency Video Coding (HEVC)",
+      "homepage": "https://www.youtube.com/watch?v=p6dLZfs0jTY",
+      "description": "Jens-Rainer Ohm, Institute of Communication Engineering, RWTH Aachen University, DE.",
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "tags": [
+        "HEVC",
+        "H.265",
+        "video coding standardization",
+        "High Efficiency Video Coding",
+        "RWTH Aachen"
+      ]
+    },
+    {
+      "title": "Bento4",
+      "homepage": "https://www.bento4.com",
+      "description": "A comprehensive toolkit and C++ library providing command-line tools and APIs for MP4 and DASH media format creation, manipulation, and packaging.",
+      "tags": [
+        "Bento4",
+        "ISO-MP4",
+        "CENC",
+        "CMAF",
+        "MPEG-DASH"
+      ],
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--containerization-packaging-tools--origin-servers"
+      ],
+      "homepage": "https://github.com/Eyevinn/docker-jit-capture",
+      "description": "A Docker container for an open source Just-In-Time Capture Origin.",
+      "title": "Docker Jit Capture",
+      "tags": [
+        "Docker",
+        "HLS",
+        "Just-In-Time capture",
+        "VOD",
+        "hlsorigin"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "homepage": "https://github.com/Eyevinn/docker-hevc",
+      "description": "Docker container to create HEVC streaming packages.",
+      "title": "Docker HEVC",
+      "tags": [
+        "HEVC",
+        "Docker",
+        "streaming packaging"
+      ]
+    },
+    {
+      "title": "The Netflix IMF Workflow",
+      "homepage": "https://medium.com/netflix-techblog/the-netflix-imf-workflow-f45dd72ed700",
+      "description": "Second post in Netflix's IMF series. Describes how Netflix ingests Interoperable Master Format packages and how they fit into its content processing pipeline of inspection and transcoding.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "IMF",
+        "Netflix",
+        "workflow architecture",
+        "Interesting architectural implications"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "homepage": "https://github.com/DSRCorporation/imf-conversion",
+      "description": "NF IMF media conversion utility allows to handle flat file creation from a specified CPL within the IMF package.",
+      "title": "Imf Conversion",
+      "tags": [
+        "IMF",
+        "CPL",
+        "DPP",
+        "iTunes",
+        "Gradle"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "homepage": "https://github.com/realeyes-media/alpine-node-video-multitool",
+      "description": "A Docker base image built on Alpine that bundles Node, Yarn, Bento, PM2, FFmpeg, GlibC and Oracle Java. The repository includes the Dockerfile and build steps for pushing the image to quay.io.",
+      "title": "Alpine Node Video Multitool",
+      "tags": [
+        "Docker",
+        "Alpine Linux",
+        "FFmpeg",
+        "Node.js",
+        "Oracle Java"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "homepage": "https://github.com/Comcast/gots",
+      "description": "MPEG Transport Stream handling in Go.",
+      "title": "Gots",
+      "tags": [
+        "MPEG-TS",
+        "Go",
+        "PSI",
+        "PID",
+        "transport stream"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "homepage": "https://www.linkedin.com/pulse/market-significance-apples-adopting-hevc-heres-what-i-jan-ozer",
+      "description": "At the recent World Wide Developer's Conference (WWDC), Apple announced that the next versions of Safari, iOS, and tvOS will support HLS with HEVC encoded video. This puts Apple firmly in the HEVC camp, with the Alliance for Open Media camp (Amazon, Cisco, Intel, Google, Microsoft, Mozilla, Netflix,.",
+      "title": "The Market Significance of Apple's Adopting HEVC: Here's What I Think",
+      "tags": [
+        "HEVC",
+        "AV1",
+        "HLS",
+        "Safari",
+        "codec adoption"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "homepage": "https://www.techspot.com/article/1131-hevc-h256-enconding-playback",
+      "description": "HEVC's main advantage over H.264 is that it offers roughly double the compression ratio for the same quality. This means that a video file encoded with HEVC can occupy half the space of its H.264 equivalent with no noticeable change in quality, or the same amount of space with improved quality.",
+      "title": "Guide to HEVC/H.265 Encoding and Playback",
+      "tags": [
+        "HEVC",
+        "H.265",
+        "H.264",
+        "HandBrake",
+        "NVIDIA hardware acceleration"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "homepage": "https://www.youtube.com/watch?v=V6a1AW5xyAw&feature=youtu.be",
+      "description": "Part two of the HEVC/H.265 video coding standard lecture series by Dr. Dan Grois, Benjamin Bross, Dr. Detlev Marpe and Karsten Sühring, covering the Range Extensions and the Scalable Extension.",
+      "title": "HEVC/H.265 Video Coding Standard: Part 2",
+      "tags": [
+        "HEVC",
+        "H.265",
+        "Range Extensions",
+        "Scalable Extension",
+        "video coding standard"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "homepage": "https://www.youtube.com/watch?v=TLNkK5C1KN8&feature=youtu.be",
+      "description": "Part one of the HEVC/H.265 video coding standard lecture series by Dr. Dan Grois, Benjamin Bross, Dr. Detlev Marpe and Karsten Sühring, introducing the standard's core coding tools and structure.",
+      "title": "HEVC/H.265 Video Coding Standard: Part 1",
+      "tags": [
+        "HEVC",
+        "H.265",
+        "video coding standard",
+        "coding tools",
+        "lecture series"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "homepage": "https://medium.com/netflix-techblog/introducing-svt-av1-a-scalable-open-source-av1-framework-c726cce3103a",
+      "description": "By Andrey Norkin, Joel Sole, Kyle Swanson, Mariana Afonso, Anush Moorthy, Anne Aaron.",
+      "title": "Introducing SVT-AV1: a scalable open-source AV1 framework",
+      "tags": [
+        "SVT-AV1",
+        "AV1",
+        "open-source encoder",
+        "scalable encoding",
+        "Netflix"
+      ]
+    },
+    {
+      "description": "A simple tool to extract MPEG Audio from a MPEG-2 Transport Stream.",
+      "title": "Ts2mpa",
+      "homepage": "https://github.com/njh/ts2mpa",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "MPEG-2 Transport Stream",
+        "MPEG Audio",
+        "audio extraction",
+        "DVB",
+        "command-line"
+      ]
+    },
+    {
+      "description": "A transport stream muxer for remuxing/muxing elementary streams, EVO/VOB/MPG, MKV/MKA, MP4/MOV, TS, M2TS to TS to M2TS. Supported video codecs H.264/AVC, H.265/HEVC, VC-1, MPEG2.",
+      "title": "tsMuxer",
+      "homepage": "https://github.com/justdan96/tsMuxer",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "transport stream",
+        "H.265/HEVC",
+        "Blu-ray",
+        "AVCHD",
+        "remuxing"
+      ]
+    },
+    {
+      "description": "Media transcoding is a key function for live video broadcasting, streaming, and video on demand use cases in a CDN network.",
+      "title": "CDN Transcode Sample (GitHub)",
+      "homepage": "https://github.com/OpenVisualCloud/CDN-Transcode-Sample",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "CDN transcoding",
+        "Docker",
+        "live streaming",
+        "VOD"
+      ]
+    },
+    {
+      "description": "Serverless video transcoding pipeline built on OpenFaaS for function-as-a-service deployments.",
+      "title": "Openfaas Transcode",
+      "homepage": "https://github.com/cpitkin/openfaas-transcode",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "OpenFaaS",
+        "serverless functions",
+        "NATS",
+        "MinIO",
+        "video transcoding"
+      ]
+    },
+    {
+      "description": "Description of the AV1 decoder model.",
+      "title": "AV1 decoder model",
+      "homepage": "https://norkin.org/research/av1_decoder_model",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "AV1",
+        "decoder model",
+        "HRD",
+        "VBV",
+        "profiles and levels"
+      ]
+    },
+    {
+      "description": "A guide to building a transcoder using Exodus, FFmpeg, and AWS Lambda.",
+      "title": "Running FFmpeg on AWS Lambda for 1.9% the cost of AWS Elastic Transcoder",
+      "homepage": "https://intoli.com/blog/transcoding-on-aws-lambda",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "Exodus",
+        "FFmpeg",
+        "AWS Lambda",
+        "cloud transcoding",
+        "Elastic Transcoder"
+      ]
+    },
+    {
+      "description": "Serverless transcoding solution using AWS S3 for storage, Lambda for compute, and MediaConvert or Elastic Transcoder.",
+      "title": "Video Transcoder",
+      "homepage": "https://github.com/andressspinetti/video-transcoder",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "AWS Lambda",
+        "Amazon S3",
+        "AWS MediaConvert",
+        "Elastic Transcoder",
+        "serverless"
+      ]
+    },
+    {
+      "description": "Transcoding long (over 1 hour) videos quickly and cost-effectively on GCP to adaptive HLS and MP4 mezzanine files. Up to 40x $ savings.",
+      "title": "Cloud Transcoder",
+      "homepage": "https://github.com/xyk2/cloud-transcoder",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "Google Cloud",
+        "HLS",
+        "MP4",
+        "adaptive bitrate",
+        "preemptible instances"
+      ]
+    },
+    {
+      "description": "Docker container to transcode videos in mounted volume to H265 using FFmpeg.",
+      "title": "Transcoder (GitHub)",
+      "homepage": "https://github.com/Vilsol/Transcoder",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "Docker",
+        "H.265",
+        "FFmpeg",
+        "Telegram notifications",
+        "CRF"
+      ]
+    },
+    {
+      "description": "Transcode Google Cloud Storage video files with Node.js and FFmpeg.",
+      "title": "Gcloud Node Video Transcoding",
+      "homepage": "https://github.com/diego3g/gcloud-node-video-transcoding",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "Google Cloud Storage",
+        "Pub/Sub",
+        "Node.js",
+        "FFmpeg",
+        "video transcoding"
+      ]
+    },
+    {
+      "description": "By Andrey Norkin, Joel Sole, Mariana Afonso, Kyle Swanson, Agata Opalach, Anush Moorthy, Anne Aaron.",
+      "title": "SVT-AV1: an open-source AV1 encoder and decoder",
+      "homepage": "https://netflixtechblog.com/svt-av1-an-open-source-av1-encoder-and-decoder-ad295d9b5ca2",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "SVT-AV1",
+        "AV1",
+        "open-source encoder",
+        "decoder",
+        "Netflix"
+      ]
+    },
+    {
+      "description": "Runs FFmpeg transcoding processes simultaneously and measures CPU performance.",
+      "title": "Transcoding Performance Trial",
+      "homepage": "https://github.com/2501world/transcoding-performance-trial",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "FFmpeg",
+        "Docker",
+        "CPU benchmarking",
+        "Alpine Linux",
+        "concurrent transcoding"
+      ]
+    },
+    {
+      "description": "Explains H.264 encoding profiles and levels, helping developers choose appropriate settings for compatibility and quality.",
+      "title": "H.264 Profiles and Levels",
+      "homepage": "https://blog.mediacoderhq.com/h264-profiles-and-levels",
+      "category": [
+        "encoding-codecs"
+      ],
+      "tags": [
+        "H.264",
+        "AVC",
+        "profiles",
+        "levels",
+        "Baseline Profile"
+      ]
+    },
+    {
+      "description": "Java API to read, write and create MP4 containers. Typical uses are muxing audio and video into an MP4 file and appending recordings. It does not encode or decode media.",
+      "title": "Mp4parser",
+      "homepage": "https://github.com/sannies/mp4parser",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "Java",
+        "MP4",
+        "ISO BMFF",
+        "muxing",
+        "isoparser"
+      ]
+    },
+    {
+      "description": "Code examples for the Dolby Vision professional decoder SDK, including an FFmpeg-based H.265 decoder plug-in and a GStreamer element for decoding Dolby Vision video elementary streams.",
+      "title": "Dolby Vision Professional Decoder Plugin",
+      "homepage": "https://github.com/DolbyLaboratories/dolby_vision_professional_decoder_plugin",
+      "category": [
+        "encoding-codecs--codecs"
+      ],
+      "tags": [
+        "Dolby Vision",
+        "HEVC H.265",
+        "FFmpeg",
+        "GStreamer",
+        "decoder plug-in"
+      ]
+    },
+    {
+      "description": "The Dolby MP4 streaming muxer (dlb_mp4base) is a software implementation of a muxer of fragmented or unfragmented ISO base media file format (mp4).",
+      "title": "Dlb Mp4base",
+      "homepage": "https://github.com/DolbyLaboratories/dlb_mp4base",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "fragmented MP4",
+        "AC-4",
+        "Dolby Vision",
+        "ISO base media file format"
+      ]
+    },
+    {
+      "description": "Dolby Laboratories' official MP4 streaming demuxer (dlb_mp4demux) - a reference implementation for demuxing fragmented or unfragmented ISO base media files.",
+      "title": "Dlb Mp4demux",
+      "homepage": "https://github.com/DolbyLaboratories/dlb_mp4demux",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "fragmented MP4",
+        "AC-3",
+        "E-AC-3",
+        "AC-4"
+      ]
+    },
+    {
+      "title": "GPAC MP4Box",
+      "homepage": "https://github.com/gpac/gpac/wiki/mp4box",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "description": "MP4Box is a multimedia packager from the GPAC framework, used for encoding and packaging media files.",
+      "tags": [
+        "MP4Box",
+        "GPAC",
+        "ISOBMFF",
+        "MPEG-DASH",
+        "HLS"
+      ]
+    },
+    {
+      "title": "HEVC/h265 Video Coding Standard - ISO/IEC 23008-2",
+      "homepage": "https://www.iso.org/standard/85457.html",
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "description": "Defines the compressed video format HEVC/h265.",
+      "tags": [
+        "HEVC",
+        "H.265",
+        "ISO/IEC 23008-2",
+        "video coding",
+        "compressed video"
+      ]
+    },
+    {
+      "title": "Cisco OpenH264",
+      "homepage": "https://github.com/cisco/openh264",
+      "description": "An open source H.264 (AVC) encoder and decoder library by Cisco, provided under a license that allows free use (Cisco covers MPEG LA licensing for binaries).",
+      "tags": [
+        "H.264/AVC",
+        "OpenH264",
+        "WebRTC",
+        "Constrained Baseline Profile",
+        "encoder and decoder"
+      ],
+      "category": [
+        "encoding-codecs--codecs"
+      ]
+    },
+    {
+      "title": "Scalable Video Technology for AV1 (SVT-AV1 Encoder)",
+      "homepage": "https://github.com/AOMediaCodec/SVT-AV1",
+      "description": "An open-source AV1 encoder and decoder from the Scalable Video Technology project. SVT-AV1 is optimized for performance and multi-threading, enabling faster AV1 encoding.",
+      "tags": [
+        "codec",
+        "open-source",
+        "encoding",
+        "performance",
+        "multithreading",
+        "multi-threading"
+      ],
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ]
+    },
+    {
+      "title": "Per-Title Encode Optimization – Netflix TechBlog",
+      "homepage": "https://netflixtechblog.com/per-title-encode-optimization-7e99442b62a2",
+      "description": "Netflix's seminal whitepaper on Per-Title Encoding Optimization, describing how they determine optimal encoding settings for each content title to maximize quality and minimize bitrate.",
+      "tags": [
+        "per-title encoding",
+        "bitrate",
+        "encoding settings",
+        "video quality"
+      ],
+      "category": [
+        "encoding-codecs"
+      ]
+    },
+    {
+      "title": "Optimized Shot-Based Encodes for 4K: Now Streaming!",
+      "homepage": "https://netflixtechblog.com/optimized-shot-based-encodes-for-4k-now-streaming-9e4236f07f0d",
+      "description": "Netflix Tech Blog article on Netflix's rollout of shot-based encoding for 4K titles. It explains how splitting content by scene (shot) and encoding with per-shot parameters improved quality.",
+      "tags": [
+        "shot-based encoding",
+        "per-shot parameters",
+        "4K",
+        "scene splitting",
+        "Netflix"
+      ],
+      "category": [
+        "encoding-codecs"
+      ]
+    },
+    {
+      "title": "Improving Our Video Encodes for Legacy Devices",
+      "homepage": "https://netflixtechblog.com/improving-our-video-encodes-for-legacy-devices-9f39f7774850",
+      "description": "A Netflix Tech Blog post describing techniques to ensure Netflix content remains compatible and efficient on older or less powerful devices, through specialized encoding profiles and optimizations.",
+      "tags": [
+        "legacy devices",
+        "encoding profiles",
+        "device compatibility",
+        "video optimization",
+        "Netflix"
+      ],
+      "category": [
+        "encoding-codecs"
+      ]
+    },
+    {
+      "title": "More Efficient Mobile Encodes for Netflix Downloads",
+      "homepage": "https://netflixtechblog.com/more-efficient-mobile-encodes-for-netflix-downloads-625d44b2daef",
+      "description": "Netflix Tech Blog post summarizing improvements in Netflix's encoding for mobile downloads, targeting low-bandwidth scenarios. It discusses techniques like per-title optimizations for mobile.",
+      "tags": [
+        "Netflix",
+        "per-title encoding",
+        "mobile downloads",
+        "low bandwidth",
+        "encoding optimization"
+      ],
+      "category": [
+        "encoding-codecs"
+      ]
+    },
+    {
+      "title": "Kvazaar HEVC Encoder",
+      "homepage": "https://github.com/ultravideo/kvazaar",
+      "description": "An open source HEVC encoder developed by Tampere University. Kvazaar is aimed at academic research and ultra HD content encoding, offering a modular codebase for experimentation with HEVC encoding algorithms while achieving competitive performance.",
+      "tags": [
+        "encoder",
+        "codec",
+        "research",
+        "academic",
+        "open-source",
+        "ultra-HD"
+      ],
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ]
+    },
+    {
+      "title": "OpenHEVC Decoder",
+      "homepage": "https://github.com/OpenHEVC/openHEVC",
+      "description": "An open source high-performance HEVC decoder. OpenHEVC was developed to provide a fast HEVC/H.265 software decoding solution and has been integrated into projects like VLC. It supports real-time decoding of 1080p and higher resolutions on typical PC hardware.",
+      "tags": [
+        "codec",
+        "decoder",
+        "open-source",
+        "H.265",
+        "video decoding"
+      ],
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ]
+    },
+    {
+      "title": "XVC Codec (Divideon)",
+      "homepage": "https://github.com/divideon/xvc",
+      "description": "XVC is a proprietary but openly documented video codec by Divideon that claims high compression efficiency. An open source evaluation implementation was released for research purposes. XVC serves as a modern codec design to compare against standards like HEVC and AV1 in compression efficiency research.",
+      "tags": [
+        "XVC",
+        "CMake",
+        "dual licensing",
+        "video compression",
+        "C++11"
+      ],
+      "category": [
+        "encoding-codecs--codecs"
+      ]
+    },
+    {
+      "title": "Daala Codec (Xiph)",
+      "homepage": "https://xiph.org/daala",
+      "description": "An experimental video codec from the Xiph.Org Foundation that aimed to achieve next-generation compression (the effort preceded and influenced AV1). Daala introduced novel techniques like lapped transforms and per-pixel entropy coding. Its codebase is open and served as a sandbox for ideas that made it into AV1.",
+      "tags": [
+        "codec",
+        "compression",
+        "open-source",
+        "experimental",
+        "video encoding"
+      ],
+      "category": [
+        "encoding-codecs--codecs"
+      ]
+    },
+    {
+      "title": "AV1 vs HEVC – Bitmovin Compression Efficiency Results",
+      "homepage": "https://bitmovin.com/av1-showing-greater-compression-efficiency-than-hevc",
+      "description": "A Bitmovin blog post that discusses internal testing results comparing AV1 and HEVC encoders. It provides charts and analysis of bitrate savings, encoding speed, and visual quality, contributing practical data to the conversation about next-gen codec adoption.",
+      "tags": [
+        "codec",
+        "compression",
+        "AV1",
+        "HEVC",
+        "bitrate",
+        "encoding",
+        "comparison"
+      ],
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ]
+    },
+    {
+      "title": "VVdeC (Fraunhofer VVC Decoder)",
+      "homepage": "https://github.com/fraunhoferhhi/vvdec",
+      "description": "An open source Versatile Video Coding (H.266/VVC) software decoder by Fraunhofer HHI. VVdeC supports Main10 profile and can decode 4K/8K content in real-time with optimizations.",
+      "tags": [
+        "H.266/VVC",
+        "Main10",
+        "software decoder",
+        "WASM",
+        "CMake"
+      ],
+      "category": [
+        "encoding-codecs--codecs"
+      ]
+    },
+    {
+      "title": "libde265",
+      "homepage": "https://github.com/strukturag/libde265",
+      "description": "An open source H.265/HEVC video decoder written in C. libde265 can be used to decode HEVC bitstreams in software and is often integrated into players or frameworks needing HEVC support.",
+      "tags": [
+        "H.265/HEVC",
+        "C library",
+        "Main 10",
+        "WPP multithreading",
+        "AVX2"
+      ],
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ]
+    },
+    {
+      "title": "SVT-HEVC",
+      "homepage": "https://github.com/OpenVisualCloud/SVT-HEVC",
+      "description": "An open source high-performance HEVC encoder from Intel (Scalable Video Technology for HEVC). SVT-HEVC is optimized for speed and latency, allowing real-time encoding of HD/UHD content on multi-core CPUs.",
+      "tags": [
+        "codec",
+        "encoder",
+        "Intel",
+        "high-performance",
+        "real-time",
+        "multi-core"
+      ],
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ]
+    },
+    {
+      "title": "SVT-VP9",
+      "homepage": "https://github.com/OpenVisualCloud/SVT-VP9",
+      "description": "Intel's Scalable Video Technology implementation of the VP9 codec. SVT-VP9 is an open source VP9 encoder/decoder designed to leverage multi-core processors for faster encoding of VP9 videos.",
+      "tags": [
+        "codec",
+        "encoder",
+        "decoder",
+        "open-source",
+        "Intel",
+        "multi-core",
+        "video compression"
+      ],
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ]
+    },
+    {
+      "title": "CineForm SDK",
+      "homepage": "https://gopro.github.io/cineform-sdk",
+      "description": "GoPro's CineForm codec SDK, open-sourced, providing tools and libraries for the CineForm HD wavelet-based video codec used for high-fidelity video compression.",
+      "category": [
+        "encoding-codecs--codecs"
+      ],
+      "tags": [
+        "codec",
+        "SDK",
+        "compression",
+        "video encoding",
+        "gopro"
+      ]
+    },
+    {
+      "title": "Lagarith Lossless Codec",
+      "homepage": "https://lags.leetcode.net/codec.html",
+      "description": "A lossless video codec for Windows that offers high compression ratios. Useful for archival and intermediate video editing workflows where quality must be preserved (open source).",
+      "category": [
+        "encoding-codecs--codecs"
+      ],
+      "tags": [
+        "lossless codec",
+        "arithmetic coding",
+        "median prediction",
+        "Huffyuv",
+        "archiving"
+      ]
+    },
+    {
+      "title": "UT Video Codec Suite",
+      "description": "An open source lossless video codec from Umezawa that provides fast encoding/decoding and is often used for lossless video compression on Windows (supports RGB and YUV formats).",
+      "homepage": "https://github.com/umezawatakeshi/utvideo",
+      "category": [
+        "encoding-codecs--codecs"
+      ],
+      "tags": [
+        "lossless codec",
+        "VCM",
+        "DMO",
+        "GPL",
+        "RGB and YUV"
+      ]
+    },
+    {
+      "title": "FFV1 Codec",
+      "homepage": "https://ffmpeg.org/~michael/ffv1.html",
+      "description": "FFmpeg's FFV1 is a lossless intra-frame video codec. It's open, extremely efficient for archiving video, and is defined in an ongoing standardization (supported by archival institutions).",
+      "category": [
+        "encoding-codecs--codecs"
+      ],
+      "tags": [
+        "lossless codec",
+        "intra-frame",
+        "range coding",
+        "archiving",
+        "Huffman coding"
+      ]
+    },
+    {
+      "title": "Video Processing Benchmarks and Research",
+      "description": "Comprehensive video codec benchmarking and research platform with ML-based optimization methods, stereoscopic quality assessment, and codec comparison studies. Includes research on x264/x265 preset optimization and video quality metrics analysis.",
+      "homepage": "https://videoprocessing.github.io",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "MSU",
+        "video quality metrics",
+        "super-resolution",
+        "HDR reconstruction",
+        "x264 x265 presets"
+      ]
+    },
+    {
+      "title": "Audio Codec Benchmark",
+      "description": "Comprehensive Python-based quantitative comparison tool for lossless and lossy audio codecs. Benchmarks compression ratio, bitrate, encoding/decoding speed across multiple formats including FLAC, Opus, Vorbis, AAC, and more.",
+      "homepage": "https://github.com/cmpute/audio-codec-benchmark",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "FLAC",
+        "Opus",
+        "Vorbis",
+        "AAC",
+        "lossyWAV"
+      ]
+    },
+    {
+      "title": "ASWF Encoding Guidelines: Encode VP9",
+      "description": "Academy Software Foundation's community encoding guide for VP9, including 10-bit/HDR workflow guidance.",
+      "homepage": "https://academysoftwarefoundation.github.io/EncodingGuidelines/EncodeVP9.html",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "libvpx-vp9",
+        "FFmpeg",
+        "CRF",
+        "10-bit HDR",
+        "browser support"
+      ]
+    },
+    {
+      "title": "Google: VP9 Settings for VOD",
+      "description": "Google's per-resolution bitrate/CRF/tile-columns recommendation table for VP9 VOD encoding.",
+      "homepage": "https://developers.google.com/media/vp9/settings/vod",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "VP9",
+        "libvpx-vp9",
+        "CRF",
+        "tile-columns",
+        "FFmpeg"
+      ]
+    },
+    {
+      "title": "WebM Project: VP9 Encoding Guide (FFmpeg)",
+      "description": "Official WebM project wiki guide to encoding VP9 via FFmpeg, covering CQ/CBR modes, tiling, and row-mt options.",
+      "homepage": "https://wiki.webmproject.org/ffmpeg/vp9-encoding-guide",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "VP9",
+        "FFmpeg",
+        "tiling",
+        "row-mt",
+        "constant quality"
+      ]
+    },
+    {
+      "title": "awcy — Are We Compressed Yet?",
+      "description": "Distributed encode/decode + BD-rate + VMAF codec comparison harness used by AOM for AV1 (libaom, SVT-AV1, rav1e), with comparative reports and dataset management.",
+      "homepage": "https://github.com/xiph/awcy",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "AV1",
+        "BD-rate",
+        "VMAF",
+        "libaom",
+        "SVT-AV1"
+      ]
+    },
+    {
+      "title": "Codec-Evaluation",
+      "description": "FFmpeg pipeline computing MS-SSIM/PSNR/VMAF for H264/H265/VP9/AV1 with RD-plot analysis via a plotter script.",
+      "homepage": "https://github.com/SINRG-Lab/Video-Codec-Evaluation",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "MS-SSIM",
+        "PSNR",
+        "VMAF",
+        "RD plot",
+        "FFmpeg"
+      ]
+    },
+    {
+      "title": "rd_tool — AWCY Encode Backend",
+      "homepage": "https://github.com/xiph/rd_tool",
+      "description": "Encode/decode/metrics job-distribution backend for Are We Compressed Yet, distributing codec RD tests over worker cores.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "rate-distortion curves",
+        "Are We Compressed Yet",
+        "Daala",
+        "dav1d",
+        "Amazon AWS"
+      ]
+    },
+    {
+      "title": "encoder-benchmark — Realtime HW Encode Benchmark",
+      "description": "Rust tool benchmarking real-time hardware encode fps, with permutor-cli automating bitrate/resolution/fps/quality permutation testing.",
+      "homepage": "https://github.com/Proryanator/encoder-benchmark",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "hardware encoders",
+        "real-time encoding",
+        "Rust",
+        "permutor-cli",
+        "OBS Studio"
+      ]
+    },
+    {
+      "title": "RDPlot — Rate-Distortion Plotting Tool",
+      "description": "Qt GUI that parses encoder logs from reference software (HM/VTM/etc) and plots rate-distortion curves.",
+      "homepage": "https://github.com/IENT/RDPlot",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "Bjontegaard Delta",
+        "HM reference software",
+        "VTM",
+        "rate-distortion plots",
+        "Qt GUI"
+      ]
+    },
+    {
+      "title": "bjontegaard — BD-Rate Python Library",
+      "description": "Pip-installable BD-rate calculator with cubic-spline/PCHIP/Akima interpolation plus RCD plots; PCHIP matches Excel to 10 decimals.",
+      "homepage": "https://github.com/FAU-LMS/bjontegaard",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "BD-rate",
+        "PCHIP",
+        "Akima interpolation",
+        "cubic spline",
+        "Python"
+      ]
+    },
+    {
+      "title": "minimp4 — Single-Header C MP4 Mux/Demux",
+      "description": "Minimalistic single-header C library for MP4 mux/demux with fragmented-MP4 mode.",
+      "homepage": "https://github.com/lieff/minimp4",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "MP4",
+        "fragmented MP4",
+        "mux/demux",
+        "C",
+        "single-header library"
+      ]
+    },
+    {
+      "title": "muxide — Pure-Rust MP4 Muxer",
+      "description": "Pure-Rust zero-dependency MP4 muxer (no FFmpeg) supporting H.264/H.265/AV1/AAC/Opus with fragment mode.",
+      "homepage": "https://github.com/Michael-A-Kuykendall/muxide",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "Rust",
+        "MP4 muxer",
+        "H.264",
+        "AV1",
+        "fast-start"
+      ]
+    },
+    {
+      "title": "mp4-rs — Sans-I/O Rust MP4 Mux/Demux",
+      "description": "Zero-dependency, sans-I/O Rust MP4 mux/demux with Fmp4SegmentMuxer and Demuxer, no_std capable; actively maintained.",
+      "homepage": "https://github.com/shiguredo/mp4-rs",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "Rust",
+        "MP4",
+        "fragmented MP4",
+        "CMAF",
+        "Sans I/O"
+      ]
+    },
+    {
+      "title": "aom-av1-lavish — tuned aomenc fork",
+      "description": "Fork of libaom/aomenc hyper-tuned for perceptual fidelity using butteraugli, VMAF and SSIMULACRA2 rate-distortion optimization.",
+      "homepage": "https://github.com/Clybius/aom-av1-lavish",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "aomenc",
+        "libaom",
+        "AV1 encoder",
+        "butteraugli",
+        "VMAF"
+      ]
+    },
+    {
+      "title": "SVT-AV1-PSY — psychovisual SVT-AV1 fork",
+      "description": "Community fork of SVT-AV1 adding psychovisual fidelity enhancements (perceptual tuning, metrics) that are being upstreamed to the mainline encoder.",
+      "homepage": "https://github.com/psy-ex/svt-av1-psy",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "SVT-AV1",
+        "AV1 encoder",
+        "psychovisual tuning",
+        "perceptual encoding",
+        "SVT-AV1-HDR"
+      ]
+    },
+    {
+      "title": "rav1d — memory-safe AV1 decoder in Rust",
+      "description": "A Rust port of the dav1d AV1 decoder by ISRG/Prossimo, providing a memory-safe, performance-competitive decoder for the AV1 codec.",
+      "homepage": "https://github.com/memorysafety/rav1d",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "AV1 decoder",
+        "Rust",
+        "dav1d",
+        "memory safety",
+        "x86 assembly"
+      ]
+    },
+    {
+      "title": "wav1c — Wondrous AV1 Coder",
+      "description": "Spec-compliant AV1 encoder written from scratch in safe Rust with zero dependencies; usable as a library, via C FFI, WebAssembly, or as an FFmpeg plugin, with HDR10/10-bit support.",
+      "homepage": "https://github.com/rafaelcaricio/wav1c",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "AV1 encoder",
+        "Rust",
+        "HDR10",
+        "AVIF",
+        "FFmpeg plugin"
+      ]
+    },
+    {
+      "title": "rav1e_js",
+      "description": "JavaScript/WebAssembly bindings for the rav1e AV1 encoder, enabling in-browser AV1 encoding.",
+      "homepage": "https://github.com/rust-av/rav1e_js",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "AV1",
+        "rav1e",
+        "WebAssembly",
+        "wasm-pack",
+        "Browser encoding"
+      ]
+    },
+    {
+      "title": "SVT-AV1-PSYEX",
+      "description": "Actively-maintained fork of SVT-AV1 with psychovisual tuning; improves default perceptual quality settings. Successor to the discontinued psy-ex fork.",
+      "homepage": "https://github.com/BlueSwordM/svt-av1-psyex",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "SVT-AV1",
+        "AV1",
+        "psychovisual tuning",
+        "CDEF",
+        "noise-adaptive filtering"
+      ]
+    },
+    {
+      "title": "codec-eval",
+      "description": "Rust codec comparison harness computing SSIMULACRA2 and Butteraugli for dual-metric artifact analysis across encoders.",
+      "homepage": "https://github.com/imazen/codec-eval",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "SSIMULACRA2",
+        "Butteraugli",
+        "Rust",
+        "DSSIM",
+        "image codecs"
+      ]
+    },
+    {
+      "title": "VersatileFilmGrain (InterDigital)",
+      "description": "Software model of hardware-friendly film grain synthesis supporting MPEG FGC SEI and AOM/AV1 parameters, from InterDigital R&D.",
+      "homepage": "https://github.com/InterDigitalInc/VersatileFilmGrain",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "film grain synthesis",
+        "AV1",
+        "FGC SEI",
+        "AFGS1",
+        "hardware model"
+      ]
+    },
+    {
+      "title": "grav1synth — AV1 Grain Synthesis Analyzer/Editor",
+      "description": "Rust tool to extract, strip, and estimate film-grain synthesis tables from encoded AV1 files by comparing source vs denoised diffs.",
+      "homepage": "https://github.com/rust-av/grav1synth",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "grav1synth",
+        "film grain synthesis",
+        "AV1",
+        "photon noise",
+        "Rust"
+      ]
+    },
+    {
+      "title": "codec-comparisons (Kim2091)",
+      "description": "Active repo testing NVENC, QuickSync, AMF, and CPU encoders at matched bitrates for visual quality comparison.",
+      "homepage": "https://github.com/Kim2091/codec-comparisons",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "NVENC",
+        "QuickSync",
+        "AMF",
+        "ffmpeg",
+        "matched bitrate"
+      ]
+    },
+    {
+      "title": "Reducing AV1 Decoder Complexity and Energy Consumption via Encoder Parameter Tuning",
+      "description": "2025 empirical study (Google/YouTube-backed) on tuning AV1 encoder parameters to reduce decoder-side complexity and energy use.",
+      "homepage": "https://arxiv.org/html/2510.12380",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "AV1",
+        "libaom-av1",
+        "SVT-AV1",
+        "decoder complexity",
+        "RAPL energy measurement"
+      ]
+    },
+    {
+      "title": "Block-Partitioning Strategies for Accelerated Multi-rate Encoding in Adaptive VVC Streaming",
+      "description": "2025 arXiv paper on VVC encoder speed/efficiency techniques specifically for adaptive bitrate streaming ladders.",
+      "homepage": "https://arxiv.org/pdf/2510.14645",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "VVC",
+        "block partitioning",
+        "adaptive bitrate streaming",
+        "multi-rate encoding",
+        "encoder speed"
+      ]
+    },
+    {
+      "title": "Performance Comparison of VVC, AV1, HEVC, and AVC for High Resolutions",
+      "description": "Open-access 2024 journal paper with direct BD-rate/complexity comparison of VVC, AV1, HEVC, and AVC at high resolutions.",
+      "homepage": "https://www.mdpi.com/2079-9292/13/5/953",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "VVC",
+        "AV1",
+        "HEVC",
+        "AVC",
+        "BD-rate"
+      ]
+    },
+    {
+      "title": "codec-compare (WebM Project)",
+      "description": "Official WebM Project static front-end visualization framework for aggregating and presenting codec performance comparison data (AV1/AVIF/WebP).",
+      "homepage": "https://github.com/webmproject/codec-compare",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "codec-compare",
+        "Rate-Complexity Clouds",
+        "AVIF",
+        "WebP",
+        "AV1"
+      ]
+    },
+    {
+      "title": "av1parser",
+      "description": "Rust AV1 bitstream parser that dissects OBU/header structure for low-level stream inspection (not a full decoder).",
+      "homepage": "https://github.com/yohhoy/av1parser",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "AV1",
+        "OBU",
+        "IVF",
+        "WebM",
+        "MP4"
+      ]
+    },
+    {
+      "title": "aom_analyzer",
+      "description": "CLI AV1 bitstream analyzer for inspecting sequence, frame, tile, and superblock structure of AOM AV1 streams.",
+      "homepage": "https://github.com/rainliu/aom_analyzer",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "AV1",
+        "bitstream analysis",
+        "aomdec",
+        "trace parsing",
+        "CLI"
+      ]
+    },
+    {
+      "title": "Benchmarking Conventional and Learned Video Codecs (Low-Delay)",
+      "description": "Academic study benchmarking VVC VTM, JVET ECM, libaom AV1, AVM and neural DCVC codecs in low-delay config with BD-rate on PSNR/SSIM/VMAF.",
+      "homepage": "https://arxiv.org/abs/2408.05042",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "VVC VTM",
+        "JVET ECM",
+        "AV1 libaom",
+        "DCVC",
+        "BD-rate"
+      ]
+    },
+    {
+      "title": "Jean-Marc Valin — Core Coding Tools in AV1 (paper)",
+      "description": "Free technical paper on AV1 core coding tools (partition trees, MV referencing) by the Opus/Daala codec engineer.",
+      "homepage": "https://www.jmvalin.ca/papers/AV1_tools.pdf",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "AV1",
+        "partition trees",
+        "motion vector referencing",
+        "core coding tools"
+      ]
+    },
+    {
+      "title": "MP4Box Documentation — GPAC Wiki",
+      "homepage": "https://wiki.gpac.io/MP4Box/MP4Box",
+      "description": "Canonical MP4Box reference: ISOBMFF packaging, DASH/HLS segmentation, CENC encryption, hinting, dumping and filter-engine transcoding.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "ISOBMFF",
+        "DASH",
+        "HLS",
+        "CENC encryption",
+        "MP4Box"
+      ]
+    },
+    {
+      "title": "Video Encoding on Graviton in 2025",
+      "homepage": "https://aws.amazon.com/blogs/opensource/video-encoding-on-graviton-in-2025",
+      "description": "Benchmark-heavy report on Arm video encoding: Graviton4 vs Graviton3 gains, x265 3.6+ improvements of 16-34%, SVT-AV1 Arm SIMD optimization history and HDR bit-depth costs.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "Graviton4",
+        "x265",
+        "SVT-AV1",
+        "HDR",
+        "Arm SIMD"
+      ]
+    },
+    {
+      "title": "AOMedia — AV1 Decoder Verification Tool (Argon Streams)",
+      "homepage": "http://aomedia.org/av1-video-decoder-verification-tool",
+      "description": "Official AOMedia distribution page for the Argon Streams AV1 decoder verification suite and its spec-coverage reporting.",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "AV1",
+        "decoder conformance",
+        "bitstream generator",
+        "MD5 digests",
+        "formal verification"
+      ]
+    },
+    {
+      "title": "Writing an MP4 Muxer for Fun and Profit (OBS Studio)",
+      "homepage": "https://obsproject.com/blog/obs-studio-hybrid-mp4",
+      "description": "Engineering deep dive on regular vs fragmented MP4 tradeoffs and the hybrid MP4 muxer OBS built for crash-resilient recording.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "MP4",
+        "ISOBMFF",
+        "fragmented MP4",
+        "OBS Studio",
+        "hybrid MP4"
+      ]
+    },
+    {
+      "title": "Evolution and Future Directions of Video Coding Standards and Emerging Compression Technologies (2025)",
+      "homepage": "https://link.springer.com/article/10.1007/s11042-025-21108-2",
+      "description": "2025 survey tracing video coding standards through VVC and AV1 into neural compression, useful as an orientation map of the field.",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "H.265/HEVC",
+        "AV1",
+        "H.266/VVC",
+        "neural compression",
+        "rate control"
+      ]
+    },
+    {
+      "title": "DASH-IF Live Media Ingest Protocol",
+      "homepage": "https://dashif.org/Ingest",
+      "description": "Specification defining Interface 1 (CMAF track ingest) and Interface 2 (DASH/HLS ingest) for pushing live media from encoders to origins/packagers.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools--origin-servers"
+      ],
+      "tags": [
+        "DASH-IF",
+        "CMAF",
+        "Live ingest",
+        "HTTP POST",
+        "DASH"
+      ]
+    },
+    {
+      "title": "Tinkering with AV1-SVC Support in Janus",
+      "homepage": "https://www.meetecho.com/blog/av1-svc",
+      "description": "Meetecho engineering write-up on implementing AV1 SVC layer forwarding in a production SFU, including Dependency Descriptor handling.",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "AV1",
+        "SVC",
+        "Janus",
+        "WebRTC",
+        "Dependency Descriptor"
+      ]
+    },
+    {
+      "title": "The Hidden AV1 Gift in Google Meet",
+      "homepage": "https://webrtchacks.com/the-hidden-av1-gift-in-google-meet",
+      "description": "WebrtcHacks reverse-engineering of Google Meet's AV1 rollout: when AV1 is selected, its SVC modes, and observed quality/bitrate behaviour.",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "AV1",
+        "VP9 k-SVC",
+        "scalabilityMode",
+        "webrtc-internals",
+        "screen content coding"
+      ]
+    },
+    {
+      "title": "Samsung APV Developer Documentation",
+      "homepage": "https://developer.samsung.com/mobile/apv.html",
+      "description": "Official APV profile and spec documentation from Samsung, including the 422 HQ/LQ profiles shipping on recent Galaxy devices.",
+      "category": [
+        "encoding-codecs--codecs"
+      ],
+      "tags": [
+        "APV",
+        "422 HQ/LQ profiles",
+        "Samsung",
+        "Galaxy devices",
+        "professional video codec"
+      ]
+    },
+    {
+      "title": "SVT-AV1 v3.0 Release Announcement (AOMedia)",
+      "homepage": "http://aomedia.org/blog%20posts/SVT-AV1-V3_0-is-Now-Available",
+      "description": "Announcement of SVT-AV1 3.0: 15-25% speedups in presets M3-M10 fast-decode mode, 10-25% Arm SVE2 high-bit-depth gains, lossless and AVIF modes, and PSY features merged into tune 0.",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "SVT-AV1",
+        "AV1",
+        "AVIF",
+        "Arm SVE2",
+        "fast-decode"
+      ]
+    },
+    {
+      "title": "GPAC MP4Box — Fragmentation, Segmentation, Splitting and Interleaving guide",
+      "homepage": "https://github.com/gpac/gpac/wiki/Fragmentation,-segmentation,-splitting-and-interleaving",
+      "description": "Official GPAC wiki reference for MP4Box's DASH/CMAF segmenter: -dash, -frag, -split and -inter options, DASH profile conformance, and live/low-latency segmentation modes.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "MP4Box",
+        "DASH",
+        "CMAF",
+        "fragmentation",
+        "interleaving"
+      ]
+    },
+    {
+      "title": "rav1d-safe — rav1d fork replacing hand-written asm with safe Rust SIMD",
+      "homepage": "https://github.com/imazen/rav1d-safe",
+      "description": "Fork of the rav1d AV1 decoder that swaps ~160k lines of hand-written x86/ARM assembly for safe Rust SIMD intrinsics while targeting within 2x of the asm path.",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "rav1d",
+        "Rust",
+        "AV1",
+        "safe SIMD",
+        "AV1 decoder"
+      ]
+    },
+    {
+      "title": "Optimizing rav1d, the Rust AV1 decoder (Prossimo)",
+      "homepage": "https://www.memorysafety.org/blog/rav1d-performance-optimization",
+      "description": "Engineering writeup from ISRG's Prossimo on closing the performance gap between rav1d and dav1d, detailing the specific Rust codegen and memory-layout changes that mattered.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "rav1d",
+        "dav1d",
+        "AV1 decoder",
+        "Rust",
+        "performance optimization"
+      ]
+    },
+    {
+      "title": "Unified Origin Live — just-in-time live packaging documentation",
+      "homepage": "https://docs.unified-streaming.com/documentation/live/index.html",
+      "description": "Official docs for running Unified Origin as a live JIT-packaging origin: DASH-IF Live Media Ingest Interface 1 (encoder HTTP POST), archive_length and dvr_window_length configuration for DVR windows.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools--origin-servers"
+      ],
+      "tags": [
+        "Unified Origin",
+        "DASH-IF Live Media Ingest",
+        "just-in-time packaging",
+        "DVR window",
+        "CMAF"
+      ]
+    },
+    {
+      "title": "SVT-AV1 Deep Dive — preset/CRF benchmark methodology",
+      "homepage": "https://codecs.wiki/blog/svt-av1-third-deep-dive",
+      "description": "Large-scale SVT-AV1 benchmark (thousands of encodes) across presets and CRF using SSIMULACRA2 and XPSNR with documented harmonic-mean methodology.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "SVT-AV1",
+        "AV1",
+        "SSIMULACRA2",
+        "XPSNR",
+        "benchmarking"
+      ]
+    },
+    {
+      "title": "Making the rav1d Video Decoder 1% Faster",
+      "homepage": "https://ohadravid.github.io/posts/2025-05-rav1d-faster",
+      "description": "Detailed performance teardown of the Rust rav1d AV1 decoder versus C dav1d, walking through profiling and codegen-level fixes.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "rav1d",
+        "dav1d",
+        "AV1 decoder",
+        "Rust",
+        "profiling"
+      ]
+    },
+    {
+      "title": "Qencode Transcoding API reference",
+      "homepage": "https://docs.qencode.com/api-reference/transcoding",
+      "description": "REST API documentation for Qencode cloud transcoding covering HLS/DASH/MP4 outputs, H.264/H.265/VP9, DRM, thumbnails, subtitles and custom storage targets.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "REST API",
+        "HLS",
+        "DASH",
+        "H.265",
+        "DRM"
+      ]
+    },
+    {
+      "title": "Coconut encoding API documentation",
+      "homepage": "https://docs.coconut.co",
+      "description": "Job-JSON based cloud encoding API with webhook notifications, S3 storage config and a parallel chunked-transcode \"Ultrafast\" mode.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "REST API",
+        "HLS",
+        "DASH",
+        "S3 storage",
+        "webhooks"
+      ]
+    },
+    {
+      "title": "serverless-transcoding-solution — chunked parallel transcode",
+      "homepage": "https://github.com/guming3d/serverless-transcoding-solution",
+      "description": "Step Functions fan-out to parallel Lambda workers performing chunked transcoding, the OSS equivalent of split-encode-merge serverless pipelines.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "AWS Lambda",
+        "Step Functions",
+        "chunked transcoding",
+        "parallel encoding",
+        "S3"
+      ]
+    },
+    {
+      "title": "Media CDN Origins Overview (Google Cloud)",
+      "homepage": "https://docs.cloud.google.com/media-cdn/docs/origins",
+      "description": "Official Media CDN docs on origin configuration: request collapsing semantics, cache-layer shielding, failover origins, and session-leader origin fetch behavior for streaming workloads.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools--origin-servers"
+      ],
+      "tags": [
+        "Media CDN",
+        "request collapsing",
+        "failover origins",
+        "HTTP/2",
+        "Google Cloud"
+      ]
+    },
+    {
+      "title": "CDN Origin Offload: Engineering Techniques to Minimize Origin Fetches",
+      "homepage": "https://www.cachefly.com/news/cdn-origin-offload-engineering-techniques-to-minimize-expensive-origin-fetches",
+      "description": "Practical origin-offload tuning for streaming: stable segment URLs, cache-key hygiene, and how per-viewer query parameters destroy cache hit ratio.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools--origin-servers"
+      ],
+      "tags": [
+        "origin offload",
+        "cache key",
+        "cache hit ratio",
+        "query parameters",
+        "segment URLs"
+      ]
+    },
+    {
+      "title": "Unified Streaming: Origin Caching Recommendations by Use Case",
+      "homepage": "https://docs.unified-streaming.com/best-practice/caching/recommendations/use-cases.html",
+      "description": "Packager-side caching guidance per workflow: ETag/If-None-Match handling, Usp-Cache-Control max-age-ms, and distinct live vs VOD TTL strategies.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools--origin-servers"
+      ],
+      "tags": [
+        "ETag",
+        "If-None-Match",
+        "Usp-Cache-Control",
+        "request collapsing",
+        "origin shield"
+      ]
+    },
+    {
+      "title": "MSU Video Codec Comparison Reports (compression.ru)",
+      "homepage": "https://www.compression.ru/video/codec_comparison/index_en.html",
+      "description": "Index of MSU's long-running annual video codec comparison studies, including recent software and hardware encoder rounds with published methodology.",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "video codec comparison",
+        "software encoders",
+        "hardware encoders",
+        "MSU",
+        "methodology"
+      ]
+    },
+    {
+      "title": "Comparing Video Encoders — Methodology Guide",
+      "homepage": "https://giannirosato.com/blog/post/comparing-encoders",
+      "description": "Practitioner guide to fair encoder comparison using SSIMULACRA2 and XPSNR: CRF sweeps, score aggregation, and common benchmarking pitfalls.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "XPSNR",
+        "SSIMULACRA2",
+        "encoder comparison",
+        "CRF sweep",
+        "FFmpeg"
+      ]
+    },
+    {
+      "title": "HM — HEVC Test Model Reference Software (JVET GitLab)",
+      "homepage": "https://vcgit.hhi.fraunhofer.de/jvet/HM",
+      "description": "Canonical JVET repository for the HEVC reference encoder/decoder HM, including the software manual PDF documenting every configuration parameter.",
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "tags": [
+        "HEVC",
+        "HM reference software",
+        "JVET",
+        "reference encoder",
+        "software manual"
+      ]
+    },
+    {
+      "title": "HEVC Format Range Extensions (RExt) — Fraunhofer HHI",
+      "homepage": "https://www.hhi.fraunhofer.de/en/departments/vca/research-groups/video-coding-technologies/research-topics/past-research-topics/cross-component-prediction-in-hevc-range-extensions.html",
+      "description": "Authoritative explainer of the HEVC RExt profiles covering high bit depth and 4:2:2/4:4:4 chroma subsampling, with reference software pointers.",
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "tags": [
+        "HEVC Range Extensions",
+        "cross-component prediction",
+        "4:2:2",
+        "4:4:4",
+        "high bit depth"
+      ]
+    },
+    {
+      "title": "libvpx VP9 Spatial SVC Encoder Example",
+      "homepage": "https://github.com/webmproject/libvpx/blob/main/examples/vp9_spatial_svc_encoder.c",
+      "description": "Reference libvpx example implementing VP9 spatial and temporal scalability, showing -sl/-tl/-tlm flags, scale factors, and per-layer min/max q and bitrate configuration.",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "VP9",
+        "spatial SVC",
+        "temporal scalability",
+        "libvpx",
+        "rate control"
+      ]
+    },
+    {
+      "title": "VP9 Video Codec — Library of Congress Format Description",
+      "homepage": "https://www.loc.gov/preservation/digital/formats/fdd/fdd000579.shtml",
+      "description": "Vendor-neutral format description of VP9 with container support, profile and bit-depth matrices, and preservation considerations.",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "VP9",
+        "WebM",
+        "royalty-free codec",
+        "digital preservation",
+        "bit depth"
+      ]
+    },
+    {
+      "title": "Membrane.H265.Parser — HEVC Stream Structure Conversion Docs",
+      "homepage": "https://membrane-h265-plugin.hexdocs.pm/Membrane.H265.Parser.html",
+      "description": "Elixir Membrane Framework H.265 parser documentation covering Annex B versus hvc1/hev1 stream structures and conversion between them.",
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "tags": [
+        "H.265",
+        "HEVC",
+        "Membrane Framework",
+        "Annex B",
+        "NAL units"
+      ]
+    },
+    {
+      "title": "Unified Streaming Validator: Content Preparation Recommendations",
+      "homepage": "https://validator.unified-streaming.com/docs/available_suites/content-preparation-recommendations.html",
+      "description": "Validation-suite documentation of content preparation rules, including codec tag choices and parameter-set placement for compliant CMAF/fMP4 delivery.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "CMAF",
+        "fMP4",
+        "DASH-IF",
+        "codec tags",
+        "parameter sets"
+      ]
+    },
+    {
+      "title": "DigiDNA ISOBMFF — C++ ISO/IEC 14496-12 Library",
+      "homepage": "https://github.com/DigiDNA/ISOBMFF",
+      "description": "C++ library for parsing ISOBMFF-family files (MP4, MOV, HEIF) with an included ISOBMFF-Dump command-line inspector.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "C++",
+        "ISO/IEC 14496-12",
+        "HEIF",
+        "QuickTime",
+        "MP4 parsing"
+      ]
+    },
+    {
+      "title": "Huawei Cloud Serverless Video Transcoding",
+      "homepage": "https://github.com/huaweicloud-samples/cloud-operations-solution-serverless-video-transcoding",
+      "description": "FFmpeg-based serverless transcoding solution on Huawei Cloud FunctionGraph, triggered by OBS object storage events.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "FFmpeg",
+        "FunctionGraph",
+        "OBS",
+        "serverless transcoding",
+        "IAM"
+      ]
+    },
+    {
+      "title": "MediaOnion",
+      "homepage": "https://github.com/jeoliva/mediaonion",
+      "description": "Experimental Node.js origin server for media streaming.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools--origin-servers"
+      ],
+      "tags": [
+        "HLS packaging",
+        "Node.js",
+        "fMP4",
+        "AES-128 encryption",
+        "Prometheus metrics"
+      ]
+    },
+    {
+      "title": "gosty",
+      "homepage": "https://github.com/luqmansen/gosty",
+      "description": "Scalable video transcoding service on Kubernetes with RabbitMQ queue, Grafana monitoring, chaos-mesh tested.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "Kubernetes",
+        "RabbitMQ",
+        "transcoding",
+        "Chaos Mesh",
+        "Grafana"
+      ]
+    },
+    {
+      "title": "serverless-distributed-live-platform",
+      "homepage": "https://github.com/jordicenzano/serverless-distributed-live-platform",
+      "description": "Serverless live/VOD platform with Lambda-based segmented transcoding, DynamoDB-tracked chunks, tested to 2160p60.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "SRT",
+        "AWS Lambda",
+        "ABR",
+        "serverless transcoding",
+        "DynamoDB"
+      ]
+    },
+    {
+      "title": "vp9-parser (Rust)",
+      "homepage": "https://github.com/hasenbanck/vp9-parser",
+      "description": "Rust VP9 bitstream-only parser (no decode), built for Vulkan Video/VA-API/NVDEC pipelines.",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "VP9",
+        "Rust",
+        "bitstream parsing",
+        "IVF",
+        "Vulkan Video"
+      ]
+    },
+    {
+      "title": "vp9-encode",
+      "homepage": "https://github.com/N0r1uno/vp9-encode",
+      "description": "CLI/interactive FFmpeg VP9 encoding wrapper with Google-recommended settings, auto-crop black borders, opus channel-bug fix.",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "VP9",
+        "FFmpeg",
+        "libopus",
+        "two-pass encoding",
+        "auto-crop"
+      ]
+    },
+    {
+      "title": "vpx-rs",
+      "homepage": "https://github.com/quadrifoglio/vpx-rs",
+      "description": "Rust FFI wrapper around libvpx (VP8/VP9).",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "libvpx",
+        "VP8",
+        "VP9",
+        "Rust",
+        "FFI"
+      ]
+    },
+    {
+      "title": "H-FCN",
+      "homepage": "https://github.com/Somdyuti2/H-FCN",
+      "description": "VP9 intra-encoding fast partition-decision using hierarchical fully-convolutional network, academic research code.",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "VP9",
+        "intra encoding",
+        "TensorFlow",
+        "libvpx",
+        "partition decision"
+      ]
+    },
+    {
+      "title": "vpx-encode",
+      "homepage": "https://github.com/astraw/vpx-encode",
+      "description": "Rust interface to the libvpx VP8/VP9 encoder.",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "libvpx",
+        "VP8",
+        "VP9",
+        "Rust",
+        "encoder"
+      ]
+    },
+    {
+      "title": "AV1-benchmarks",
+      "homepage": "https://github.com/master-of-zen/AV1-benchmarks",
+      "description": "Benchmark repo comparing VP9, AV1, and x265 encoders using Av1an chunked encoding framework.",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "AV1",
+        "VP9",
+        "x265",
+        "Av1an",
+        "aomenc"
+      ]
+    },
+    {
+      "title": "HomerHEVC",
+      "homepage": "https://github.com/jcasal-homer/HomerHEVC",
+      "description": "Real-time open-source HEVC encoder, LGPL licensed.",
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "tags": [
+        "HEVC",
+        "H.265",
+        "SSE42",
+        "LGPL",
+        "real-time encoding"
+      ]
+    },
+    {
+      "title": "Bento (serverless video transcoding)",
+      "homepage": "https://bento-video.github.io",
+      "description": "Serverless parallel-chunked Lambda video transcoding pipeline achieving hours-to-minutes speedup using S3, DynamoDB, and Serverless Framework.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "AWS Lambda",
+        "Serverless Framework",
+        "S3",
+        "DynamoDB",
+        "parallel chunked transcoding"
+      ]
+    },
+    {
+      "title": "serverless-video (AWS Samples)",
+      "homepage": "https://github.com/aws-samples/serverless-video",
+      "description": "Official AWS sample for live-stream encode/transcode/deliver pipeline using IVS, Lambda, and Step Functions.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "AWS Lambda",
+        "Amazon IVS",
+        "AWS Cognito",
+        "AWS Step Functions",
+        "live streaming"
+      ]
+    },
+    {
+      "title": "clustercode",
+      "homepage": "https://github.com/ccremer/clustercode",
+      "description": "Kubernetes-native distributed video encoding cluster using RWX PVC-based storage.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "Kubernetes",
+        "FFmpeg",
+        "RWX PVC",
+        "distributed encoding",
+        "Cron"
+      ]
+    },
+    {
+      "title": "qencoder",
+      "homepage": "https://github.com/natis1/qencoder",
+      "description": "Per-scene VMAF-targeted encoder wrapper supporting VP9, VP8, and AV1.",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "AV1",
+        "VP9",
+        "VP8",
+        "scene-based splitting",
+        "Av1an"
+      ]
+    },
+    {
+      "title": "OxideAV VP9",
+      "homepage": "https://github.com/OxideAV/oxideav-vp9",
+      "description": "Pure-Rust VP9 decoder implementation including header parsing, bool decoder, and partial intra prediction, under active development.",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "VP9",
+        "Rust",
+        "Bool decoder",
+        "Intra prediction",
+        "WebM"
+      ]
+    },
+    {
+      "title": "libvpx Go",
+      "homepage": "https://github.com/xlab/libvpx-go",
+      "description": "Auto-generated Go bindings for libvpx, enabling VP8/VP9 encode/decode from Go.",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "libvpx",
+        "VP8",
+        "VP9",
+        "Go bindings",
+        "WebM"
+      ]
+    },
+    {
+      "title": "libvpx RS",
+      "homepage": "https://github.com/shiguredo/libvpx-rs",
+      "description": "Rust bindings for libvpx supporting VP8/VP9 encode/decode with prebuilt binaries.",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "libvpx",
+        "Rust",
+        "VP8",
+        "VP9",
+        "Prebuilt binaries"
+      ]
+    },
+    {
+      "title": "imazen/heic (pure-Rust HEVC/HEIC)",
+      "homepage": "https://github.com/imazen/heic",
+      "description": "Pure-Rust HEVC/HEIC decoding backend, no unsafe, no_std+alloc, passing 49/49 ITU-T conformance vectors.",
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "tags": [
+        "HEVC",
+        "HEIC",
+        "AV1",
+        "Rust",
+        "VA-API"
+      ]
+    },
+    {
+      "title": "HEVC Reader",
+      "homepage": "https://github.com/bjornwein/hevc-reader",
+      "description": "Rust HEVC/H.265 bitstream syntax reader/parser, forked from h264-reader.",
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "tags": [
+        "HEVC",
+        "H.265",
+        "Rust",
+        "Bitstream Parsing"
+      ]
+    },
+    {
+      "title": "h265nal",
+      "homepage": "https://github.com/chemag/h265nal",
+      "description": "Clean H.265 NAL unit parser library and tool with unit tests, designed for embedding in other projects.",
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "tags": [
+        "H.265",
+        "NAL Units",
+        "Unit Tests",
+        "CMake",
+        "Parser"
+      ]
+    },
+    {
+      "title": "Hardware Video Encoder",
+      "homepage": "https://github.com/bmegli/hardware-video-encoder",
+      "description": "Hardware encode wrapper (VAAPI/NVENC) for H.264/HEVC via FFmpeg libraries, supporting VBR/CQP on Linux.",
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "tags": [
+        "VAAPI",
+        "NVENC",
+        "HEVC",
+        "FFmpeg"
+      ]
+    },
+    {
+      "title": "AV1 Grain",
+      "homepage": "https://github.com/rust-av/av1-grain",
+      "description": "Rust library for parsing and generating AV1 film grain synthesis data, extracted from the rav1e encoder.",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "Rust",
+        "Film grain synthesis",
+        "Photon noise",
+        "rav1e",
+        "SVT-AV1"
+      ]
+    },
+    {
+      "title": "Not Enough AV1 Encodes Qt",
+      "homepage": "https://github.com/Alkl58/NotEnoughAV1Encodes-Qt",
+      "description": "Linux Qt GUI wrapping aomenc/rav1e/SVT-AV1 encoders with chunked parallel encoding support.",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "aomenc",
+        "rav1e",
+        "SVT-AV1",
+        "Chunked encoding",
+        "Scene-based splitting"
+      ]
+    },
+    {
+      "title": "rAV1ator",
+      "homepage": "https://github.com/gianni-rosato/rAV1ator",
+      "description": "GUI application for rav1e video encoding paired with Opus audio encoding.",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "rav1e",
+        "Opus",
+        "AV1 encoding",
+        "GUI",
+        "Discontinued"
+      ]
+    },
+    {
+      "title": "AV1 Codec Comparison",
+      "homepage": "https://github.com/googleinterns/av1-codec-comparison",
+      "description": "Google internship research project comparing SVT-AV1 and rav1e coding tools against libaom for quality and speed.",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "AV1",
+        "SVT-AV1",
+        "rav1e",
+        "libaom"
+      ]
+    },
+    {
+      "title": "Unified Streaming Origin",
+      "homepage": "https://github.com/unifiedstreaming/origin",
+      "description": "Just-in-time packaging origin server producing DASH/HLS/HDS/MSS with content protection and timeshift/catchup support.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools--origin-servers"
+      ],
+      "tags": [
+        "DASH",
+        "HLS",
+        "just-in-time packaging",
+        "content protection",
+        "Docker"
+      ]
+    },
+    {
+      "title": "Performance Comparison of AV1, JEM, VP9, and HEVC Encoders",
+      "homepage": "https://iphome.hhi.de/marpe/download/spie-2017.pdf",
+      "description": "Fraunhofer HHI SPIE 2017 paper comparing codec internals, BD-BR, and complexity across AV1, JEM, VP9, and HEVC.",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "AV1",
+        "HEVC",
+        "VP9",
+        "JEM",
+        "BD-BR"
+      ]
+    },
+    {
+      "title": "CompressAI-Vision: Video Compression for Machines Benchmark",
+      "homepage": "https://arxiv.org/abs/2509.20777",
+      "description": "Paper + framework for designing, testing and comparing \"video coding for machines\" pipelines, mixing neural CompressAI models against VVC/H.266 for machine-vision tasks.",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "CompressAI",
+        "VVC",
+        "H.266",
+        "video coding for machines",
+        "neural compression"
+      ]
+    },
+    {
+      "title": "Comparing VVC, HEVC and AV1 using Objective and Subjective Assessments",
+      "homepage": "https://arxiv.org/abs/2003.10282",
+      "description": "Bristol Vision Institute study comparing VVC, HEVC, AV1 with both objective metrics (PSNR/VMAF) and subjective assessment data.",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "VVC",
+        "HEVC",
+        "AV1",
+        "BVI-CC",
+        "subjective assessment"
+      ]
+    },
+    {
+      "title": "Compression efficiency analysis of AV1, VVC, and HEVC for random access applications",
+      "homepage": "https://www.cambridge.org/core/journals/apsipa-transactions-on-signal-and-information-processing/article/compression-efficiency-analysis-of-av1-vvc-and-hevc-for-random-access-applications/D2345DDC3750055AB0AA3D24FCF743BE",
+      "description": "APSIPA Transactions paper quantifying bitrate savings and encode/decode runtime ratios of AV1 vs VTM vs HM for random-access use cases.",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "AV1",
+        "VVC",
+        "HEVC",
+        "Random access",
+        "Compression efficiency"
+      ]
+    },
+    {
+      "title": "Applying Objective Quality Metrics to Video-Codec Comparison",
+      "homepage": "https://ceur-ws.org/Vol-3027/paper19.pdf",
+      "description": "Study of 789 encoded streams and 320k subjective scores analyzing VMAF correlation per colorspace for codec comparison.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "VMAF",
+        "objective quality metrics",
+        "colorspace",
+        "subjective scores",
+        "codec comparison"
+      ]
+    },
+    {
+      "title": "Differentiable VMAF Re-implementation on PyTorch",
+      "homepage": "https://arxiv.org/pdf/2310.15578",
+      "description": "Differentiable PyTorch reimplementation of VMAF metric enabling gradient-based codec/RDO optimization, with companion code.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "VMAF",
+        "PyTorch",
+        "differentiable metrics",
+        "RDO",
+        "codec optimization"
+      ]
+    },
+    {
+      "title": "Comparative Evaluation of VVC, HEVC, H.264, AV1, and VP9 Encoders for Low-Delay Video Applications",
+      "homepage": "https://ieeexplore.ieee.org/document/9264275",
+      "description": "IEEE paper benchmarking five codec encoders (VVC, HEVC, H.264, AV1, VP9) specifically for low-delay video applications.",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "VVC",
+        "HEVC",
+        "AV1",
+        "VP9",
+        "low-delay encoding"
+      ]
+    },
+    {
+      "title": "Comparing H.265/HEVC and VP9: Impact of High Frame Rates on Perceptual Quality",
+      "homepage": "https://arxiv.org/pdf/2006.02671",
+      "description": "Academic comparison of HEVC and VP9 codecs under high frame-rate conditions, including FFmpeg/libvpx tuning parameters used.",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "HEVC",
+        "VP9",
+        "libvpx",
+        "ffmpeg",
+        "high frame rate"
+      ]
+    },
+    {
+      "title": "Unified Streaming Live Origin",
+      "homepage": "https://github.com/unifiedstreaming/live",
+      "description": "Just-in-time packaging live origin server companion to Unified Streaming's VOD origin, serving DASH/HLS/HDS/MSS.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools--origin-servers"
+      ],
+      "tags": [
+        "DASH",
+        "HLS",
+        "live origin",
+        "just-in-time packaging",
+        "Docker"
+      ]
+    },
+    {
+      "title": "A Comprehensive Review of Software and Hardware Energy Efficiency of Video Decoders",
+      "homepage": "https://arxiv.org/html/2402.09001v1",
+      "description": "Cross-codec (AV1/HEVC/VVC/AVM/VP9) energy efficiency and compression review across software and hardware decoders.",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "AV1",
+        "VVC",
+        "HEVC",
+        "VP9",
+        "decoder energy efficiency"
+      ]
+    },
+    {
+      "title": "Are We Compressed Yet",
+      "homepage": "https://arewecompressedyet.com",
+      "description": "Distributed encode/decode + BD-rate + VMAF benchmarking harness originally for Daala, adopted by AOM community for comparative testing of AV1 encoders (libaom, SVT-AV1, rav1e).",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "BD-rate",
+        "VMAF",
+        "libaom",
+        "SVT-AV1",
+        "rav1e"
+      ]
+    },
+    {
+      "title": "Bitstream Based Models",
+      "homepage": "https://github.com/Telecommunication-Telemedia-Assessment/bitstream_based_models",
+      "description": "ITU-T P.1203/P.1204 bitstream parser for H.264/H.265/VP9 extracting QP, motion vectors, and transform coefficient stats for quality modeling.",
+      "category": [
+        "encoding-codecs--codecs--vp9"
+      ],
+      "tags": [
+        "bitstream analysis",
+        "H.264",
+        "H.265",
+        "VP9",
+        "quality metrics"
+      ]
+    },
+    {
+      "title": "MLVC: Multi-platform Learned Video Codec for Real-World Deployment",
+      "homepage": "https://arxiv.org/abs/2606.28027",
+      "description": "Academic paper on a neural video codec targeting competitive compression, real-time speed, and cross-platform (Apple/Intel/Qualcomm NPU) inference.",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "learned video codec",
+        "neural codec",
+        "AI video compression",
+        "cross-platform",
+        "NPU inference"
+      ]
+    },
+    {
+      "title": "MSU Video Codecs Comparison 2025",
+      "homepage": "https://www.compression.ru/video/codec_comparison/2025",
+      "description": "MSU Graphics & Media Lab's 2025 independent codec comparison covering AV1, VVC, HEVC and other encoders with objective and subjective results.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "AV1",
+        "VVC",
+        "HEVC",
+        "codec comparison"
+      ]
+    },
+    {
+      "title": "Opus Codec",
+      "homepage": "https://opus-codec.org",
+      "description": "Official site for the IETF Opus audio codec used in WebRTC and streaming, with the specification, encoder guidance, and reference implementation links.",
+      "category": [
+        "encoding-codecs--codecs"
+      ],
+      "tags": [
+        "Opus",
+        "IETF",
+        "WebRTC",
+        "Audio Codec",
+        "Reference Implementation"
+      ]
+    },
+    {
+      "title": "Unified Origin VOD documentation",
+      "homepage": "https://docs.unified-streaming.com/documentation/vod/index.html",
+      "description": "Official documentation for Unified Origin on-the-fly VOD packaging from a single source into HLS, DASH, and Smooth Streaming.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools--origin-servers"
+      ],
+      "tags": [
+        "Unified Origin",
+        "HLS",
+        "MPEG-DASH",
+        "CMAF",
+        "Just-in-time packaging"
+      ]
+    },
+    {
+      "title": "AV1 Tool Description v11 - Alliance for Open Media",
+      "homepage": "https://aomedia.org/docs/AV1_ToolDescription_v11-clean.pdf",
+      "description": "Official AOM technical documentation describing the AV1 encoder/decoder architecture, rate-distortion optimization, and bitstream encoding tools.",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "AV1",
+        "AOM",
+        "Rate-distortion optimization",
+        "Encoder architecture",
+        "Bitstream"
+      ]
+    },
+    {
+      "title": "Arm Learning Path: AV1 codec on Arm Linux - Build and Run libaom",
+      "homepage": "https://learn.arm.com/learning-paths/servers-and-cloud-computing/codec1/libaom",
+      "description": "Hands-on technical guide for building and executing the libaom AV1 reference implementation on ARM Linux platforms, with practical examples.",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "libaom",
+        "AV1",
+        "Arm Neoverse",
+        "NEON",
+        "SVE2"
+      ]
+    },
+    {
+      "title": "USTC-TD: A Test Dataset and Benchmark for Image and Video Coding in 2020s",
+      "homepage": "https://arxiv.org/pdf/2409.08481",
+      "description": "2024 peer-reviewed benchmark dataset and evaluation framework for modern video codecs including H.264, H.265, H.266, and AV1 with standardized test conditions.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "H.264",
+        "H.265",
+        "H.266",
+        "AV1",
+        "Codec benchmarking"
+      ]
+    },
+    {
+      "title": "The Practice of Averaging Rate-Distortion Curves over Testsets to Compare Learned Video Codecs Can Cause Misleading Conclusions",
+      "homepage": "https://arxiv.org/pdf/2409.08772",
+      "description": "2024 peer-reviewed paper analyzing codec benchmarking methodology, specifically BD-rate averaging and evaluation best practices for comparing codecs.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "BD-rate",
+        "Rate-distortion curves",
+        "Learned video codecs",
+        "Codec benchmarking",
+        "Test sets"
+      ]
+    },
+    {
+      "title": "Survey on Visual Signal Coding and Processing with Generative Models: Technologies, Standards and Optimization",
+      "homepage": "https://arxiv.org/pdf/2405.14221",
+      "description": "2024 comprehensive survey covering video codec standards (H.264, H.265, AV1, VVC, AV2) and generative model approaches for video compression with technical standards overview.",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "H.264",
+        "AV1",
+        "VVC",
+        "generative models",
+        "video compression"
+      ]
+    },
+    {
+      "title": "X265-pVMAF: A Real-Time Perceptual Video Quality Metric for HEVC Video Encoding",
+      "homepage": "https://ieeexplore.ieee.org/abstract/document/11084726",
+      "description": "2024 IEEE paper on real-time VMAF-based quality prediction for HEVC/H.265 encoding, addressing codec optimization and quality metric methodology.",
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "tags": [
+        "x265",
+        "HEVC",
+        "VMAF",
+        "perceptual quality",
+        "real-time encoding"
+      ]
+    },
+    {
+      "title": "SR+Codec: a Benchmark of Super-Resolution for Video Compression Bitrate Reduction",
+      "homepage": "https://arxiv.org/pdf/2305.04844",
+      "description": "2023 peer-reviewed benchmark paper analyzing bitrate savings (up to 65%) through super-resolution preprocessing with standard video codecs.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "super-resolution",
+        "bitrate reduction",
+        "video compression",
+        "preprocessing",
+        "benchmark"
+      ]
+    },
+    {
+      "title": "VTM (VVC Test Model)",
+      "homepage": "https://github.com/ChristianFeldmann/VTM",
+      "description": "Reference implementation of the VVC/H.266 video coding standard, useful for studying VVC encoder/decoder behavior and checking bitstream interoperability against the specification.",
+      "category": [
+        "encoding-codecs--codecs"
+      ],
+      "tags": [
+        "VVC",
+        "H.266",
+        "VTM",
+        "conformance testing",
+        "interoperability"
+      ]
+    },
+    {
+      "title": "oxideav-mp4 — Pure-Rust ISO BMFF container library",
+      "homepage": "https://crates.io/crates/oxideav-mp4",
+      "description": "MP4 muxer and demuxer without C dependencies, including fragmented MP4 demuxing for DASH, HLS, Smooth Streaming and CMAF workflows.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools"
+      ],
+      "tags": [
+        "Rust",
+        "ISO BMFF",
+        "MP4 muxer",
+        "fragmented-mp4",
+        "DASH"
+      ]
+    },
+    {
+      "title": "segmentor — On-demand HLS/DASH origin",
+      "homepage": "https://github.com/includeamin/vodnik",
+      "description": "Rust HTTP origin that repackages encoded MP4 tracks into fragmented-MP4 HLS and DASH segments on demand, without transcoding or pre-generating all output.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools--origin-servers"
+      ],
+      "tags": [
+        "HLS",
+        "DASH",
+        "fMP4",
+        "origin server",
+        "on-demand"
+      ]
+    },
+    {
+      "title": "cmafly",
+      "homepage": "https://github.com/benchong913/cmafly",
+      "description": "On-demand HLS/CMAF origin that serves VOD from MP4 archives by assembling segments per request instead of pre-writing them to disk.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools--origin-servers"
+      ],
+      "tags": [
+        "HLS",
+        "CMAF",
+        "VOD",
+        "origin server",
+        "on-demand streaming"
+      ]
+    },
+    {
+      "title": "dyndo",
+      "homepage": "https://github.com/matvp91/dyndo",
+      "description": "Turns existing CMAF files into an adaptive-streaming service without repackaging or duplicating media bytes.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools--origin-servers"
+      ],
+      "tags": [
+        "CMAF",
+        "adaptive streaming",
+        "origin server",
+        "VOD",
+        "streaming service"
+      ]
+    },
+    {
+      "title": "encAlot",
+      "homepage": "https://github.com/DavidLangmeier/encAlot",
+      "description": "Python automation for research encodes with HEVC HM, VVC VTM, and VVenC that extracts encoder stats and libVMAF scores.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "Python",
+        "Benchmarking",
+        "HEVC",
+        "VVC",
+        "VMAF Metrics"
+      ]
+    },
+    {
+      "title": "viser",
+      "homepage": "https://github.com/vbasky/viser",
+      "description": "Multi-codec convex-hull pipeline that builds per-content bitrate ladders from CRF sweeps, with shot detection, complexity analysis, and per-title, per-shot, and per-segment strategies.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "multi-codec",
+        "bitrate optimization",
+        "CRF sweep",
+        "scene detection",
+        "VMAF"
+      ]
+    },
+    {
+      "title": "JPEG XS Python",
+      "homepage": "https://github.com/bencoster/jpegxs-python",
+      "description": "Python bindings via ctypes to SVT-JPEG-XS for mezzanine JPEG XS encode and decode.",
+      "category": [
+        "encoding-codecs--codecs"
+      ],
+      "tags": [
+        "JPEG XS",
+        "Python",
+        "codec",
+        "mezzanine",
+        "SVT"
+      ]
+    },
+    {
+      "title": "Euron Video System",
+      "homepage": "https://github.com/euron-sde-team/euron-video-system",
+      "description": "Self-hosted FFmpeg transcoding and encrypted HLS delivery platform with ABR ladder configuration, API control plane, and Terraform deployment for AWS Spot or local execution.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "FFmpeg",
+        "HLS",
+        "transcoding",
+        "ABR",
+        "encryption"
+      ]
+    },
+    {
+      "title": "aomanalyzer",
+      "homepage": "https://github.com/smarter/aomanalyzer",
+      "description": "AV1 bitstream analyzer for examining encoded streams, useful for codec engineers inspecting bitstream structure and encoder output.",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "AV1",
+        "bitstream analysis",
+        "codec debugging",
+        "inspection tool",
+        "encoder analysis"
+      ]
+    },
+    {
+      "title": "GCS Helper",
+      "homepage": "https://github.com/nytimes/gcs-helper",
+      "description": "Proxy from The New York Times that maps HTTP requests onto Google Cloud Storage so a VOD origin can pull source or packaged media from object storage.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools--origin-servers"
+      ],
+      "tags": [
+        "cloud storage",
+        "GCS proxy",
+        "VOD origin",
+        "HTTP requests",
+        "content delivery"
+      ]
+    },
+    {
+      "title": "Docker Fast",
+      "homepage": "https://github.com/HiWay-Media/docker-fast",
+      "description": "FAST channel origin built on Eyevinn Channel Engine and VOD2Live that stitches VOD assets into a continuous live HLS channel.",
+      "category": [
+        "encoding-codecs--containerization-packaging-tools--origin-servers"
+      ],
+      "tags": [
+        "VOD2Live",
+        "HLS",
+        "linear channels",
+        "live streaming",
+        "Docker"
+      ]
+    },
+    {
+      "title": "Bjontegaard Metric",
+      "homepage": "https://github.com/Anserw/Bjontegaard_metric",
+      "description": "Python implementation of the Bjontegaard metric computing BD-PSNR and BD-rate between two rate-distortion curves.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "Bjontegaard-metric",
+        "BD-rate",
+        "BD-PSNR",
+        "rate-distortion",
+        "codec benchmarking"
+      ]
+    },
+    {
+      "title": "bdcalculator",
+      "homepage": "https://github.com/li-zhi/bdcalculator",
+      "description": "BD-rate calculator for comparing bitrate-quality performance of video codecs.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "BD-rate",
+        "Bjontegaard",
+        "codec comparison",
+        "bitrate",
+        "quality metrics"
+      ]
+    },
+    {
+      "title": "Netflix per-shot encoding lab",
+      "homepage": "https://github.com/tedahn/architecture-lab-netflix-per-shot-encoding",
+      "description": "Reference recreation of Netflix per-shot encoding: convex-hull rate-distortion optimization on VMAF to build a quality-defined HLS ladder.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "per-title encoding",
+        "VMAF",
+        "rate-distortion",
+        "HLS",
+        "quality optimization"
+      ]
+    },
+    {
+      "title": "PCC Eval Toolkit",
+      "homepage": "https://github.com/Tianhao1314/pcc-eval-toolkit",
+      "description": "Rate-distortion evaluation toolkit with gate-checked Bjontegaard BD-rate, matched-quality single-point comparison, and publication-style RD plots.",
+      "category": [
+        "encoding-codecs--benchmarking-performance-tools-for-codecs"
+      ],
+      "tags": [
+        "rate-distortion",
+        "BD-rate",
+        "Bjontegaard",
+        "codec evaluation",
+        "benchmarking"
+      ]
+    },
+    {
+      "title": "libgav1",
+      "homepage": "https://chromium.googlesource.com/codecs/libgav1",
+      "description": "An open-source AV1 decoder developed by the Alliance for Open Media, designed for speed and efficiency.",
+      "category": [
+        "encoding-codecs--codecs--av1"
+      ],
+      "tags": [
+        "AV1",
+        "video decoding",
+        "open-source",
+        "high performance",
+        "gav1"
+      ]
+    },
+    {
+      "title": "VideoCompress",
+      "homepage": "https://videocompress.io",
+      "description": "Reduces video file size by encoding an uploaded file toward a user-selected target in megabytes. It accepts MP4, MOV, WebM, MKV and AVI inputs, runs the encoding job on HTTPS cloud infrastructure, and returns a downloadable MP4 without a watermark. This is useful when a review copy or delivery file must fit a fixed upload limit. The site also exposes basic format conversion and trimming operations for common web video workflows.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "video compression",
+        "transcoding",
+        "mp4"
+      ]
+    },
+    {
+      "title": "CompressVid Discord video compressor",
+      "homepage": "https://compressvid.io/discord-video-compressor",
+      "description": "Browser-based transcoding tool for sizing a clip before you attach it somewhere. You set a target file size in MB, upload the source over HTTPS, and cloud-side processing re-encodes it (H.264 in an MP4 container), returning a smaller file without a watermark. Accepts MP4, MOV, WebM, MKV and AVI up to a per-job limit; the guest allowance works without an account. This page is the Discord-oriented entry point - a size precheck for attachment caps, not a promise about any platform's current limit. First-party project maintained by the CompressVid team.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "compression",
+        "transcoding",
+        "file-size",
+        "h.264",
+        "mp4"
+      ]
+    },
+    {
+      "title": "Video on Demand on AWS (AWS Solutions reference implementation)",
+      "homepage": "https://github.com/aws-solutions-library-samples/video-on-demand-on-aws",
+      "description": "AWS-maintained reference VOD workflow orchestrating ingest, transcoding and packaging with AWS Step Functions, Lambda, AWS Elemental MediaConvert and MediaPackage, deployed via CloudFormation.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "AWS",
+        "VOD",
+        "transcoding",
+        "MediaConvert",
+        "cloud encoding"
+      ]
+    },
+    {
+      "title": "av1-short-drama-kit (AV1 delivery kit with VCEG-M33 BD-rate benchmark harness)",
+      "homepage": "https://github.com/Ashish-ish/av1-short-drama-kit",
+      "description": "Open-source AV1 delivery kit for short-form drama video. It includes iOS, Android Media3 and Expo packages, reference FFmpeg CMAF HLS transcoding recipes, and a VCEG-M33 BD-rate benchmark harness for comparing codecs.",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "AV1",
+        "libsvtav1",
+        "CMAF HLS",
+        "BD-rate",
+        "FFmpeg"
+      ]
+    },
+    {
+      "title": "Rixl",
+      "homepage": "https://rixl.com",
+      "description": "Media platform with one API and a React SDK for uploading, transcoding and delivering video and images. It creates adaptive HLS and DASH renditions and includes analytics.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "video api",
+        "transcoding",
+        "hls"
+      ]
+    },
+    {
+      "title": "Hyperserve",
+      "homepage": "https://hyperserve.io",
+      "description": "Video hosting API for developers that accepts user uploads in many formats, transcodes them to MP4 and serves them worldwide through a CDN.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "video api",
+        "transcoding",
+        "cdn"
+      ]
+    },
+    {
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "description": "Commercial API for running FFmpeg commands in the cloud without managing servers. It also has a JSON timeline API, a TypeScript SDK, a command-line tool and webhooks.",
+      "homepage": "https://rendobar.com/ffmpeg",
+      "title": "Rendobar",
+      "tags": [
+        "ffmpeg",
+        "api",
+        "transcoding"
+      ]
+    },
+    {
+      "title": "Bitmovin API SDK Examples",
+      "homepage": "https://github.com/bitmovin/bitmovin-api-sdk-examples",
+      "description": "Vendor-maintained example code for driving Bitmovin's cloud encoding API through its official SDKs. You need an active Bitmovin API key to run the examples.",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "Bitmovin",
+        "Per-Title Encoding",
+        "Multi Codec Encoding",
+        "Bitrate Ladder",
+        "API SDK"
+      ]
+    },
+    {
+      "title": "Codec Bench",
+      "homepage": "https://github.com/Napolitain/codec-bench",
+      "description": "A benchmarking harness that compares hardware and software video encoders using the same lossless source samples, so encoder output can be compared like for like.",
+      "category": [
+        "encoding-codecs--comparative-analysis-of-codecs"
+      ],
+      "tags": [
+        "VMAF",
+        "PSNR",
+        "SSIM",
+        "FFmpeg",
+        "encoder benchmarking"
+      ]
+    },
+    {
+      "title": "hevc.js",
+      "homepage": "https://github.com/lid-labs/hevc.js",
+      "description": "Open-source HEVC decoder in WebAssembly with plugins for dash.js, hls.js and Shaka Player. It converts HEVC to H.264 in the browser for viewers whose browser cannot play HEVC.",
+      "category": [
+        "encoding-codecs--codecs--hevc"
+      ],
+      "tags": [
+        "hevc",
+        "webassembly",
+        "dash.js",
+        "hls.js"
       ]
     }
   ],
