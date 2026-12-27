@@ -38211,6 +38211,19 @@
         "WebAssembly",
         "AVIF"
       ]
+    },
+    {
+      "title": "rav2d",
+      "homepage": "https://github.com/stukenov/rav2d",
+      "description": "Open-source AV2 video decoder in Rust, ported from dav2d. Its output matches dav2d exactly on every supplied conformance clip, at both 8-bit and 10-bit.",
+      "category": [
+        "encoding-codecs--next-generation-codecs-av1-vvc"
+      ],
+      "tags": [
+        "av2",
+        "rust",
+        "decoder"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
