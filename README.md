@@ -577,7 +577,6 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 - [Moviepy (GitHub)](https://github.com/Zulko/moviepy) - A Python library for video editing and composition that uses FFmpeg backend to create, edit, and manipulate video files programmatically.
 - [MP4Box JS](https://github.com/gpac/mp4box.js) - JavaScript version of GPAC's MP4Box tool.
 - [Mp4Composer-android](https://github.com/MasayukiSuda/Mp4Composer-android) - An Android library to compose and edit MP4 videos using MediaCodec, supporting filters, scaling, trimming, transcoding, cropping, time scaling, and rotation.
-- [mp4ff](https://github.com/edgeware/mp4ff) - A Golang library and set of tools for parsing and writing MP4 (ISO BMFF) files, including support for fragmented MP4 and progressive MP4.
 - [MP4Joiner & MP4Splitter](https://www.mp4joiner.org/en) - Free open-source tools to losslessly join and split MP4 files without re-encoding. Useful for simple video file merging and cutting tasks.
 - [Olive Video Editor](https://olivevideoeditor.org) - A next-generation open source non-linear video editor under development aiming for professional features and performance (currently in alpha).
 - [OpenCV](https://opencv.org) - An open source computer vision and machine learning library with extensive support for image and video analysis. Often used for video processing tasks like object detection, tracking, and filtering.
@@ -831,7 +830,6 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 - [muxfin — Pure-Rust MP4 and CMAF muxer](https://docs.rs/muxfin/latest/muxfin) - Pure-Rust MP4 muxer with fragmented MP4 output and a dedicated CMAF module for media profiles and segment framing.
 - [OTT Packager](https://github.com/cannonbeach/ott-packager) - OTT/ABR streaming encoder (H264/HEVC) and packager for DASH and HLS.
 - [OxiMedia](https://github.com/cool-japan/oximedia) - Rust multimedia framework with media processing and container-format support, offering a potential cross-format packaging and muxing toolkit for media pipelines.
-- [Python FFmpeg Video Streaming (aminyazdanpanah)](https://github.com/aminyazdanpanah/python-ffmpeg-video-streaming) - Package media content for online streaming(DASH and HLS) using FFmpeg.
 - [sheathe — Pure-Rust HLS/DASH/CMAF packager](https://github.com/vbasky/sheathe) - Rust media packager producing HLS and DASH with CMAF/fMP4 output, encryption support, and just-in-time origin capabilities.
 - [TNN Packager](https://github.com/alexandresviana/tnn-packager) - Self-hosted just-in-time VOD packager that builds an ABR ladder from MP4 and serves HLS and DASH (CMAF).
 - [Transcode Web Video](https://github.com/monking/transcode-web-video) - Quickly transcode a source video to MP4, OGV, and WebM, with scale, bitrate, and screengrab options.
@@ -1509,7 +1507,6 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 - [AutoVideo](https://github.com/datamllab/autovideo) - A Python system designed for automated video action recognition. It features a modular infrastructure, an extensive list of primitives for pipeline construction, data-driven tuners for pipeline optimization, and an easy-to-use graphical user interface. This tool is valuable for developers working on video analysis and understanding tasks.
 - [BONES: Near-Optimal Neural-Enhanced Video Streaming](https://github.com/UMass-LIDS/bones) - BONES is a Neural-Enhanced Streaming (NES) control algorithm that jointly manages network and computational resources to maximize the quality of experience (QoE) for users. It formulates NES as a Lyapunov optimization problem and solves it online with near-optimal performance. BONES increases QoE by 5% to 20% over state-of-the-art algorithms with minimal overhead, making it a significant advancement in video streaming technology.
 - [ByteDance NEVC — Neural Video Coding](https://github.com/bytedance/NEVC) - ByteDance's open-source neural video coding implementation (EHVC, ACM MM 2025) with code.
-- [Convex Hull Prediction Methods: Design, Eval & Comparison](https://arxiv.org/html/2310.15163) - Survey and benchmark of convex-hull bitrate-ladder prediction methods for per-title encoding (ACM TOMM 2025).
 - [Digital Rights Management Project](https://github.com/davidgmorais/digital-rights-management) - A project involving cryptography for DRM, developed during a course on Security in Informatics and Organizations. It explores concepts associated with a secure media player, enabling clients to consume media content while enforcing strong restrictions through cryptographic primitives.
 - [EBU DMF Media eXchange Layer (MXL): Streamlining Multi-Vendor Live Video (Mile-High Video)](https://dl.acm.org/doi/10.1145/3789239.3793280) - Conference paper describing MXL's design goals and grain-exchange architecture for interoperable software-based live production.
 - [Exploring Widevine for Fun and Profit](https://arxiv.org/pdf/2204.09298) - Research paper reverse-engineering the Widevine protocol and key ladder on Android, introducing the WideXtractor analysis tool with a Netflix case study.
@@ -3005,7 +3002,6 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 - [AtroDAM](https://github.com/atrocore/atrodam) - Full open-source digital asset management system (GPLv3, PHP/Docker), API-centric with flexible entity/relation data model.
 - [BitMatch](https://bitmatchapp.github.io) - Open-source camera card backup app for Mac, iPhone and iPad. It copies a card to several drives at once, verifies each copy with SHA-256, and can create ASC MHL inventories and transfer reports.
 - [Building In-Video Search at Netflix](https://netflixtechblog.com/building-in-video-search-c2f93429d18b) - Netflix Tech Blog article about developing an internal system for searching within video content (e.g., finding scenes across the catalog). It covers the indexing of visual and audio data to enable search.
-- [codem-isoboxer — Browser ISOBMFF Box Parser](https://github.com/madebyhiro/codem-isoboxer) - Lightweight browser ISOBMFF (MP4) box parser for inspecting fragmented and progressive MP4 structure.
 - [DVBSnoop](https://dvbsnoop.sourceforge.net) - An analyzer and debugging tool for MPEG transport streams and DVB broadcasts. It allows inspection of packet structure, tables (PAT, PMT, etc.), and payload of digital video streams.
 - [EBU Tech 3293 — EBUCore Metadata Set v1.10](https://tech.ebu.ch/docs/tech/tech3293.pdf) - EBU's core media metadata specification with XML Schema and RDF/OWL ontology for broadcast asset description.
 - [EIDR Documentation Guide](https://web.archive.org/web/2024/https://www.eidr.org/documents/EIDR_Documentation_Guide.pdf) - Guide to the Entertainment Identifier Registry covering ID structure (10.5240/...), the minimum metadata set, and how records relate across versions and edits.
@@ -3838,31 +3834,26 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 - [Bitmovin Player](https://github.com/bitmovin/bitmovin-player-web-samples) - A comprehensive adaptive streaming player supporting HLS and MPEG-DASH, offering features like low latency, DRM integration, and customizable UI. It is designed for high-quality video playback across various devices and platforms.
 - [Comparison of Streaming Media Software](https://en.wikipedia.org/wiki/Comparison_of_streaming_media_software) - This resource provides a comprehensive comparison of various streaming media software, detailing the protocols they support, including HTTP, MPEG DASH, WebRTC, RTSP, and more. It's a valuable reference for developers seeking to understand the capabilities and protocol support of different streaming solutions.
 - [coturn](https://github.com/coturn/coturn) - An open source implementation of TURN and STUN servers, used to facilitate NAT traversal for peer-to-peer video (and audio) communication in WebRTC and other protocols.
-- [gortsplib](https://github.com/aler9/gortsplib) - A pure Go RTSP server and client library that supports handling RTSP streams without external dependencies, ideal for building streaming servers or proxies.
 - [GoSRT](https://github.com/eyevinn/gosrt) - A pure Go implementation of the SRT protocol with minimal dependencies. Designed with live video/audio streaming in mind, it supports features like handshake, message mode, timestamp-based packet delivery, and encryption, making it suitable for developers working with Go.
-- [Haivision SRT Protocol Technical Overview](https://www.haivision.com/resources/white-paper/srt-protocol-technical-overview/) - This comprehensive technical overview provides in-depth information about the SRT protocol, including its architecture, features, and implementation details. It serves as a valuable resource for developers looking to understand and implement SRT in their video streaming applications.
-- [libvsd](https://github.com/Parkour-Labs/libvsd) - libvsd is a command-line tool designed to download video streams served over HTTP from websites, including HLS (.m3u8) and DASH (.mpd) playlists. It supports capturing network requests, collecting media playlists, muxing streams into a single video container using ffmpeg, and decrypting AES-128 and CENC encrypted playlists. This tool is valuable for developers needing to handle various streaming protocols and encryption methods.
-- [Live555 Streaming Media](http://www.live555.com/liveMedia/) - Live555 is an open-source set of C++ libraries for multimedia streaming, supporting open standards such as RTP/RTCP, RTSP, and SIP. It is widely used for RTSP server and client implementations and provides a solid foundation for developing streaming applications that require support for these protocols.
-- [MediaMTX SRT](https://github.com/dm-dma/mediamtx_srt) - MediaMTX (formerly rtsp-simple-server) is a versatile media server and proxy that supports multiple protocols, including SRT, WebRTC, RTSP, RTMP, and LL-HLS. It allows for publishing, reading, proxying, recording, and playback of video and audio streams, making it a comprehensive solution for media routing.
-- [MPEG-DASH (Dynamic Adaptive Streaming over HTTP)](https://www.dashif.org/) - MPEG-DASH is an international standard for streaming multimedia content over the internet. It enables adaptive bitrate streaming, allowing for high-quality streaming experiences across various network conditions and devices. MPEG-DASH is codec-agnostic and supports a wide range of media formats.
-- [mpquic-video-streaming](https://github.com/heavycrystal/mpquic-video-streaming) - A client-server video streaming platform utilizing the MPQUIC protocol, developed in Go. It leverages libVLC and FFMPEG for media processing, offering insights into implementing video streaming over the MPQUIC transport protocol.
-- [multicat](https://www.videolan.org/projects/multicat.html) - A set of lightweight tools for multicast and transport stream manipulation (from the VLC project) – used for efficient UDP streaming, recording, and conversion of TS streams.
-- [OBS Studio - Streaming with SRT and RIST](https://github.com/obsproject/obs-studio/wiki/Streaming-With-SRT-or-RIST-Protocols) - OBS Studio, a popular open-source software for video recording and live streaming, offers support for both SRT and RIST protocols. This integration allows users to leverage these protocols for enhanced streaming performance, including improved resilience to network issues and lower latency. The project's wiki provides detailed instructions on setting up and using SRT and RIST within OBS Studio.
-- [OpenVidu](https://openvidu.io/) - An open source platform for building video conferencing or streaming solutions. OpenVidu provides easy-to-use APIs for WebRTC, enabling multi-party video calls and streaming with recording and broadcasting features.
-- [OvenPlayer](https://github.com/airensoft/ovenplayer) - A JavaScript-based player that supports Low-Latency HLS (LLHLS) and WebRTC playback. Designed for integration with OvenMediaEngine, it offers sub-second latency streaming, making it ideal for applications requiring real-time video delivery.
-- [PeerJS](https://peerjs.com/) - A simple peer-to-peer JavaScript library that abstracts WebRTC for direct video, audio, and data connectivity between browsers. Provides an easy way to build video chat and P2P apps.
-- [python-ffmpeg-video-streaming](https://github.com/quasarstream/python-ffmpeg-video-streaming) - This Python package leverages FFmpeg to package media content for online streaming, supporting both DASH and HLS formats. It offers functionalities to implement DRM for HLS packaging and provides options to handle files from and to cloud storage. This tool is valuable for developers looking to integrate FFmpeg-based streaming solutions into their Python applications.
+- [Live555 Streaming Media](http://www.live555.com/liveMedia) - Live555 is an open-source set of C++ libraries for multimedia streaming, supporting open standards such as RTP/RTCP, RTSP, and SIP. It is widely used for RTSP server and client implementations and provides a solid foundation for developing streaming applications that require support for these protocols. Note: the official site is served over plain HTTP - the host does not support HTTPS.
+- [MPEG-DASH (Dynamic Adaptive Streaming over HTTP)](https://www.dashif.org) - MPEG-DASH is an international standard for streaming multimedia content over the internet. It enables adaptive bitrate streaming, allowing for high-quality streaming experiences across various network conditions and devices. MPEG-DASH is codec-agnostic and supports a wide range of media formats.
+- [mpquic-video-streaming](https://github.com/heavycrystal/mpquic-video-streaming) - A client-server video streaming platform utilizing the MPQUIC protocol, developed in Go. It leverages libVLC and FFmpeg for media processing, offering insights into implementing video streaming over the MPQUIC transport protocol.
+- [multicat](https://www.videolan.org/projects/multicat.html) - A set of lightweight tools for multicast and transport stream manipulation (from the VLC project) - used for efficient UDP streaming, recording, and conversion of TS streams.
+- [OpenVidu](https://openvidu.io) - An open source platform for building video conferencing or streaming solutions. OpenVidu provides easy-to-use APIs for WebRTC, enabling multi-party video calls and streaming with recording and broadcasting features.
+- [PeerJS](https://peerjs.com) - A simple peer-to-peer JavaScript library that abstracts WebRTC for direct video, audio, and data connectivity between browsers. Provides an easy way to build video chat and P2P apps.
+- [Python FFmpeg - Video Streaming](https://github.com/quasarstream/python-ffmpeg-video-streaming) - This Python package leverages FFmpeg to package media content for online streaming, supporting both DASH and HLS formats. It offers functionalities to implement DRM for HLS packaging and provides options to handle files from and to cloud storage. This tool is valuable for developers looking to integrate FFmpeg-based streaming solutions into their Python applications.
 - [RTMP (Real-Time Messaging Protocol)](https://www.adobe.com/devnet/rtmp.html) - RTMP is a protocol developed by Adobe Systems for streaming audio, video, and data over the Internet. It is widely used for live streaming applications and is supported by many media servers and streaming platforms. RTMP provides low-latency streaming and is commonly used for ingesting live streams into media servers, which then distribute the content to viewers using other protocols like HLS or DASH.
 - [RTP (Real-time Transport Protocol)](https://tools.ietf.org/html/rfc3550) - RTP is a network protocol for delivering audio and video over IP networks. It is widely used in communication and entertainment systems that involve streaming media, such as telephony, video teleconference applications, and web-based push-to-talk features.
 - [RTP Benchmarks](https://github.com/ultravideo/rtp-benchmarks) - A benchmarking suite designed to compare the video streaming performance of various RTP libraries, including uvgRTP, Live555, and FFmpeg. It provides tools for measuring goodput, latency, and CPU usage, aiding developers in evaluating and optimizing RTP-based video streaming solutions.
-- [SRT Live Server](https://github.com/Edward-Wu/srt-live-server) - SRT Live Server (SLS) is a live streaming server that supports the SRT protocol, enabling low-latency and secure video streaming. It allows for efficient transmission of live video content over the internet, even in challenging network conditions.
+- [SRT Live Server](https://github.com/Edward-Wu/srt-live-server) - (SLS) is a live streaming server that supports the SRT protocol, enabling low-latency and secure video streaming. It allows for efficient transmission of live video content over the internet, even in challenging network conditions.
 - [SRT Protocol Documentation](https://doc.haivision.com/SRT/1.5.4/Haivision/) - Haivision provides comprehensive documentation for the SRT protocol, offering guidance on setting up and deploying SRT technology. This resource is invaluable for developers looking to implement SRT in their video streaming workflows.
 - [Streaming 101: Understanding the Differences Between Streaming Protocols](https://www.cardinalpeak.com/blog/understanding-and-choosing-the-right-streaming-protocol) - An article explaining the differences between various streaming protocols, including RTMP, RTSP, HLS, and DASH, and providing guidance on choosing the right protocol for specific applications.
 - [TCP vs. UDP for Video Streaming](https://www.geeksforgeeks.org/tcp-vs-udp-for-video-streaming/) - This article explores the differences between TCP and UDP protocols in the context of video streaming. It discusses their respective advantages, disadvantages, and scenarios where one may be preferred over the other, providing valuable insights for developers optimizing their streaming solutions.
-- [THEOplayer](https://www.theoplayer.com/) - A commercial HTML5 video player that supports both HLS and MPEG-DASH streaming protocols. THEOplayer offers a wide range of features including low latency streaming, DRM support, and extensive customization options, making it suitable for professional-grade streaming applications.
-- [TSDuck](https://tsduck.io/) - An open source toolkit for MPEG transport streams. TSDuck provides a rich set of command-line utilities and a C++ library for analyzing, editing, generating, and broadcasting MPEG TS streams.
-- [Unreal Media Server](https://www.umediaserver.net/umediaserver/) - Unreal Media Server is a streaming server that supports protocols such as RTMP, RTSP, and WebRTC. It is designed for live and on-demand streaming, offering low latency and support for various media formats.
-- [WebTorrent](https://webtorrent.io/) - A streaming torrent client for the web. WebTorrent uses WebRTC for peer-to-peer transport and allows in-browser video streaming from torrents without plugins.
+- [THEOplayer](https://optiview.dolby.com) - A commercial HTML5 video player that supports both HLS and MPEG-DASH streaming protocols. THEOplayer offers a wide range of features including low latency streaming, DRM support, and extensive customization options, making it suitable for professional-grade streaming applications.
+- [TSDuck](https://tsduck.io) - An open source toolkit for MPEG transport streams. TSDuck provides a rich set of command-line utilities and a C++ library for analyzing, editing, generating, and broadcasting MPEG TS streams.
+- [Unreal Media Server](https://www.umediaserver.net/umediaserver) - A streaming server that supports protocols such as RTMP, RTSP, and WebRTC. It is designed for live and on-demand streaming, offering low latency and support for various media formats.
+- [vsd](https://github.com/Parkour-Labs/libvsd) - Libvsd is a command-line tool designed to download video streams served over HTTP from websites, including HLS (.m3u8) and DASH (.mpd) playlists. It supports capturing network requests, collecting media playlists, muxing streams into a single video container using FFmpeg, and decrypting AES-128 and CENC encrypted playlists. This tool is valuable for developers needing to handle various streaming protocols and encryption methods.
+- [WebTorrent](https://webtorrent.io) - A streaming torrent client for the web. WebTorrent uses WebRTC for peer-to-peer transport and allows in-browser video streaming from torrents without plugins.
 - [YouTube Live Streaming Ingestion Protocol Comparison](https://developers.google.com/youtube/v3/live/guides/ingestion-protocol-comparison/) - This official guide from YouTube provides a detailed comparison of various ingestion protocols supported by YouTube Live Streaming, including RTMP, RTMPS, HLS, and DASH. It outlines the encryption status, supported video codecs, and suitability for different streaming scenarios, offering valuable insights for developers choosing the appropriate protocol for live streaming.
 
 ### Adaptive Bitrate Algorithms & Tools
@@ -3873,197 +3864,266 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 - [abrcc — Cross-layer ABR/Congestion Control Comparison Harness](https://github.com/danalex97/abrcc) - Comparison harness for ABR and congestion-control algorithms over QUIC and dash.js, switching between BOLA, RobustMPC, Pensieve, Festive, BB, and Minerva via CLI flag.
 - [Bitrate-Ladder-Benchmark — learning-based ladder prediction](https://github.com/atelili/Bitrate-Ladder-Benchmark) - Companion code benchmarking learning-based bitrate ladder prediction methods for adaptive streaming (Telili et al.).
 - [Comyco — Imitation Learning ABR](https://github.com/thu-media/Comyco) - Imitation-learning based ABR algorithm (ACM MM 2019) with quality-aware chunk selection, includes RobustMPC and Pensieve baselines for comparison.
+- [Constructing Per-Shot Bitrate Ladders using Visual Information Fidelity](https://arxiv.org/html/2408.01932) - Method for predicting per-shot bitrate ladders from VIF features computed on the uncompressed source, avoiding any pre-encodes.
+- [Convex Hull Prediction Methods for Bitrate Ladder Construction: Design, Evaluation, and Comparison](https://arxiv.org/abs/2310.15163) - ACM TOMM 2025 study benchmarking handcrafted and deep-learning convex-hull predictors over 300 UHD shots across AVC, HEVC and VVC, with complexity analysis.
+- [DASH Adaptation Simulator](https://github.com/pokey909/dash_adaptation_simulator) - Simulate bitrate switching algorithms based on real data traces.
+- [DASH-NS3 — ns-3 Adaptive Streaming Simulation Module](https://github.com/cestlascorpion/DASH-NS3) - Maintained ns-3 module for multi-client HTTP adaptive streaming experiments, with pluggable adaptation algorithms (tobasco, festive, panda).
+- [dash.js BolaRule ABR Documentation](https://dashif.org/dash.js/pages/usage/abr/bola-rule.html) - Reference documentation for dash.js's BOLA adaptive bitrate rule, describing buffer-level to bitrate mapping and switching thresholds.
 - [encodex — AI content-aware convex-hull encoder](https://github.com/PatrickKalkman/encodex) - AI-agent content-aware encoder generating convex-hull Pareto-frontier bitrate ladders with content-complexity adjustments.
-- [per-title-analysis — Per-Title Bitrate Ladder Optimizer](https://github.com/antoinehng/per-title-analysis) - Python per-title encoding ladder optimizer using CRF and metric (SSIM/PSNR) analyzers, Netflix-style, on FFmpeg/ffprobe.
-- [pokey909/dash_adaptation_simulator](https://github.com/pokey909/dash_adaptation_simulator) - Simulate bitrate switching algorithms based on real data traces - pokey909/dash_adaptation_simulator
+- [Irish 5G Trace Dataset (UCC MISL)](https://github.com/uccmisl/5Gdataset) - 83 real 5G network traces from static and driving scenarios with client-side channel, context and cell KPIs, plus an ns-3 simulation framework, for ABR evaluation.
+- [LoL+ — Low-Latency ABR and Playback Control for dash.js](https://github.com/NUStreaming/LoL-plus) - Learning-based low-latency rate selection plus playback-speed control implemented on dash.js, from the MMSys grand-challenge lineage.
+- [Lumos5G Dataset — Commercial mmWave 5G Throughput Traces](https://ieee-dataport.org/open-access/lumos5g-dataset) - Open dataset of mmWave 5G throughput measurements with GPS, speed, RSRP/RSRQ and handover events, widely used for bandwidth-prediction and ABR research.
+- [per-title-analysis — Per-Title Bitrate Ladder Optimizer](https://github.com/encoding-ninja/per-title-analysis) - Python per-title encoding ladder optimizer using CRF and metric (SSIM/PSNR) analyzers, Netflix-style, on FFmpeg/ffprobe.
+- [Plume: RL Environment for ABR](https://github.com/sagar-pa/plume) - Extensible reinforcement-learning environment for developing and evaluating the Gelato adaptive-bitrate controller, offering a runnable policy experimentation setup for streaming ABR.
+- [Probing WebRTC Bandwidth — Why and How in GCC](https://webrtchacks.com/probing-webrtc-bandwidth-probing-why-and-how-in-gcc) - Deep dive into libwebrtc's ProbeController internals: padding probe packet construction, ramp-up behaviour and the 300 kbps starting estimate.
 - [Puffer / Fugu ABR (Stanford)](https://github.com/stanfordsnr/puffer) - Stanford's live-streaming research platform with the Fugu ABR scheme and real-world deployment evaluation infrastructure (NSDI'20), a real testbed rather than a simulator.
 - [SABR — Stable ABR Framework (BC + RL)](https://github.com/luopeng69131/SABR) - Stable adaptive bitrate framework combining behavior-cloning pretraining with RL fine-tuning (arXiv 2509.10486).
 - [Sabre — BOLA/MPC ABR Reference Simulator](https://github.com/UMass-LIDS/sabre) - Reference simulator implementing BOLA and MPC adaptive bitrate algorithms, based on dash.js, widely used in ABR research papers.
+- [Stateless Network-Aware ABR Streaming over IPFS](https://arxiv.org/pdf/2606.29574) - Research paper adapting adaptive bitrate streaming algorithms for decentralized IPFS-based content delivery.
 - [StreamOptix: A Cross-layer Adaptive Video Delivery Scheme](https://arxiv.org/abs/2406.04632) - A research project that presents a cross-layer video delivery scheme, StreamOptix, proposing a joint optimization algorithm for video delivery that leverages the characteristics of the physical, medium access control, and application layers. It aims to enhance video streaming performance by addressing challenges in cross-layer design.
+- [VEO – per-title encoding optimizer (VMAF + convex hull)](https://github.com/terranvigil/veo) - Open-source tool that analyzes video content and computes optimal encoding parameters using VMAF perceptual quality measurement and convex hull analysis, i.e. per-title bitrate ladder construction. Requires FFmpeg built with libvmaf and SVT-AV1.
 
 ### Adaptive Streaming
 
-- [Ad Creative Signaling in DASH and HLS](https://www.svta.org/project/ad-creative-signaling-in-dash-and-hls/) - This project by the Streaming Video Technology Alliance defines a data scheme for signaling advertisement creative assets within DASH manifests and HLS playlists, facilitating better ad integration in streaming workflows.
+- [Ad Creative Signaling in DASH and HLS](https://www.svta.org/project/ad-creative-signaling-in-dash-and-hls) - This project by the Streaming Video Technology Alliance defines a data scheme for signaling advertisement creative assets within DASH manifests and HLS playlists, facilitating better ad integration in streaming workflows.
+- [Adaptive Streaming](https://github.com/moorthy-g/adaptive-streaming) - A comprehensive overview and experimental project focusing on adaptive streaming technologies, specifically HLS and DASH. It covers content generation, playback across various browsers, and includes a Node.js module for creating multi-bitrate DASH and HLS content.
 - [Adaptive Streaming with MPEG-DASH and HLS using AWS](https://gist.github.com/PaulRosset/7bf10bf53895b1a53630bc947c8b1834) - A comprehensive guide detailing the process of setting up adaptive streaming using MPEG-DASH and HLS with AWS services. It covers S3 bucket configuration, Elastic Transcoder usage, and integration with Video.js for playback.
-- [AWS Stale Playlist Detector](https://github.com/awslabs/aws-stale-playlist-detector) - The Stale Playlist Detector (SPD) is a tool to monitor live HLS origin endpoints for changing playlists.
+- [AWS Stale Playlist Detector](https://github.com/awslabs/aws-clustered-video-streams) - The Stale Playlist Detector (SPD) is a tool to monitor live HLS origin endpoints for changing playlists.
 - [BOLA: Near-Optimal Bitrate Adaptation for Online Videos](https://arxiv.org/abs/1601.06748) - Academic paper presenting the BOLA algorithm for adaptive bitrate selection in video streaming players.
 - [CMAF for Low Latency Streaming – Bitmovin](https://bitmovin.com/cmaf-low-latency.html) - A detailed blog explaining how CMAF enables low-latency streaming. Bitmovin covers the technical aspects of chunked CMAF, the changes required in players and CDNs, and results from tests using their encoder and player in low-latency mode.
 - [CTA WAVE Low Latency Service Guidelines](https://cta.tech/Research-Standards/Standards/CTA-WAVE) - Guidelines from the CTA WAVE (Web Application Video Ecosystem) project focusing on low-latency streaming service implementation, including Low-Latency DASH and HLS considerations.
-- [HLS (HTTP Live Streaming)](https://developer.apple.com/streaming/) - HLS is a streaming protocol developed by Apple that delivers video content over HTTP. It is widely supported across various devices and platforms, making it a popular choice for delivering live and on-demand video content. HLS supports adaptive bitrate streaming, allowing for dynamic adjustment of video quality based on network conditions.
-- [hls-dash-dl](https://github.com/ssnangua/hls-dash-dl) - hls-dash-dl is a tool for downloading HLS (.m3u8) and DASH (.mpd) video streams. It supports multiple audio and subtitle tracks, and provides options for quality selection and decryption of encrypted streams.
-- [MediaFlow Proxy](https://github.com/mhdzumair/mediaflow-proxy) - MediaFlow Proxy is a high-performance proxy server for streaming media, supporting HTTP(S), HLS, and MPEG-DASH with real-time DRM decryption. It can convert MPEG-DASH DRM-protected streams to decrypted HLS live streams in real-time, making it one of the fastest live decrypter servers available.
-- [moorthy-g/adaptive-streaming](https://github.com/moorthy-g/adaptive-streaming) - A comprehensive overview and experimental project focusing on adaptive streaming technologies, specifically HLS and DASH. It covers content generation, playback across various browsers, and includes a Node.js module for creating multi-bitrate DASH and HLS content.
+- [dl (Node.js DASH and HLS downloader)](https://github.com/schedules/dl) - Node.js DASH and HLS downloader.
+- [HLS (HTTP Live Streaming)](https://developer.apple.com/streaming) - HLS is a streaming protocol developed by Apple that delivers video content over HTTP. It is widely supported across various devices and platforms, making it a popular choice for delivering live and on-demand video content. HLS supports adaptive bitrate streaming, allowing for dynamic adjustment of video quality based on network conditions.
+- [hls-dash-dl](https://github.com/ssnangua/hls-dash-dl) - A tool for downloading HLS (.m3u8) and DASH (.mpd) video streams. It supports multiple audio and subtitle tracks, and provides options for quality selection and decryption of encrypted streams.
+- [HTTP Adaptive Streaming: A Review on Current Advances and Future Challenges](https://dl.acm.org/doi/10.1145/3736306) - Recent ACM TOMM survey of HAS research: ABR classes, low-latency delivery, edge assistance and open problems.
+- [HTTP Streaming](https://github.com/videojs/http-streaming) - HLS, DASH, and future HTTP streaming protocols library for video.js.
+- [MediaFlow Proxy](https://github.com/mhdzumair/mediaflow-proxy) - A high-performance proxy server for streaming media, supporting HTTP(S), HLS, and MPEG-DASH with real-time DRM decryption. It can convert MPEG-DASH DRM-protected streams to decrypted HLS live streams in real-time, making it one of the fastest live decrypter servers available.
+- [NeSt-VR: Network-aware Step-wise Adaptive Bitrate for VR Streaming over Wi-Fi](https://arxiv.org/abs/2502.14947) - Academic paper proposing a network-aware step-wise ABR algorithm for VR video streaming over Wi-Fi networks.
 - [Pensieve (Adaptive Bitrate AI Algorithm)](https://github.com/hongzimao/pensieve) - A research system that uses reinforcement learning to generate adaptive bitrate (ABR) algorithms. Pensieve learned an ABR algorithm that can outperform traditional heuristics under certain conditions.
-- [Puffer (Stanford Live Streaming Research)](https://puffer.stanford.edu/) - A free live TV streaming research study by Stanford University that uses volunteer viewers to train and evaluate new adaptive streaming algorithms in real-world conditions.
-- [schedules/dl](https://github.com/schedules/dl) - Node.js DASH and HLS downloader.
+- [Puffer (Stanford Live Streaming Research)](https://puffer.stanford.edu) - A free live TV streaming research study by Stanford University that uses volunteer viewers to train and evaluate new adaptive streaming algorithms in real-world conditions.
+- [Tiyuntsong](https://github.com/tylercross/Tiyuntsong) - Self-play reinforcement learning + GAN-based adaptive bitrate streaming algorithm implementation (TensorFlow/tflearn), companion to arXiv:1811.06166.
 - [Video Streaming Protocols Comparison](https://www.wowza.com/blog/video-streaming-protocol-comparison) - A comprehensive article by Wowza Media Systems that compares common protocols used for live streaming, such as RTSP, HLS, WebRTC, and more. It provides insights into the pros and cons of each protocol, aiding developers in selecting the appropriate protocol for their applications.
-- [videojs/http-streaming](https://github.com/videojs/http-streaming) - HLS, DASH, and future HTTP streaming protocols library for video.js - videojs/http-streaming
 - [Wowza: Streaming Protocols Overview](https://www.wowza.com/blog/streaming-protocols) - An overview of traditional and emerging video streaming protocols, including RTMP, RTSP, HLS, MPEG-DASH, and WebRTC. The resource discusses the advantages and limitations of each protocol, providing insights into their latency, scalability, and compatibility, which is valuable for developers in the video streaming domain.
 
 #### DASH
 
 - [Awesome DASH](https://github.com/yuan-jinghao/awesome-dash) - A curated list of resources, tools, and information related to MPEG-DASH. This repository serves as a comprehensive guide for developers interested in DASH technology, offering insights into its implementation, best practices, and related research.
-- [BBC R&D Adaptive Bitrate Test Media](http://rdmedia.bbc.co.uk/) - The BBC Research & Development department offers MPEG-DASH test media for developers and researchers.
-- [bitmovin/libdash](https://github.com/bitmovin/libdash) - MPEG-DASH Access Library - Official ISO/IEC MPEG-DASH Reference Implementation - bitmovin/libdash
-- [carlanton/mpd-tools](https://github.com/carlanton/mpd-tools) - DASH MPD tools for Java.
-- [castlabs/dashencrypt: DASH fragmenter/segmenter and encrypter](https://github.com/castlabs/dashencrypt) - DASH fragmenter/segmenter and encrypter. Contribute to castlabs/dashencrypt development by creating an account on GitHub.
-- [Dash IF Test Assets Database](https://testassets.dashif.org/#testvector/list) - A database of test assets provided by the DASH Industry Forum for validating DASH implementations.
-- [Dash JavaScript Player](http://reference.dashif.org/dash.js/latest/samples/dash-if-reference-player/index.html)
-- [Dash Sequences GPAC Wiki](https://github.com/gpac/gpac/wiki/dash-sequences) - The GPAC Wiki provides DASH sequences for conformance testing and validation.
+- [BBC R&D Adaptive Bitrate Test Media](https://rdmedia.bbc.co.uk) - The BBC Research & Development department offers MPEG-DASH test media for developers and researchers.
+- [Bento4 mp4dash](https://www.bento4.com/documentation/mp4dash) - Command-line tool from Bento4 for creating DASH-compliant MP4 files and streaming packages.
+- [Combine Mpd](https://github.com/nickdesaulniers/combine-mpd) - Combine MPEG DASH MPD manifest files.
+- [DASH](https://github.com/djvergad/dash) - An MPEG/DASH client-server module for simulating rate adaptation mechanisms over HTTP/TCP.
+- [DASH DRM](https://github.com/shengbinmeng/dash-drm) - Example implementations demonstrating MPEG-DASH playback with DRM protection schemes.
+- [DASH IF Conformance](https://github.com/Dash-Industry-Forum/DASH-IF-Conformance) - This repository provides the source code for MPEG-DASH/DASH-IF Conformance Software/Validator. It has been extended according to further standards, such as CMAF, DVB-DASH, HbbTV, and CTA WAVE.
+- [DASH IF Test Assets Database](https://testassets.dashif.org/#testvector/list) - A database of test assets provided by the DASH Industry Forum for validating DASH implementations.
+- [DASH JavaScript Player](https://reference.dashif.org/dash.js/latest/samples/dash-if-reference-player/index.html) - Reference implementation player for MPEG-DASH using dash.js library, useful for testing and compliance verification.
+- [DASH JS](https://github.com/Dash-Industry-Forum/dash.js) - A reference client implementation for the playback of MPEG DASH via JavaScript and compliant browsers.
+- [DASH Live Source Simulator](https://github.com/Dash-Industry-Forum/dash-live-source-simulator) - Providing reference live content.
+- [DASH Proxy](https://github.com/tchakabam/dash-proxy) - Experimental MPEG-DASH media gateway - proxy on-the-fly modified MP4 segment metadata.
+- [DASH Proxy (Viblast)](https://github.com/Viblast/dash-proxy) - Easy downloading and mirroring of MPEG-DASH streams.
+- [DASH Sequences (GPAC Wiki)](https://github.com/gpac/gpac/wiki/dash-sequences) - The GPAC Wiki provides DASH sequences for conformance testing and validation.
+- [DASH Server](https://github.com/theolampert/dash-server) - Small, command-line HTTP/2 file server for serving MPEG-DASH content.
 - [DASH Timeline Validator](https://github.com/globocom/dash_timeline_validator) - Ruby-based tool to validate MPEG-DASH MPD manifests for presentation timeline errors. Checks segment duration drift, advised timeline accuracy, and optionally verifies actual segment durations match manifest declarations. Helps identify buffering issues before deployment.
+- [DASH Validator JS](https://github.com/Eyevinn/dash-validator-js) - MPEG DASH validator JS library.
 - [DASH-IF Conformance Tool](https://github.com/Dash-Industry-Forum/Conformance-Software) - An official tool by the DASH Industry Forum to validate MPEG-DASH MPD files and segment formats. It checks for spec compliance and common issues in DASH content, helpful for anyone generating DASH streams.
-- [DASH-IF IOPs](https://dashif.org/guidelines/) - A tool or resource for adaptive-streaming-standards.
+- [DASH-IF IOPs](https://dashif.org/guidelines) - DASH Industry Forum guidelines providing interoperability points and implementation recommendations for DASH streaming systems.
 - [DASH-IF Test Vectors](https://github.com/Dash-Industry-Forum/Test-Vectors) - Official DASH Industry Forum test vectors repository (catalog at testassets.dashif.org) for MPEG-DASH interoperability testing.
-- [Dash-Industry-Forum/DASH-IF-Conformance](https://github.com/Dash-Industry-Forum/DASH-IF-Conformance) - This repository provides the source code for MPEG-DASH/DASH-IF Conformance Software/Validator. It has been extended according to further standards, such as CMAF, DVB-DASH, HbbTV, and CTA WAVE. - Da...
-- [Dash-Industry-Forum/dash-live-source-simulator](https://github.com/Dash-Industry-Forum/dash-live-source-simulator) - DASH live source simulator providing reference live content. - Dash-Industry-Forum/dash-live-source-simulator
-- [Dash-Industry-Forum/dash.js](https://github.com/Dash-Industry-Forum/dash.js) - A reference client implementation for the playback of MPEG DASH via Javascript and compliant browsers. - Dash-Industry-Forum/dash.js
-- [Dash-Industry-Forum/Ingest](https://github.com/Dash-Industry-Forum/Ingest)
-- [Dash-Industry-Forum/ISOSegmentValidator](https://github.com/Dash-Industry-Forum/ISOSegmentValidator) - Contribute to Dash-Industry-Forum/ISOSegmentValidator development by creating an account on GitHub.
 - [dash-mpd-cli](https://github.com/emarsden/dash-mpd-cli) - Commandline application for downloading media content from a DASH MPD manifest.
 - [dash-mpd-rs](https://github.com/emarsden/dash-mpd-rs) - Rust library for parsing, serializing and downloading media content from a DASH MPD file.
-- [Dashif Conformance](https://conformance.dashif.org/) - The DASH Industry Forum provides a conformance tool to validate MPEG-DASH content against the DASH standard.
-- [djvergad/dash](https://github.com/djvergad/dash) - An MPEG/DASH client-server module for simulating rate adaptation mechanisms over HTTP/TCP. - djvergad/dash
-- [edgeware/mp4ff — Go fMP4 Parser/Writer & Segmenter](https://github.com/unki2aut/go-mpd) - Go library to parse and generate MPEG-DASH MPD manifests, actively maintained.
-- [Eyevinn/dash-validator-js](https://github.com/Eyevinn/dash-validator-js) - MPEG DASH validator JS library.
-- [Eyevinn/docker-2dash](https://github.com/Eyevinn/docker-2dash) - A Docker container to pre-package MPEG DASH on demand content - Eyevinn/docker-2dash
-- [Eyevinn/docker-dash-packager](https://github.com/Eyevinn/docker-dash-packager) - Open source MPEG DASH packager for live and VOD.
-- [Generate MPEG-DASH Content Encrypted with MPEG-CENC ClearKey (dash.js Wiki)](https://github.com/Dash-Industry-Forum/dash.js/wiki/Generate-MPEG-DASH-content-encrypted-with-MPEG-CENC-ClearKey) - Step-by-step guide from the dash.js wiki showing how to generate MPEG-DASH content encrypted with MPEG-CENC ClearKey, and how to configure dash.js to play the protected stream back.
-- [Go Dash](https://github.com/zencoder/go-dash) - A Go library for generating MPEG-DASH manifests.
-- [ISO/IEC 23009-1:2019](https://www.iso.org/standard/75485.html) - Information technology — Dynamic adaptive streaming over HTTP (DASH) — Part 1: Media presentation description and segment formats
+- [Dashencrypt](https://github.com/castlabs/dashencrypt) - CastLabs tool that repackages already encoded video and audio as MPEG-DASH streams, with encryption support, and generates the manifest. Released under the Mozilla Public License 2.0.
+- [Dashif Conformance](https://conformance.dashif.org) - The DASH Industry Forum provides a conformance tool to validate MPEG-DASH content against the DASH standard.
+- [Docker 2dash](https://github.com/Eyevinn/docker-2dash) - A Docker container to pre-package MPEG DASH on demand content.
+- [Docker DASH Packager](https://github.com/Eyevinn/docker-dash-packager) - Open source MPEG DASH packager for live and VOD.
+- [Generate MPEG-DASH Content Encrypted with MPEG-CENC ClearKey (dash.js Wiki)](https://web.archive.org/web/20240912193519/https://github.com/Dash-Industry-Forum/dash.js/wiki/Generate-MPEG-DASH-content-encrypted-with-MPEG-CENC-ClearKey) - Step-by-step guide from the dash.js wiki showing how to generate MPEG-DASH content encrypted with MPEG-CENC ClearKey, and how to configure dash.js to play the protected stream back.
+- [Go DASH](https://github.com/brightcove/playback_go-dash) - A Go library for generating MPEG-DASH manifests.
+- [Ingest](https://github.com/Dash-Industry-Forum/Ingest) - The DASH-IF Ingest Specification, with HTML and PDF output documents built from the master branch. Authoring is done with the Document Authoring Kit, which covers the document authoring process and tooling.
+- [ISO/IEC 23009-1:2019](https://www.iso.org/standard/75485.html) - (MPEG-DASH Part 1) - the standard defining the media presentation description (MPD) and segment formats for dynamic adaptive streaming over HTTP.
 - [ISO/IEC 23009-1:2019 (MPEG-DASH)](https://www.iso.org/standard/75440.html) - The ISO/IEC standard for Dynamic Adaptive Streaming over HTTP (DASH). It defines the MPD manifest format and segment formats for adaptive bitrate streaming.
-- [mahbubcseju/MPEG-DASH-Downloader](https://github.com/mahbubcseju/MPEG-DASH-Downloader) - Contribute to mahbubcseju/MPEG-DASH-Downloader development by creating an account on GitHub.
-- [mp4dash | Bento4](https://www.bento4.com/documentation/mp4dash/) - A tool or resource for dash-tools.
-- [MPEG DASH - ISO/IEC 23009-01](https://www.iso.org/standard/83314.html) - Defines both the metadata structure and associated media format(s)
+- [ISOSegmentValidator](https://github.com/Dash-Industry-Forum/ISOSegmentValidator) - A segment validation tool that checks ISO BMFF, DASH, CMAF and HbbTV-DVB segments and reports conformance results for each segment in a manifest. It is a submodule of the Integrated Conformance Software Tool.
+- [Libdash (GitHub)](https://github.com/bitmovin/libdash) - MPEG-DASH Access Library - Official ISO/IEC MPEG-DASH Reference Implementation.
+- [mp4ff — Go fMP4 Parser/Writer & Segmenter](https://github.com/unki2aut/go-mpd) - Go library to parse and generate MPEG-DASH MPD manifests, actively maintained.
+- [Mpd Parser](https://github.com/videojs/mpd-parser) - A JavaScript parser for DASH MPD manifests from the Video.js project. It outputs a plain JavaScript object describing playlists and media groups, and accepts a previousManifest option for live streams.
+- [Mpd Tools](https://github.com/carlanton/mpd-tools) - Java utilities for parsing and manipulating DASH Media Presentation Description files.
+- [MPEG DASH - ISO/IEC 23009-01](https://www.iso.org/standard/83314.html) - Defines both the metadata structure and associated media format(s).
+- [MPEG DASH Downloader](https://github.com/mahbubcseju/MPEG-DASH-Downloader) - A modified version of the libdash library that downloads media frames from any MPEG-DASH (.mpd) file served over HTTP. The page gives build steps for Windows and Ubuntu.
 - [MPEG-DASH MPD Python Library](https://github.com/MPEGGroup/DASHSchema) - A Python implementation of the MPEG-DASH schema and tools to validate or create MPD files. It aligns with the official XML schemas for DASH, helping generate standard-compliant manifests for testing or production.
-- [MPEGDASHPlayer/MPEGDASH-iOS-Player](https://github.com/MPEGDASHPlayer/MPEGDASH-iOS-Player) - The MPEG-DASH Player iOS Application.
-- [nickdesaulniers/combine-mpd](https://github.com/nickdesaulniers/combine-mpd) - Combine MPEG DASH MPD manifest files.
-- [Python Mpegdash](https://github.com/caststack/python-mpegdash) - MPEG-DASH MPD(Media Presentation Description) Parser.
+- [MPEGDASH iOS Player](https://github.com/MPEGDASHPlayer/MPEGDASH-iOS-Player) - The MPEG-DASH Player iOS Application.
+- [Opus DASH](https://github.com/webmproject/opus-dash) - Specification for Encapsulating Opus Audio in ISO-BMFF Container.
 - [Python-mpegdash — Python MPD parser](https://github.com/sangwonl/python-mpegdash) - Zero-dependency Python MPEG-DASH MPD parser using stdlib XML.
-- [Samples players for dash.js](http://reference.dashif.org/dash.js/latest/samples/index.html)
-- [shengbinmeng/dash-drm](https://github.com/shengbinmeng/dash-drm) - Demos of MPEG-DASH and DRM.
-- [tchakabam/dash-proxy](https://github.com/tchakabam/dash-proxy) - Experimental MPEG-DASH media gateway - proxy on-the-fly modified MP4 segment metadata - tchakabam/dash-proxy
+- [Samples players for dash.js](https://reference.dashif.org/dash.js/latest/samples/index.html) - Collection of sample players demonstrating dash.js features and implementation patterns for MPEG-DASH streaming.
 - [The structure of an MPEG-DASH MPD](https://www.brendanlong.com/the-structure-of-an-mpeg-dash-mpd.html) - The MPEG-DASH Media Presentation Description (MPD) is an XML document containing information about media segments, their relationships and information necessary to choose between them, and other metadata that may be needed by clients. In this post, I describe the most important pieces of the MPD, starting from the top level (Periods) and going to the bottom (Segments).
-- [theolampert/dash-server](https://github.com/theolampert/dash-server) - Small, command-line HTTP/2 file server for serving MPEG-DASH content. - theolampert/dash-server
-- [Viblast/dash-proxy](https://github.com/Viblast/dash-proxy) - Easy downloading and mirroring of MPEG-DASH streams - Viblast/dash-proxy
-- [videojs/mpd-parser](https://github.com/videojs/mpd-parser) - Contribute to videojs/mpd-parser development by creating an account on GitHub.
-- [videojs/videojs-contrib-dash](https://github.com/videojs/videojs-contrib-dash) - Video.js plugin for supporting the MPEG-DASH playback through a video.js player - videojs/videojs-contrib-dash
-- [webmproject/opus-dash: Specification for Encapsulating Opus Audio in ISO-BMFF Container](https://github.com/webmproject/opus-dash) - Specification for Encapsulating Opus Audio in ISO-BMFF Container - webmproject/opus-dash
+- [Videojs Contrib DASH](https://github.com/videojs/videojs-contrib-dash) - Video.js plugin for supporting the MPEG-DASH playback through a video.js player.
 
 #### HLS
 
-- [507_hls_authoring_for_airplay_2.](https://devstreaming-cdn.apple.com/videos/wwdc/2019/507fk9wyls0np6piwk/507/507_hls_authoring_for_airplay_2_video.pdf) - A tool or resource for hls-tools.
-- [510_validating_http_live_streams.](https://devstreaming-cdn.apple.com/videos/wwdc/2016/510ndmh9wkcvzneegv2/510/510_validating_http_live_streams.pdf) - A tool or resource for hls-tools.
-- [515_hls_authoring_update](https://devstreaming-cdn.apple.com/videos/wwdc/2017/515vy4sl7iu70/515/515_hls_authoring_update.pdf) - A tool or resource for hls-tools.
-- [Advances in HTTP Live Streaming - WWDC 2017 - Videos - Apple Developer](https://developer.apple.com/videos/play/wwdc2017/504/) - HTTP Live Streaming allows you to stream live and on-demand content to global audiences. Learn about great new features and enhancements...
-- [Apple HLS - IETF RFC8216](https://datatracker.ietf.org/doc/html/draft-pantos-hls-rfc8216bis) - Defines both the metadata structure and some client/server requirements
+- [Advances in HTTP Live Streaming - WWDC 2017 - Videos - Apple Developer](https://developer.apple.com/videos/play/wwdc2017/504) - HTTP Live Streaming allows you to stream live and on-demand content to global audiences.
+- [Apple HLS - IETF RFC8216](https://datatracker.ietf.org/doc/html/draft-pantos-hls-rfc8216bis) - Defines both the metadata structure and some client/server requirements.
 - [Apple HLS Tools](https://developer.apple.com/documentation/http-live-streaming/using-apple-s-http-live-streaming-hls-tools) - Apple's HLS Tools assist developers in creating and validating HTTP Live Streaming (HLS) content for Apple devices.
-- [Apple Reference Streams](https://developer.apple.com/streaming/examples/) - Apple provides example streams demonstrating the features of HTTP Live Streaming (HLS) for testing and development purposes.
-- [Apple Technical Note TN2224 - HLS Best Practices](https://developer.apple.com/library/archive/technotes/tn2224/_index.html) - An Apple Technical Note detailing best practices for HTTP Live Streaming. It covers how to encode media, segment files, set up playlists, and deliver HLS streams efficiently.
-- [carlanton/m3u8-parser](https://github.com/carlanton/m3u8-parser) - HLS compliant m3u8 parser for Java.
-- [Comcast/mamba](https://github.com/Comcast/mamba) - Mamba is a Swift iOS, tvOS and macOS framework to parse, validate and write HTTP Live Streaming (HLS) data. - Comcast/mamba
-- [Content Protection for HLS with AES-128 Encryption](https://www.theoplayer.com/blog/content-protection-for-hls-with-aes-128-encryption) - We will outline the most popular method for content protection with the HTTP Live Streaming (HLS) protocol: AES-128 content encryption.
-- [Creating a Master Playlist](https://developer.apple.com/documentation/http_live_streaming/example_playlists_for_http_live_streaming/creating_a_master_playlist#overview) - Apple's developer documentation explaining how to construct HLS master playlists that reference multiple variant streams for adaptive bitrate video delivery.
-- [creeveliu/HTTPLiveStreamingTools](https://github.com/creeveliu/HTTPLiveStreamingTools) - Latest Apple HLS tools copy from Apple Developer Center - creeveliu/HTTPLiveStreamingTools
-- [denex/hls-downloader](https://github.com/denex/hls-downloader) - Download all video files from HLS (HTTP Live Streaming) VoD (Video on Demand) m3u8 playlist for local playback - denex/hls-downloader
-- [draft-pantos-hls-rfc8216bis-00 - HTTP Live Streaming 2nd Edition](https://tools.ietf.org/html/draft-pantos-hls-rfc8216bis-00#section-5.1) - Draft specification for the second edition of HTTP Live Streaming (HLS), documenting the protocol standard for adaptive bitrate video delivery over HTTP.
-- [epiclabs-io/hls-analyzer](https://github.com/epiclabs-io/hls-analyzer) - Analyzer for HTTP Live Streams (HLS) content.
-- [Eyevinn/hls-cutsegment](https://github.com/Eyevinn/hls-cutsegment) - A web app that lets you insert a cut into a segment, which is then cut into two new segments. - Eyevinn/hls-cutsegment
-- [eyevinn/hls-m3u8](https://github.com/Eyevinn/hls-m3u8) - Parser and generator of M3U8-playlists for Apple HLS. Library for Go language. :cinema: - eyevinn/hls-m3u8
-- [Eyevinn/hls-origin-scripts](https://github.com/Eyevinn/hls-origin-scripts) - Scripts to manipulate HLS manifests at origin or edge server - Eyevinn/hls-origin-scripts
-- [Eyevinn/hls-playlist-parser](https://github.com/Eyevinn/hls-playlist-parser) - A Javascript library to parse Hls playlists.
-- [Eyevinn/hls-relay](https://github.com/Eyevinn/hls-relay) - Script to pull HLS stream from one origin and push to another origin - Eyevinn/hls-relay
-- [Eyevinn/hls-ts-analyzer](https://github.com/Eyevinn/hls-ts-analyzer) - Example implementation of hls-ts.js library.
-- [Eyevinn/hls-ts-js](https://github.com/Eyevinn/hls-ts-js) - HLS MPEG-TS parser library in Javascript.
-- [fcanas/HLSCore](https://github.com/fcanas/HLSCore) - A collection of Swift packages for working with HLS - fcanas/HLSCore
-- [flavioribeiro/nginx-audio-track-for-hls-module](https://github.com/flavioribeiro/nginx-audio-track-for-hls-module) - :sound: Nginx module that generates audio track for HTTP Live Streaming (HLS) streams on the fly. - flavioribeiro/nginx-audio-track-for-hls-module
-- [flavioribeiro/nginx-vod-module-fmp4-hls](https://github.com/flavioribeiro/nginx-vod-module-fmp4-hls) - Play fragmented mp4's on HLS using nginx-vod-module - flavioribeiro/nginx-vod-module-fmp4-hls
-- [globocom/hlsclient](https://github.com/globocom/hlsclient) - Python HLS Client.
-- [globocom/m3u8](https://github.com/globocom/m3u8) - M3U8 library
+- [Apple Reference Streams](https://developer.apple.com/streaming/examples) - Apple provides example streams demonstrating the features of HTTP Live Streaming (HLS) for testing and development purposes.
+- [Bento4 HLS Documentation](https://www.bento4.com/developers/hls) - Bento4 developer documentation for HLS-specific tools, including utilities for creating, analyzing, and manipulating HTTP Live Streaming playlists and segments.
+- [Content Protection for HLS with AES-128 Encryption](https://optiview.dolby.com/resources/blog/streaming/content-protection-for-hls-with-aes-128-encryption) - We will outline the most popular method for content protection with the HTTP Live Streaming (HLS) protocol: AES-128 content encryption.
+- [Creating a Multivariant Playlist](https://developer.apple.com/documentation/http-live-streaming/creating-a-multivariant-playlist) - Apple's developer documentation explaining how to construct HLS master playlists that reference multiple variant streams for adaptive bitrate video delivery.
+- [draft-pantos-hls-rfc8216bis-00 - HTTP Live Streaming 2nd Edition](https://datatracker.ietf.org/doc/html/draft-pantos-hls-rfc8216bis-00#section-5.1) - Draft specification for the second edition of HTTP Live Streaming (HLS), documenting the protocol standard for adaptive bitrate video delivery over HTTP.
+- [Enabling Low-Latency HTTP Live Streaming (HLS)](https://developer.apple.com/documentation/http-live-streaming/enabling-low-latency-http-live-streaming-hls) - Apple's guide to the HTTP Live Streaming extensions that reduce latency, enabling lower-delay video delivery.
+- [Go TS Segmenter](https://github.com/jordicenzano/go-ts-segmenter) - Live TS segmenter and HLS manifest creation in Go.
 - [gohlslib — Go HLS client & muxer library](https://github.com/bluenviron/gohlslib) - Pure-Go HLS library (from MediaMTX project) with client and muxer; outputs MPEG-TS, fMP4, or LL-HLS, supports AV1/VP9/H265/H264/Opus/AAC.
 - [GoHLStreamer — on-the-fly MP4→HLS from object storage](https://github.com/ftp27/GoHLStreamer) - Go server converting MP4 to HLS on-the-fly, loading source from object storage (Appwrite/DigitalOcean Spaces).
-- [grafov/m3u8](https://github.com/grafov/m3u8) - Parser and generator of M3U8-playlists for Apple HLS. Library for Go language. :cinema: - grafov/m3u8
-- [Guide to Mobile Video Streaming with HLS](https://mux.com/blog/mobile-hls-guide/) - HTTP Live Streaming, also known as HLS, is the most common format used today for streaming video. If you're building a video streaming application today, you should probably use HLS. Apple created the HLS standard in 2009, and it is the required streaming format for iOS devices. Since then, Android
+- [Guide to Mobile Video Streaming with HLS](https://www.mux.com/blog/mobile-hls-guide) - HTTP Live Streaming, also known as HLS, is the most common format used today for streaming video. If you're building a video streaming application today, you should probably use HLS. Apple created the HLS standard in 2009, and it is the required streaming format for iOS devices. Since then, Android.
 - [HEVC in HLS: 10 Key Questions for Streaming Video Developers](https://www.streamingmedia.com/Articles/ReadArticle.aspx?ArticleID=122637&PageNum=2) - Many who heard that Apple is adding support for HEVC playback in HTTP Live Streaming were left with more questions than answers. Here's what developers need to know.
-- [HLS Authoring Specification for Apple Devices](https://developer.apple.com/documentation/http_live_streaming/hls_authoring_specification_for_apple_devices) - Apple's official specification for creating HLS streams compatible with Apple devices and players.
-- [HLS Downloader Chrome Extension](https://github.com/puemos/hls-downloader-chrome-extension) - Google Chrome Extension for sniffing and downloading HTTP Live streams (HLS).
-- [HLS | Bento4](https://www.bento4.com/developers/hls/) - A tool or resource for hls-tools.
+- [HLS Analyzer](https://github.com/epiclabs-io/hls-analyzer) - Analyzer for HTTP Live Streams (HLS) content.
+- [HLS Authoring for AirPlay 2](https://devstreaming-cdn.apple.com/videos/wwdc/2019/507fk9wyls0np6piwk/507/507_hls_authoring_for_airplay_2_video.pdf) - Apple WWDC presentation on HLS authoring best practices specifically for AirPlay 2 compatibility and long-form video delivery.
+- [HLS Authoring Specification for Apple Devices](https://developer.apple.com/streaming/hls-authoring-specification-for-apple-devices.html) - Apple's official specification for creating HLS streams compatible with Apple devices and players.
+- [HLS Authoring Update (WWDC 2017)](https://devstreaming-cdn.apple.com/videos/wwdc/2017/515vy4sl7iu70/515/515_hls_authoring_update.pdf) - WWDC 2017 presentation covering updates and best practices for authoring HLS streams for Apple devices.
+- [HLS Cutsegment](https://github.com/Eyevinn/hls-cutsegment) - A web app that lets you insert a cut into a segment, which is then cut into two new segments.
+- [HLS Downloader](https://github.com/denex/hls-downloader) - Download all video files from HLS (HTTP Live Streaming) VoD (Video on Demand) m3u8 playlist for local playback.
+- [HLS Fetch](https://github.com/osklil/hls-fetch) - Download and decrypt videos served by the HTTP Live Streaming (HLS) protocol.
+- [HLS Get](https://github.com/SoulMelody/hls-get) - An asynchronous terminal-based hls video stream (m3u8) downloader & combiner, with AES-128 decryption support.
+- [HLS JS](https://github.com/video-dev/hls.js) - JavaScript HLS client using Media Source Extension.
+- [HLS Origin Scripts](https://github.com/Eyevinn/hls-origin-scripts) - Scripts to manipulate HLS manifests at origin or edge server.
+- [HLS Playlist Parser](https://github.com/Eyevinn/hls-playlist-parser) - A JavaScript library to parse Hls playlists.
+- [HLS Relay](https://github.com/Eyevinn/hls-relay) - Script to pull HLS stream from one origin and push to another origin.
+- [HLS Server](https://github.com/t-mullen/hls-server) - Middleware for serving HTTP Live Streaming (HLS) compatible media streams.
+- [HLS Streaming](https://github.com/tozastation/HLS-Streaming) - Implementation or example project by tozastation demonstrating HTTP Live Streaming delivery.
+- [HLS TS Analyzer](https://github.com/Eyevinn/hls-ts-analyzer) - Example implementation of hls-ts.js library.
+- [HLS TS JS](https://github.com/Eyevinn/hls-ts-js) - HLS MPEG-TS parser library in JavaScript.
+- [HLS VOD](https://github.com/mifi/hls-vod) - HTTP Live Streaming with on-the-fly encoding of any video file for Web/Apple TV/iPhone/iPad/iPod.
+- [hls-m3u8 — Go HLS Manifest Library](https://github.com/Eyevinn/hls-m3u8) - Go HLS m3u8 parse+generate library, an actively maintained replacement for the archived grafov/m3u8.
 - [hls-vod-too — on-demand HLS with partial transcode](https://github.com/kmxz/hls-vod-too) - Node on-demand HLS VOD server that transcodes only played segments, with instant seek and a shared transcode cache.
-- [Hlsdownloader (nmrony)](https://github.com/nmrony/hlsdownloader) - Downloads HLS Playlist file and TS chunks.
-- [Hlsdownloader CLI](https://github.com/nmrony/hlsdownloader-cli) - Downloads HLS Playlist file and TS chunks using Terminal.
-- [iliya-gr/mediasegmenter](https://github.com/iliya-gr/mediasegmenter) - HLS media segmenter.
-- [Introducing Low-Latency HLS - WWDC 2019 - Videos - Apple Developer](https://developer.apple.com/videos/play/wwdc2019/502) - Since its introduction in 2009, HTTP Live Streaming (HLS) has enabled the delivery of countless live and on‐demand audio and video...
-- [jordicenzano/go-ts-segmenter](https://github.com/jordicenzano/go-ts-segmenter) - Live TS segmenter and HLS manifest creation in Go.
-- [krad/morsel](https://github.com/krad/morsel) - 📇 Swift library for creating HLS playlists and fragmented mp4 files. Works on Linux and iOS. - krad/morsel
+- [HLSCachingReverseProxyServer](https://github.com/StyleShare/HLSCachingReverseProxyServer) - A simple local reverse proxy server for HLS segment cache.
+- [Hlsclient](https://github.com/globocom/hlsclient) - Python-based HLS client library from Globo for downloading and processing adaptive streaming video content.
+- [HLSCore](https://github.com/fcanas/HLSCore) - A collection of Swift packages for working with HLS.
+- [Hlsdl](https://github.com/selsta/hlsdl) - C program to download VoD HLS (.m3u8) files.
+- [HLSDownloader](https://github.com/qi-shun-wang/HLSDownloader) - Download Crypted HLS with server key and play video as local playing on iOS device.
+- [Hlsdownloader CLI](https://github.com/nurrony/hlsdownloader-cli) - Downloads HLS Playlist file and TS chunks using Terminal.
+- [HLSion](https://github.com/r-plus/HLSion) - HTTP Live Streaming (HLS) download manager to offline playback.
+- [Hlsq](https://github.com/soldiermoth/hlsq) - A CLI for adding some color to your HLS manifests along with some basic filtering.
+- [Hlstools](https://github.com/muxinc/hlstools) - Tools for working with HLS streams, including parsing, inspection, and manipulation of HTTP Live Streaming manifest and segment files.
+- [HTTPLiveStreamingTools](https://github.com/creeveliu/HTTPLiveStreamingTools) - Latest Apple HLS tools copy from Apple Developer Center.
+- [Introducing Low-Latency HLS - WWDC 2019 - Videos - Apple Developer](https://developer.apple.com/videos/play/wwdc2019/502) - WWDC 2019 session introducing Low-Latency HLS. Since its introduction in 2009, HTTP Live Streaming has enabled the delivery of countless live and on-demand audio and video streams; this extension brings glass-to-glass latency down to a few seconds.
+- [M3U8](https://github.com/globocom/m3u8) - Python library from Globo for parsing and generating M3U8 playlists used in HLS streaming workflows.
+- [M3U8 (grafov)](https://github.com/grafov/m3u8) - Parser and generator of M3U8-playlists for Apple HLS. Library for Go language.
+- [M3U8 Parser (carlanton)](https://github.com/carlanton/m3u8-parser) - HLS compliant m3u8 parser for Java.
 - [m3u8-rs (shiguredo) — Rust M3U8 parser/builder](https://github.com/shiguredo/m3u8-rs) - Zero-dependency Rust M3U8 parser and builder supporting multivariant and media playlists.
-- [M3U8Kit/M3U8Parser](https://github.com/M3U8Kit/M3U8Parser) - A light weight M3U8 parser. Support X-Key & X-Session-Key. - M3U8Kit/M3U8Parser
-- [mifi/hls-vod](https://github.com/mifi/hls-vod) - HTTP Live Streaming with on-the-fly encoding of any video file for Web/Apple TV/iPhone/iPad/iPod - mifi/hls-vod
-- [Mux HLS Streams](https://test-streams.mux.dev/) - Mux offers a set of test HLS streams, primarily used by hls.js and hosted by Mux, for testing and development.
-- [muxinc/hlstools](https://github.com/muxinc/hlstools) - A tool or resource for hls-tools.
-- [NGINX HLS](https://github.com/zhaiweiwei/nginx-hls) - Contribute to zhaiweiwei/nginx-hls development by creating an account on GitHub.
-- [openHPI/nginx-hls-analyzer](https://github.com/openHPI/nginx-hls-analyzer) - Fork of fmsloganalyzer to adapt it for HLS streaming analyzes with nginx - openHPI/nginx-hls-analyzer
-- [osklil/hls-fetch](https://github.com/osklil/hls-fetch) - Download and decrypt videos served by the HTTP Live Streaming (HLS) protocol. - osklil/hls-fetch
-- [Protocol Extension for Low-Latency HLS (Preliminary Specification)](https://developer.apple.com/documentation/http_live_streaming/protocol_extension_for_low-latency_hls_preliminary_specification#3291001) - Apple's preliminary specification for protocol extensions that reduce latency in HTTP Live Streaming, enabling lower-delay video delivery.
-- [qi-shun-wang/HLSDownloader](https://github.com/qi-shun-wang/HLSDownloader) - Download Crypted HLS with server key and play video as local playing on iOS device. - qi-shun-wang/HLSDownloader
-- [r-plus/HLSion](https://github.com/r-plus/HLSion) - HTTP Live Streaming (HLS) download manager to offline playback. - r-plus/HLSion
+- [m3u8-rs — Rust HLS Manifest Parser](https://github.com/rutgersc/m3u8-rs) - Active nom-based Rust parser for HLS m3u8 playlists (master and media).
+- [M3U8Parser](https://github.com/M3U8Kit/M3U8Parser) - A light weight M3U8 parser. Support X-Key & X-Session-Key.
+- [Mamba](https://github.com/Comcast/mamba) - A Swift iOS, tvOS and macOS framework to parse, validate and write HTTP Live Streaming (HLS) data.
+- [Mediasegmenter](https://github.com/iliya-gr/mediasegmenter) - Command-line tool for segmenting media files into HLS-compatible chunks for adaptive streaming delivery.
+- [Mock HLS Server](https://github.com/tjenkinson/mock-hls-server) - Fake a live/event HLS stream from a VOD one. Useful for testing.
+- [Morsel](https://github.com/krad/morsel) - Swift library for creating HLS playlists and fragmented mp4 files. Works on Linux and iOS.
+- [Mux HLS Streams](https://test-streams.mux.dev) - Mux offers a set of test HLS streams, primarily used by hls.js and hosted by Mux, for testing and development.
+- [NGINX Audio Track For HLS Module](https://github.com/flavioribeiro/nginx-audio-track-for-hls-module) - Nginx module that generates audio track for HTTP Live Streaming (HLS) streams on the fly.
+- [NGINX HLS](https://github.com/wezhai/nginx-hls) - A Docker image built on CentOS 7 with NGINX that automatically segments MP4 files placed in a media directory into HLS files (.m3u8) when the CONVERT_TOOL environment variable is set to True. The converted segments are served over HTTP.
+- [NGINX HLS Analyzer](https://github.com/openHPI/nginx-hls-analyzer) - Fork of fmsloganalyzer to adapt it for HLS streaming analyzes with nginx.
+- [NGINX VOD Module Fmp4 HLS](https://github.com/flavioribeiro/nginx-vod-module-fmp4-hls) - Play fragmented mp4's on HLS using nginx-vod-module.
 - [RFC 8216: HTTP Live Streaming (HLS)](https://datatracker.ietf.org/doc/html/rfc8216) - The IETF RFC that specifies HTTP Live Streaming (HLS), defining the playlist format (M3U8) and media segment structure for Apple's streaming protocol.
-- [rutgersc/m3u8-rs — Rust HLS Manifest Parser](https://github.com/rutgersc/m3u8-rs) - Active nom-based Rust parser for HLS m3u8 playlists (master and media).
-- [selsta/hlsdl](https://github.com/selsta/hlsdl) - C program to download VoD HLS (.m3u8) files.
-- [shrimpgo/video-downloader](https://github.com/shrimpgo/video-downloader) - Helper to download HLS videos.
-- [soldiermoth/hlsq](https://github.com/soldiermoth/hlsq) - A CLI for adding some color to your HLS manifests along with some basic filtering
-- [SoulMelody/hls-get](https://github.com/SoulMelody/hls-get) - An asynchronous terminal-based hls video stream (m3u8) downloader & combiner, with AES-128 decryption support. - SoulMelody/hls-get
-- [StyleShare/HLSCachingReverseProxyServer](https://github.com/StyleShare/HLSCachingReverseProxyServer) - A simple local reverse proxy server for HLS segment cache - StyleShare/HLSCachingReverseProxyServer
 - [swift-hls-kit — pure Swift HLS library](https://github.com/atelier-socle/swift-hls-kit) - Pure Swift HLS library to parse/generate/validate M3U8 with LL-HLS, MV-HEVC, SCTE-35 and HLS Interstitials injection.
-- [t-mullen/hls-server](https://github.com/t-mullen/hls-server) - Middleware for serving HTTP Live Streaming (HLS) compatible media streams. - t-mullen/hls-server
-- [tjenkinson/mock-hls-server](https://github.com/tjenkinson/mock-hls-server) - Fake a live/event HLS stream from a VOD one. Useful for testing. - tjenkinson/mock-hls-server
-- [tozastation/HLS-Streaming](https://github.com/tozastation/HLS-Streaming) - HLSを使ってみたです．.
-- [video-dev/hls.js](https://github.com/video-dev/hls.js) - JavaScript HLS client using Media Source Extension - video-dev/hls.js
+- [Validating HTTP Live Streams](https://devstreaming-cdn.apple.com/videos/wwdc/2016/510ndmh9wkcvzneegv2/510/510_validating_http_live_streams.pdf) - Apple WWDC presentation covering validation techniques and tools for HTTP Live Stream (HLS) compliance and quality assurance.
+- [Video Downloader](https://github.com/shrimpgo/video-downloader) - Helper to download HLS videos.
 - [wasp-hls](https://github.com/peaBerberian/wasp-hls) - HLS media player built in Rust/WebAssembly running inside a Web Worker to reduce main-thread load during playback.
 
 ### CMAF & fMP4 Packaging
 
-- [abema/go-mp4 — low-level MP4 box library (Go)](https://github.com/abema/go-mp4) - Go library for low-level reading and writing of ISOBMFF/MP4 boxes via io.ReadSeeker, enabling direct construction of any atom for fMP4/CMAF workflows.
+- [Akamai Media Services Live: CMAF Requirements](https://techdocs.akamai.com/msl/docs/cmaf-requirements) - Akamai technical documentation specifying CMAF ingest and delivery requirements, including audio track constraints and segment/chunk expectations.
+- [cmaf-ingest-demo](https://github.com/unifiedstreaming/cmaf-ingest-demo) - Demo of DASH-IF CMAF ingest protocol to Unified Origin using 0.96s fragments for low-latency chunked POST ingest.
+- [cmaf-server](https://github.com/tomlyko/cmaf-server) - Node.js server streaming CMAF chunks from memory via HTTP/1.1 chunked transfer, minimal low-latency demo.
 - [cmafp — WebAssembly CMAF/fMP4 Parser](https://github.com/alexmdodge/cmafp) - Browser-usable WebAssembly parser for CMAF/fMP4 conforming to ISO/IEC 23000-19 and 14496-12, useful for debugging.
-- [CTA-5005 WAVE Content Specification](https://cdn.cta.tech/cta/media/media/resources/standards/cta-5005-a-final.pdf) - Official CTA WAVE Content Specification covering CMAF header/presentation constraints, low-latency SegmentTemplate rules, and emsg box handling.
+- [Codem ISOBoxer](https://github.com/Dash-Industry-Forum/codem-isoboxer) - Lightweight browser-side JavaScript ISOBMFF/MP4 box parser from DASH Industry Forum.
+- [ComplianceWarden](https://github.com/gpac/ComplianceWarden) - Pluggable compliance checker for ISOBMFF, HEIF/MIAF/AVIF, AV1 HDR10+, extensible to CMAF conformance, modern C++, BSD-3, actively maintained.
+- [Create DASH HLS](https://github.com/matmoi/create-DASH-HLS) - A tutorial to generate fMp4 files compatible with dash and HLS.
+- [CTA-5005 WAVE Content Specification](https://www.cta.tech/wave-project/specifications) - Official CTA WAVE Content Specification covering CMAF header/presentation constraints, low-latency SegmentTemplate rules, and emsg box handling.
 - [DASH-IF CMAF-Conformance Validator](https://github.com/Dash-Industry-Forum/CMAF-Conformance) - CMAF/CTA-WAVE conformance validation submodule of the DASH-IF conformance tool.
 - [DASH-IF fmp4-ingest Reference](https://github.com/unifiedstreaming/fmp4-ingest) - DASH-IF CMAF ingest spec with a Node.js reference receiver implementation, storing ingested chunks as CMAF track files.
 - [eaglesong.dev/hls](https://pkg.go.dev/eaglesong.dev/hls) - Go library implementing a live HLS+DASH origin: fMP4 segmenting, in-memory buffer, conditional blocking MPD, and single/separate track modes.
-- [Eyevinn/fmp4-js](https://github.com/Eyevinn/fmp4-js) - A Javascript library to parse ISO Base Media File Format (MPEG-4 Part 12) - Eyevinn/fmp4-js
+- [Fmp4 JS](https://github.com/Eyevinn/fmp4-js) - A JavaScript library to parse ISO Base Media File Format (MPEG-4 Part 12).
+- [go-mp4 — low-level MP4 box library (Go)](https://github.com/abema/go-mp4) - Go library for low-level reading and writing of ISOBMFF/MP4 boxes via io.ReadSeeker, enabling direct construction of any atom for fMP4/CMAF workflows.
 - [GPAC LL-DASH Wiki](https://wiki.gpac.io/Howtos/dash/LL-DASH) - Technical deep-dive on MP4Box CMAF chunk configuration for low-latency DASH, covering byte-range vs file-per-chunk modes with CLI examples.
-- [HLS and Fragmented MP4](https://hlsbook.net/hls-fragmented-mp4/) - At WWDC 2016, Apple announced support for fragmented MP4 (fMP4) as an alternative to MPEG-TS, which prior to their announcement was the only supported format. So why use fragmented MP4 files? Well,…
-- [matmoi/create-DASH-HLS](https://github.com/matmoi/create-DASH-HLS/) - A tutorial to generate fMp4 files compatible with dash and HLS - matmoi/create-DASH-HLS
+- [GStreamer fMP4/CMAF Plugin Docs](https://gstreamer.freedesktop.org/documentation/isobmff/GstFMP4Mux.html) - C GStreamer elements (cmafmux/dashmp4mux/isofmp4mux) for CMAF fragmented-MP4 muxing, part of gst-plugins-bad.
+- [HLS and Fragmented MP4](https://hlsbook.net/hls-fragmented-mp4) - At WWDC 2016, Apple announced support for fragmented MP4 (fMP4) as an alternative to MPEG-TS, which prior to their announcement was the only supported format. So why use fragmented MP4 files?
+- [Live Media Ingest (CMAF) Explained](https://www.unified-streaming.com/blog/live-media-ingest-cmaf) - Technical explainer of Interface-1 CMAF track POST ingest, sub-frame fragments, and how an origin repackages them into 1.92s/3.84s segments.
+- [membrane_mp4_plugin](https://github.com/membraneframework/membrane_mp4_plugin) - MP4 parsing/serialization and muxing elements targeting CMAF for the Elixir Membrane Framework media pipeline.
+- [mp4 (miquels)](https://github.com/miquels/mp4) - Rust library, CLI, and server for reading, modifying, and writing MP4 files, supporting on-the-fly rewrite for streaming servers.
+- [MP4 Rust](https://github.com/alfg/mp4-rust) - Rust library for reading and writing ISO-MP4 files.
 - [mp4-atom](https://github.com/kixelated/mp4-atom) - Low-level Rust ISOBMFF (ISO 14496-12) box encoder/decoder from the MoQ ecosystem.
 - [mp4ff (Eyevinn)](https://github.com/Eyevinn/mp4ff) - Go library and CLI tools (mp4ff-info, mp4ff-encrypt, mp4ff-decrypt) for fragmented MP4/CMAF inspection and manipulation.
 - [mp4parse-rust — Firefox ISOBMFF parser](https://github.com/mozilla/mp4parse-rust) - Battle-tested Rust ISOBMFF/MP4 demux parser used in Firefox for safe media container parsing.
+- [nagare-media ingest](https://github.com/nagare-media/ingest) - Go server implementing HTTP-based CMAF/DASH-IF/RTMP ingest protocols with chunked transfer support.
 
 ### DASH Manifest Tools
 
+- [Broadpeak DAI: SCTE-35 Markers in DASH and HLS](https://developers.broadpeak.io/docs/dai-scte35) - Vendor engineering doc detailing SCTE-35 signalling for dynamic ad insertion: EventStream schemeIdUri variants, base64 splice_info_section payloads, and one Event per segmentation_descriptor.
+- [DASH-IF Validators](https://dashif.org/tools/validators) - Official DASH Industry Forum validator toolset for MPD conformance and live-stream validation.
+- [dash-manifest-creator](https://github.com/mastashake08/dash-manifest-creator) - Browser-based tool to create MPEG-DASH MPD manifests for live streaming, YouTube-DASH compliant.
 - [dash-mpd (Rust crate for DASH MPD parsing/generation)](https://crates.io/crates/dash-mpd) - Rust crate to parse, serialize, and generate MPEG-DASH MPD manifests (ISO 23009-1:2022, DVB-DASH/HbbTV profiles), with companion dash-mpd-cli downloader.
-- [dasha — JS DASH+HLS manifest parser](https://github.com/vitalygashkov/dasha) - JS/TS library parsing MPEG-DASH and HLS manifests into a simplified unified representation.
+- [dash-mpd — Go MPEG-DASH MPD library](https://github.com/Eyevinn/dash-mpd) - Go library for parsing and generating DASH MPDs, generated from the full MPEG-DASH XML Schema, with a vendored XML package that preserves attribute order for round-trip fidelity.
+- [dash-mpd-parser (Node.js)](https://github.com/liveinstantly/dash-mpd-parser) - Node.js library converting MPEG-DASH MPD XML to JSON and back, aimed at programmatic manifest manipulation with helpers such as bandwidth/representation filtering.
+- [dash-ts-validator](https://github.com/brendanlong/dash-ts-validator) - MPEG-TS conformance test tool for MPEG-DASH segments, built on libxml2/pcre/glib.
+- [dasha — JS DASH+HLS manifest parser](https://github.com/azot-labs/dasha) - JS/TS library parsing MPEG-DASH and HLS manifests into a simplified unified representation.
+- [DASHLiveEdgeCalculator](https://github.com/schellkenig/DASHLiveEdgeCalculator) - Computes the live edge position from SegmentTemplate-based DASH MPDs.
 - [DVB/HbbTV DASH Validator](https://dvb.org/specifications/verification-validation/dash-validator) - Standards-body conformance validator for DVB-DASH v1.1.1 and HbbTV 1.5 MPD/segment streams, covering live and VOD.
-- [manifestor — Go HLS+DASH manifest toolkit](https://github.com/alanzng/manifestor) - Zero-dependency Go library to parse/filter/build/transform HLS and DASH manifests; ships as library, HTTP proxy and CLI.
-- [mpegdash (Python MPD parser/generator)](https://pypi.org/project/mpegdash) - Stdlib-only Python library (minidom-based) to parse and generate MPEG-DASH MPD manifests, maintained by JWPlayer.
-- [wabiloo/mpd-inspector](https://github.com/wabiloo/mpd-inspector) - MPEG-DASH MPD parser and inspector for Python
+- [m3uproxy mpdparser - Go DASH MPD parser/generator](https://pkg.go.dev/github.com/a13labs/m3uproxy/pkg/mpdparser) - Small Go library to parse and generate MPEG-DASH MPD manifests, published 2025, MIT licensed.
+- [manifestor — Go HLS+DASH manifest toolkit](https://github.com/datvietvac-techhub/manifestor) - Zero-dependency Go library to parse/filter/build/transform HLS and DASH manifests; ships as library, HTTP proxy and CLI.
+- [mc2soft/mpd](https://github.com/mc2soft/mpd) - Go library to parse and generate MPEG-DASH MPD manifest files.
+- [MPD DASH](https://github.com/nickdesaulniers/mpd-dash) - Node.js library for generating MPEG-DASH MPD manifests programmatically.
+- [mpd-generator for dash.js](https://github.com/cvillanueva94/mpd-generator) - Generates MPEG-DASH MPD manifests for VOD and live dynamic profiles using Bento4/FFmpeg backend, targeted at dash.js.
+- [mpd-inspector](https://github.com/wabiloo/mpd-inspector) - Python library to parse, analyze and validate MPEG-DASH MPDs, deriving implicit values (period start/duration in multi-period) and typed datetime/duration objects. Includes DASH-IF IOP-aligned checks and SCTE-35 event parsing.
+- [mpd-parser (avishaycohen)](https://github.com/avishaycohen/mpd-parser) - Lxml-based fast MPD parsing utility for Python.
+- [mpd-parser (C)](https://github.com/claudiuolteanu/mpd-parser) - C library using libxml2 to parse DASH MPD manifests, with optional XSD schema validation.
+- [SharpDashTools](https://github.com/qoollo/SharpDashTools) - MPEG-DASH tools in C#, rare .NET-native MPD toolset.
+- [The Analysis of DASH Manifest Optimizations](https://dl.acm.org/doi/10.1145/3593908.3593949) - Amazon-authored ACM Green Multimedia Systems workshop paper analyzing MPD manifest size optimization techniques.
 
 ### DASH Tools
 
-- [Dash-Industry-Forum/media-tools](https://github.com/Dash-Industry-Forum/media-tools) - A collection of tools for analyzing, handling, and creating media and media containers - Dash-Industry-Forum/media-tools
-- [libdash](https://bitmovin.com/libdash/) - libdash is the official reference software of the ISO/IEC MPEG-DASH standard, providing an object-oriented interface to the MPEG-DASH standard. Developed by Bitmovin, it serves as an open-source library for developers implementing DASH streaming in their applications, ensuring compliance with the standard and facilitating adaptive streaming solutions.
+- [Adding Trick Play to a DASH or HLS Stream](https://docs.unified-streaming.com/documentation/package/trickplay.html) - Packaging guide for trick-play and tiled thumbnail tracks, covering --trickplay, JPEG tile fourcc and fixed-GOP requirements for live.
+- [create-multi-period-dash-manifest](https://github.com/samuraime/create-multi-period-dash-manifest) - Tool to build multi-period MPEG-DASH manifests on top of Bento4's mp4dash packager.
+- [DASH Analyzer](https://github.com/jeoliva/dash-analyzer) - Python tool for analyzing MPEG-DASH streams, parses MPD structure for inspection.
+- [DASH Support in MP4Box (GPAC wiki)](https://github.com/gpac/gpac/wiki/DASH-Support-in-MP4Box) - Official GPAC documentation on MP4Box's live and VOD DASH packaging flags and named-pipe live workflow.
+- [dash-static-mpd](https://github.com/PxxBxx/dash-static-mpd) - PHP generator classes building static MPDs referencing external media sources (SD+HD, per-elementary-stream).
+- [dash.js Sample — Listening to SCTE EMSG Events](https://reference.dashif.org/dash.js/latest/samples/advanced/listening-to-SCTE-EMSG-events.html) - Runnable dash.js sample subscribing to inband emsg/SCTE-35 events, useful as a starting point for client-side ad signaling.
+- [dash.js — MPD and Inband Event Handling](https://dashif.org/dash.js/pages/usage/event-handling.html) - Official guide to EventStream and InbandEventStream handling in dash.js, including emsg parsing and the AOMedia ID3 emsg scheme.
+- [DASHEncoder](https://github.com/slederer/DASHEncoder) - Academic DASH content generator (multi-representation encoding, fragmented MP4, MPD creation) from ITEC Klagenfurt, x264-based.
+- [DVB and HbbTV Joint DASH Validation Tool](https://dvb.org/news/new-dash-validation-tool-from-dvb-and-hbbtv) - Announcement and entry point for the joint DVB-DASH / HbbTV conformance validation tool for checking manifests and segments against broadcast-profile requirements.
+- [Eyevinn chaos-stream-proxy — fault injection for HLS/DASH streams](https://github.com/Eyevinn/chaos-stream-proxy) - Proxy that sits in front of HLS manifests and DASH MPDs and injects configurable failures - HTTP errors, delays, corrupted segments - per query parameter, for chaos-testing player resilience.
+- [fMP4 Stream Online Segmenter](https://jordicenzano.github.io/fmp4-stream-online-segmenter) - Browser-based tool that generates fMP4/DASH manifest segments online, by streaming engineer Jordi Cenzano.
+- [fmp4-stream-online-segmenter](https://github.com/jordicenzano/fmp4-stream-online-segmenter) - Tool that ingests any fMP4 stream (live over TCP or from file) and builds a DASH manifest from it on the fly, with both an online service and a CLI variant.
+- [GPAC Dasher Filter](https://wiki.gpac.io/Filters/dasher) - Mature C-based DASH/HLS segmenter filter in GPAC, supports live and static profiles with extensive CLI configuration.
+- [ITEC DASH MPD Validator (AAU Klagenfurt)](https://dash.itec.aau.at/dash-dataset) - Web tool from the ITEC group that validates MPEG-DASH MPDs by upload, URL or paste, running XSD schema plus semantic compliance checks.
+- [L3D: Low-Latency DASH — Fast Startup & Switching at Scale](https://dl.acm.org/doi/10.1145/3789239.3793277) - Mile High Video conference paper presenting L3D, a low-latency DASH implementation focused on fast startup and quality switching, validated in a large-scale field trial.
+- [libdash](https://bitmovin.com/libdash) - The official reference software of the ISO/IEC MPEG-DASH standard, providing an object-oriented interface to the MPEG-DASH standard. Developed by Bitmovin, it serves as an open-source library for developers implementing DASH streaming in their applications, ensuring compliance with the standard and facilitating adaptive streaming solutions.
+- [livesim2 — DASH-IF Live Source Simulator v2](https://github.com/Dash-Industry-Forum/livesim2) - Go rewrite of the DASH-IF live source simulator: stateless generation of live DASH MPDs and segments driven entirely by URL parameters, with a /urlgen builder UI and bundled dashfetcher tool. Hosted instance at livesim2.dashif.org.
+- [LL DASH Server](https://github.com/kokutele/ll-dash-server) - Low-latency DASH server implementation built on FFmpeg.
+- [Low Latency DASH FFmpeg](https://github.com/paolinos/low-latency-dash-ffmpeg) - Dockerized FFmpeg reference configuration for LL-DASH per-frame moof chunk streaming.
+- [Media Tools (DASH Industry Forum)](https://github.com/Dash-Industry-Forum/media-tools) - A collection of tools for analyzing, handling, and creating media and media containers.
+- [MP4 To Mpegdash Py](https://github.com/stultus/mp4-to-mpegdash-py) - Python Script to convert a MP4 file into onDemand MPEG-DASH.
+- [MPEG-Conformance-and-reference-source](https://github.com/Dash-Industry-Forum/MPEG-Conformance-and-reference-source) - Java JAXB MPD object model classes (org.iso.mpeg.dash) used as conformance/validator reference source.
+- [mpegdash](https://github.com/jwplayer/mpegdash) - Python library for MPEG-DASH MPD manifest parsing, generation, and validation with a full object model.
+- [Node DASH SIDX](https://github.com/samradical/node-dash-sidx) - Parses the sidx box of DASH/YouTube content into JSON for MSE byte-range requests.
 - [pydash2hls](https://github.com/hyugogirubato/pydash2hls) - Python DASH-to-HLS converter for local or remote manifests, with optional SAMPLE-AES key embedding.
-- [stultus/mp4-to-mpegdash-py](https://github.com/stultus/mp4-to-mpegdash-py) - Python Script to convert a MP4 file into onDemand MPEG-DASH - stultus/mp4-to-mpegdash-py
+- [Shaka Packager DASH Tutorial](https://shaka-project.github.io/shaka-packager/html/tutorials/dash.html) - Official tutorial for using Shaka Packager CLI to generate MPEG-DASH MPDs with SegmentTemplate/SegmentTimeline and Widevine DRM.
+- [streaming-load-testing](https://github.com/unifiedstreaming/streaming-load-testing) - Locust-based load generation tool for DASH/HLS streaming setups with CSV output.
 - [VASTreaming MPEG-DASH Server Library](https://www.vastreaming.net/dash-library.html) - VASTreaming's MPEG-DASH library enables the creation of MPEG-DASH servers to distribute streams to connected clients. It supports ingesting live streams via protocols like RTMP or RTSP and can serve from hundreds to tens of thousands of simultaneous connections, depending on server hardware.
 
 ### HLS Manifest Parsers & Generators
 
-- [Comcast/scte35-js](https://github.com/Comcast/scte35-js) - A SCTE 35 Parser for JavaScript.
-- [Eyevinn/manifestparser](https://github.com/Eyevinn/manifestparser) - A manifest parser.
-- [Eyevinn/vast-info](https://github.com/Eyevinn/vast-info) - Parse a VAST or VMAP to show valuable information in a readable format - Eyevinn/vast-info
-- [FlowPick M3U8 Playlist Analyzer](https://flowpick.net/tools/m3u8-playlist-analyzer) - Inspect HLS playlists in the browser, including variants, tracks, segments, codecs and encryption metadata.
+- [EncoderSim](https://github.com/agleyzer/encodersim) - Go command-line tool that turns static HLS playlists into continuously looping live HLS feeds, simulating a live encoder for player and pipeline testing.
+- [FlowPick M3U8 Playlist Analyzer](https://flowpick.net/tools/m3u8-playlist-analyzer) - Free browser tool that inspects an HLS playlist from a URL or pasted text. It shows variants, segments, codecs, audio tracks, subtitles and encryption, and warns about missing attributes.
+- [Go M3U8](https://github.com/etherlabsio/go-m3u8) - Go HLS parser implementing the HLS Internet-Draft v20, parses from File/Reader/string.
+- [HLS Playlist Generator](https://github.com/advplyr/hls-playlist-generator) - CLI tool that generates accurate HLS segment lengths from real keyframes and writes a proper .m3u8 playlist.
 - [hls-parser (kuu)](https://github.com/kuu/hls-parser) - JavaScript library to read and write HLS playlists with Low-Latency HLS support.
 - [hls_m3u8](https://github.com/sile/hls_m3u8) - Rust RFC 8216 m3u8 parser and generator with full HLS v7 support.
-- [iheartradio/open-m3u8](https://github.com/iheartradio/open-m3u8) - Open Source m3u8 Parser.
+- [M3U Parser Generator](https://github.com/Raiper34/m3u-parser-generator) - TypeScript library that both parses and generates m3u/m3u8 IPTV and HLS playlists, actively maintained (updated Sep 2025).
+- [m3u8 (sethdeckard)](https://github.com/sethdeckard/m3u8) - Ruby M3U8 library supporting RFC8216 and rfc8216bis-19, including Low-Latency HLS and Content Steering, with a CLI for validating playlists.
+- [m3u8 (ssttevee)](https://github.com/ssttevee/m3u8) - Fresh idiomatic Go rewrite of an M3U8 decoder with spec text embedded in comments and a clean decoder API.
+- [M3U8 CPP](https://github.com/zeerd/m3u8-cpp) - Header-only C++ streaming m3u8 playlist parser.
+- [M3U8 Parser](https://github.com/videojs/m3u8-parser) - M3U8 playlist parser from the Video.js project. Core utility for handling HLS manifests in JavaScript.
+- [m3u8-parser (includeamin)](https://github.com/includeamin/m3u8-parser) - Rust crate to parse and create M3U8 v7 playlists targeting RFC 8216, with builder API.
+- [M3U8.NET](https://github.com/bjsneto/M3U8.NET) - C#/.NET library to parse and write M3U8 playlists, supporting byte-ranges, discontinuities, and round-trip serialization.
+- [Manifestparser](https://github.com/Eyevinn/manifestparser) - JavaScript library from Eyevinn for parsing HLS and DASH manifest files in video applications.
 - [Middleman SCTE35 104 Parser](https://tools.middleman.tv/scte35-parser) - A web-based tool to parse and decode SCTE-35 markers for ad insertion and broadcast signaling analysis.
+- [N_m3u8DL-RE](https://github.com/nilaoda/N_m3u8DL-RE) - Cross-platform CLI stream downloader handling HLS/DASH/MSS manifests (M3U8/MPD/ISM) including decryption, actively maintained with 7k+ stars.
+- [Open M3U8](https://github.com/iheartradio/open-m3u8) - Open-source parser for m3u8 playlist files by iHeartRadio. Essential for HLS streaming implementations.
+- [Pantomime](https://github.com/thomaschristensen/Pantomime) - Swift M3U8 parser supporting both master and media playlists.
+- [Scte35 JS](https://github.com/Comcast/scte35-js) - A SCTE 35 Parser for JavaScript.
+- [VAST Info](https://github.com/Eyevinn/vast-info) - Parse a VAST or VMAP to show valuable information in a readable format.
 - [video-manifest-parser](https://github.com/gumlet/video-manifest-parser) - TypeScript library for manipulating both DASH MPD and HLS M3U8 manifests via a unified editor API (addStream, toString).
-- [videojs/m3u8-parser](https://github.com/videojs/m3u8-parser) - An m3u8 parser.
 
 ### HLS Tools
 
