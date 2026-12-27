@@ -706,20 +706,6 @@
   ],
   "projects": [
     {
-      "title": "Versatile Video Coding (VVC) Standard",
-      "description": "Part of the MPEG-I suite, VVC (ISO/IEC 23090-3) is the latest video compression standard offering improved compression efficiency and support for a wide range of applications, including 4K and 8K video streaming. This resource provides detailed information and whitepapers on VVC.",
-      "homepage": "https://www.mpeg.org/standards/MPEG-I/3/",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "tags": [
-        "VVC",
-        "video compression",
-        "MPEG-I",
-        "high efficiency"
-      ]
-    },
-    {
       "title": "Advanced Video Coding (AVC) Standard",
       "description": "Also known as H.264 or MPEG-4 Part 10, AVC is a widely used video compression standard that supports high-definition video and is fundamental in various streaming and broadcasting applications. This resource provides comprehensive information on AVC.",
       "homepage": "https://www.itu.int/rec/T-REC-H.264",
@@ -942,21 +928,6 @@
         "content protection",
         "encryption",
         "video streaming"
-      ]
-    },
-    {
-      "title": "MPEG-5: Essential Video Coding (EVC)",
-      "description": "MPEG-5 Part 1, known as Essential Video Coding (EVC), aims to provide a standardized video coding solution addressing business needs in use cases such as video streaming. It offers a balance between coding efficiency and computational complexity.",
-      "homepage": "https://www.mpeg.org/standards/MPEG-5/1/",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "tags": [
-        "MPEG-5",
-        "EVC",
-        "video coding",
-        "streaming",
-        "compression"
       ]
     },
     {
@@ -2047,21 +2018,6 @@
       ]
     },
     {
-      "title": "Advanced Video Coding (AVC) - H.264/MPEG-4 Part 10",
-      "description": "An in-depth overview of the H.264/MPEG-4 Part 10 standard, also known as Advanced Video Coding (AVC). This resource provides detailed information on the features, design, and applications of AVC, which is widely used for video compression in various media formats.",
-      "homepage": "https://en.wikipedia.org/wiki/Advanced_Video_Coding",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "tags": [
-        "H.264",
-        "AVC",
-        "video compression",
-        "MPEG-4",
-        "standards"
-      ]
-    },
-    {
       "title": "Tech Meetups",
       "description": "A curated list of various tech meetups covering a wide range of topics, including video technology. This resource helps developers find and participate in relevant community events to enhance their skills and network.",
       "homepage": "https://github.com/thisdot/tech-meetups",
@@ -2089,21 +2045,6 @@
         "MPEG-DASH",
         "JavaScript",
         "JW Player"
-      ]
-    },
-    {
-      "title": "MPEG Essential Video Coding (EVC) Test Model",
-      "description": "The MPEG Essential Video Coding (EVC) Test Model repository provides the reference software for the EVC standard, offering a foundation for developers to understand and implement this video coding standard.",
-      "homepage": "https://github.com/MPEGGroup/MPEG-EVC-ETM",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "tags": [
-        "MPEG",
-        "EVC",
-        "video coding",
-        "reference software",
-        "standards"
       ]
     },
     {
@@ -2482,21 +2423,6 @@
       ]
     },
     {
-      "title": "Generative Face Video Coding Techniques and Standardization Efforts: A Review",
-      "description": "This project offers a comprehensive survey on Generative Face Video Coding (GFVC) techniques and their standardization efforts. It explores how GFVC can achieve high-quality face video communication in ultra-low bandwidth scenarios, discussing challenges, applications, and future trends in the field.",
-      "homepage": "https://arxiv.org/abs/2311.02649",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "tags": [
-        "GFVC",
-        "video coding",
-        "video standards",
-        "video technology",
-        "video streaming"
-      ]
-    },
-    {
       "title": "RIST Forum Events",
       "description": "The RIST Forum hosts various events showcasing and demonstrating RIST interoperability and benefits. These events include webinars, conferences, and exhibitions focused on the Reliable Internet Stream Transport (RIST) protocol, which is essential for secure and reliable transportation of live video over unmanaged networks.",
       "homepage": "https://www.rist.tv/events",
@@ -2524,21 +2450,6 @@
         "hardware acceleration",
         "video encoding",
         "video decoding"
-      ]
-    },
-    {
-      "title": "LCEVC: Low Complexity Enhancement Video Coding",
-      "description": "LCEVC (Low Complexity Enhancement Video Coding) is an MPEG-5 Part 2 standard that enhances existing video codecs by adding an efficient enhancement layer. This approach improves compression efficiency and reduces encoding/decoding complexity, making it suitable for live streaming and broadcasting applications. LCEVC can be implemented through software updates, leveraging existing hardware acceleration for graphics processing.",
-      "homepage": "https://www.lcevc.org/",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "tags": [
-        "LCEVC",
-        "video coding",
-        "MPEG-5",
-        "compression efficiency",
-        "video streaming"
       ]
     },
     {
@@ -3155,36 +3066,6 @@
       ]
     },
     {
-      "title": "uAVS3",
-      "description": "uAVS3 is an open-source and cross-platform AVS3 encoder and decoder. The decoder (uAVS3d) and encoder (uAVS3e) support the AVS3-Phase2 baseline profile. uAVS3d can be compiled for Windows, Linux, macOS, iOS, and Android, while uAVS3e can be compiled for Windows and Linux. These tools are valuable for developers working with the AVS3 standard, offering efficient encoding and decoding capabilities.",
-      "homepage": "https://github.com/uavs3/uavs3d",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "tags": [
-        "AVS3",
-        "video encoding",
-        "video decoding",
-        "open-source",
-        "cross-platform"
-      ]
-    },
-    {
-      "title": "xAVS2 & dAVS2",
-      "description": "xAVS2 and dAVS2 are open-source encoder and decoder published by Peking University Video Coding Laboratory (PKU-VCL) based on the AVS2-P2/IEEE 1857.4 video coding standard. These tools are offered under either version 2 of the GNU General Public License (GPL) or a commercial license. They are valuable for developers working with the AVS2 standard, providing efficient encoding and decoding solutions.",
-      "homepage": "https://github.com/pkuvcl/xavs2",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "tags": [
-        "AVS2",
-        "video encoding",
-        "video decoding",
-        "open-source",
-        "PKU-VCL"
-      ]
-    },
-    {
       "title": "Video History Project by the Experimental Television Center",
       "description": "The Video History Project is a dynamic platform that compiles an inclusive media history, featuring databases on people, tools, groups, and an extensive bibliography. It serves as a valuable resource for exploring the development and preservation of video technology.",
       "homepage": "https://www.videohistoryproject.org/introduction",
@@ -3212,51 +3093,6 @@
         "ORAM",
         "content confidentiality",
         "user privacy"
-      ]
-    },
-    {
-      "title": "High Efficiency Video Coding (HEVC) - MPEG-H Part 2",
-      "description": "HEVC, also known as H.265 and MPEG-H Part 2, is a video compression standard that provides significantly improved compression efficiency compared to its predecessors. It supports resolutions up to 8K UHD and is widely used in various applications, including streaming, broadcasting, and storage.",
-      "homepage": "https://www.mpeg.org/standards/mpeg-h/",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "tags": [
-        "HEVC",
-        "H.265",
-        "video compression",
-        "MPEG-H",
-        "ISO/IEC 23008-2"
-      ]
-    },
-    {
-      "title": "Versatile Video Coding (VVC) - MPEG-I Part 3",
-      "description": "VVC, also known as H.266 and MPEG-I Part 3, is a video compression standard designed to achieve higher compression efficiency and versatility for a wide range of applications, including streaming, broadcasting, and immersive media. It supports resolutions up to 16K and various color formats.",
-      "homepage": "https://www.mpeg.org/standards/mpeg-i/",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "tags": [
-        "VVC",
-        "H.266",
-        "video compression",
-        "MPEG-I",
-        "ISO/IEC 23090-3"
-      ]
-    },
-    {
-      "title": "MPEG-5 Standard",
-      "description": "MPEG-5 is a standard that collects video coding parts, including Essential Video Coding (EVC) and Low Complexity Enhancement Video Coding (LCEVC). It aims to provide efficient and flexible video coding solutions for various applications, balancing compression efficiency and computational complexity. This standard is beneficial for developers seeking advanced video coding techniques.",
-      "homepage": "https://www.mpeg.org/standards/mpeg-5/",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "tags": [
-        "video coding",
-        "EVC",
-        "LCEVC",
-        "compression",
-        "standards"
       ]
     },
     {
@@ -3288,172 +3124,6 @@
         "remote access",
         "Android",
         "Windows"
-      ]
-    },
-    {
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "title": "MPEG point cloud compression",
-      "homepage": "https://mpeg-pcc.org",
-      "description": "Technical specification for MPEG point cloud compression standards used in encoding and decoding three-dimensional point cloud data for efficient storage and transmission.",
-      "tags": [
-        "MPEG",
-        "codec",
-        "compression",
-        "point cloud",
-        "video specification"
-      ]
-    },
-    {
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "title": "ISO Base Media File Format Reference Software",
-      "homepage": "https://github.com/MPEGGroup/isobmff",
-      "description": "A tool or resource for video-codec-specifications.",
-      "tags": [
-        "codec",
-        "specification",
-        "reference",
-        "standards",
-        "ISO"
-      ]
-    },
-    {
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "title": "MPEG High Efficiency Image File Format (HEIF)",
-      "homepage": "https://nokiatech.github.io/heif/",
-      "description": "A tool or resource for video-codec-specifications.",
-      "tags": [
-        "MPEG",
-        "codec",
-        "specification",
-        "file format",
-        "image compression"
-      ]
-    },
-    {
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "description": "BBC video encoding R&D home page",
-      "homepage": "https://www.bbc.co.uk/rd/projects/video-coding",
-      "title": "Video Coding - BBC R&D",
-      "tags": [
-        "research",
-        "encoding",
-        "BBC",
-        "video technology",
-        "codec development"
-      ]
-    },
-    {
-      "description": "This is a follow-up to my World's Smallest H.264 Encoder post. I've received several emails asking about precise details of things in two entities in the H.264 bitstream: the Sequence Parameter Set (SPS) and the Picture Parameter Set (PPS).",
-      "title": "The H.264 Sequence Parameter Set",
-      "homepage": "https://www.cardinalpeak.com/the-h-264-sequence-parameter-set",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "tags": [
-        "h264",
-        "codec",
-        "video encoding",
-        "parameter set",
-        "bitstream"
-      ]
-    },
-    {
-      "description": "The FFV1 lossless video codec specification. ",
-      "title": "FFmpeg/FFV1",
-      "homepage": "https://github.com/FFmpeg/FFV1",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "tags": [
-        "codec",
-        "lossless",
-        "FFmpeg",
-        "video encoding"
-      ]
-    },
-    {
-      "description": "The gateway to a super high-definition future is ever-nearing",
-      "title": "HDMI 2.1: features, specs and news about the latest HDMI standard",
-      "homepage": "https://www.whathifi.com/advice/what-hdmi-21-everything-you-need-to-know",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "tags": [
-        "hdmi",
-        "video standard",
-        "specification",
-        "high-definition",
-        "technology overview"
-      ]
-    },
-    {
-      "title": "MPEG ISOBMFF 'MP4' - ISO/IEC 14496-12",
-      "homepage": "https://www.iso.org/standard/83102.html",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "description": "Defines the file format and structure",
-      "tags": [
-        "MPEG",
-        "file format",
-        "ISO",
-        "standard",
-        "specification",
-        "MP4"
-      ]
-    },
-    {
-      "title": "MPEG Event message track format for the ISO base media file format - ISO/IEC 23001-18",
-      "homepage": "https://www.iso.org/standard/82529.html",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "description": "Defines the file format and structure",
-      "tags": [
-        "MPEG",
-        "ISO",
-        "file format",
-        "specification",
-        "media standard"
-      ]
-    },
-    {
-      "title": "AVC/h264 Video Coding Standard - ISO/IEC 14496-10",
-      "homepage": "https://www.iso.org/standard/83529.html",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "description": "Defines the compressed video format for AVC/h264",
-      "tags": [
-        "h264",
-        "codec",
-        "video compression",
-        "ISO standard",
-        "technical specification"
-      ]
-    },
-    {
-      "title": "MPEG-H Audio a Next Generation Audio (NGA) codec - ISO/IEC 23008-3",
-      "homepage": "https://www.iso.org/standard/83525.html",
-      "category": [
-        "standards-industry--video-codec-specifications"
-      ],
-      "description": "Defines the compressed audio format MPEG-H Audio a Next Generation Audio (NGA) codec",
-      "tags": [
-        "audio",
-        "codec",
-        "MPEG",
-        "ISO",
-        "standard",
-        "compression"
       ]
     },
     {
@@ -3577,14 +3247,6 @@
         "Linux",
         "text-editing",
         "translation"
-      ]
-    },
-    {
-      "title": "VP9 Bitstream & Decoding Process Specification v0.6",
-      "description": "Official Google draft bitstream and decoding process specification for VP9.",
-      "homepage": "https://storage.googleapis.com/downloads.webmproject.org/docs/vp9/vp9-bitstream-specification-v0.6-20160331-draft.pdf",
-      "category": [
-        "standards-industry--video-codec-specifications"
       ]
     },
     {
@@ -62651,6 +62313,456 @@
         "CDNI",
         "FCI",
         "CMI"
+      ]
+    },
+    {
+      "title": "Versatile Video Coding (VVC) Standard",
+      "description": "MPEG's page for Versatile Video Coding (VVC, ISO/IEC 23090-3), Part 3 of the MPEG-I suite. Lists the editions of the standard with their status, motivations and objectives, including better compression than HEVC and support for 360-degree video.",
+      "homepage": "https://www.mpeg.org/standards/MPEG-I/3",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "VVC",
+        "video compression",
+        "MPEG-I",
+        "high efficiency"
+      ]
+    },
+    {
+      "title": "MPEG-5: Essential Video Coding (EVC)",
+      "description": "MPEG-5 Part 1, known as Essential Video Coding (EVC), aims to provide a standardized video coding solution addressing business needs in use cases such as video streaming. It offers a balance between coding efficiency and computational complexity.",
+      "homepage": "https://www.mpeg.org/standards/MPEG-5/1",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "MPEG-5",
+        "EVC",
+        "video coding",
+        "streaming",
+        "compression"
+      ]
+    },
+    {
+      "title": "Advanced Video Coding (AVC) - H.264/MPEG-4 Part 10",
+      "description": "An in-depth overview of the H.264/MPEG-4 Part 10 standard, also known as Advanced Video Coding (AVC). This resource provides detailed information on the features, design, and applications of AVC, which is widely used for video compression in various media formats.",
+      "homepage": "https://en.wikipedia.org/wiki/Advanced_Video_Coding",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "H.264",
+        "AVC",
+        "video compression",
+        "MPEG-4",
+        "standard",
+        "standards"
+      ]
+    },
+    {
+      "title": "MPEG Essential Video Coding (EVC) Test Model",
+      "description": "Repository provides the reference software for the EVC standard, offering a foundation for developers to understand and implement this video coding standard.",
+      "homepage": "https://github.com/MPEGGroup/MPEG-EVC-ETM",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "MPEG",
+        "EVC",
+        "video coding",
+        "reference software",
+        "standard",
+        "standards"
+      ]
+    },
+    {
+      "title": "Generative Face Video Coding Techniques and Standardization Efforts: A Review",
+      "description": "This project offers a comprehensive survey on Generative Face Video Coding (GFVC) techniques and their standardization efforts. It explores how GFVC can achieve high-quality face video communication in ultra-low bandwidth scenarios, discussing challenges, applications, and future trends in the field.",
+      "homepage": "https://arxiv.org/abs/2311.02649",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "GFVC",
+        "video coding",
+        "video standard",
+        "video technology",
+        "video streaming",
+        "video standards"
+      ]
+    },
+    {
+      "title": "LCEVC: Low Complexity Enhancement Video Coding",
+      "description": "LCEVC (Low Complexity Enhancement Video Coding) is an MPEG-5 Part 2 standard that enhances existing video codecs by adding an efficient enhancement layer. This approach improves compression efficiency and reduces encoding/decoding complexity, making it suitable for live streaming and broadcasting applications. LCEVC can be implemented through software updates, leveraging existing hardware acceleration for graphics processing.",
+      "homepage": "https://www.lcevc.org",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "LCEVC",
+        "video coding",
+        "MPEG-5",
+        "compression efficiency",
+        "video streaming"
+      ]
+    },
+    {
+      "title": "uAVS3",
+      "description": "An open-source and cross-platform AVS3 encoder and decoder. The decoder (uAVS3d) and encoder (uAVS3e) support the AVS3-Phase2 baseline profile. uAVS3d can be compiled for Windows, Linux, macOS, iOS, and Android, while uAVS3e can be compiled for Windows and Linux. These tools are valuable for developers working with the AVS3 standard, offering efficient encoding and decoding capabilities.",
+      "homepage": "https://github.com/uavs3/uavs3d",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "AVS3",
+        "video encoding",
+        "video decoding",
+        "open-source",
+        "Cross-platform"
+      ]
+    },
+    {
+      "title": "xAVS2 & dAVS2",
+      "description": "XAVS2 and dAVS2 are open-source encoder and decoder published by Peking University Video Coding Laboratory (PKU-VCL) based on the AVS2-P2/IEEE 1857.4 video coding standard. These tools are offered under either version 2 of the GNU General Public License (GPL) or a commercial license. They are valuable for developers working with the AVS2 standard, providing efficient encoding and decoding solutions.",
+      "homepage": "https://github.com/pkuvcl/xavs2",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "AVS2",
+        "video encoding",
+        "video decoding",
+        "open-source",
+        "PKU-VCL"
+      ]
+    },
+    {
+      "title": "High Efficiency Video Coding (HEVC) - MPEG-H Part 2",
+      "description": "HEVC, also known as H.265 and MPEG-H Part 2, is a video compression standard that provides significantly improved compression efficiency compared to its predecessors. It supports resolutions up to 8K UHD and is widely used in various applications, including streaming, broadcasting, and storage.",
+      "homepage": "https://www.mpeg.org/standards/mpeg-h",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "HEVC",
+        "H.265",
+        "video compression",
+        "MPEG-H",
+        "ISO/IEC 23008-2"
+      ]
+    },
+    {
+      "title": "Versatile Video Coding (VVC) - MPEG-I Part 3",
+      "description": "VVC, also known as H.266 and MPEG-I Part 3, is a video compression standard designed to achieve higher compression efficiency and versatility for a wide range of applications, including streaming, broadcasting, and immersive media. It supports resolutions up to 16K and various color formats.",
+      "homepage": "https://www.mpeg.org/standards/mpeg-i",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "VVC",
+        "H.266",
+        "video compression",
+        "MPEG-I",
+        "ISO/IEC 23090-3"
+      ]
+    },
+    {
+      "title": "MPEG-5 Standard",
+      "description": "MPEG-5 is a standard that collects video coding parts, including Essential Video Coding (EVC) and Low Complexity Enhancement Video Coding (LCEVC). It aims to provide efficient and flexible video coding solutions for various applications, balancing compression efficiency and computational complexity. This standard is beneficial for developers seeking advanced video coding techniques.",
+      "homepage": "https://www.mpeg.org/standards/mpeg-5",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "video coding",
+        "EVC",
+        "LCEVC",
+        "compression",
+        "standard",
+        "standards"
+      ]
+    },
+    {
+      "title": "MPEG point cloud compression",
+      "homepage": "https://www.mpeg.org/standards/MPEG-I/9",
+      "description": "Technical specification for MPEG point cloud compression standards used in encoding and decoding three-dimensional point cloud data for efficient storage and transmission.",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "point cloud compression",
+        "MPEG",
+        "3D point cloud",
+        "data transmission"
+      ]
+    },
+    {
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "title": "ISO Base Media File Format Reference Software",
+      "homepage": "https://github.com/MPEGGroup/isobmff",
+      "description": "Reference software implementation for the ISO Base Media File Format, providing code for encoding and decoding multimedia files that conform to the ISOBMFF standard.",
+      "tags": [
+        "ISOBMFF",
+        "ISO/IEC 14496-12",
+        "MPEG-4",
+        "libisomediafile",
+        "CMake"
+      ]
+    },
+    {
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "title": "MPEG High Efficiency Image File Format (HEIF)",
+      "homepage": "https://nokiatech.github.io/heif",
+      "description": "MPEG specification for the High Efficiency Image File Format, a standard for storing and managing high-quality images with advanced compression capabilities.",
+      "tags": [
+        "HEIF",
+        "HEVC",
+        "ISOBMFF",
+        "image sequences",
+        "MPEG"
+      ]
+    },
+    {
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "description": "BBC video encoding R&D home page.",
+      "homepage": "https://www.bbc.co.uk/rd/projects/video-coding",
+      "title": "Video Coding - BBC R&D",
+      "tags": [
+        "video compression",
+        "UHD",
+        "BBC R&D",
+        "bandwidth",
+        "codec standards"
+      ]
+    },
+    {
+      "title": "The H.264 Sequence Parameter Set",
+      "homepage": "https://www.cardinalpeak.com/blog/the-h-264-sequence-parameter-set",
+      "description": "Explains two parts of an H.264 bitstream in detail: the Sequence Parameter Set (SPS) and the Picture Parameter Set (PPS), which hold what a decoder needs, such as resolution and frame rate. Follow-up to the World's Smallest H.264 Encoder post.",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "H.264",
+        "Sequence Parameter Set",
+        "Picture Parameter Set",
+        "NAL units",
+        "bitstream"
+      ]
+    },
+    {
+      "description": "Lossless video codec specification.",
+      "title": "FFV1",
+      "homepage": "https://github.com/FFmpeg/FFV1",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "FFV1",
+        "lossless codec",
+        "intra-frame",
+        "IETF cellar",
+        "xml2rfc"
+      ]
+    },
+    {
+      "description": "The gateway to a super high-definition future is ever-nearing.",
+      "title": "HDMI 2.1: features, specs and news about the latest HDMI standard",
+      "homepage": "https://www.whathifi.com/advice/what-hdmi-21-everything-you-need-to-know",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "HDMI 2.1",
+        "HDMI 2.0",
+        "4K 60fps",
+        "bandwidth",
+        "video cables"
+      ]
+    },
+    {
+      "title": "MPEG ISOBMFF 'MP4' - ISO/IEC 14496-12",
+      "homepage": "https://www.iso.org/standard/83102.html",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "description": "ISO/IEC 14496-12, the ISO Base Media File Format specification - defines the structural 'MP4' container that most modern media files and streaming segments are built on.",
+      "tags": [
+        "ISO/IEC 14496-12",
+        "ISOBMFF",
+        "MP4 container",
+        "fragmented-mp4",
+        "media file format"
+      ]
+    },
+    {
+      "title": "MPEG Event message track format for the ISO base media file format - ISO/IEC 23001-18",
+      "homepage": "https://www.iso.org/standard/82529.html",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "description": "ISO/IEC 23001-18, the Event Message Track Format specification - defines how timed event messages (emsg) are carried as tracks in ISO base media files.",
+      "tags": [
+        "ISO/IEC 23001-18",
+        "emsg",
+        "event message track",
+        "ISOBMFF",
+        "timed metadata"
+      ]
+    },
+    {
+      "title": "AVC/h264 Video Coding Standard - ISO/IEC 14496-10",
+      "homepage": "https://www.iso.org/standard/83529.html",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "description": "Defines the compressed video format for AVC/h264.",
+      "tags": [
+        "AVC",
+        "H.264",
+        "ISO/IEC 14496-10",
+        "video coding",
+        "compressed video"
+      ]
+    },
+    {
+      "title": "MPEG-H Audio a Next Generation Audio (NGA) codec - ISO/IEC 23008-3",
+      "homepage": "https://www.iso.org/standard/83525.html",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "description": "Defines the compressed audio format MPEG-H Audio a Next Generation Audio (NGA) codec.",
+      "tags": [
+        "MPEG-H Audio",
+        "next generation audio",
+        "ISO/IEC 23008-3",
+        "audio coding",
+        "NGA codec"
+      ]
+    },
+    {
+      "title": "VP9 Bitstream & Decoding Process Specification v0.6",
+      "description": "Official Google draft bitstream and decoding process specification for VP9.",
+      "homepage": "https://storage.googleapis.com/downloads.webmproject.org/docs/vp9/vp9-bitstream-specification-v0.6-20160331-draft.pdf",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "VP9",
+        "bitstream",
+        "decoding process",
+        "WebM",
+        "codec specification"
+      ]
+    },
+    {
+      "title": "AV2 Bitstream & Decoding Process Specification v1.0.0",
+      "homepage": "https://av2.aomedia.org/v1.0.0/index.html",
+      "description": "Official released AV2 specification text from the Alliance for Open Media.",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "AV2",
+        "bitstream format",
+        "decoding process",
+        "conformance",
+        "Alliance for Open Media"
+      ]
+    },
+    {
+      "title": "APV Codec Specification (IETF, now RFC 9924)",
+      "homepage": "https://datatracker.ietf.org/doc/rfc9924",
+      "description": "IETF document track for the Advanced Professional Video codec, published as RFC 9924 in February 2026.",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "APV",
+        "bitstream format",
+        "decoding process",
+        "RFC 9924",
+        "professional video codec"
+      ]
+    },
+    {
+      "title": "AV2 Specification (AOMedia)",
+      "homepage": "https://av2.aomedia.org",
+      "description": "Official site for the AV2 video codec specification, released v1.0.0 in 2026, with the full self-contained spec document.",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "AV2",
+        "AV1",
+        "AOMedia Video Model",
+        "bitstream syntax",
+        "decoding process"
+      ]
+    },
+    {
+      "title": "JPEG AI Becomes an International Standard (JPEG Committee)",
+      "homepage": "https://jpeg.org/items/20250219_press.html",
+      "description": "Official JPEG committee announcement that the learning-based JPEG AI coding standard reached International Standard status, with scope and next steps.",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "JPEG AI",
+        "learned image coding",
+        "ISO/IEC",
+        "JPEG Committee",
+        "image coding standard"
+      ]
+    },
+    {
+      "title": "Overview of the Versatile Video Coding (VVC) Standard and its Applications",
+      "homepage": "https://publications.rwth-aachen.de/record/835221/export/hr?ln=en",
+      "description": "Open-access record for the IEEE TCSVT overview paper by Bross et al., the de-facto reference text describing VVC's coding tools and applications.",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "VVC",
+        "H.266",
+        "coding tools",
+        "video coding standard",
+        "IEEE TCSVT"
+      ]
+    },
+    {
+      "title": "MPEG-5 Standards Overview (EVC & LCEVC)",
+      "homepage": "https://mpeg.chiariglione.org/standards/mpeg-5",
+      "description": "Overview of MPEG-5 Part 1 (EVC) and Part 2 (LCEVC) codec standards with links to specifications.",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "MPEG-5",
+        "EVC",
+        "LCEVC",
+        "video codec"
+      ]
+    },
+    {
+      "title": "JPEG XS software (official)",
+      "homepage": "https://jpeg.org/jpegxs/software.html",
+      "description": "Official JPEG committee page listing JPEG XS reference software and open-source implementations of the low-latency mezzanine codec.",
+      "category": [
+        "standards-industry--video-codec-specifications"
+      ],
+      "tags": [
+        "JPEG XS",
+        "ISO/IEC 21122-5",
+        "low-latency",
+        "mezzanine codec"
       ]
     }
   ],
