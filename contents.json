@@ -1617,21 +1617,6 @@
       ]
     },
     {
-      "title": "Bitmovin Community Site",
-      "description": "Bitmovin's community site offers a wealth of public projects, open and solved questions, forums, and hundreds of resources for video technology developers. It's an excellent location to exchange information with peers and share opinions about Bitmovin's products and video streaming technologies.",
-      "homepage": "https://bitmovin.com/blog/video-technology-developers/",
-      "category": [
-        "community-events--community-groups"
-      ],
-      "tags": [
-        "video technology",
-        "developer community",
-        "forums",
-        "resources",
-        "Bitmovin"
-      ]
-    },
-    {
       "title": "Brightcove Player Advertising Integration",
       "description": "Brightcove Player offers comprehensive support for integrating video advertisements using plugins for Google's IMA3 and FreeWheel. It provides detailed documentation and quick-start guides to help developers implement client-side ad insertion seamlessly.",
       "homepage": "https://player.support.brightcove.com/getting-started/learning-guide-video-advertising.html",
@@ -23362,7 +23347,7 @@
       "description": "A comprehensive online video platform offering APIs and SDKs for developers to integrate video ingestion, transcoding, content management, and delivery into their applications. It supports live streaming, interactive video, monetization, DRM, and analytics, enabling developers to build robust video solutions.",
       "homepage": "https://apis.support.brightcove.com/getting-started/getting-started-brightcove-apis.html",
       "category": [
-        "infrastructure-delivery"
+        "infrastructure-delivery--cloud-cdn--cloud-platforms"
       ],
       "tags": [
         "video platform",
