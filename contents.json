@@ -31404,6 +31404,21 @@
         "translation",
         "open source"
       ]
+    },
+    {
+      "title": "rpv",
+      "description": "GPL-3.0 local anime video player in Rust and Vulkan 1.3 without FFmpeg, with GPU 2x compression restoration that preserves film grain, camera-pan motion interpolation, and native ASS/PGS subtitles.",
+      "homepage": "https://github.com/pedronalis/rpv",
+      "category": [
+        "players-clients"
+      ],
+      "tags": [
+        "video-player",
+        "vulkan",
+        "rust",
+        "anime",
+        "open-source"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
