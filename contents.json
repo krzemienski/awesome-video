@@ -30648,6 +30648,22 @@
         "vscode",
         "extension"
       ]
+    },
+    {
+      "category": [
+        "hls"
+      ],
+      "description": "Parser and generator of M3U8-playlists for Apple HLS. Library for Go language. :cinema: - eyevinn/hls-m3u8",
+      "homepage": "https://github.com/Eyevinn/hls-m3u8",
+      "title": "eyevinn/hls-m3u8",
+      "tags": [
+        "library",
+        "go",
+        "playlist",
+        "streaming",
+        "parser",
+        "generator"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
