@@ -987,36 +987,6 @@
       ]
     },
     {
-      "title": "uvgRTP",
-      "description": "uvgRTP is an open-source Real-Time Transport Protocol (RTP) library written in C++ that focuses on high-efficiency media delivery over the Internet. It supports various video codecs, including VVC, HEVC, and AVC, and offers features like Secure RTP (SRTP) for encrypted media delivery. Its intuitive API and cross-platform compatibility make it valuable for developers working on real-time video streaming applications.",
-      "homepage": "https://github.com/ultravideo/uvgRTP",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ],
-      "tags": [
-        "RTP",
-        "SRTP",
-        "video streaming",
-        "C++",
-        "open-source"
-      ]
-    },
-    {
-      "title": "RootEncoder",
-      "description": "RootEncoder is an Android library that enables streaming of video and audio to media servers using protocols such as RTMP, RTSP, SRT, and UDP. Written in Java/Kotlin, it provides a versatile solution for mobile live streaming applications.",
-      "homepage": "https://github.com/pedroSG94/RootEncoder",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ],
-      "tags": [
-        "SRT",
-        "Android",
-        "streaming",
-        "library",
-        "Java"
-      ]
-    },
-    {
       "title": "MPEG-5: Essential Video Coding (EVC)",
       "description": "MPEG-5 Part 1, known as Essential Video Coding (EVC), aims to provide a standardized video coding solution addressing business needs in use cases such as video streaming. It offers a balance between coding efficiency and computational complexity.",
       "homepage": "https://www.mpeg.org/standards/MPEG-5/1/",
@@ -1210,21 +1180,6 @@
       ]
     },
     {
-      "title": "GoSRT",
-      "description": "A pure Go implementation of the SRT protocol with minimal dependencies. Designed with live video/audio streaming in mind, it supports features like handshake, message mode, timestamp-based packet delivery, and encryption, making it suitable for developers working with Go.",
-      "homepage": "https://github.com/eyevinn/gosrt",
-      "category": [
-        "protocols-transport"
-      ],
-      "tags": [
-        "SRT",
-        "Go",
-        "video streaming",
-        "protocol implementation",
-        "live streaming"
-      ]
-    },
-    {
       "title": "Awesome Tech Communities",
       "description": "A curated list of tech communities across various regions, including those focused on video technology. This resource helps developers find and connect with local and global tech groups, fostering collaboration and knowledge sharing.",
       "homepage": "https://github.com/MartinRosenberg/Awesome-Tech-Communities",
@@ -1300,51 +1255,6 @@
       ]
     },
     {
-      "title": "Larix Broadcaster",
-      "description": "A mobile application by Softvelum that enables live streaming from Android and iOS devices using the SRT protocol. Larix Broadcaster supports various streaming modes and provides a user-friendly interface for high-quality, low-latency video broadcasting.",
-      "homepage": "https://softvelum.com/srt/",
-      "category": [
-        "protocols-transport--transport-protocols--srt"
-      ],
-      "tags": [
-        "Larix Broadcaster",
-        "SRT",
-        "mobile streaming",
-        "low latency",
-        "Softvelum"
-      ]
-    },
-    {
-      "title": "LOLS IRL",
-      "description": "LOLS IRL is an Android app for IRL live streaming over SRT, RTMP and RTMPS. It can bond Wi-Fi and cellular into one stream with srtla, the link aggregation protocol used by BELABOX, so the stream keeps going if one network drops.",
-      "homepage": "https://irl.lols.gg",
-      "category": [
-        "protocols-transport--transport-protocols--srt"
-      ],
-      "tags": [
-        "SRT",
-        "SRTLA",
-        "Android",
-        "mobile streaming",
-        "live streaming"
-      ]
-    },
-    {
-      "title": "Haivision SRT Gateway",
-      "description": "A cloud-based service by Haivision that acts as a video router, protocol converter, and stream duplicator. The SRT Gateway facilitates secure and reliable video transport across different networks and protocols, enhancing the flexibility of video streaming workflows.",
-      "homepage": "https://www.haivision.com/products/srt-secure-reliable-transport/",
-      "category": [
-        "protocols-transport--transport-protocols--srt"
-      ],
-      "tags": [
-        "SRT Gateway",
-        "video transport",
-        "protocol conversion",
-        "Haivision",
-        "cloud service"
-      ]
-    },
-    {
       "title": "MPEG – The Moving Picture Experts Group",
       "description": "MPEG develops standards for coded representation of digital audio, video, 3D graphics, and genomic data. Since 1988, it has produced standards like AVC, HEVC, and VVC, facilitating the creation of an industry worth hundreds of billions of USD.",
       "homepage": "https://www.mpeg.org/",
@@ -1372,36 +1282,6 @@
         "transport protocol",
         "UDP",
         "low latency"
-      ]
-    },
-    {
-      "title": "RTMP vs. RTSP: Which Protocol Should You Choose?",
-      "description": "This article provides an in-depth comparison between RTMP and RTSP protocols, discussing their functionalities, pros and cons, and suitable use cases. It's a useful resource for developers deciding between these protocols for their video streaming applications.",
-      "homepage": "https://www.wowza.com/blog/rtmp-vs-rtsp-which-protocol-should-you-choose",
-      "category": [
-        "protocols-transport--transport-protocols--rtmp"
-      ],
-      "tags": [
-        "RTMP",
-        "RTSP",
-        "protocol comparison",
-        "video streaming",
-        "transport protocols"
-      ]
-    },
-    {
-      "title": "TCP vs. UDP for Video Streaming",
-      "description": "This article explores the differences between TCP and UDP protocols in the context of video streaming. It discusses their respective advantages, disadvantages, and scenarios where one may be preferred over the other, providing valuable insights for developers optimizing their streaming solutions.",
-      "homepage": "https://www.geeksforgeeks.org/tcp-vs-udp-for-video-streaming/",
-      "category": [
-        "protocols-transport"
-      ],
-      "tags": [
-        "TCP",
-        "UDP",
-        "video streaming",
-        "protocol comparison",
-        "transport protocols"
       ]
     },
     {
@@ -1615,21 +1495,6 @@
       ]
     },
     {
-      "title": "Streaming Protocol Comparison: RTMP, WebRTC, FTL, SRT",
-      "description": "An in-depth guide by Restream that explains and compares popular live streaming protocols, including RTMP, WebRTC, FTL, and SRT. This resource helps developers understand the strengths and weaknesses of each protocol to make informed decisions for their streaming needs.",
-      "homepage": "https://restream.io/blog/streaming-protocols/",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ],
-      "tags": [
-        "RTMP",
-        "WebRTC",
-        "FTL",
-        "SRT",
-        "streaming protocols"
-      ]
-    },
-    {
       "title": "UDP vs. TCP and Which One to Use for Video Streaming",
       "description": "An article by Wowza that explores the differences between UDP and TCP protocols, focusing on their applications in video streaming. It provides a detailed comparison to help developers understand which protocol suits their streaming needs better.",
       "homepage": "https://www.wowza.com/blog/udp-vs-tcp",
@@ -1672,20 +1537,6 @@
         "video ads",
         "sample tags",
         "ad serving"
-      ]
-    },
-    {
-      "title": "videojs/videojs-contrib-hls",
-      "description": "An HLS library for video.js that enables HLS playback in environments where it's not natively supported. It integrates seamlessly with video.js, providing features like adaptive bitrate selection, AES-128 segment encryption, and support for multiple audio tracks.",
-      "homepage": "https://github.com/videojs/videojs-contrib-hls",
-      "category": [
-        "protocols-transport--hls-tools"
-      ],
-      "tags": [
-        "HLS",
-        "video.js",
-        "adaptive-bitrate",
-        "streaming"
       ]
     },
     {
@@ -1794,20 +1645,6 @@
       ]
     },
     {
-      "title": "UMA Technology: Streaming Protocol Comparison - RTMP, WebRTC, FTL, SRT",
-      "description": "A comparative analysis of streaming protocols RTMP, WebRTC, FTL, and SRT, focusing on aspects such as latency, reliability, and error management. This resource is beneficial for developers seeking to understand the performance characteristics of these protocols in various streaming scenarios.",
-      "homepage": "https://umatechnology.org/streaming-protocol-comparison-rtmp-webrtc-ftl-srt/",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ],
-      "tags": [
-        "RTMP",
-        "WebRTC",
-        "FTL",
-        "SRT"
-      ]
-    },
-    {
       "title": "100ms: RTMP vs WebRTC vs HLS - Live Video Streaming Protocols Compared",
       "description": "A detailed comparison of RTMP, WebRTC, and HLS protocols, highlighting their differences in latency, scalability, quality, and reach. This resource assists developers in choosing the appropriate protocol based on their specific live video streaming requirements.",
       "homepage": "https://www.100ms.live/blog/rtmp-vs-webrtc-vs-hls",
@@ -1893,21 +1730,6 @@
         "video processing",
         "pixel data",
         "tutorial"
-      ]
-    },
-    {
-      "title": "Implementation and Analysis of Real-Time Streaming Protocols",
-      "description": "A study analyzing the most used video streaming protocols, focusing on RTSP and WebRTC, with developed platforms to compare their performance in Android and web real-time video streaming applications.",
-      "homepage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5424723/",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ],
-      "tags": [
-        "RTSP",
-        "WebRTC",
-        "real-time streaming",
-        "protocol analysis",
-        "Android"
       ]
     },
     {
@@ -2211,36 +2033,6 @@
       ]
     },
     {
-      "title": "OBS Studio SRT Support",
-      "description": "OBS Studio, a popular open-source software for video recording and live streaming, introduced support for SRT output starting from version 25.0. This integration allows users to leverage the benefits of SRT, such as low latency and secure streaming, directly within OBS Studio. The SRT CookBook provides detailed guidance on configuring and using SRT with OBS Studio.",
-      "homepage": "https://srtlab.github.io/srt-cookbook/apps/obs-studio.html",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ],
-      "tags": [
-        "SRT",
-        "OBS Studio",
-        "live streaming",
-        "video recording",
-        "open source"
-      ]
-    },
-    {
-      "title": "SRT Support in VLC and GStreamer",
-      "description": "The SRT protocol has been widely adopted by the open-source community, with support integrated into leading technologies like VLC media player and GStreamer multimedia framework. This adoption enables developers to utilize SRT's capabilities for secure and reliable video streaming within these platforms, enhancing their applications' performance over unpredictable networks.",
-      "homepage": "https://www.srtalliance.org/srt-with-vlc-gstreamer-and-wireshark-support/",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ],
-      "tags": [
-        "SRT",
-        "VLC",
-        "GStreamer",
-        "video streaming",
-        "open source"
-      ]
-    },
-    {
       "title": "Moscow State University Video Quality Measurement Tool (VQMT)",
       "description": "VQMT is a tool that computes VMAF, SSIM, and PSNR, displaying the scores in a graph. It allows users to view the frames in the video, making it useful for measuring video quality metrics.",
       "homepage": "https://streaminglearningcenter.com/learning/free-must-have-apps-for-video-engineers.html",
@@ -2313,21 +2105,6 @@
         "video coding",
         "audio coding",
         "standards development"
-      ]
-    },
-    {
-      "title": "YouTube Live Streaming Ingestion Protocol Comparison",
-      "description": "This official guide from YouTube provides a detailed comparison of various ingestion protocols supported by YouTube Live Streaming, including RTMP, RTMPS, HLS, and DASH. It outlines the encryption status, supported video codecs, and suitability for different streaming scenarios, offering valuable insights for developers choosing the appropriate protocol for live streaming.",
-      "homepage": "https://developers.google.com/youtube/v3/live/guides/ingestion-protocol-comparison/",
-      "category": [
-        "protocols-transport"
-      ],
-      "tags": [
-        "YouTube",
-        "Live Streaming",
-        "Protocol Comparison",
-        "RTMP",
-        "HLS"
       ]
     },
     {
@@ -2716,36 +2493,6 @@
       ]
     },
     {
-      "title": "Comparison of Streaming Protocols",
-      "description": "A comprehensive GitHub Gist that provides a detailed comparison of various streaming protocols, including RTMP, WebRTC, SRT, and others. It outlines the supported codecs, latency, pros, and cons of each protocol, serving as a valuable resource for developers seeking to understand the differences and applications of these protocols.",
-      "homepage": "https://gist.github.com/travelhawk/89c17064afcedc9b919d985da37f72fd",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ],
-      "tags": [
-        "streaming protocols",
-        "RTMP",
-        "WebRTC",
-        "SRT",
-        "video streaming"
-      ]
-    },
-    {
-      "title": "RTMP (Real-Time Messaging Protocol)",
-      "description": "RTMP is a protocol developed by Adobe Systems for streaming audio, video, and data over the Internet. It is widely used for live streaming applications and is supported by many media servers and streaming platforms. RTMP provides low-latency streaming and is commonly used for ingesting live streams into media servers, which then distribute the content to viewers using other protocols like HLS or DASH.",
-      "homepage": "https://www.adobe.com/devnet/rtmp.html",
-      "category": [
-        "protocols-transport"
-      ],
-      "tags": [
-        "RTMP",
-        "video streaming",
-        "live streaming",
-        "protocol",
-        "Adobe"
-      ]
-    },
-    {
       "title": "MPEG Essential Video Coding (EVC) Test Model",
       "description": "The MPEG Essential Video Coding (EVC) Test Model repository provides the reference software for the EVC standard, offering a foundation for developers to understand and implement this video coding standard.",
       "homepage": "https://github.com/MPEGGroup/MPEG-EVC-ETM",
@@ -3030,36 +2777,6 @@
       ]
     },
     {
-      "title": "Haivision SRT Solutions",
-      "description": "A suite of products by Haivision leveraging the SRT protocol, including encoders, decoders, gateways, and mobile transmitters. These solutions provide secure, high-quality, and low-latency video streaming over IP networks, suitable for broadcasters, enterprises, and government agencies.",
-      "homepage": "https://www.haivision.com/products/srt-solutions/",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ],
-      "tags": [
-        "SRT",
-        "video streaming",
-        "Haivision",
-        "encoders",
-        "decoders"
-      ]
-    },
-    {
-      "title": "WISI SRT Implementation",
-      "description": "WISI has integrated SRT support into its Intelligent Headend Product family, including Inca, Tangram, and Chameleon. This integration allows video operators to utilize SRT for low-latency and reliable video streaming, enhancing the quality and security of video delivery over IP networks.",
-      "homepage": "https://wisigroup.com/us/solutions/low-latency-video-streaming-with-srt/",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ],
-      "tags": [
-        "SRT",
-        "video streaming",
-        "WISI",
-        "headend",
-        "low latency"
-      ]
-    },
-    {
       "title": "AudioTools Server by Telos Alliance",
       "description": "AudioTools Server is a collection of enterprise-ready audio solutions designed to add file-based expertise to automated environments. It automates sophisticated audio tasks and offers a wide variety of processing options, specifically created for use in cable, satellite, OTT, terrestrial and IPTV, radio, and post-production facilities.",
       "homepage": "https://success.telosalliance.com/file-based-audio-processing",
@@ -3162,21 +2879,6 @@
         "H.264",
         "video compression",
         "standards"
-      ]
-    },
-    {
-      "title": "SRT Protocol Documentation",
-      "description": "Haivision provides comprehensive documentation for the SRT protocol, offering guidance on setting up and deploying SRT technology. This resource is invaluable for developers looking to implement SRT in their video streaming workflows.",
-      "homepage": "https://doc.haivision.com/SRT/1.5.4/Haivision/",
-      "category": [
-        "protocols-transport"
-      ],
-      "tags": [
-        "SRT",
-        "documentation",
-        "video streaming",
-        "protocol",
-        "Haivision"
       ]
     },
     {
@@ -3327,21 +3029,6 @@
         "lossy",
         "lossless",
         "reference implementation"
-      ]
-    },
-    {
-      "title": "QUIC (Quick UDP Internet Connections)",
-      "description": "QUIC is a transport layer network protocol designed by Google to improve the performance of connection-oriented web applications. It reduces latency compared to TCP and is particularly beneficial for video streaming applications.",
-      "homepage": "https://www.chromium.org/quic/",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ],
-      "tags": [
-        "QUIC",
-        "transport protocol",
-        "low latency",
-        "video streaming",
-        "Google"
       ]
     },
     {
@@ -3566,20 +3253,6 @@
         "live streaming",
         "video transmission",
         "command-line tool"
-      ]
-    },
-    {
-      "title": "ristreceiver and ristsender",
-      "description": "Command-line tools provided by the librist project for sending and receiving video streams using the RIST protocol. These tools serve as practical examples of implementing RIST in applications and are useful for testing and development purposes.",
-      "homepage": "https://code.videolan.org/rist/librist/-/wikis/LibRIST%20Documentation",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ],
-      "tags": [
-        "RIST",
-        "video streaming",
-        "command-line tools",
-        "video transmission"
       ]
     },
     {
@@ -4089,21 +3762,6 @@
         "production workflow",
         "LUTs",
         "video technology"
-      ]
-    },
-    {
-      "title": "Secure Reliable Transport (SRT) Protocol Specification",
-      "description": "An Internet Draft from the IETF detailing the SRT protocol, an open-source video transport protocol that utilizes UDP for low-latency and reliable video streaming. This document is essential for developers seeking an in-depth understanding of SRT's technical specifications.",
-      "homepage": "https://datatracker.ietf.org/doc/html/draft-sharabayko-srt",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ],
-      "tags": [
-        "SRT",
-        "UDP",
-        "video transport",
-        "low-latency",
-        "protocol specification"
       ]
     },
     {
@@ -4647,21 +4305,6 @@
       ]
     },
     {
-      "title": "RTP (Real-time Transport Protocol)",
-      "description": "RTP is a network protocol for delivering audio and video over IP networks. It is widely used in communication and entertainment systems that involve streaming media, such as telephony, video teleconference applications, and web-based push-to-talk features.",
-      "homepage": "https://tools.ietf.org/html/rfc3550",
-      "category": [
-        "protocols-transport"
-      ],
-      "tags": [
-        "RTP",
-        "transport protocol",
-        "video streaming",
-        "real-time",
-        "IETF"
-      ]
-    },
-    {
       "title": "Intel Cloud Streaming",
       "description": "A comprehensive suite of software, drivers, and utilities to set up streaming and video encoding services in the cloud. It enables remote access to Android and Windows cloud instances, providing tools for screen capture, encoding, and streaming.",
       "homepage": "https://github.com/intel/cloud-streaming",
@@ -4693,21 +4336,6 @@
     },
     {
       "category": [
-        "protocols-transport--hls-tools"
-      ],
-      "homepage": "https://github.com/rounce/nginx-hls-module",
-      "description": "Smooth Streaming Module fork. ",
-      "title": "rounce/nginx-hls-module",
-      "tags": [
-        "nginx",
-        "streaming",
-        "module",
-        "server",
-        "hls"
-      ]
-    },
-    {
-      "category": [
         "standards-industry--best-practices-guidelines"
       ],
       "homepage": "https://www.streamingmedia.com/Articles/ReadArticle.aspx?ArticleID=121878",
@@ -4719,21 +4347,6 @@
         "HLS",
         "Apple",
         "video quality"
-      ]
-    },
-    {
-      "category": [
-        "protocols-transport--hls-tools"
-      ],
-      "homepage": "https://nomadyun.wordpress.com/2018/04/12/how-to-generate-a-fmp4-hls-live-stream-with-ffmpeg/",
-      "description": "ffmpeg -re -stream_loop -1 -i voweb.mp4 -hls_fmp4_init_filename init.mp4 -vf “settb=AVTB,setpts=’trunc(PTS/1K)*1K+st\\(1,trunc(RTCTIME/1K))-1K*trunc(ld(1)/1K)’,\\ drawtext=fontfile=…",
-      "title": "How to generate a fmp4 hls live stream with FFMPEG",
-      "tags": [
-        "ffmpeg",
-        "hls",
-        "live streaming",
-        "fmp4",
-        "encoding"
       ]
     },
     {
@@ -4753,70 +4366,6 @@
     },
     {
       "category": [
-        "protocols-transport--hls-tools"
-      ],
-      "homepage": "https://github.com/majamee/auto-dash-hls",
-      "description": "Automated toolchain for generating DASH/ HLS compatible files from all videos inside a root folder - majamee/auto-dash-hls",
-      "title": "majamee/auto-dash-hls",
-      "tags": [
-        "DASH",
-        "HLS",
-        "adaptive streaming",
-        "video conversion",
-        "toolchain"
-      ]
-    },
-    {
-      "category": [
-        "protocols-transport--hls-tools"
-      ],
-      "homepage": "https://github.com/gkozlenko/node-video-lib",
-      "description": "Node.js Video Library / MP4 & FLV parser / MP4 builder / HLS muxer - gkozlenko/node-video-lib",
-      "title": "gkozlenko/node-video-lib",
-      "tags": [
-        "nodejs",
-        "mp4",
-        "flv",
-        "parser",
-        "builder",
-        "hls",
-        "muxer",
-        "video-library"
-      ]
-    },
-    {
-      "category": [
-        "protocols-transport--hls-tools"
-      ],
-      "homepage": "https://github.com/lcy0321/m3u8-downloader",
-      "description": "Download the ts files according to the given m3u8 file. - lcy0321/m3u8-downloader",
-      "title": "lcy0321/m3u8-downloader",
-      "tags": [
-        "m3u8",
-        "hls",
-        "streaming",
-        "download",
-        "video-transport"
-      ]
-    },
-    {
-      "category": [
-        "protocols-transport--hls-tools"
-      ],
-      "homepage": "https://gist.github.com/mrbar42/ae111731906f958b396f30906004b3fa",
-      "description": "bash scripts to create VOD HLS stream with ffmpeg almighty (tested on Linux and OS X) - README.md",
-      "title": "bash scripts to create VOD HLS stream with ffmpeg almighty (tested on Linux and OS X)",
-      "tags": [
-        "bash",
-        "HLS",
-        "VOD",
-        "streaming",
-        "script",
-        "ffmpeg"
-      ]
-    },
-    {
-      "category": [
         "standards-industry--specs-standards--official-specs"
       ],
       "homepage": "https://tools.ietf.org/html/draft-pantos-hls-rfc8216bis-08",
@@ -4827,21 +4376,6 @@
         "specification",
         "streaming standard",
         "adaptive streaming"
-      ]
-    },
-    {
-      "category": [
-        "protocols-transport--hls-tools"
-      ],
-      "homepage": "https://github.com/Eyevinn/vod-to-live",
-      "description": "A python library to generate Live HLS from VOD.",
-      "title": "Eyevinn/vod-to-live",
-      "tags": [
-        "HLS",
-        "live streaming",
-        "VOD",
-        "python",
-        "streaming conversion"
       ]
     },
     {
@@ -4891,21 +4425,6 @@
     },
     {
       "category": [
-        "protocols-transport--hls-tools"
-      ],
-      "homepage": "https://github.com/Eyevinn/hls-download",
-      "description": "Download HLS and convert to MP4.",
-      "title": "Eyevinn/hls-download",
-      "tags": [
-        "hls",
-        "download",
-        "conversion",
-        "mp4",
-        "streaming"
-      ]
-    },
-    {
-      "category": [
         "standards-industry--best-practices-guidelines"
       ],
       "homepage": "https://medium.com/netflix-techblog/imf-a-prescription-for-versionitis-e0b4c1865c20",
@@ -4917,22 +4436,6 @@
         "video format",
         "interoperability",
         "technical specification"
-      ]
-    },
-    {
-      "category": [
-        "protocols-transport--hls-tools"
-      ],
-      "homepage": "https://github.com/yuhuili-lab/Tide",
-      "description": "Simple m3u8 and MPEG-DASH MPD video downloader using libcurl - yuhuili-lab/Tide",
-      "title": "yuhuili-lab/Tide",
-      "tags": [
-        "downloader",
-        "libcurl",
-        "m3u8",
-        "DASH",
-        "streaming",
-        "video-download"
       ]
     },
     {
@@ -4963,21 +4466,6 @@
         "standards",
         "broadcasting",
         "evaluation"
-      ]
-    },
-    {
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ],
-      "homepage": "https://docs.google.com/presentation/d/1ZwqWcweR5SqeMBRmJjSukWaHbpdPy-EPYvJCS23_n3U/edit?usp=sharing",
-      "description": "Low Latency Live Streaming Apple LLHLS / CMAF Kevin Staunton-Lambert Solutions Architect R&D (July 2019) @kevleyski www.switch.tv",
-      "title": "Low Latency Live Streaming",
-      "tags": [
-        "HLS",
-        "low latency",
-        "CMAF",
-        "streaming protocol",
-        "live streaming"
       ]
     },
     {
@@ -5129,20 +4617,6 @@
     },
     {
       "category": [
-        "protocols-transport--transport-protocols--rist"
-      ],
-      "homepage": "https://www.rist.tv/",
-      "description": "The RIST forum manage the Reliable Internet Stream Transport (RIST), for transporting live video over unmanaged networks.",
-      "title": "RIST Forum",
-      "tags": [
-        "transport",
-        "protocol",
-        "live streaming",
-        "network reliability"
-      ]
-    },
-    {
-      "category": [
         "standards-industry--industry-forums-standards-bodies"
       ],
       "homepage": "https://www.srtalliance.org/",
@@ -5197,67 +4671,6 @@
         "video encoding",
         "parameter set",
         "bitstream"
-      ]
-    },
-    {
-      "description": "Download HLS videos as MP4 (WebVTT for caption download optional) - egg-bread/hls-to-mp4",
-      "title": "egg-bread/hls-to-mp4",
-      "homepage": "https://github.com/egg-bread/hls-to-mp4",
-      "category": [
-        "protocols-transport--hls-tools"
-      ],
-      "tags": [
-        "hls",
-        "mp4",
-        "conversion",
-        "download",
-        "video-processing",
-        "ffmpeg"
-      ]
-    },
-    {
-      "description": "A CLI m3u8-downloader program to parse.m3u8 playlist file and download mpeg2-ts video files, concat them and convert it to mp4 using FFmpeg.",
-      "title": "M3U8 Dl",
-      "homepage": "https://github.com/excalibur-kvrv/m3u8-dl",
-      "category": [
-        "protocols-transport--hls-tools"
-      ],
-      "tags": [
-        "m3u8",
-        "downloader",
-        "ffmpeg",
-        "video-conversion",
-        "cli-tool"
-      ]
-    },
-    {
-      "description": "基于Python的m3u8下载器. ",
-      "title": "huzhenjie/m3u8_downloader",
-      "homepage": "https://github.com/huzhenjie/m3u8_downloader",
-      "category": [
-        "protocols-transport--hls-tools"
-      ],
-      "tags": [
-        "m3u8",
-        "downloader",
-        "HLS",
-        "Python",
-        "streaming"
-      ]
-    },
-    {
-      "title": "DVBlast",
-      "homepage": "https://www.videolan.org/projects/dvblast.html",
-      "description": "A simple and powerful MPEG-2/TS demux and streaming application. DVBlast can stream digital TV (DVB) channels over a network, often used for IPTV or SAT-IP solutions.",
-      "tags": [
-        "streaming",
-        "DVB",
-        "IPTV",
-        "network streaming",
-        "transport protocol"
-      ],
-      "category": [
-        "protocols-transport--transport-protocols"
       ]
     },
     {
@@ -5591,36 +5004,6 @@
       ]
     },
     {
-      "title": "go-astits",
-      "homepage": "https://github.com/asticode/go-astits",
-      "description": "A Golang library for parsing and demuxing MPEG Transport Stream (.ts) files natively, enabling inspection and processing of TS files.",
-      "tags": [
-        "golang",
-        "transport-stream",
-        "demuxing",
-        "parsing",
-        "video-infrastructure"
-      ],
-      "category": [
-        "protocols-transport--transport-protocols"
-      ]
-    },
-    {
-      "title": "mediasoup",
-      "homepage": "https://mediasoup.org/",
-      "description": "A modern WebRTC SFU (Selective Forwarding Unit) for Node.js that enables building multi-party video conferencing and streaming applications with low latency.",
-      "tags": [
-        "webrtc",
-        "real-time",
-        "transport",
-        "video-conferencing",
-        "node.js"
-      ],
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
       "title": "Moving Picture Experts Group (MPEG)",
       "homepage": "https://mpeg.chiariglione.org/",
       "description": "The official forum that develops international standards for compression, decompression, processing and coded representation of moving pictures, audio, and their combination (e.g., MPEG-2, MPEG-4, DASH).",
@@ -5772,37 +5155,6 @@
       ]
     },
     {
-      "title": "RTMPDump",
-      "homepage": "https://rtmpdump.mplayerhq.hu/",
-      "description": "A command-line utility to download RTMP streams. RTMPDump can save streaming media content transmitted via Real-Time Messaging Protocol, often used to retrieve videos from sites using RTMP.",
-      "tags": [
-        "rtmp",
-        "streaming",
-        "download",
-        "protocol",
-        "media-retrieval"
-      ],
-      "category": [
-        "protocols-transport--transport-protocols--rtmp"
-      ]
-    },
-    {
-      "title": "Nginx-RTMP Module",
-      "homepage": "https://github.com/arut/nginx-rtmp-module",
-      "description": "An Nginx module that adds RTMP streaming server capabilities to Nginx. It supports streaming live content via RTMP and can also be used to create HLS/DASH streams from RTMP input.",
-      "tags": [
-        "rtmp",
-        "streaming",
-        "server",
-        "nginx",
-        "live-streaming",
-        "protocol"
-      ],
-      "category": [
-        "protocols-transport--transport-protocols--rtmp"
-      ]
-    },
-    {
       "title": "Toward a Better Quality Metric for the Video Community",
       "homepage": "https://netflixtechblog.com/toward-a-better-quality-metric-for-the-video-community-7f94ba0d008",
       "description": "Netflix Tech Blog article discussing the need for improved video quality metrics beyond existing ones like PSNR or SSIM, and how metrics like VMAF were developed to better reflect human perception.",
@@ -5862,36 +5214,6 @@
       ],
       "category": [
         "standards-industry--specs-standards--official-specs"
-      ]
-    },
-    {
-      "title": "m3u8-doctor",
-      "homepage": "https://github.com/romainGouraud/m3u8-doctor",
-      "description": "A CLI and JavaScript library that explains an HLS stream in plain words: separate audio renditions, the real tracks read from the first segment, AES-128 key check, DRM detection, live or VOD, and the matching ffmpeg command.",
-      "tags": [
-        "m3u8",
-        "HLS",
-        "ffmpeg",
-        "cli",
-        "debugging",
-        "JavaScript"
-      ],
-      "category": [
-        "protocols-transport--hls-tools"
-      ]
-    },
-    {
-      "title": "Wireshark",
-      "homepage": "https://www.wireshark.org/",
-      "description": "A network protocol analyzer that can be used to debug streaming video at the packet level. Wireshark supports protocols like RTMP, HLS (HTTP), and MPEG-TS, allowing developers to inspect segment requests, manifest files, and timing to diagnose streaming issues.",
-      "tags": [
-        "network analysis",
-        "protocol debugging",
-        "streaming protocols",
-        "packet inspection"
-      ],
-      "category": [
-        "protocols-transport--transport-protocols"
       ]
     },
     {
@@ -5955,21 +5277,6 @@
       ]
     },
     {
-      "description": "DVBlast - Open Source fast DVB/ASI network streamer!",
-      "title": "DVBlast - Open Source fast DVB/ASI network streamer! - VideoLAN",
-      "homepage": "http://www.videolan.org/projects/dvblast.html",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ],
-      "tags": [
-        "dvb",
-        "asi",
-        "network streaming",
-        "open-source",
-        "videolan"
-      ]
-    },
-    {
       "title": "Matroska Specification",
       "homepage": "https://www.matroska.org/",
       "description": "The open specification for the Matroska multimedia container, which is the basis for MKV files. It defines how video, audio, subtitle, and metadata tracks are stored in a single file and is fully open and extensible.",
@@ -5982,37 +5289,6 @@
       ],
       "category": [
         "standards-industry--specs-standards"
-      ]
-    },
-    {
-      "title": "Pion WebRTC",
-      "homepage": "https://github.com/pion/webrtc",
-      "description": "A pure Go implementation of the WebRTC protocol, enabling developers to build real-time video (and audio) streaming applications without external dependencies.",
-      "tags": [
-        "webrtc",
-        "real-time",
-        "streaming",
-        "transport",
-        "go",
-        "protocol"
-      ],
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "RTMPDump",
-      "homepage": "https://rtmpdump.mplayerhq.hu/",
-      "description": "A command-line program for downloading RTMP streaming media. RTMPDump was historically important for saving live streams to disk and has influenced newer tools for stream capture.",
-      "tags": [
-        "rtmp",
-        "streaming",
-        "download",
-        "capture",
-        "protocol"
-      ],
-      "category": [
-        "protocols-transport--transport-protocols--rtmp"
       ]
     },
     {
@@ -6029,452 +5305,6 @@
         "Linux",
         "text-editing",
         "translation"
-      ]
-    },
-    {
-      "title": "DVBlast",
-      "homepage": "https://www.videolan.org/projects/dvblast.html",
-      "description": "A simple and powerful MPEG-2/TS demux and streaming application from the VideoLAN project, often used for broadcasting DVB streams (multicast or unicast) over IP networks.",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ],
-      "tags": [
-        "streaming",
-        "DVB",
-        "IP transport",
-        "multicast",
-        "unicast",
-        "MPEG-2"
-      ]
-    },
-    {
-      "title": "M3U8/HLS in VS Code",
-      "homepage": "https://marketplace.visualstudio.com/items?itemName=wabiloo.m3u8-hls-vscode",
-      "description": "Visual Studio Code extension for syntax highlighting and tools to work with M3U8 files (HLS)",
-      "category": [
-        "protocols-transport--hls-tools"
-      ],
-      "tags": [
-        "m3u8",
-        "hls",
-        "vs code",
-        "vscode",
-        "extension"
-      ]
-    },
-    {
-      "title": "m314dev/m314dl",
-      "description": "Fast command-line HLS and DASH downloader in one Go binary. Decrypts CENC and cbcs in the same pass as the download, records live streams, downloads IPTV M3U lists and restreams as HLS, MPEG-TS or DASH. - m314dev/m314dl",
-      "homepage": "https://github.com/m314dev/m314dl",
-      "category": [
-        "protocols-transport--hls-tools"
-      ],
-      "tags": [
-        "downloader",
-        "hls",
-        "dash",
-        "m3u8",
-        "mpd",
-        "decryption",
-        "cli",
-        "golang"
-      ]
-    },
-    {
-      "title": "Why your live stream is 10 to 20 seconds behind",
-      "homepage": "https://quicly.live/blog/why-is-my-stream-delayed",
-      "description": "A measurement of where an HLS live stream's delay comes from, with ffmpeg and hls.js: 19.2 s with 6-second segments, 4.2 s with 1-second segments.",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ],
-      "tags": [
-        "hls",
-        "latency",
-        "live streaming",
-        "hls.js"
-      ]
-    },
-    {
-      "title": "SRT latency in OBS, vMix and ffmpeg: what to set",
-      "homepage": "https://quicly.live/blog/srt-latency",
-      "description": "What the SRT latency value does, which unit OBS, vMix and ffmpeg expect, and which value holds up under packet loss, measured over a simulated bad link.",
-      "category": [
-        "protocols-transport--transport-protocols--srt"
-      ],
-      "tags": [
-        "srt",
-        "latency",
-        "obs",
-        "vmix",
-        "ffmpeg"
-      ]
-    },
-    {
-      "title": "BlendVision: Top 6 Live Streaming Protocols Comparison",
-      "description": "A comprehensive comparison of six common live streaming protocols: RTP, SRT, RTMP, RIST, ZiXi, and WebRTC. The article explores their technical characteristics, application scenarios, and differences, aiding developers in selecting the most suitable protocol for their live streaming services.",
-      "homepage": "https://web.archive.org/web/20251116092923/https://blendvision.com/en/blog/live-streaming-protocols-comparison",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ]
-    },
-    {
-      "title": "Real-Time Streaming Protocol (RTSP)",
-      "description": "RTSP is a network control protocol designed for use in entertainment and communications systems to control streaming media servers. It is commonly used for establishing and controlling media sessions between endpoints. RTSP is suitable for applications that require real-time streaming capabilities.",
-      "homepage": "https://datatracker.ietf.org/doc/html/rfc2326",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ]
-    },
-    {
-      "title": "RTMP vs. WebRTC vs. HLS - A Comparison of Streaming Protocols",
-      "description": "An in-depth blog post by Dyte that compares RTMP, WebRTC, and HLS streaming protocols. It discusses their concepts, supported browsers and devices, use cases, pros and cons, and provides a comparison chart. This resource is beneficial for developers evaluating which streaming protocol best fits their project requirements.",
-      "homepage": "https://web.archive.org/web/20250904075527/https://dyte.io/blog/rtmp-webrtc-hls",
-      "category": [
-        "protocols-transport--transport-protocols"
-      ]
-    },
-    {
-      "title": "atm0s-media-server",
-      "description": "Rust decentralized, global-scale media server supporting WebRTC, WHIP/WHEP, RTMP, and SIP.",
-      "homepage": "https://github.com/8xFF/atm0s-media-server",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "biim - LL-HLS packager",
-      "description": "Python3 asyncio LL-HLS packager with MPEG-TS demux and EXT-X-PRELOAD-HINT support, achieving ~1s latency over HTTP/2.",
-      "homepage": "https://github.com/monyone/biim",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "broadcast-box — sub-second WHIP/WHEP server",
-      "description": "Go WebRTC broadcast server offering sub-second WHIP ingest and WHEP egress with webhook auth and data-channel chat, easily deployed via Docker.",
-      "homepage": "https://github.com/Glimesh/broadcast-box",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "Cloudflare: MoQ — refactoring real-time media stack",
-      "description": "Technical writeup on Media over QUIC and Cloudflare's first production MoQ relay network for real-time media.",
-      "homepage": "https://blog.cloudflare.com/moq",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "cloudflare/moq-rs — Media over QUIC in Rust",
-      "description": "Cloudflare's production-tested Rust implementation of IETF Media over QUIC Transport (draft-14), providing moq-relay, moq-API and moq-pub crates for low-latency live media.",
-      "homepage": "https://github.com/cloudflare/moq-rs",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "dash.js Low-Latency Streaming Docs",
-      "description": "Reference player documentation for low-latency DASH: HTTP chunked transfer encoding requirements and availabilityTimeOffset configuration.",
-      "homepage": "https://dashif.org/dash.js/pages/usage/low-latency.html",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "Eyevinn SRT-WHIP Gateway",
-      "description": "Dockerized gateway converting SRT/MPEG-TS input into WHIP (WebRTC) output for low-latency contribution-to-egress bridging.",
-      "homepage": "https://github.com/Eyevinn/srt-whip-gateway",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "Eyevinn WHIP",
-      "description": "Open source client and server modules for WHIP (WebRTC-HTTP Ingestion Protocol), Apache 2.0, WHEP egress tested with Eyevinn player.",
-      "homepage": "https://github.com/Eyevinn/whip",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "Eyevinn/srt-whep — SRT to WHEP/WebRTC Gateway",
-      "description": "Rust gateway ingesting SRT MPEG-TS and outputting WHEP/WebRTC with no transcode, for low-latency preview/monitoring.",
-      "homepage": "https://github.com/Eyevinn/srt-whep",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "Facebook go-media-webtransport-server — WebTransport/QUIC media server",
-      "description": "Experimental WebTransport (QUIC) media server for ultra-low-latency live streaming (<60ms) with VOD/rewind support; Media-over-QUIC style delivery.",
-      "homepage": "https://github.com/facebookexperimental/go-media-webtransport-server",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "Fastly Compute LL-HLS",
-      "description": "Fastly Compute@Edge application for LL-HLS playlist manipulation and request collapsing at the edge for sub-second segment delivery.",
-      "homepage": "https://github.com/fastly/compute-ll-hls",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "FFmpeg-WHIP-WHEP",
-      "description": "Adds WHIP/WHEP protocol support to FFmpeg via libdatachannel, enabling FFmpeg as a WebRTC ingest/egress endpoint.",
-      "homepage": "https://github.com/parallelcc/FFmpeg-WHIP-WHEP",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "free-whip",
-      "description": "Python WHIP broadcast CLI built on aiortc for WebRTC ingest, tested against Janus and simple-whip-server.",
-      "homepage": "https://github.com/agonza1/free-whip",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "live777",
-      "description": "Lightweight Rust WebRTC SFU for mobile/IoT/web providing WHIP/WHEP live streaming with sub-second latency.",
-      "homepage": "https://github.com/binbat/live777",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "mediamtx-moq — MediaMTX with Media over QUIC",
-      "description": "MediaMTX fork adding Media over QUIC (WebTransport + native QUIC) sub-300ms streaming alongside WHIP/WHEP.",
-      "homepage": "https://github.com/winkmichael/mediamtx-moq",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "Meetecho: Bridging MoQ and WebRTC",
-      "description": "Technical blog detailing a Janus plugin bridging WHIP/WHEP to Media over QUIC, with architecture details.",
-      "homepage": "https://www.meetecho.com/blog/moq-webrtc",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "moq-dev GStreamer plugin — Media over QUIC",
-      "description": "GStreamer plugin to publish and consume media over MoQ (Media over QUIC), integrating QUIC low-latency transport into GStreamer pipelines.",
-      "homepage": "https://github.com/moq-dev/gstreamer",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "moq-dev/moq — Media over QUIC Relay & Client",
-      "description": "Active Rust pub/sub relay and client stack for Media over QUIC (MoQ), targeting real-time latency at scale; docs at doc.moq.dev.",
-      "homepage": "https://github.com/moq-dev/moq",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "moq-rs — Media over QUIC in Rust",
-      "description": "Rust relay/client implementation of Media over QUIC tracking the draft-ietf-moq-transport spec.",
-      "homepage": "https://github.com/moq-rs/moq",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "moqlivemock",
-      "description": "Media over QUIC (MoQ)/WARP live publisher and subscriber test app with wall-clock-synced multi-bitrate output; a testbed for the emerging MoQ protocol.",
-      "homepage": "https://github.com/Eyevinn/moqlivemock",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "moqtransport — MoQ Transport in Go",
-      "description": "Go implementation of Media over QUIC Transport built on quic-go and webtransport-go, tracking recent IETF MoQT drafts.",
-      "homepage": "https://github.com/mengelbart/moqtransport",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "Shaka Packager: Low Latency Tutorial",
-      "description": "Official Shaka Packager docs showing a chunked CMAF low-latency DASH pipeline (FFmpeg → packager → dash.js).",
-      "homepage": "https://shaka-project.github.io/shaka-packager/html/tutorials/low_latency.html",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "simple-whip-server (Janus)",
-      "description": "Node.js WHIP server implementation built on the Janus WebRTC gateway, reference implementation by Meetecho (Janus maintainers).",
-      "homepage": "https://github.com/meetecho/simple-whip-server",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "tinywhip",
-      "description": "Minimal WHIP-in / WHEP-out server for testing WebRTC ingest-to-egress pipelines.",
-      "homepage": "https://github.com/kevmo314/tinywhip",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "whep-to-whip",
-      "description": "Proxies WebRTC offer/answer negotiation between a WHEP source and WHIP sink, establishing a direct media path after handshake.",
-      "homepage": "https://github.com/kevmo314/whep-to-whip",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "whip-go — Go WHIP client",
-      "description": "Simple, portable Go WHIP client for ingesting any media source into WebRTC-based low-latency streaming servers.",
-      "homepage": "https://github.com/ggarber/whip-go",
-      "category": [
-        "protocols-transport--low-latency-streaming-tools"
-      ]
-    },
-    {
-      "title": "FFmpeg RIST Protocol Documentation",
-      "description": "Official FFmpeg docs for the rist:// muxer/demuxer, covering rist_profile, buffer_size, encryption, and secret options.",
-      "homepage": "https://ffmpeg.org/ffmpeg-protocols.html#rist",
-      "category": [
-        "protocols-transport--transport-protocols--rist"
-      ]
-    },
-    {
-      "title": "GStreamer RIST Plugin Documentation",
-      "description": "Official GStreamer plugin reference for ristsink/ristsrc/ristrtxsend/ristrtxreceive elements implementing TR-06-1 Simple Profile and partial TR-06-2 Main Profile (RTP header extensions, null-TS restore).",
-      "homepage": "https://gstreamer.freedesktop.org/documentation/rist/index.html",
-      "category": [
-        "protocols-transport--transport-protocols--rist"
-      ]
-    },
-    {
-      "title": "RIST Forum: 2025 RIST vs SRT Comparison",
-      "description": "RIST Forum's own 2025 technical writeup on protocol divergence points between RIST and SRT 1.5, covering bonding convergence and interoperability/governance tradeoffs.",
-      "homepage": "https://www.rist.tv/articles-and-deep-dives/2025-rist-vs-srt-comparison",
-      "category": [
-        "protocols-transport--transport-protocols--rist"
-      ]
-    },
-    {
-      "title": "RIST Forum: Latest Updates to SRT and RIST",
-      "description": "RIST Forum tracking protocol evolution, referencing TR-06-4 Part 3 ancillary features spec.",
-      "homepage": "https://www.rist.tv/articles-and-deep-dives/2023/1/9/the-latest-updates-to-srt-and-rist",
-      "category": [
-        "protocols-transport--transport-protocols--rist"
-      ]
-    },
-    {
-      "title": "RIST Installer for Windows",
-      "description": "Scripts to build libRIST (Reliable Internet Stream Transport) installers for Windows. Provides easy installation of the open-source RIST protocol implementation and tools for reliable low-latency video transport over unmanaged networks.",
-      "homepage": "https://github.com/tsduck/rist-installer",
-      "category": [
-        "protocols-transport--transport-protocols--rist"
-      ]
-    },
-    {
-      "title": "RIST with GStreamer (RidgeRun Wiki)",
-      "description": "Technical walkthrough with working gst-launch pipeline examples for RIST sender/receiver and bonding via multiple bonding-addresses.",
-      "homepage": "https://developer.ridgerun.com/wiki/index.php/Reliable_Internet_Stream_Transport_%28RIST%29_with_GStreamer",
-      "category": [
-        "protocols-transport--transport-protocols--rist"
-      ]
-    },
-    {
-      "title": "VSF Technical Recommendations Index",
-      "description": "Official Video Services Forum index linking all TR-06-x RIST specification PDFs (Simple/Main/Advanced profiles and extensions).",
-      "homepage": "https://vsf.tv/technical-recommendations",
-      "category": [
-        "protocols-transport--transport-protocols--rist"
-      ]
-    },
-    {
-      "title": "HydraSRT",
-      "description": "Open-source alternative to the Haivision SRT Gateway built on Elixir/OTP + Rust + GStreamer, with failover, supervision, metrics, and a web UI/API.",
-      "homepage": "https://github.com/abc3/hydra-srt",
-      "category": [
-        "protocols-transport--transport-protocols--srt"
-      ]
-    },
-    {
-      "title": "HydraSRT — open-source SRT gateway",
-      "description": "Open-source SRT gateway positioned as an alternative to Haivision SRT Gateway for reliable contribution-grade transport routing.",
-      "homepage": "https://github.com/streamband/hydra-srt",
-      "category": [
-        "protocols-transport--transport-protocols--srt"
-      ]
-    },
-    {
-      "title": "irl-srt-server — SRT Live Server for IRL Streaming",
-      "description": "SRT Live Server fork tailored for SRTLA/Belabox IRL mobile streaming setups.",
-      "homepage": "https://github.com/irlserver/irl-srt-server",
-      "category": [
-        "protocols-transport--transport-protocols--srt"
-      ]
-    },
-    {
-      "title": "Loopy SRT Stats Monitor",
-      "description": "Monitors OBS SRT/SLS/BELABOX/RESTREAMER/RIST/NGINX connections and auto-switches OBS scene on connection failure; IRL streaming focused.",
-      "homepage": "https://github.com/loopy750/SRT-Stats-Monitor",
-      "category": [
-        "protocols-transport--transport-protocols--srt"
-      ]
-    },
-    {
-      "title": "opensrthub — SRT hub/gateway with web UI",
-      "description": "Linux SRT hub/gateway routing SRT and UDP transport streams with a stats web UI for monitoring.",
-      "homepage": "https://github.com/cannonbeach/opensrthub",
-      "category": [
-        "protocols-transport--transport-protocols--srt"
-      ]
-    },
-    {
-      "title": "go-rtmp",
-      "description": "Go RTMP 1.0 server library with a relay example; a building block for custom RTMP ingest servers.",
-      "homepage": "https://github.com/yutopp/go-rtmp",
-      "category": [
-        "protocols-transport--transport-protocols--rtmp"
-      ]
-    },
-    {
-      "title": "rtmp-rs",
-      "description": "Modern Rust RTMP server supporting Enhanced RTMP v2 with HEVC/AV1/VP9, keyframe caching for late joiners, and backpressure that drops video while keeping audio.",
-      "homepage": "https://github.com/torresjeff/rtmp-rs",
-      "category": [
-        "protocols-transport--transport-protocols--rtmp"
-      ]
-    },
-    {
-      "title": "rtmp-server-rs",
-      "description": "Rust RTMP server with play whitelist, callback-URL publish validation, Redis Pub/Sub control, and RTMPS/TLS support.",
-      "homepage": "https://github.com/AgustinSRG/rtmp-server-rs",
-      "category": [
-        "protocols-transport--transport-protocols--rtmp"
-      ]
-    },
-    {
-      "title": "rtmp-srt-server",
-      "description": "RTMP/SRT relay with web management, dynamic outputs, and universal MPEG-TS to RTMP repackaging for multi-input/multi-output workflows.",
-      "homepage": "https://github.com/kirpicheff/rtmp-srt-server",
-      "category": [
-        "protocols-transport--transport-protocols--rtmp"
-      ]
-    },
-    {
-      "title": "hlsvalidator",
-      "description": "Go application wrapping Apple's mediastreamvalidator for concurrent HLS validation with JSON/HTML reports.",
-      "homepage": "https://github.com/ferpart/hlsvalidator",
-      "category": [
-        "protocols-transport--hls-tools"
       ]
     },
     {
@@ -58578,6 +57408,2993 @@
         "hls",
         "m3u8",
         "manifest"
+      ]
+    },
+    {
+      "title": "uvgRTP",
+      "description": "An open-source Real-Time Transport Protocol (RTP) library written in C++ that focuses on high-efficiency media delivery over the Internet. It supports various video codecs, including VVC, HEVC, and AVC, and offers features like Secure RTP (SRTP) for encrypted media delivery. Its intuitive API and cross-platform compatibility make it valuable for developers working on real-time video streaming applications.",
+      "homepage": "https://github.com/ultravideo/uvgRTP",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "RTP",
+        "SRTP",
+        "video streaming",
+        "C++",
+        "open-source"
+      ]
+    },
+    {
+      "title": "RootEncoder",
+      "description": "An Android library that enables streaming of video and audio to media servers using protocols such as RTMP, RTSP, SRT, and UDP. Written in Java/Kotlin, it provides a versatile solution for mobile live streaming applications.",
+      "homepage": "https://github.com/pedroSG94/RootEncoder",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "SRT",
+        "Android",
+        "streaming",
+        "library",
+        "Java"
+      ]
+    },
+    {
+      "title": "Larix Broadcaster",
+      "description": "A mobile application by Softvelum that enables live streaming from Android and iOS devices using the SRT protocol. Larix Broadcaster supports various streaming modes and provides a user-friendly interface for high-quality, low-latency video broadcasting.",
+      "homepage": "https://softvelum.com/srt",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "Larix Broadcaster",
+        "SRT",
+        "mobile streaming",
+        "low-latency",
+        "Softvelum"
+      ]
+    },
+    {
+      "title": "Haivision SRT Gateway",
+      "description": "A cloud-based service by Haivision that acts as a video router, protocol converter, and stream duplicator. The SRT Gateway facilitates secure and reliable video transport across different networks and protocols, enhancing the flexibility of video streaming workflows.",
+      "homepage": "https://www.haivision.com/products/srt-secure-reliable-transport",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT Gateway",
+        "video transport",
+        "protocol conversion",
+        "Haivision",
+        "cloud service"
+      ]
+    },
+    {
+      "title": "RTMP vs. RTSP: Which Protocol Should You Choose?",
+      "description": "This article provides an in-depth comparison between RTMP and RTSP protocols, discussing their functionalities, pros and cons, and suitable use cases. It's a useful resource for developers deciding between these protocols for their video streaming applications.",
+      "homepage": "https://www.wowza.com/blog/rtmp-vs-rtsp-which-protocol-should-you-choose",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "RTSP",
+        "protocol comparison",
+        "video streaming",
+        "transport protocol",
+        "transport protocols"
+      ]
+    },
+    {
+      "title": "TCP vs. UDP for Video Streaming",
+      "homepage": "https://www.geeksforgeeks.org/computer-networks/tcp-vs-udp-for-video-streaming",
+      "description": "This article explores the differences between TCP and UDP protocols in the context of video streaming. It discusses their respective advantages, disadvantages, and scenarios where one may be preferred over the other, providing valuable insights for developers optimizing their streaming solutions.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "TCP",
+        "UDP",
+        "video streaming",
+        "protocol comparison",
+        "transport protocol",
+        "transport protocols"
+      ]
+    },
+    {
+      "title": "Streaming Protocol Comparison: RTMP, WebRTC, FTL, SRT",
+      "description": "An in-depth guide by Restream that explains and compares popular live streaming protocols, including RTMP, WebRTC, FTL, and SRT. This resource helps developers understand the strengths and weaknesses of each protocol to make informed decisions for their streaming needs.",
+      "homepage": "https://restream.io/blog/streaming-protocols",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "RTMP",
+        "WebRTC",
+        "FTL",
+        "SRT",
+        "streaming protocol",
+        "streaming protocols"
+      ]
+    },
+    {
+      "title": "Videojs Contrib HLS",
+      "description": "An HLS library for video.js that enables HLS playback in environments where it's not natively supported. It integrates seamlessly with video.js, providing features like adaptive bitrate selection, AES-128 segment encryption, and support for multiple audio tracks.",
+      "homepage": "https://github.com/videojs/videojs-contrib-hls",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "HLS",
+        "Video.js",
+        "adaptive bitrate",
+        "streaming"
+      ]
+    },
+    {
+      "title": "BlendVision: Top 6 Live Streaming Protocols Comparison",
+      "description": "A comprehensive comparison of six common live streaming protocols: RTP, SRT, RTMP, RIST, ZiXi, and WebRTC. The article explores their technical characteristics, application scenarios, and differences, aiding developers in selecting the most suitable protocol for their live streaming services.",
+      "homepage": "https://web.archive.org/web/20251116092923/https://blendvision.com/en/blog/live-streaming-protocols-comparison",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "RTP",
+        "SRT",
+        "RTMP",
+        "RIST",
+        "WebRTC"
+      ]
+    },
+    {
+      "title": "UMA Technology: Streaming Protocol Comparison - RTMP, WebRTC, FTL, SRT",
+      "description": "A comparative analysis of streaming protocols RTMP, WebRTC, FTL, and SRT, focusing on aspects such as latency, reliability, and error management. This resource is beneficial for developers seeking to understand the performance characteristics of these protocols in various streaming scenarios.",
+      "homepage": "https://umatechnology.org/streaming-protocol-comparison-rtmp-webrtc-ftl-srt",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "RTMP",
+        "WebRTC",
+        "FTL",
+        "SRT"
+      ]
+    },
+    {
+      "title": "Implementation and Analysis of Real-Time Streaming Protocols",
+      "description": "A study analyzing the most used video streaming protocols, focusing on RTSP and WebRTC, with developed platforms to compare their performance in Android and web real-time video streaming applications.",
+      "homepage": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5424723",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "RTSP",
+        "WebRTC",
+        "real-time streaming",
+        "protocol analysis",
+        "Android"
+      ]
+    },
+    {
+      "title": "OBS Studio SRT Support",
+      "description": "OBS Studio, a popular open-source software for video recording and live streaming, introduced support for SRT output starting from version 25.0. This integration allows users to leverage the benefits of SRT, such as low latency and secure streaming, directly within OBS Studio. The SRT CookBook provides detailed guidance on configuring and using SRT with OBS Studio.",
+      "homepage": "https://srtlab.github.io/srt-cookbook/apps/obs-studio.html",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "SRT",
+        "OBS Studio",
+        "live streaming",
+        "video recording",
+        "open-source"
+      ]
+    },
+    {
+      "title": "SRT Support in VLC and GStreamer",
+      "description": "The SRT protocol has been widely adopted by the open-source community, with support integrated into leading technologies like VLC media player and GStreamer multimedia framework. This adoption enables developers to utilize SRT's capabilities for secure and reliable video streaming within these platforms, enhancing their applications' performance over unpredictable networks.",
+      "homepage": "https://srtalliance.org/srt-with-vlc-gstreamer-and-wireshark-support",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "SRT",
+        "VLC",
+        "GStreamer",
+        "video streaming",
+        "open-source"
+      ]
+    },
+    {
+      "title": "YouTube Live Streaming Ingestion Protocol Comparison",
+      "homepage": "https://developers.google.com/youtube/data/live/guides/ingestion-protocol-comparison",
+      "description": "This official guide from YouTube provides a detailed comparison of various ingestion protocols supported by YouTube Live Streaming, including RTMP, RTMPS, HLS, and DASH. It outlines the encryption status, supported video codecs, and suitability for different streaming scenarios, offering valuable insights for developers choosing the appropriate protocol for live streaming.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "YouTube",
+        "live streaming",
+        "protocol comparison",
+        "RTMP",
+        "HLS"
+      ]
+    },
+    {
+      "title": "Comparison of Streaming Protocols",
+      "description": "A comprehensive GitHub Gist that provides a detailed comparison of various streaming protocols, including RTMP, WebRTC, SRT, and others. It outlines the supported codecs, latency, pros, and cons of each protocol, serving as a valuable resource for developers seeking to understand the differences and applications of these protocols.",
+      "homepage": "https://gist.github.com/travelhawk/89c17064afcedc9b919d985da37f72fd",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "streaming protocol",
+        "RTMP",
+        "WebRTC",
+        "SRT",
+        "video streaming",
+        "streaming protocols"
+      ]
+    },
+    {
+      "title": "RTMP (Real-Time Messaging Protocol)",
+      "homepage": "https://en.wikipedia.org/wiki/Real-Time_Messaging_Protocol",
+      "description": "RTMP is a protocol developed by Adobe Systems for streaming audio, video, and data over the Internet. It is widely used for live streaming applications and is supported by many media servers and streaming platforms. RTMP provides low-latency streaming and is commonly used for ingesting live streams into media servers, which then distribute the content to viewers using other protocols like HLS or DASH.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "RTMP",
+        "video streaming",
+        "live streaming",
+        "protocol",
+        "Adobe"
+      ]
+    },
+    {
+      "title": "Haivision SRT Solutions",
+      "description": "A suite of products by Haivision leveraging the SRT protocol, including encoders, decoders, gateways, and mobile transmitters. These solutions provide secure, high-quality, and low-latency video streaming over IP networks, suitable for broadcasters, enterprises, and government agencies.",
+      "homepage": "https://www.haivision.com/products/srt-solutions",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "SRT",
+        "video streaming",
+        "Haivision",
+        "encoder",
+        "decoder",
+        "decoders",
+        "encoders"
+      ]
+    },
+    {
+      "title": "WISI SRT Implementation",
+      "description": "WISI has integrated SRT support into its Intelligent Headend Product family, including Inca, Tangram, and Chameleon. This integration allows video operators to utilize SRT for low-latency and reliable video streaming, enhancing the quality and security of video delivery over IP networks.",
+      "homepage": "https://wisigroup.com/us/solutions/low-latency-video-streaming-with-srt",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "SRT",
+        "video streaming",
+        "WISI",
+        "headend",
+        "low latency"
+      ]
+    },
+    {
+      "title": "SRT Protocol Documentation",
+      "homepage": "https://doc.haivision.com/SRT/1.5.7",
+      "description": "Haivision provides comprehensive documentation for the SRT protocol, offering guidance on setting up and deploying SRT technology. This resource is invaluable for developers looking to implement SRT in their video streaming workflows.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "documentation",
+        "video streaming",
+        "protocol",
+        "Haivision"
+      ]
+    },
+    {
+      "title": "QUIC (Quick UDP Internet Connections)",
+      "description": "QUIC is a transport layer network protocol designed by Google to improve the performance of connection-oriented web applications. It reduces latency compared to TCP and is particularly beneficial for video streaming applications.",
+      "homepage": "https://www.chromium.org/quic",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "QUIC",
+        "transport protocol",
+        "low latency",
+        "video streaming",
+        "Google"
+      ]
+    },
+    {
+      "title": "ristreceiver and ristsender",
+      "description": "Command-line tools provided by the librist project for sending and receiving video streams using the RIST protocol. These tools serve as practical examples of implementing RIST in applications and are useful for testing and development purposes.",
+      "homepage": "https://code.videolan.org/rist/librist/-/wikis/LibRIST%20Documentation",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "RIST",
+        "video streaming",
+        "command-line tool",
+        "video transmission",
+        "command-line tools"
+      ]
+    },
+    {
+      "title": "RTMP vs. WebRTC vs. HLS - A Comparison of Streaming Protocols",
+      "description": "An in-depth blog post by Dyte that compares RTMP, WebRTC, and HLS streaming protocols. It discusses their concepts, supported browsers and devices, use cases, pros and cons, and provides a comparison chart. This resource is beneficial for developers evaluating which streaming protocol best fits their project requirements.",
+      "homepage": "https://web.archive.org/web/20250904075527/https://dyte.io/blog/rtmp-webrtc-hls",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "RTMP",
+        "WebRTC",
+        "HLS",
+        "streaming protocol",
+        "video streaming",
+        "streaming protocols"
+      ]
+    },
+    {
+      "title": "Secure Reliable Transport (SRT) Protocol Specification",
+      "description": "An Internet Draft from the IETF detailing the SRT protocol, an open-source video transport protocol that utilizes UDP for low-latency and reliable video streaming. This document is essential for developers seeking an in-depth understanding of SRT's technical specifications.",
+      "homepage": "https://datatracker.ietf.org/doc/html/draft-sharabayko-srt",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "SRT",
+        "UDP",
+        "video transport",
+        "low latency",
+        "protocol specification",
+        "low-latency"
+      ]
+    },
+    {
+      "title": "Real-Time Streaming Protocol (RTSP)",
+      "description": "RTSP is a network control protocol designed for use in entertainment and communications systems to control streaming media servers. It is commonly used for establishing and controlling media sessions between endpoints. RTSP is suitable for applications that require real-time streaming capabilities.",
+      "homepage": "https://datatracker.ietf.org/doc/html/rfc2326",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "RTSP",
+        "streaming protocol",
+        "media control",
+        "real-time streaming",
+        "video streaming"
+      ]
+    },
+    {
+      "title": "Haivision SRT Protocol Technical Overview",
+      "homepage": "https://www.haivision.com/white-papers/srt-protocol-technical-overview",
+      "description": "This comprehensive technical overview provides in-depth information about the SRT protocol, including its architecture, features, and implementation details. It serves as a valuable resource for developers looking to understand and implement SRT in their video streaming applications.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "SRT",
+        "technical overview",
+        "video streaming",
+        "protocol",
+        "Haivision"
+      ]
+    },
+    {
+      "title": "RTP (Real-time Transport Protocol)",
+      "homepage": "https://www.rfc-editor.org/info/rfc3550",
+      "description": "RTP is a network protocol for delivering audio and video over IP networks. It is widely used in communication and entertainment systems that involve streaming media, such as telephony, video teleconference applications, and web-based push-to-talk features.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "RTP",
+        "transport protocol",
+        "video streaming",
+        "real-time",
+        "IETF"
+      ]
+    },
+    {
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "homepage": "https://github.com/rounce/nginx-hls-module",
+      "description": "NGINX module that splits MP4 files into HLS fragments on request and delivers them to iOS clients. It is a fork of the Smooth Streaming Module.",
+      "title": "NGINX HLS Module",
+      "tags": [
+        "HLS",
+        "NGINX",
+        "MP4 fragmentation",
+        "iOS clients",
+        "Smooth Streaming"
+      ]
+    },
+    {
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "homepage": "https://nomadyun.wordpress.com/2018/04/12/how-to-generate-a-fmp4-hls-live-stream-with-ffmpeg",
+      "description": "Forum thread showing a complete FFmpeg command line for generating a fragmented MP4 (fMP4) HLS live stream, including drawtext filter usage for burning timestamps into the output.",
+      "title": "How to generate a fmp4 hls live stream with FFmpeg",
+      "tags": [
+        "FFmpeg",
+        "fMP4",
+        "HLS",
+        "libx264",
+        "drawtext"
+      ]
+    },
+    {
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "homepage": "https://github.com/majamee/auto-dash-hls",
+      "description": "Automated toolchain for generating DASH/ HLS compatible files from all videos inside a root folder.",
+      "title": "Auto DASH HLS",
+      "tags": [
+        "DASH",
+        "HLS",
+        "H.264",
+        "AAC",
+        "Docker"
+      ]
+    },
+    {
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "homepage": "https://github.com/gkozlenko/node-video-lib",
+      "description": "Node.js Video Library / MP4 & FLV parser / MP4 builder / HLS muxer.",
+      "title": "Node Video Lib",
+      "tags": [
+        "MP4",
+        "FLV",
+        "MPEG-TS",
+        "HLS muxer",
+        "H.264"
+      ]
+    },
+    {
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "homepage": "https://github.com/lcy0321/m3u8-downloader",
+      "description": "Download the ts files according to the given m3u8 file.",
+      "title": "M3U8 Downloader (lcy0321)",
+      "tags": [
+        "HLS",
+        "m3u8",
+        "ffmpeg",
+        "TS segments",
+        "Python"
+      ]
+    },
+    {
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "homepage": "https://gist.github.com/mrbar42/ae111731906f958b396f30906004b3fa",
+      "description": "Bash scripts for packaging VOD HLS streams with FFmpeg - renditions, master playlist and encryption included; tested on Linux and macOS.",
+      "title": "bash scripts to create VOD HLS stream with FFmpeg almighty (tested on Linux and macOS)",
+      "tags": [
+        "FFmpeg",
+        "HLS",
+        "VOD packaging",
+        "Bash",
+        "renditions"
+      ]
+    },
+    {
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "homepage": "https://github.com/Eyevinn/vod-to-live",
+      "description": "A Python library to generate Live HLS from VOD.",
+      "title": "VOD To Live",
+      "tags": [
+        "HLS",
+        "Python",
+        "live streaming",
+        "VOD",
+        "live packaging"
+      ]
+    },
+    {
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "homepage": "https://github.com/Eyevinn/hls-download",
+      "description": "Download HLS and convert to MP4.",
+      "title": "HLS Download",
+      "tags": [
+        "HLS",
+        "ffmpeg",
+        "MP4 conversion",
+        "segment download",
+        "discontinuities"
+      ]
+    },
+    {
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "homepage": "https://github.com/yuhuili-lab/Tide",
+      "description": "Simple m3u8 and MPEG-DASH MPD video downloader using libcurl.",
+      "title": "Tide",
+      "tags": [
+        "m3u8",
+        "MPEG-DASH",
+        "libcurl",
+        "FFmpeg",
+        "C++"
+      ]
+    },
+    {
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "homepage": "https://docs.google.com/presentation/d/1ZwqWcweR5SqeMBRmJjSukWaHbpdPy-EPYvJCS23_n3U/edit?usp=sharing",
+      "description": "Talk deck on low-latency live streaming with Apple LL-HLS and CMAF - chunked transfer, latency budgets and player behaviour.",
+      "title": "Low Latency Live Streaming",
+      "tags": [
+        "LL-HLS",
+        "CMAF",
+        "chunked transfer",
+        "low latency"
+      ]
+    },
+    {
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "homepage": "https://www.rist.tv",
+      "description": "Manage the Reliable Internet Stream Transport (RIST), for transporting live video over unmanaged networks.",
+      "title": "RIST Forum",
+      "tags": [
+        "RIST",
+        "Reliable Internet Stream Transport",
+        "live video contribution",
+        "interoperability",
+        "unmanaged networks"
+      ]
+    },
+    {
+      "description": "Download HLS videos as MP4 (WebVTT for caption download optional).",
+      "title": "HLS To MP4",
+      "homepage": "https://github.com/egg-bread/hls-to-mp4",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "HLS",
+        "m3u8",
+        "FFmpeg",
+        "WebVTT"
+      ]
+    },
+    {
+      "title": "M3U8 Dl",
+      "homepage": "https://github.com/kevinrvaz/m3u8-dl",
+      "description": "A CLI m3u8-downloader program to parse .m3u8 playlist file and download mpeg2-ts video files, concat them and convert it to mp4 using FFmpeg.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "m3u8",
+        "MPEG-2 TS",
+        "FFmpeg",
+        "Docker"
+      ]
+    },
+    {
+      "description": "Tool for downloading video streams from m3u8 playlists. Utility for HLS content retrieval and testing.",
+      "title": "M3U8 Downloader",
+      "homepage": "https://github.com/huzhenjie/m3u8_downloader",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "m3u8",
+        "HLS",
+        "Python",
+        "video downloading"
+      ]
+    },
+    {
+      "title": "go-astits",
+      "homepage": "https://github.com/asticode/go-astits",
+      "description": "A Golang library for parsing and demuxing MPEG Transport Stream (.ts) files natively, enabling inspection and processing of TS files.",
+      "tags": [
+        "MPEG-TS",
+        "demuxing",
+        "muxing",
+        "transport stream",
+        "Go"
+      ],
+      "category": [
+        "protocols-transport--transport-protocols"
+      ]
+    },
+    {
+      "title": "mediasoup",
+      "homepage": "https://mediasoup.org",
+      "description": "A modern WebRTC SFU (Selective Forwarding Unit) for Node.js that enables building multi-party video conferencing and streaming applications with low latency.",
+      "tags": [
+        "WebRTC",
+        "real-time",
+        "transport",
+        "video conferencing",
+        "Node.js"
+      ],
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ]
+    },
+    {
+      "title": "RTMPDump",
+      "homepage": "https://rtmpdump.mplayerhq.hu",
+      "description": "A command-line utility to download RTMP streams. RTMPDump can save streaming media content transmitted via Real-Time Messaging Protocol, often used to retrieve videos from sites using RTMP.",
+      "tags": [
+        "RTMP",
+        "streaming",
+        "download",
+        "protocol",
+        "media-retrieval"
+      ],
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ]
+    },
+    {
+      "title": "NGINX-RTMP Module",
+      "homepage": "https://github.com/arut/nginx-rtmp-module",
+      "description": "An Nginx module that adds RTMP streaming server capabilities to Nginx. It supports streaming live content via RTMP and can also be used to create HLS/DASH streams from RTMP input.",
+      "tags": [
+        "nginx",
+        "RTMP",
+        "HLS",
+        "MPEG-DASH",
+        "FFmpeg"
+      ],
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ]
+    },
+    {
+      "title": "Wireshark",
+      "homepage": "https://www.wireshark.org",
+      "description": "A network protocol analyzer that can be used to debug streaming video at the packet level. Wireshark supports protocols like RTMP, HLS (HTTP), and MPEG-TS, allowing developers to inspect segment requests, manifest files, and timing to diagnose streaming issues.",
+      "tags": [
+        "network analysis",
+        "protocol debugging",
+        "streaming protocol",
+        "packet inspection",
+        "streaming protocols"
+      ],
+      "category": [
+        "protocols-transport--transport-protocols"
+      ]
+    },
+    {
+      "title": "DVBlast",
+      "homepage": "https://www.videolan.org/projects/dvblast.html",
+      "description": "A simple and powerful MPEG-2/TS demux and streaming application. DVBlast can stream digital TV (DVB) channels over a network, often used for IPTV or SAT-IP solutions.",
+      "tags": [
+        "MPEG-2 TS",
+        "DVB",
+        "IPTV",
+        "SAT-IP"
+      ],
+      "category": [
+        "protocols-transport--transport-protocols"
+      ]
+    },
+    {
+      "title": "Pion WebRTC",
+      "homepage": "https://github.com/pion/webrtc",
+      "description": "A pure Go implementation of the WebRTC protocol, enabling developers to build real-time video (and audio) streaming applications without external dependencies.",
+      "tags": [
+        "WebRTC",
+        "Go",
+        "Go Modules",
+        "real-time video",
+        "browser streaming"
+      ],
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ]
+    },
+    {
+      "title": "RIST Installer for Windows",
+      "description": "Scripts to build libRIST (Reliable Internet Stream Transport) installers for Windows. Provides easy installation of the open-source RIST protocol implementation and tools for reliable low-latency video transport over unmanaged networks.",
+      "homepage": "https://github.com/tsduck/rist-installer",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "librist",
+        "Windows installer",
+        "PowerShell",
+        "Homebrew"
+      ]
+    },
+    {
+      "title": "GStreamer RIST Plugin Documentation",
+      "description": "Official GStreamer plugin reference for ristsink/ristsrc/ristrtxsend/ristrtxreceive elements implementing TR-06-1 Simple Profile and partial TR-06-2 Main Profile (RTP header extensions, null-TS restore).",
+      "homepage": "https://gstreamer.freedesktop.org/documentation/rist/index.html",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "TR-06-1",
+        "GStreamer",
+        "RTP retransmission"
+      ]
+    },
+    {
+      "title": "RIST with GStreamer (RidgeRun Wiki)",
+      "description": "Technical walkthrough with working gst-launch pipeline examples for RIST sender/receiver and bonding via multiple bonding-addresses.",
+      "homepage": "https://developer.ridgerun.com/wiki/index.php/Reliable_Internet_Stream_Transport_%28RIST%29_with_GStreamer",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "GStreamer",
+        "RTP",
+        "RTCP",
+        "packet loss recovery"
+      ]
+    },
+    {
+      "title": "RIST Forum: 2025 RIST vs SRT Comparison",
+      "description": "RIST Forum's own 2025 technical writeup on protocol divergence points between RIST and SRT 1.5, covering bonding convergence and interoperability/governance tradeoffs.",
+      "homepage": "https://www.rist.tv/articles-and-deep-dives/2025-rist-vs-srt-comparison",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "SRT",
+        "RTP",
+        "UDT",
+        "PSK encryption"
+      ]
+    },
+    {
+      "title": "RIST Forum: Latest Updates to SRT and RIST",
+      "description": "RIST Forum tracking protocol evolution, referencing TR-06-4 Part 3 ancillary features spec.",
+      "homepage": "https://www.rist.tv/articles-and-deep-dives/2023/1/9/the-latest-updates-to-srt-and-rist",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "SRT",
+        "RIST",
+        "TR-06-4 Part 3",
+        "Video Services Forum",
+        "protocol roadmap"
+      ]
+    },
+    {
+      "title": "Eyevinn WHIP",
+      "description": "Open source client and server modules for WHIP (WebRTC-HTTP Ingestion Protocol), Apache 2.0, WHEP egress tested with Eyevinn player.",
+      "homepage": "https://github.com/Eyevinn/whip",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WHIP",
+        "WebRTC",
+        "WHEP",
+        "TLS termination",
+        "Docker Compose"
+      ]
+    },
+    {
+      "title": "Eyevinn SRT-WHIP Gateway",
+      "description": "Dockerized gateway converting SRT/MPEG-TS input into WHIP (WebRTC) output for low-latency contribution-to-egress bridging.",
+      "homepage": "https://github.com/Eyevinn/srt-whip-gateway",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "SRT",
+        "WHIP",
+        "MPEG-TS",
+        "WebRTC",
+        "Docker"
+      ]
+    },
+    {
+      "title": "dash.js Low-Latency Streaming Docs",
+      "description": "Reference player documentation for low-latency DASH: HTTP chunked transfer encoding requirements and availabilityTimeOffset configuration.",
+      "homepage": "https://dashif.org/dash.js/pages/usage/low-latency.html",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "dash.js",
+        "LL-DASH",
+        "availabilityTimeOffset",
+        "chunked transfer encoding",
+        "low-latency streaming"
+      ]
+    },
+    {
+      "title": "Shaka Packager: Low Latency Tutorial",
+      "description": "Official Shaka Packager docs showing a chunked CMAF low-latency DASH pipeline (FFmpeg → packager → dash.js).",
+      "homepage": "https://shaka-project.github.io/shaka-packager/html/tutorials/low_latency.html",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "Shaka Packager",
+        "LL-DASH",
+        "CMAF",
+        "low_latency_dash_mode",
+        "FFmpeg piping"
+      ]
+    },
+    {
+      "title": "Fastly Compute LL-HLS",
+      "description": "Fastly Compute@Edge application for LL-HLS playlist manipulation and request collapsing at the edge for sub-second segment delivery.",
+      "homepage": "https://github.com/fastly/compute-ll-hls",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "LL-HLS",
+        "Fastly Compute",
+        "WebAssembly",
+        "delta playlists",
+        "request collapsing"
+      ]
+    },
+    {
+      "title": "biim - LL-HLS packager",
+      "description": "Python3 asyncio LL-HLS packager with MPEG-TS demux and EXT-X-PRELOAD-HINT support, achieving ~1s latency over HTTP/2.",
+      "homepage": "https://github.com/monyone/biim",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "LL-HLS",
+        "EXT-X-PRELOAD-HINT",
+        "MPEG-TS",
+        "fMP4",
+        "asyncio"
+      ]
+    },
+    {
+      "title": "simple-whip-server (Janus)",
+      "description": "Node.js WHIP server implementation built on the Janus WebRTC gateway, reference implementation by Meetecho (Janus maintainers).",
+      "homepage": "https://github.com/meetecho/simple-whip-server",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WHIP",
+        "WebRTC",
+        "Janus",
+        "Janode",
+        "Node.js"
+      ]
+    },
+    {
+      "title": "FFmpeg-WHIP-WHEP",
+      "description": "Adds WHIP/WHEP protocol support to FFmpeg via libdatachannel, enabling FFmpeg as a WebRTC ingest/egress endpoint.",
+      "homepage": "https://github.com/parallelcc/FFmpeg-WHIP-WHEP",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WHIP",
+        "WHEP",
+        "libdatachannel",
+        "FFmpeg",
+        "WebRTC"
+      ]
+    },
+    {
+      "title": "whep-to-whip",
+      "description": "Proxies WebRTC offer/answer negotiation between a WHEP source and WHIP sink, establishing a direct media path after handshake.",
+      "homepage": "https://github.com/kevmo314/whep-to-whip",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WHEP",
+        "WHIP",
+        "WebRTC",
+        "signalling",
+        "Go"
+      ]
+    },
+    {
+      "title": "moq — Media over QUIC Relay & Client",
+      "description": "Active Rust pub/sub relay and client stack for Media over QUIC (MoQ), targeting real-time latency at scale; docs at doc.moq.dev.",
+      "homepage": "https://github.com/moq-dev/moq",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "Media over QUIC",
+        "WebTransport",
+        "moq-transport",
+        "QUIC",
+        "WebCodecs"
+      ]
+    },
+    {
+      "title": "moq-rs — Media over QUIC in Rust",
+      "description": "Rust relay/client implementation of Media over QUIC tracking the draft-ietf-moq-transport spec.",
+      "homepage": "https://github.com/moq-rs/moq",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "Media over QUIC",
+        "MoQ Transport",
+        "draft-ietf-moq-transport",
+        "Rust",
+        "relay"
+      ]
+    },
+    {
+      "title": "srt-whep — SRT to WHEP/WebRTC Gateway",
+      "description": "Rust gateway ingesting SRT MPEG-TS and outputting WHEP/WebRTC with no transcode, for low-latency preview/monitoring.",
+      "homepage": "https://github.com/Eyevinn/srt-whep",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "SRT",
+        "WHEP",
+        "WebRTC",
+        "GStreamer",
+        "MPEG-TS"
+      ]
+    },
+    {
+      "title": "mediamtx-moq — MediaMTX with Media over QUIC",
+      "description": "MediaMTX fork adding Media over QUIC (WebTransport + native QUIC) sub-300ms streaming alongside WHIP/WHEP.",
+      "homepage": "https://github.com/winkmichael/mediamtx-moq",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "Media over QUIC",
+        "WebTransport",
+        "WHIP",
+        "WHEP",
+        "RTSP"
+      ]
+    },
+    {
+      "title": "irl-srt-server — SRT Live Server for IRL Streaming",
+      "description": "SRT Live Server fork tailored for SRTLA/Belabox IRL mobile streaming setups.",
+      "homepage": "https://github.com/irlserver/irl-srt-server",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRTLA",
+        "SRT",
+        "Belabox",
+        "CMake",
+        "low latency"
+      ]
+    },
+    {
+      "title": "Meetecho: Bridging MoQ and WebRTC",
+      "description": "Technical blog detailing a Janus plugin bridging WHIP/WHEP to Media over QUIC, with architecture details.",
+      "homepage": "https://www.meetecho.com/blog/moq-webrtc",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "Media over QUIC",
+        "WebRTC",
+        "Janus plugin",
+        "WHIP/WHEP",
+        "QUIC"
+      ]
+    },
+    {
+      "title": "opensrthub — SRT hub/gateway with web UI",
+      "description": "Linux SRT hub/gateway routing SRT and UDP transport streams with a stats web UI for monitoring.",
+      "homepage": "https://github.com/cannonbeach/opensrthub",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "UDP",
+        "MPEG-TS",
+        "FFmpeg",
+        "gateway"
+      ]
+    },
+    {
+      "title": "HydraSRT — open-source SRT gateway",
+      "description": "Open-source SRT gateway positioned as an alternative to Haivision SRT Gateway for reliable contribution-grade transport routing.",
+      "homepage": "https://github.com/streamband/hydra-srt",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "GStreamer",
+        "RTMP",
+        "NDI",
+        "Elixir"
+      ]
+    },
+    {
+      "title": "whip-go — Go WHIP client",
+      "description": "Simple, portable Go WHIP client for ingesting any media source into WebRTC-based low-latency streaming servers.",
+      "homepage": "https://github.com/ggarber/whip-go",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WHIP",
+        "WebRTC",
+        "Go",
+        "Pion",
+        "H.264"
+      ]
+    },
+    {
+      "title": "broadcast-box — sub-second WHIP/WHEP server",
+      "description": "Go WebRTC broadcast server offering sub-second WHIP ingest and WHEP egress with webhook auth and data-channel chat, easily deployed via Docker.",
+      "homepage": "https://github.com/Glimesh/broadcast-box",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WHIP",
+        "WHEP",
+        "WebRTC",
+        "Go",
+        "OBS"
+      ]
+    },
+    {
+      "title": "moqtransport — MoQ Transport in Go",
+      "description": "Go implementation of Media over QUIC Transport built on quic-go and webtransport-go, tracking recent IETF MoQT drafts.",
+      "homepage": "https://github.com/mengelbart/moqtransport",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "MoQT",
+        "QUIC",
+        "WebTransport",
+        "quic-go",
+        "draft-11"
+      ]
+    },
+    {
+      "title": "moq-rs — Media over QUIC in Rust",
+      "description": "Cloudflare's production-tested Rust implementation of IETF Media over QUIC Transport (draft-14), providing moq-relay, moq-API and moq-pub crates for low-latency live media.",
+      "homepage": "https://github.com/cloudflare/moq-rs",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "MoQT",
+        "QUIC",
+        "WebTransport",
+        "Rust",
+        "draft-18"
+      ]
+    },
+    {
+      "title": "moqlivemock",
+      "description": "Media over QUIC (MoQ)/WARP live publisher and subscriber test app with wall-clock-synced multi-bitrate output; a testbed for the emerging MoQ protocol.",
+      "homepage": "https://github.com/Eyevinn/moqlivemock",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "MoQ",
+        "MSF/CMSF",
+        "CMAF",
+        "WebVTT",
+        "HEVC"
+      ]
+    },
+    {
+      "title": "free-whip",
+      "description": "Python WHIP broadcast CLI built on aiortc for WebRTC ingest, tested against Janus and simple-whip-server.",
+      "homepage": "https://github.com/agonza1/free-whip",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WHIP",
+        "WebRTC",
+        "aiortc",
+        "Janus",
+        "ice-lite"
+      ]
+    },
+    {
+      "title": "go-rtmp",
+      "description": "Go RTMP 1.0 server library with a relay example; a building block for custom RTMP ingest servers.",
+      "homepage": "https://github.com/yutopp/go-rtmp",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP 1.0",
+        "Go",
+        "RTMP server",
+        "RTMP client",
+        "bitrate limits"
+      ]
+    },
+    {
+      "title": "RTMP/SRT/WHIP Server Manager",
+      "description": "RTMP/SRT relay with web management, dynamic outputs, and universal MPEG-TS to RTMP repackaging for multi-input/multi-output workflows.",
+      "homepage": "https://github.com/kirpicheff/rtmp-srt-server",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "SRT",
+        "WHIP",
+        "MPEG-TS",
+        "FLV"
+      ]
+    },
+    {
+      "title": "rtmp-server-rs",
+      "description": "Rust RTMP server with play whitelist, callback-URL publish validation, Redis Pub/Sub control, and RTMPS/TLS support.",
+      "homepage": "https://github.com/AgustinSRG/rtmp-server-rs",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "Rust",
+        "RTMPS",
+        "Redis",
+        "Docker"
+      ]
+    },
+    {
+      "title": "rtmp-rs",
+      "description": "Modern Rust RTMP server supporting Enhanced RTMP v2 with HEVC/AV1/VP9, keyframe caching for late joiners, and backpressure that drops video while keeping audio.",
+      "homepage": "https://github.com/torresjeff/rtmp-rs",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "Rust",
+        "Enhanced RTMP v2",
+        "HEVC",
+        "GOP cache",
+        "Tokio"
+      ]
+    },
+    {
+      "title": "Loopy SRT Stats Monitor",
+      "description": "Monitors OBS SRT/SLS/BELABOX/RESTREAMER/RIST/NGINX connections and auto-switches OBS scene on connection failure; IRL streaming focused.",
+      "homepage": "https://github.com/loopy750/SRT-Stats-Monitor",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "RIST",
+        "OBS Studio",
+        "RTMP",
+        "Connection monitoring"
+      ]
+    },
+    {
+      "title": "hlsvalidator",
+      "description": "Go application wrapping Apple's mediastreamvalidator for concurrent HLS validation with JSON/HTML reports.",
+      "homepage": "https://github.com/ferpart/hlsvalidator",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "HLS validation",
+        "mediastreamvalidator",
+        "Go",
+        "JSON reports",
+        "HTML reports"
+      ]
+    },
+    {
+      "title": "live777",
+      "description": "Lightweight Rust WebRTC SFU for mobile/IoT/web providing WHIP/WHEP live streaming with sub-second latency.",
+      "homepage": "https://github.com/binbat/live777",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WebRTC",
+        "WHIP",
+        "WHEP",
+        "SFU",
+        "RTSP"
+      ]
+    },
+    {
+      "title": "VSF Technical Recommendations Index",
+      "description": "Official Video Services Forum index linking all TR-06-x RIST specification PDFs (Simple/Main/Advanced profiles and extensions).",
+      "homepage": "https://vsf.tv/technical-recommendations",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "TR-06",
+        "SMPTE ST 2110-20",
+        "ST 2022-6",
+        "Video Services Forum"
+      ]
+    },
+    {
+      "title": "FFmpeg RIST Protocol Documentation",
+      "description": "Official FFmpeg docs for the rist:// muxer/demuxer, covering rist_profile, buffer_size, encryption, and secret options.",
+      "homepage": "https://ffmpeg.org/ffmpeg-protocols.html#rist",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "rist_profile",
+        "buffer_size",
+        "FFmpeg",
+        "libavformat"
+      ]
+    },
+    {
+      "title": "tinywhip",
+      "description": "Minimal WHIP-in / WHEP-out server for testing WebRTC ingest-to-egress pipelines.",
+      "homepage": "https://github.com/kevmo314/tinywhip",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WHIP",
+        "WHEP",
+        "WebRTC",
+        "Docker",
+        "media ingest"
+      ]
+    },
+    {
+      "title": "atm0s-media-server",
+      "description": "Rust decentralized, global-scale media server supporting WebRTC, WHIP/WHEP, RTMP, and SIP.",
+      "homepage": "https://github.com/8xFF/atm0s-media-server",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WebRTC",
+        "WHIP",
+        "WHEP",
+        "RTPengine",
+        "Rust"
+      ]
+    },
+    {
+      "title": "Cloudflare: MoQ — refactoring real-time media stack",
+      "description": "Technical writeup on Media over QUIC and Cloudflare's first production MoQ relay network for real-time media.",
+      "homepage": "https://blog.cloudflare.com/moq",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "Media over QUIC",
+        "MoQ",
+        "WebRTC",
+        "low latency",
+        "relay network"
+      ]
+    },
+    {
+      "title": "moq-dev GStreamer plugin — Media over QUIC",
+      "homepage": "https://github.com/moq-dev/gst",
+      "description": "GStreamer plugin to publish and consume media over MoQ (Media over QUIC), integrating QUIC low-latency transport into GStreamer pipelines.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "GStreamer",
+        "MoQ",
+        "QUIC",
+        "moq-relay",
+        "Rust"
+      ]
+    },
+    {
+      "title": "Facebook go-media-webtransport-server — WebTransport/QUIC media server",
+      "description": "Experimental WebTransport (QUIC) media server for ultra-low-latency live streaming (under 60 ms) with VOD/rewind support; Media-over-QUIC style delivery.",
+      "homepage": "https://github.com/facebookexperimental/go-media-webtransport-server",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WebTransport",
+        "QUIC",
+        "Media over QUIC",
+        "live streaming",
+        "VOD"
+      ]
+    },
+    {
+      "title": "Meta moq-encoder-player",
+      "homepage": "https://github.com/facebookexperimental/moq-encoder-player",
+      "description": "Meta's minimal in-browser Media-over-QUIC live encoder and player for IETF MOQT interoperability testing.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "IETF MOQT",
+        "CMAF packaging",
+        "LOC",
+        "TypeScript",
+        "ALPN"
+      ]
+    },
+    {
+      "title": "DASH-IF Low Latency Modes for DASH (Community Review r8)",
+      "homepage": "https://dashif.org/docs/CR-Low-Latency-Live-r8.pdf",
+      "description": "DASH-IF spec-body report defining low-latency live DASH: chunk addressability, availabilityTimeOffset/availabilityTimeComplete, chunked HTTP upload to origin, client buffer and rate-adaptation guidance.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "low-latency DASH",
+        "availabilityTimeOffset",
+        "chunked HTTP upload",
+        "MPEG-DASH",
+        "rate adaptation"
+      ]
+    },
+    {
+      "title": "draft-ietf-moq-transport — Media over QUIC Transport (MOQT)",
+      "homepage": "https://datatracker.ietf.org/doc/draft-ietf-moq-transport",
+      "description": "Canonical IETF specification for MOQT: publish/subscribe over QUIC streams and datagrams, object priorities, partial reliability, and the relay model.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "MOQT",
+        "QUIC",
+        "WebTransport",
+        "publish/subscribe",
+        "relays"
+      ]
+    },
+    {
+      "title": "RFC 9725 — WebRTC-HTTP Ingestion Protocol (WHIP)",
+      "homepage": "https://datatracker.ietf.org/doc/rfc9725",
+      "description": "Standards-track RFC (2025) defining WHIP for HTTP-based WebRTC ingest, including authentication requirements and ICE/PATCH handling.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "WHIP",
+        "WebRTC",
+        "HTTP ingest",
+        "ICE",
+        "RFC 9725"
+      ]
+    },
+    {
+      "title": "moq-js — Browser Media over QUIC Library",
+      "homepage": "https://github.com/kixelated/moq-js",
+      "description": "TypeScript MoQ client using WebTransport plus WebCodecs for both contribution and distribution, powering the quic.video demo against moq-rs relays.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "Media over QUIC",
+        "WebTransport",
+        "WebCodecs",
+        "TypeScript",
+        "MoQ relays"
+      ]
+    },
+    {
+      "title": "MistServer SRT Protocol Deep Dive",
+      "homepage": "https://docs.mistserver.org/protocol/deepdive/srt",
+      "description": "Technical deep dive on SRT ingest/egress including single-port streamid-based push patterns, listener/caller modes, and latency configuration.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "MistServer",
+        "Listener mode",
+        "Caller mode",
+        "Streamid"
+      ]
+    },
+    {
+      "title": "WINK: Media over QUIC Implementation — Technical Analysis and Browser Reality",
+      "homepage": "https://www.wink.co/documentation/WINK-MoQ-Implementation-Analysis-2025",
+      "description": "Practitioner analysis of shipping MoQ in 2025: implementation landscape, Safari WebTransport gaps, and the absence of a mandated congestion control.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "Media over QUIC",
+        "WebTransport",
+        "WebCodecs",
+        "MediaMTX",
+        "Safari WebTransport"
+      ]
+    },
+    {
+      "title": "HLS Interstitials Web Demo",
+      "homepage": "https://github.com/Eyevinn/hls-interstitials-web-demo",
+      "description": "Apache-2.0 browser proof-of-concept playing HLS Interstitials, showing X-ASSET-URI/X-ASSET-LIST handling and interstitial player lifecycle.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "HLS Interstitials",
+        "X-ASSET-URI",
+        "X-ASSET-LIST",
+        "web playback",
+        "Apache-2.0"
+      ]
+    },
+    {
+      "title": "LL-HLS ABR Demo (hls.js)",
+      "homepage": "https://llhls-abrdemo.github.io",
+      "description": "Interactive companion demo to the ACM MM'22 study comparing low-latency ABR behaviour in LL-HLS and LL-DASH implementations.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "LL-HLS",
+        "low-latency ABR",
+        "hls.js",
+        "LL-DASH",
+        "ACM MM'22"
+      ]
+    },
+    {
+      "title": "rtcbits — RemoteEstimate RTCP Packets in Google Meet",
+      "homepage": "https://www.rtcbits.com/2025/03/another-sneaky-webrtc-optimisation-only.html",
+      "description": "Documents Google Meet's undocumented receiver-side bandwidth estimate RTCP packet used alongside transport-wide congestion control.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "RTCP",
+        "transport-wide congestion control",
+        "bandwidth estimation",
+        "Google Meet",
+        "WebRTC"
+      ]
+    },
+    {
+      "title": "Media over QUIC Transport — editor's copy (moq-wg)",
+      "homepage": "https://moq-wg.github.io/moq-transport/draft-ietf-moq-transport.html",
+      "description": "Always-current rendered MOQT specification from the IETF moq working group, ahead of datatracker snapshots: track/group/subgroup/object model and SUBSCRIBE/ANNOUNCE/FETCH control messages.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "MOQT",
+        "QUIC",
+        "WebTransport",
+        "publish/subscribe",
+        "relays"
+      ]
+    },
+    {
+      "title": "VSF RIST Activity Group — specification index",
+      "homepage": "https://en.wikipedia.org/wiki/Reliable_Internet_Stream_Transport",
+      "description": "Canonical Video Services Forum index of every RIST Technical Recommendation: TR-06-1 Simple Profile, TR-06-2 Main Profile, TR-06-3 Advanced Profile and later parts with all revisions.",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "RTP",
+        "ARQ",
+        "SMPTE 2022-7",
+        "RTCP NACK"
+      ]
+    },
+    {
+      "title": "RUSH — Reliable (unreliable) streaming protocol (Meta ingest over QUIC)",
+      "homepage": "https://datatracker.ietf.org/doc/draft-kpugin-rush",
+      "description": "IETF draft for Meta's RTMP-replacement live ingest protocol over QUIC: ALPN \"rush\", frame types, and single- vs multi-stream mapping modes.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "RUSH",
+        "QUIC",
+        "live ingest",
+        "application-level protocol",
+        "Internet-Draft"
+      ]
+    },
+    {
+      "title": "Media over QUIC — Transfork (draft-lcurley-moq-transfork)",
+      "homepage": "https://www.ietf.org/archive/id/draft-lcurley-moq-transfork-00.html",
+      "description": "Luke Curley's fork of MOQT, valuable as a candid critique of MOQT's design ambiguities and an alternative framing of the object model as a transport API.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "MOQT",
+        "QUIC",
+        "object model",
+        "publish/subscribe",
+        "Transfork"
+      ]
+    },
+    {
+      "title": "Media Ingestion Protocols Review (rtcbits)",
+      "homepage": "http://www.rtcbits.com/2023/02/media-ingestion-protocols.html",
+      "description": "Side-by-side technical comparison of live contribution protocols - RTMP, SRT, RUSH, WARP/MoQ and WebRTC/WHIP - covering reliability model, latency and deployment trade-offs.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "RTMP",
+        "SRT",
+        "RUSH",
+        "WHIP",
+        "WebRTC"
+      ]
+    },
+    {
+      "title": "VSF TR-06-3 — RIST Advanced Profile specification",
+      "homepage": "https://static.vsf.tv/download/technical_recommendations/VSF_TR-06-3_2022-09-08.pdf",
+      "description": "Official RIST Advanced Profile technical recommendation: tunnel-level ARQ, fragmentation, LZ4 compression, and carriage of SMPTE ST 2110 / ST 2022 traffic.",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "ARQ",
+        "SMPTE ST 2110",
+        "LZ4 compression",
+        "tunnel"
+      ]
+    },
+    {
+      "title": "low-latency-preview — end-to-end LL-DASH latency test chain",
+      "homepage": "https://github.com/streamlinevideo/low-latency-preview",
+      "description": "Open source low-latency DASH pipeline with burned-in encoder timecode and player overlay so glass-to-glass latency can be measured exactly.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "LL-DASH",
+        "glass-to-glass latency",
+        "timecode overlay",
+        "encoder",
+        "DASH player"
+      ]
+    },
+    {
+      "title": "ldash — low-latency DASH origin in Go",
+      "homepage": "https://github.com/szatmary/ldash",
+      "description": "Go reference origin server for low-latency DASH with a chunked-transfer upload endpoint, useful for experimenting with CTE-based LL-DASH delivery.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "LL-DASH",
+        "chunked transfer encoding",
+        "partial-file upload",
+        "Go",
+        "HTTP origin"
+      ]
+    },
+    {
+      "title": "moq.dev — Media over QUIC project site",
+      "homepage": "https://moq.dev",
+      "description": "Official home of the Media over QUIC implementation stack (moq-lite, hang, moq-relay) with live demos, successor to quic.video.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "Media over QUIC",
+        "MoQ",
+        "QUIC",
+        "moq-lite",
+        "relay mesh"
+      ]
+    },
+    {
+      "title": "MoQ GStreamer plugin docs (moqsink / moqsrc)",
+      "homepage": "https://github.com/moq-dev/moq/blob/main/doc/bin/gstreamer.md",
+      "description": "Official documentation for the GStreamer elements that publish and subscribe to Media over QUIC tracks, enabling MoQ in existing pipelines.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "GStreamer",
+        "moqsink",
+        "moqsrc",
+        "Media over QUIC",
+        "H.264"
+      ]
+    },
+    {
+      "title": "moxygen — Meta's C++ MoQ implementation",
+      "homepage": "https://github.com/facebookexperimental/moxygen",
+      "description": "Meta's C++ implementation of IETF Media over QUIC, including a relay and FLV streamer/receiver interop clients.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "MoQT",
+        "C++",
+        "QUIC",
+        "relay",
+        "folly"
+      ]
+    },
+    {
+      "title": "gst-moq-pub — GStreamer MoQ publisher element",
+      "homepage": "https://github.com/rafaelcaricio/gst-moq-pub",
+      "description": "GStreamer plugin providing a moqpublisher element that CMAF-packages media and publishes it over MoQ/WebTransport with catalog generation.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "GStreamer",
+        "Media over QUIC",
+        "WebTransport",
+        "CMAF",
+        "cmafmux"
+      ]
+    },
+    {
+      "title": "webcodecs-capture-play — browser low-latency streaming testbed",
+      "homepage": "https://github.com/facebookexperimental/webcodecs-capture-play",
+      "description": "Meta experimental browser encoder and player using WebCodecs over WebTransport, with AudioWorklet-based A/V sync, targeting sub-100ms latency.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WebCodecs",
+        "WebTransport",
+        "AudioWorklet",
+        "Media over QUIC",
+        "low latency"
+      ]
+    },
+    {
+      "title": "media-stream-validator — Node wrapper for Apple mediastreamvalidator",
+      "homepage": "https://github.com/jasonbyrne/media-stream-validator",
+      "description": "TypeScript/Node wrapper around Apple's mediastreamvalidator with a manifest-only fast mode for automated HLS validation in CI.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "HLS",
+        "mediastreamvalidator",
+        "Node.js",
+        "TypeScript",
+        "CI validation"
+      ]
+    },
+    {
+      "title": "GPAC — Multicast ABR (MABR) support",
+      "homepage": "https://gpac.io/2024/09/16/mabr-multicast-adaptive-bitrate",
+      "description": "GPAC technical post on its FLUTE/ROUTE implementation for DVB-MABR and ATSC 3.0 multicast delivery of ABR content.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "FLUTE",
+        "ROUTE",
+        "DVB-MABR",
+        "ATSC 3.0",
+        "multicast ABR"
+      ]
+    },
+    {
+      "title": "VSF TR-06-4 Part 6: RIST Transport Stream Program Selection",
+      "homepage": "https://static.vsf.tv/download/technical_recommendations/VSF_TR-06-4-Part-6_2024-07-22.pdf",
+      "description": "RIST extension spec letting a receiver request specific TS programs via Keep-Alive so the sender transmits only those, backward compatible with Main and Advanced profiles.",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "Keep-Alive messages",
+        "TS program selection",
+        "VSF TR-06-4",
+        "Main and Advanced profiles"
+      ]
+    },
+    {
+      "title": "RIST Payload Format Descriptor Registry (VSF TR-06-03)",
+      "homepage": "https://github.com/vsf-tv/rist-pfd",
+      "description": "Official VSF registry repository for RIST Advanced Profile Payload Format Descriptor values used to signal payload types.",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "Payload Format Descriptor",
+        "VSF TR-06-03",
+        "packet format descriptor",
+        "registry"
+      ]
+    },
+    {
+      "title": "IETF Draft: Tunnelling SRT over QUIC",
+      "homepage": "https://datatracker.ietf.org/doc/draft-sharabayko-srt-over-quic",
+      "description": "IETF draft specifying how to carry SRT live streams inside QUIC datagrams to gain TLS, connection migration and multipath potential.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "QUIC datagrams",
+        "TLS",
+        "connection migration",
+        "multipath"
+      ]
+    },
+    {
+      "title": "SRT Alliance: Interoperability Between RTP and SRT",
+      "homepage": "https://srtalliance.org/interoperability-between-rtp-and-srt",
+      "description": "SRT Alliance technical article on gatewaying and interoperating RTP-based contribution feeds with SRT transport.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "RTP",
+        "RTP tunneling",
+        "contribution feeds",
+        "gatewaying"
+      ]
+    },
+    {
+      "title": "White Paper: SRT vs RIST for Professional Video Contribution",
+      "homepage": "https://www.bbright.com/white-paper-srt-vs-rist-for-professional-video-contribution-and-distribution",
+      "description": "Vendor white paper comparing SRT and RIST for contribution and distribution: retransmission behaviour, FEC options, profile interop and governance differences.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "SRT",
+        "RIST",
+        "FEC",
+        "retransmission",
+        "RIST Advanced Profile"
+      ]
+    },
+    {
+      "title": "Enhanced RTMP V2 Specification (Veovera Software Organization)",
+      "homepage": "https://veovera.org/docs/enhanced/enhanced-rtmp-v2.html",
+      "description": "Current E-RTMP/E-FLV spec adding FourCC codec signalling for VP9/HEVC/VVC/AV1 with HDR, AC-3/E-AC-3/Opus/FLAC audio, audio+video multitrack, Reconnect Request and nanosecond timestamps.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "Enhanced RTMP",
+        "E-FLV",
+        "FourCC",
+        "HEVC",
+        "AV1"
+      ]
+    },
+    {
+      "title": "enhanced-rtmp — Enhanced RTMP Spec and Tools",
+      "homepage": "https://github.com/veovera/enhanced-rtmp",
+      "description": "Veovera's spec repository for Enhanced RTMP/E-FLV plus companion tooling: e-flv-js (MSE player) and e-flv-tool (Go FLV inspector).",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "Enhanced RTMP",
+        "E-FLV",
+        "e-flv-js",
+        "MSE",
+        "FLV inspector"
+      ]
+    },
+    {
+      "title": "MoQ Ecosystem Directory",
+      "homepage": "https://moqtap.com/directory",
+      "description": "Directory indexing Media over QUIC implementations: players, relays, servers and libraries across languages and MOQT draft versions.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "MoQ",
+        "MOQT",
+        "Media over QUIC",
+        "WebTransport",
+        "relays"
+      ]
+    },
+    {
+      "title": "OvenMediaEngine Low-Latency HLS Configuration",
+      "homepage": "https://ovenmedia.com/docs/ome/dev/streaming/low-latency-hls",
+      "description": "OvenMediaEngine documentation for publishing Low-Latency HLS, covering ports, chunk and segment settings, adaptive bitrate and playback sessions. It works over HTTP/1.1, but HTTP/2 over TLS is recommended.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "LL-HLS",
+        "HTTP/2",
+        "OvenMediaEngine",
+        "partial segments",
+        "HLS publisher"
+      ]
+    },
+    {
+      "title": "Pion WHIP/WHEP Reference Server Example",
+      "homepage": "https://pkg.go.dev/github.com/pion/webrtc/v4/examples/whip-whep",
+      "description": "Roughly 200-line Go reference implementation of a WHIP ingest plus WHEP playback server on Pion, publishable from OBS or GStreamer and playable in the browser.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WHIP",
+        "WHEP",
+        "WebRTC",
+        "Pion",
+        "OBS"
+      ]
+    },
+    {
+      "title": "Node.js WHIP/WHEP Server Libraries (Meetecho)",
+      "homepage": "https://www.meetecho.com/blog/whip-whep-nodejs",
+      "description": "Meetecho's writeup of their Node.js WHIP and WHEP server libraries, from the team behind Janus and involved in the specs themselves.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WHIP",
+        "WHEP",
+        "WebRTC",
+        "nodejs",
+        "Janus"
+      ]
+    },
+    {
+      "title": "Ultra Low-Latency HLS: Real-World Experiments and Results (2025)",
+      "homepage": "https://www.wink.co/documentation/Ultra-Low-Latency-HLS-Experiments-2025",
+      "description": "Measured 2025 experiments comparing LL-HLS and Media over QUIC latency, including a MoQ implementation for MediaMTX reaching about 200 ms.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "LL-HLS",
+        "HLS",
+        "Media over QUIC",
+        "WebRTC",
+        "glass-to-glass latency"
+      ]
+    },
+    {
+      "title": "srtrelay",
+      "homepage": "https://github.com/voc/srtrelay",
+      "description": "Lightweight Go SRT relay server with multi-client fanout, Docker support, MIT licensed, actively maintained.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "MPEG-TS",
+        "Docker",
+        "Go",
+        "UDP"
+      ]
+    },
+    {
+      "title": "rtp2webrtc",
+      "homepage": "https://github.com/gaetanlhf/rtp2webrtc",
+      "description": "Minimal WebRTC server with simple API that broadcasts RTP streams, lightweight alternative to full streaming platforms.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WebRTC",
+        "RTP",
+        "ICE",
+        "Golang",
+        "low latency"
+      ]
+    },
+    {
+      "title": "Project Lightspeed",
+      "homepage": "https://github.com/GRVYDEV/Project-Lightspeed",
+      "description": "Self-contained OBS-to-browser streaming stack using FTL and WebRTC for sub-second latency.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "OBS",
+        "FTL",
+        "WebRTC",
+        "low-latency streaming",
+        "live streaming server"
+      ]
+    },
+    {
+      "title": "FFmpeg-hls-generator",
+      "homepage": "https://github.com/zessu/ffmpeg-hls-generator",
+      "description": "Wraps FFmpeg to generate HLS assets plus a master m3u8 manifest.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "HLS",
+        "FFmpeg",
+        "ABR",
+        "master manifest",
+        "segmentation"
+      ]
+    },
+    {
+      "title": "HLS-Stream-Creator",
+      "homepage": "https://github.com/bentasker/HLS-Stream-Creator",
+      "description": "Simple no-dependency bash script that segments a media file and builds an M3U8 playlist for HLS serving.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "HLS",
+        "Bash",
+        "segmentation",
+        "M3U8 playlist",
+        "key encryption"
+      ]
+    },
+    {
+      "title": "srtla",
+      "homepage": "https://github.com/BELABOX/srtla",
+      "description": "SRT transport proxy with link aggregation for connection bonding, used in BELABOX live-streaming backpacks.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "SRTLA",
+        "link aggregation",
+        "connection bonding",
+        "BELABOX"
+      ]
+    },
+    {
+      "title": "srtla_send (Rust)",
+      "homepage": "https://github.com/irlserver/srtla_send",
+      "description": "SRTLA bonding sender rewritten in Rust, aggregating bandwidth and redundancy across multiple network paths.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRTLA",
+        "SRT",
+        "Rust",
+        "NAK handling",
+        "multi-uplink bonding"
+      ]
+    },
+    {
+      "title": "public-moq-demo",
+      "homepage": "https://github.com/streaming-university/public-moq-demo",
+      "description": "Media over QUIC (MoQ) testbed/demo implementing Warp-style object transport over QUIC.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "MoQ",
+        "QUIC",
+        "WARP",
+        "CMSD",
+        "bandwidth estimation"
+      ]
+    },
+    {
+      "title": "rtmp-server (AgustinSRG)",
+      "homepage": "https://github.com/AgustinSRG/rtmp-server",
+      "description": "RTMP server in Go for live broadcast with Redis pub/sub and JWT-signed callbacks.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "Go",
+        "Docker",
+        "live broadcast",
+        "GOP cache"
+      ]
+    },
+    {
+      "title": "rml_rtmp",
+      "homepage": "https://docs.rs/rml_rtmp",
+      "description": "Rust crate, networking-agnostic RTMP protocol implementation usable with mio/tokio/std.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "Rust",
+        "handshaking",
+        "mio",
+        "tokio"
+      ]
+    },
+    {
+      "title": "Qrtmp",
+      "homepage": "https://github.com/GoelBiju/Qrtmp",
+      "description": "Lightweight Python RTMP client library, derived from RTMPy/prekageo rtmp-Python.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "Python",
+        "client library",
+        "Flash",
+        "rtmp_connect.py"
+      ]
+    },
+    {
+      "title": "LiveKit Ingress",
+      "homepage": "https://github.com/livekit/ingress",
+      "description": "Ingests RTMP/WHIP into LiveKit WebRTC rooms, RTMP-to-WebRTC bridge for room-based infra.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "WebRTC",
+        "RTMP",
+        "WHIP",
+        "Redis",
+        "simulcast"
+      ]
+    },
+    {
+      "title": "lal",
+      "homepage": "https://github.com/q191201771/lal",
+      "description": "Go media server: RTMP/RTSP/HLS/HTTP-FLV/WS-FLV with relay, cluster, record, HTTP API.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "RTSP",
+        "HLS",
+        "Go",
+        "GOP cache"
+      ]
+    },
+    {
+      "title": "libRIST Open Source RIST Library Tutorial",
+      "homepage": "https://www.rist.tv/events/2020/12/9/librist-open-source-rist-library-tutorial-from-start-to-finish",
+      "description": "Recorded start-to-finish tutorial talk on using libRIST.",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "libRIST",
+        "RIST protocol",
+        "network emulation",
+        "Raspberry Pi",
+        "VLC"
+      ]
+    },
+    {
+      "title": "RIST VidTrans2018 Technical Poster",
+      "homepage": "https://static.vsf.tv/activity_groups/RIST_poster_for_VidTrans2018Feb25.pdf",
+      "description": "VSF technical poster on RIST sender/receiver requirements.",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "sender receiver requirements",
+        "VidTrans2018",
+        "VSF",
+        "technical poster"
+      ]
+    },
+    {
+      "title": "rust-media-libs",
+      "homepage": "https://github.com/KallDrexx/rust-media-libs",
+      "description": "Rust libraries providing reusable RTMP protocol handling building blocks for media server implementations.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "Rust",
+        "AMF0",
+        "Tokio",
+        "mio"
+      ]
+    },
+    {
+      "title": "gosrt",
+      "homepage": "https://github.com/datarhei/gosrt",
+      "description": "Pure Go implementation of the SRT protocol with minimal dependencies, focused on live streaming use cases.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "Go",
+        "TSBPD",
+        "FEC",
+        "live streaming"
+      ]
+    },
+    {
+      "title": "srtgo",
+      "homepage": "https://github.com/zsiec/srtgo",
+      "description": "Pure Go SRT implementation with TSBPD, congestion control, AES encryption, FEC, and connection bonding, net.Conn-compatible.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "Go",
+        "AES encryption",
+        "FEC",
+        "connection bonding"
+      ]
+    },
+    {
+      "title": "srt-rs",
+      "homepage": "https://github.com/rosalyntg/srt-rs",
+      "description": "Pure Rust SRT protocol implementation, no unsafe code, tokio-based, split into srt-protocol and srt-tokio crates.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "Rust",
+        "tokio",
+        "async IO",
+        "srt-protocol"
+      ]
+    },
+    {
+      "title": "rtmpsharp",
+      "homepage": "https://github.com/liuyunxiong/rtmpsharp",
+      "description": "Fast .NET/.NET Core RTMP(s) client library, data-oriented design.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "RTMPS",
+        ".NET Core",
+        "NuGet",
+        "SerializationContext"
+      ]
+    },
+    {
+      "title": "libRIST (VideoLAN)",
+      "homepage": "https://code.videolan.org/rist",
+      "description": "VideoLAN's open source RIST implementation supporting Simple and Main Profiles, used in VLC, FFmpeg, OBE, and GStreamer.",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "Simple Profile",
+        "Main Profile",
+        "VLC",
+        "GStreamer"
+      ]
+    },
+    {
+      "title": "RIST vs SRT: Technical Comparison",
+      "homepage": "https://www.elecard.com/page/article_rist_vs_srt",
+      "description": "Elecard's technical deep-dive comparing RIST and SRT low-latency transport protocols.",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "SRT",
+        "Haivision",
+        "low-latency transport",
+        "public internet"
+      ]
+    },
+    {
+      "title": "Nginx HTTP FLV Module",
+      "homepage": "https://github.com/winshining/nginx-http-flv-module",
+      "description": "Actively maintained superset of nginx-rtmp-module adding HTTP-FLV, GOP cache, virtual hosts, and JSON stats.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "HTTP-FLV",
+        "GOP Cache",
+        "nginx",
+        "JSON Statistics"
+      ]
+    },
+    {
+      "title": "rtmp (Nim)",
+      "homepage": "https://github.com/nimbase/rtmp",
+      "description": "RTMP client and server implementation for the Nim programming language.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "Nim",
+        "RTMPS",
+        "AMF0",
+        "sendfile"
+      ]
+    },
+    {
+      "title": "SRT Advanced Server",
+      "homepage": "https://github.com/RCVolus/srt-advanced-server",
+      "description": "Configurable SRT server supporting single-source to multi-target stream distribution.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "Golang",
+        "Multi-target Distribution",
+        "Streaming Server"
+      ]
+    },
+    {
+      "title": "RIST Wireshark Plugin",
+      "homepage": "https://github.com/ZixiVideo/RIST-Wireshark-Plugin",
+      "description": "Wireshark dissector for the RIST main profile protocol (GRE-over-UDP, TR-06-02), useful for debugging RIST streams.",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "Wireshark",
+        "GRE over UDP",
+        "TR-06-02",
+        "Packet dissection"
+      ]
+    },
+    {
+      "title": "Galène Stream",
+      "homepage": "https://github.com/erdnaxe/galene-stream",
+      "description": "Gateway bridging UDP/RTMP/SRT/RIST streams into the Galène WebRTC conferencing server.",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "GStreamer",
+        "WebRTC",
+        "RTMP",
+        "SRT",
+        "Galène"
+      ]
+    },
+    {
+      "title": "WHIP WHEP JS",
+      "homepage": "https://github.com/medooze/whip-whep-js",
+      "description": "JavaScript WHIP and WHEP client module for publish/play over WebRTC via RTCPeerConnection, maintained by Medooze.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WHIP",
+        "WHEP",
+        "WebRTC",
+        "RTCPeerConnection",
+        "JavaScript"
+      ]
+    },
+    {
+      "title": "RTMP: A Quick Deep-Dive",
+      "homepage": "https://thebroadcastknowledge.com/2020/09/18/video-rtmp-a-quick-deep-dive",
+      "description": "Broadcast Knowledge conference talk video deep-diving RTMP protocol internals and its displacement by SRT/RIST/Zixi in modern contribution workflows.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "SRT",
+        "RIST",
+        "TCP chunking",
+        "contribution workflows"
+      ]
+    },
+    {
+      "title": "FOSDEM 2020: Getting Your Virtual Hands On RIST",
+      "homepage": "https://archive.fosdem.org/2020/schedule/event/om_rist",
+      "description": "FOSDEM Open Media devroom talk introducing an open-source RIST protocol library, cloud images, and interop with VLC/upipe/GStreamer.",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "error correction",
+        "UDP",
+        "VLC",
+        "GStreamer"
+      ]
+    },
+    {
+      "title": "FOSDEM 2020: Which Video Network Streaming Protocol Should I Use?",
+      "homepage": "https://archive.fosdem.org/2020/schedule/event/om_streaming",
+      "description": "FOSDEM Open Media devroom talk comparing SRT, RTSP, RIST, WebRTC, HLS and DASH for live video network streaming use cases.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "SRT",
+        "RTSP",
+        "WebRTC",
+        "HLS",
+        "DASH"
+      ]
+    },
+    {
+      "title": "FOSDEM 2024: Streaming Live Using RIST On Demand to Thousands",
+      "homepage": "https://archive.fosdem.org/2024/schedule/event/fosdem-2024-3567-streaming-live-using-rist-on-demand-to-thousands-how-you-can-have-your-cake-and-eat-it-too",
+      "description": "FOSDEM Open Media devroom talk on a real-world RIST architecture achieving 500ms glass-to-glass latency at scale, comparing RIST vs QUIC.",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "QUIC",
+        "glass-to-glass latency",
+        "live streaming",
+        "UDP"
+      ]
+    },
+    {
+      "title": "HLS-Tools (Apple official bundle mirror)",
+      "homepage": "https://github.com/pachpage/HLS-Tools",
+      "description": "Mirror of Apple's official HLS Tools bundle: Media Stream Segmenter, Media Stream Validator, Variant Playlist Creator, and ID3 Tag Generator.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "HLS",
+        "mediastreamsegmenter",
+        "WebVTT",
+        "ID3 tags",
+        "variant playlists"
+      ]
+    },
+    {
+      "title": "hlsvalidator",
+      "homepage": "https://github.com/asdftu/hlsvalidator",
+      "description": "Qt/Qwt GUI tool to dump and visually inspect M3U8 playlists and TS segments.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "HLS",
+        "M3U8",
+        "MPEG-TS",
+        "Qt",
+        "Qwt"
+      ]
+    },
+    {
+      "title": "CMCD v2 HLS Plugin",
+      "homepage": "https://github.com/qualabs/cmcdv2-hls-plugin",
+      "description": "CMCD v2 (Response Mode/Event Mode) plugin for hls.js, reports QoE metrics to a server per the latest CMCD spec revision.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "CMCD v2",
+        "hls.js",
+        "QoE Metrics",
+        "JSON Mode",
+        "Query Mode"
+      ]
+    },
+    {
+      "title": "Video.js HLS.js Plugin",
+      "homepage": "https://github.com/streamroot/videojs-hlsjs-plugin",
+      "description": "Hls.js source handler plugin for video.js 5+, long-standing and still maintained integration bridge.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "video.js",
+        "hls.js",
+        "HLS",
+        "Source Handler",
+        "npm"
+      ]
+    },
+    {
+      "title": "srtgo",
+      "homepage": "https://github.com/Haivision/srtgo",
+      "description": "Official Go language bindings for the SRT (Secure Reliable Transport) library.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "Go",
+        "libsrt",
+        "caller mode",
+        "listener mode"
+      ]
+    },
+    {
+      "title": "rtmpSnoop",
+      "homepage": "https://github.com/andreafabrizi/rtmpSnoop",
+      "description": "Tool grabbing RTMP stream properties from live or dumped streams, including pcap file support.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "PCAP",
+        "stream sniffing",
+        "Python",
+        "scapy"
+      ]
+    },
+    {
+      "title": "rtmpdump",
+      "homepage": "https://github.com/mstorsjo/rtmpdump",
+      "description": "Classic RTMP dump/proxy tool (rtmpdump/rtmpsuck) for capturing and debugging RTMP streams.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "librtmp",
+        "rtmpdump",
+        "OpenSSL",
+        "stream capture"
+      ]
+    },
+    {
+      "title": "rtmpstress",
+      "homepage": "https://github.com/wenshui2008/rtmpstress",
+      "description": "Multithreaded RTMP server stress-testing tool built on librtmp.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "librtmp",
+        "RTMP",
+        "stress testing",
+        "multithreading",
+        "Visual C++"
+      ]
+    },
+    {
+      "title": "nginx-srt-module (Kaltura)",
+      "homepage": "https://web.archive.org/web/20251109201816/https://github.com/kaltura/nginx-srt-module",
+      "description": "Nginx module bridging SRT to TCP for ingest into standard streaming pipelines. Kaltura removed the original repository in November 2026, so this links to an archived copy of its page.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "Nginx",
+        "SRT",
+        "TCP",
+        "Ingest",
+        "Protocol bridging"
+      ]
+    },
+    {
+      "title": "KTH Thesis: Interoperable Retransmission Protocols for Low-Latency Video (RIST/SRT)",
+      "homepage": "https://www.diva-portal.org/smash/get/diva2:1335907/FULLTEXT01.pdf",
+      "description": "Master's thesis academic evaluation comparing RIST and SRT retransmission protocols for low-latency video contribution.",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": [
+        "RIST",
+        "SRT",
+        "retransmission",
+        "low-latency video",
+        "contribution"
+      ]
+    },
+    {
+      "title": "Latency Target based Analysis of the DASH.js Player",
+      "homepage": "https://arxiv.org/abs/2304.13551",
+      "description": "Trace-driven testbed evaluation of ABR-vs-latency-target tradeoffs in dash.js low-latency streaming.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "dash.js",
+        "ABR algorithms",
+        "latency target",
+        "DASH testbed",
+        "QoE"
+      ]
+    },
+    {
+      "title": "Low Latency Live Streaming Implementation in DASH and HLS",
+      "homepage": "https://dl.acm.org/doi/10.1145/3503161.3548544",
+      "description": "ACM MM'22 paper (Bentaleb et al.) on low-latency live streaming implementation, code contributions merged into hls.js.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "hls.js",
+        "LL-HLS",
+        "LL-DASH",
+        "low-latency live streaming",
+        "ACM MM"
+      ]
+    },
+    {
+      "title": "Performance of Low-Latency HTTP-based Streaming Players",
+      "homepage": "https://dl.acm.org/doi/abs/10.1145/3458305.3478442",
+      "description": "MMSys'21 paper comparing AVPlayer, Shaka, HLS.js, and Dash.js performance under LL-HLS and LL-DASH.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "AVPlayer",
+        "Shaka Player",
+        "dash.js",
+        "LL-HLS",
+        "MMSys"
+      ]
+    },
+    {
+      "title": "Ultra-low Latency Video Delivery Over WebRTC Data Channels",
+      "homepage": "https://dl.acm.org/doi/10.1145/3638036.3640247",
+      "description": "Mile-High Video 2024 paper on achieving ultra-low latency video delivery using WebRTC data channels.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WebRTC data channels",
+        "ultra-low latency",
+        "video delivery",
+        "Mile-High Video"
+      ]
+    },
+    {
+      "title": "Harnessing WebRTC for Large-Scale Live Streaming",
+      "homepage": "https://dl.acm.org/doi/10.1145/3718958.3750535",
+      "description": "ACM SIGCOMM 2025 paper on scaling WebRTC for large-audience low-latency live streaming.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "WebRTC",
+        "live streaming",
+        "SIGCOMM 2025",
+        "large-scale delivery"
+      ]
+    },
+    {
+      "title": "Point Cloud Streaming with Latency-Driven Implicit Adaptation using MoQ",
+      "homepage": "https://arxiv.org/pdf/2507.15673",
+      "description": "2025 paper applying Media-over-QUIC (MoQ) transport to low-latency adaptive point-cloud streaming.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "Media over QUIC",
+        "MoQ",
+        "point cloud streaming",
+        "adaptive streaming"
+      ]
+    },
+    {
+      "title": "RTMP Relay",
+      "homepage": "https://github.com/elnormous/rtmp_relay",
+      "description": "Server with YAML-config host/client routing for lightweight stream fanout.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "relay server",
+        "stream routing",
+        "fanout",
+        "lightweight"
+      ]
+    },
+    {
+      "title": "Wireshark SRT Protocol Dissector",
+      "homepage": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-srt.c",
+      "description": "Native SRT protocol dissector in Wireshark mainline for heuristic UDP packet analysis of Secure Reliable Transport traffic.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "Wireshark",
+        "protocol dissector",
+        "UDP analysis",
+        "debugging"
+      ]
+    },
+    {
+      "title": "SRT CookBook: Wireshark/TShark Analysis",
+      "homepage": "https://srtlab.github.io/srt-cookbook/apps/wireshark.html",
+      "description": "Official SRT Alliance documentation on using TShark/Wireshark to analyze SRT protocol traffic.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "protocol analysis",
+        "Wireshark",
+        "TShark",
+        "transport debugging"
+      ]
+    },
+    {
+      "title": "librtmp2 (OpenRTMP)",
+      "homepage": "https://github.com/OpenRTMP/librtmp2",
+      "description": "Modern Rust library for RTMP/RTMPS and Enhanced RTMP v1/v2, with support for HEVC, AV1, VP9, AMF0/AMF3, server and client APIs, and C FFI.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "RTMP",
+        "Enhanced RTMP",
+        "Rust",
+        "AMF0",
+        "RTMPS"
+      ]
+    },
+    {
+      "title": "InstantClone",
+      "homepage": "https://github.com/Soulhackzlol/InstantClone",
+      "description": "Free, open source (GPL-3.0) local RTMP delay proxy for OBS on Windows and Linux that lets streamers add, change or cut the stream delay live without restarting the stream, with a scheduled \"cut after this airs\". It also multistreams to Twitch, YouTube, Kick and custom RTMP (including a vertical 9:16 feed and per-destination audio tracks for VOD-safe music), passes Twitch Enhanced Broadcasting through, keeps every destination live on a reconnect screen if OBS crashes, and adds an OBS dock, overlays, global hotkeys, MIDI control and Twitch, Discord and smart-light integrations.",
+      "category": [
+        "protocols-transport--transport-protocols--rtmp"
+      ],
+      "tags": [
+        "rtmp",
+        "obs",
+        "stream-delay",
+        "live streaming",
+        "twitch",
+        "rust",
+        "open-source",
+        "integrations",
+        "anti stream-snipe"
+      ]
+    },
+    {
+      "title": "OvenMediaEngine Low-Latency HLS",
+      "homepage": "https://ovenmedia.com/docs/ome/streaming/low-latency-hls",
+      "description": "Deep documentation of OvenMediaEngine LL-HLS packaging and origin delivery, including chunked CMAF output.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "LL-HLS",
+        "CMAF",
+        "OvenMediaEngine",
+        "fMP4"
+      ]
+    },
+    {
+      "title": "OvenMediaEngine WebRTC / WHIP publishing",
+      "homepage": "https://ovenmedia.com/docs/ome/streaming/webrtc-publishing",
+      "description": "Official docs for ingesting WebRTC and WHIP into OvenMediaEngine and republishing as a low-latency origin.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "WebRTC",
+        "WHIP",
+        "ICE",
+        "TURN relay"
+      ]
+    },
+    {
+      "title": "Amazon Kinesis Video Streams WebRTC SDK for C",
+      "homepage": "https://github.com/awslabs/amazon-kinesis-video-streams-webrtc-sdk-c",
+      "description": "C implementation of WebRTC media streaming APIs for Kinesis Video Streams, valuable as a practical reference for WebRTC transport integration.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "WebRTC",
+        "Kinesis Video Streams",
+        "STUN/TURN",
+        "H.264",
+        "Opus"
+      ]
+    },
+    {
+      "title": "MoQ WebAssembly",
+      "homepage": "https://github.com/nttcom/moq-wasm",
+      "description": "Pure-Rust Media over QUIC client SDK and relay that targets browsers as well as native, camera, and device publishers.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "Media over QUIC",
+        "MoQ",
+        "Rust",
+        "WebAssembly",
+        "client SDK"
+      ]
+    },
+    {
+      "title": "laps",
+      "homepage": "https://github.com/Quicr/laps",
+      "description": "Media over QUIC Transport relay from Quicr for low-latency publish/subscribe media delivery.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "Media over QUIC",
+        "MoQ",
+        "relay server",
+        "low-latency",
+        "publish-subscribe"
+      ]
+    },
+    {
+      "title": "moq-fabric",
+      "homepage": "https://github.com/Quicr/moq-fabric",
+      "description": "C++ library for Media over QUIC relay peering so relays can forward track names, subscribes, and objects over QUIC.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "Media over QUIC",
+        "MoQ",
+        "relay peering",
+        "C++",
+        "object delivery"
+      ]
+    },
+    {
+      "title": "id3injector",
+      "homepage": "https://github.com/jobl/id3injector",
+      "description": "Injects ID3 timed metadata into MPEG transport streams for HLS in-band event and ad-marker workflows.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "ID3",
+        "metadata",
+        "HLS",
+        "MPEG-TS",
+        "in-band events"
+      ]
+    },
+    {
+      "title": "libatsc3",
+      "homepage": "https://github.com/junhuac/libatsc3",
+      "description": "ATSC 3.0 NGBP library that parses LMT, LLS, and other signaling, delivers objects over ROUTE, and plays MMT and DASH.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "ATSC 3.0",
+        "signaling",
+        "ROUTE",
+        "MMT",
+        "DASH"
+      ]
+    },
+    {
+      "title": "libatsc3 (NGBP samples)",
+      "homepage": "https://github.com/kansonkong/libatsc3",
+      "description": "ATSC 3.0 NGBP library with Android and Apple TV samples for MMT, ROUTE/DASH, NRT delivery, and other A/300 NextGen broadcast services.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "ATSC 3.0",
+        "MMT",
+        "ROUTE",
+        "DASH",
+        "broadcast"
+      ]
+    },
+    {
+      "title": "Live Streaming Latency Sync",
+      "homepage": "https://github.com/qualabs/live-streaming-latency-sync",
+      "description": "Synchronization method for live HLS and MPEG-DASH using CMCD v2 and CMSD plus custom keys, built with standard open tools.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "HLS",
+        "DASH",
+        "CMCD",
+        "CMSD",
+        "low-latency"
+      ]
+    },
+    {
+      "title": "OBS ST 2110",
+      "homepage": "https://github.com/michaelpentz/obs-st2110",
+      "description": "SMPTE ST 2110-20 receiver library and OBS Studio source plugin for uncompressed video over IP on Windows.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "ST 2110",
+        "OBS Studio",
+        "uncompressed video",
+        "IP",
+        "plugin"
+      ]
+    },
+    {
+      "title": "sdpoker",
+      "homepage": "https://github.com/AMWA-TV/sdpoker",
+      "description": "SDP checker used by AMWA NMOS testing, with extra source-filter tests for ST 2110 session descriptions.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "SDP",
+        "SMPTE-ST2110",
+        "NMOS",
+        "session-description",
+        "protocol-testing"
+      ]
+    },
+    {
+      "title": "Jittertrap",
+      "homepage": "https://github.com/acooks/jittertrap",
+      "description": "Network measurement and impairment tool for developers of latency-sensitive applications and devices, useful for testing transport behavior under jitter and constrained network conditions.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "network-measurement",
+        "jitter",
+        "latency",
+        "testing",
+        "impairment-tool"
+      ]
+    },
+    {
+      "title": "Go FFmpeg HLS Swarm",
+      "homepage": "https://github.com/randomizedcoder/go-ffmpeg-hls-swarm",
+      "description": "A Go tool for load-testing HLS. It runs many real FFmpeg processes as simulated viewers so the traffic looks like real players instead of plain HTTP requests.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "HLS",
+        "load testing",
+        "Prometheus"
+      ]
+    },
+    {
+      "title": "rushls",
+      "homepage": "https://github.com/darfink/rushls",
+      "description": "A single-purpose live streaming origin that serves HLS and Low-Latency HLS as Apple's specification describes them.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "Low-Latency HLS",
+        "Media over QUIC",
+        "WebVTT",
+        "RTMP"
+      ]
+    },
+    {
+      "title": "Why Your Live Stream Is 10 to 20 Seconds Behind",
+      "homepage": "https://quicly.live/blog/why-is-my-stream-delayed",
+      "description": "Measured explanation of HLS live stream delay using FFmpeg and hls.js. The total delay fell from 19.2 seconds with 6-second segments to 4.2 seconds with 1-second segments.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": [
+        "hls",
+        "latency",
+        "live streaming"
+      ]
+    },
+    {
+      "title": "SRT Latency in OBS, vMix and FFmpeg: What to Set",
+      "homepage": "https://quicly.live/blog/srt-latency",
+      "description": "Practical guide to choosing the SRT latency value, based on tests over a bad connection. It explains which unit each tool expects: microseconds in OBS and FFmpeg, milliseconds in vMix.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "srt",
+        "latency",
+        "obs"
+      ]
+    },
+    {
+      "title": "m314dl",
+      "description": "Command-line HLS and DASH downloader in a single Go binary. It records live streams, decrypts CENC and cbcs content with keys you supply, and can re-serve a stream as HLS, MPEG-TS or DASH.",
+      "homepage": "https://github.com/m314dev/m314dl",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "hls",
+        "dash",
+        "downloader",
+        "go"
+      ]
+    },
+    {
+      "title": "LOLS IRL",
+      "description": "Free Android app for live streaming over SRT, RTMP and RTMPS. It can combine Wi-Fi and cellular into one stream with SRTLA and works with BELABOX-compatible receivers.",
+      "homepage": "https://irl.lols.gg",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "android",
+        "srt",
+        "srtla",
+        "live streaming"
+      ]
+    },
+    {
+      "title": "m3u8-doctor",
+      "homepage": "https://github.com/romainGouraud/m3u8-doctor",
+      "description": "Command-line tool and JavaScript library that explains an HLS stream in plain words and prints a matching FFmpeg command. It helps find missing audio, key errors and access problems.",
+      "tags": [
+        "hls",
+        "m3u8",
+        "debugging",
+        "ffmpeg"
+      ],
+      "category": [
+        "protocols-transport--hls-tools"
+      ]
+    },
+    {
+      "title": "M3U8 / HLS Language Support for VS Code",
+      "homepage": "https://marketplace.visualstudio.com/items?itemName=wabiloo.m3u8-hls-vscode",
+      "description": "Free Visual Studio Code extension for working with HLS playlists. It adds syntax highlighting, opens remote playlists and helps monitor playback.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "hls",
+        "m3u8",
+        "vs code"
       ]
     }
   ],
