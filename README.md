@@ -303,7 +303,6 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 - [Streaming Video Technology Alliance (SVTA) Events](https://www.svta.org/svta-calendar) - The SVTA organizes meetings, webinars, and events focused on improving streaming video technologies. Their calendar includes various sessions on topics like Common Media Library Roadmap and dash.js, providing valuable resources for professionals in the streaming industry.
 - [SVTA Webinars (SVTA University)](https://www.svta.org/svta-university/webinars) - Streaming Video Technology Alliance's recurring monthly webinar series featuring member-company experts on streaming security, CDN, and playback best practices.
 - [The Video Insiders Podcast](https://thevideoinsiders.simplecast.com) - Beamr's ongoing podcast hosted by Mark Donnigan and Dror Gill covering codecs, encoding, transcoding, and streaming industry trends, with guests like Jan Ozer and Guido Meardi.
-- [The Video Insiders — codec/encoding podcast](https://podcasts.apple.com/us/podcast/the-video-insiders/id1444571837) - Podcast on video codecs, encoding and compression featuring industry experts (Jan Ozer et al.), covering codec futures and WebRTC.
 - [Voices of Video (NETINT) — video engineering podcast](https://voicesofvideo.netint.com/join-the-conversation) - Live video-engineering podcast with deep hardware/silicon focus (VPU vs GPU/CPU, ASICs, codecs), hosted by Mark Donnigan and Jan Ozer.
 
 ## Encoding & Codecs
@@ -2411,16 +2410,35 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 
 ### Webinars & Conference Talks
 
-- [A short history of video coding](https://www.slideshare.net/vcodex/a-short-history-of-video-coding?from_m_app=ios) - Video coding is an essential component of video streaming, digital TV, video chat and many other technologies.
-- [From Sys Admin to Netflix SRE](https://www.youtube.com/watch?v=lZI51YzIgVE) - Talk by Jonah Horowitz, Albert Tobey What does it take to be a Netflix SRE? With tens of thousands of Linux instances in a distributed system architecture, a...
-- [Video: HLS and DASH Multi-Codec Encoding & Packaging](https://thebroadcastknowledge.com/2020/07/10/video-hls-and-dash-multi-codec-encoding-packaging/) - Free educational webinars, videos and other resources focused on the Broadcast Industry
-- [Vittorio Giovara - Color Me Intrigued: A Jaunt Through Color Technology in Video](https://www.youtube.com/watch?v=XMnvY7a4-As&feature=share) - This talk aims to shed light on colorspaces - what they are, how and why they work, why we should care about handling edge cases properly. Starting with hist...
-- [WebAssembly (Wasm)](https://docs.google.com/presentation/d/1sonEk2neNVBcy8EzieUjWCNzj5SXN7dk-unkR_lpl8k/edit?usp=sharing) - WebAssembly (Wasm) On the Edge Kevin Staunton-Lambert Solutions Architect R&D @kevleyski www.switch.tv Wasm)
-- [WildFires](https://docs.google.com/presentation/d/1yiVEOq2rvtFynP1tLdJj7pBWkAEiE9g8BMaoryxRVrk/edit?usp=sharing) - VOD2Live Kevin Staunton-Lambert Solutions Architect R&D @kevleyski Wild Fire! How video engineers can help save lives www.switch.tv
+- [A short history of video coding](https://www.slideshare.net/slideshow/a-short-history-of-video-coding/42224202) - Video coding is an essential component of video streaming, digital TV, video chat and many other technologies.
+- [Decoder Complexity Aware AV1 Encoding Optimization](https://www.svta.org/svta-university/conference-sessions/decoder-complexity-aware-av1-encoding-optimization) - Archived Demuxed talk by Zoe Liu discussing AV1 encoding optimization with decoder complexity and playback cost in mind.
+- [Demuxed 2025 Session Archive (SVTA University)](https://www.svta.org/svta-university/conference-sessions/?university_conference=1484409&university_edition=2025) - Per-talk archive of Demuxed 2025 sessions hosted by SVTA University for on-demand viewing.
+- [FOSDEM 2025 Open Media Devroom Schedule](https://archive.fosdem.org/2025/schedule/track/media) - Full talk schedule for FOSDEM 2025's Open Media devroom, linking to individual talk pages and recordings.
+- [FOSDEM 2025 Video Archive](https://video.fosdem.org/2025) - Direct MP4/WebM download archive of all FOSDEM 2025 talk recordings, no YouTube dependency.
+- [FOSDEM 2026 Video Recordings Archive](https://video.fosdem.org/2026) - Openly downloadable recordings of all FOSDEM 2026 talks organized by room, including the Open Media devroom sessions.
+- [From Sys Admin to Netflix SRE](https://www.youtube.com/watch?v=lZI51YzIgVE) - Talk by Jonah Horowitz, Albert Tobey What does it take to be a Netflix SRE?
+- [Latency reduction in Video streaming with Linux's camera and encoder APIs — FOSDEM 2026](https://archive.fosdem.org/2026/schedule/event/HV7XPL-video-latency-reduction-with-low-level-apis) - Recorded engineering talk on low-latency video streaming using V4L2 and hardware-specific encoder APIs, targeting sub-200ms glass-to-glass latency.
+- [More innovations in H.264/AVC software decoding — FOSDEM 2025](https://archive.fosdem.org/2025/schedule/event/fosdem-2025-5455-more-innovations-in-h-264-avc-software-decoding) - Thibault Raffaillac's implementation-focused talk on techniques in a from-scratch H.264 decoder, with full recording on the official event page.
+- [Streaming Tech Sweden 2025 Recordings](https://streamingtech.se/stswe25.html) - Session recordings from the 2025 Streaming Tech Sweden conference, covering Nordic streaming architecture and client-side encryption talks.
+- [The Broadcast Knowledge](https://thebroadcastknowledge.com) - Curated index and writeups of video-engineering talks, webinars and conference sessions across broadcast and streaming topics.
+- [Update on FFmpeg, VLC, related libraries and Kyber — FOSDEM 2026](https://archive.fosdem.org/2026/schedule/event/LJXYCF-vlc-ffmpeg-librairies-kyber-2026) - Recorded 2026 Open Media talk covering FFmpeg, VLC, x264, dav1d, dav2d, checkasm and libplacebo development.
+- [Video: HLS and DASH Multi-Codec Encoding & Packaging](https://thebroadcastknowledge.com/2020/07/10/video-hls-and-dash-multi-codec-encoding-packaging) - Free educational webinars, videos and other resources focused on the Broadcast Industry.
+- [VideoLAN Video Dev Days 2025 — Technical program and slides](https://www.videolan.org/videolan/events/vdd25) - Official technical program with slides for codec and media-library engineering, including checkasm assembly testing and libswscale redesign.
+- [Vittorio Giovara - Color Me Intrigued: A Jaunt Through Color Technology in Video](https://www.youtube.com/watch?v=XMnvY7a4-As&feature=share) - This talk aims to shed light on colorspaces - what they are, how and why they work, why we should care about handling edge cases properly.
+- [We Went to Demuxed London 2025 — Conference Recap](https://nimblea.pe/blog/demuxed-london-2025) - Attendee technical recap naming standout Demuxed 2025 talks, including the Mediabunny WebCodecs toolkit and video streaming on Sega Mega Drive.
+- [WebAssembly (WebAssembly)](https://docs.google.com/presentation/d/1sonEk2neNVBcy8EzieUjWCNzj5SXN7dk-unkR_lpl8k/edit?usp=sharing) - Talk deck on running WebAssembly at the edge for video workflows - use cases, constraints and performance considerations.
+- [WildFires](https://docs.google.com/presentation/d/1yiVEOq2rvtFynP1tLdJj7pBWkAEiE9g8BMaoryxRVrk/edit?usp=sharing) - Talk deck on assembling live channels from VOD assets (VOD2Live), illustrated with a wildfire emergency-broadcast case study.
 
 #### Podcasts
 
-- [The Video Insiders](https://thevideoinsiders.simplecast.com/episodes) - Video Insiders Podcast
+- [Demuxed Podcast](https://podcasts.apple.com/us/podcast/demuxed/id1156304199) - Podcast for video engineers covering HLS, DRM, player internals, and streaming infrastructure deep dives, tied to the Demuxed conference.
+- [Demuxed Podcast Ep.10: Large-Scale Video Streaming](https://www.heavybit.com/library/podcasts/demuxed/ep-10-large-scale-video-streaming) - Demuxed podcast episode discussing engineering challenges of large-scale video streaming systems.
+- [IBC 2024 Technical Papers - Complete List of Sessions & Presentations](https://www.ibc.org/accelerating-innovation/reports/ibc-technical-papers-2024-complete-list-of-presentation-sessions-and-papers/21764) - Comprehensive curated directory of all IBC 2024 technical presentation sessions covering video encoding, media delivery, VVC adoption, codec optimization, and film grain techniques.
+- [IETF CELLAR Interim Working Group Meeting - August 26, 2025](https://www.youtube.com/watch?v=tc_zmCwHZfA) - Recording of IETF CELLAR interim session covering active development and standardization of codec encoding for lossless and real-time transmission.
+- [IETF CELLAR Working Group Meeting - February 24, 2026](https://www.youtube.com/watch?v=H1G16Bd873o) - Recording of IETF CELLAR (Codec Encoding for Lossless Archiving and Realtime Transmission) interim session on active codec standardization and encoding standards development.
+- [The Broadcast Knowledge — OTT Talks Archive](https://thebroadcastknowledge.com/tag/ott) - Archive of recorded conference talks and webinars on OTT streaming and codec engineering topics.
+- [The Video Insiders](https://thevideoinsiders.simplecast.com/episodes) - Podcast covering video technology trends, streaming industry insights, and engineering best practices.
+- [Voices of Video Podcast](https://netint.com/voices-of-video) - Active engineer-level podcast on codecs, hardware transcoding/VPUs, and streaming infrastructure, with long-form interviews of video engineering practitioners.
 
 ## Media Tools
 
