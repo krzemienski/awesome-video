@@ -62859,6 +62859,21 @@
         "video",
         "generative"
       ]
+    },
+    {
+      "title": "Spark Video Frame Extractor",
+      "description": "Free browser-based video frame extractor and contact sheet maker that decodes MP4, MOV, and WebM files locally without uploading them. Supports frame-by-frame stepping, container FPS parsing, batch ZIP export (PNG, JPG, WebP), and timestamped storyboard contact sheets.",
+      "homepage": "https://sparkformac.com/tools/video-frame-extractor",
+      "category": [
+        "media-tools--scene-detection-segmentation"
+      ],
+      "tags": [
+        "frame extraction",
+        "contact sheet",
+        "storyboard",
+        "browser",
+        "video tools"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
