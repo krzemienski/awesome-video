@@ -62859,6 +62859,14 @@
         "video",
         "generative"
       ]
+    },
+    {
+      "title": "AnimCut",
+      "description": "Browser-native animated explainer video studio with 13 real-time HTML5 Canvas 2D engines (3D flight maps, bar chart races, number counters, stick figures) and unlimited free 1080p MP4/WebM export via MediaRecorder with no watermark or signup.",
+      "homepage": "https://animcut.com/",
+      "category": [
+        "Podcasts & Webinars"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
