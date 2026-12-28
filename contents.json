@@ -62859,6 +62859,20 @@
         "video",
         "generative"
       ]
+    },
+    {
+      "title": "StayLocalKit Video Compressor",
+      "description": "Client-side browser video compressor built on FFmpeg.wasm with target file-size presets (8 MB, 25 MB, custom), resolution scaling, and optional audio removal, processing media locally without server uploads.",
+      "homepage": "https://staylocalkit.com/tools/video-compressor",
+      "category": [
+        "encoding-codecs--ffmpeg-based-tools"
+      ],
+      "tags": [
+        "ffmpeg",
+        "wasm",
+        "video compression",
+        "browser"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
