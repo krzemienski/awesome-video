@@ -55836,6 +55836,21 @@
       ]
     },
     {
+      "title": "rstream WebRTC video producer",
+      "homepage": "https://github.com/rstreamlabs/rstream-examples/tree/main/webrtc-video",
+      "description": "The Go producer adapts live WebRTC video to the available bandwidth by feeding Pion’s estimate back to a running GStreamer encoder. It streams directly to a browser or distributes a single feed through MediaMTX.",
+      "tags": [
+        "WebRTC",
+        "GStreamer",
+        "Pion",
+        "congestion control",
+        "MediaMTX"
+      ],
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ]
+    },
+    {
       "title": "RIST Installer for Windows",
       "description": "Scripts to build libRIST (Reliable Internet Stream Transport) installers for Windows. Provides easy installation of the open-source RIST protocol implementation and tools for reliable low-latency video transport over unmanaged networks.",
       "homepage": "https://github.com/tsduck/rist-installer",
