@@ -62859,6 +62859,21 @@
         "video",
         "generative"
       ]
+    },
+    {
+      "title": "VideoClipper",
+      "description": "Browser-based video clipping and cloud transcoding tool for cutting exact timestamp segments from YouTube, Twitch (Clips and up to 10-hour VODs), and Kick. Exports 16:9 or 9:16 vertical layouts with optional burned-in auto-captions and .SRT download (FFmpeg-backed cloud processing). Free tier allows 1 no-signup 720p MP4 clip/day (up to 2 minutes, no watermark) and 10/day after free registration; optional one-time Creator Pass unlocks 1080p-4K and longer clips with no auto-renew. First-party project maintained by the VideoClipper team.",
+      "homepage": "https://videoclipper.co/",
+      "category": [
+        "encoding-codecs--cloud-based-encoding-solutions"
+      ],
+      "tags": [
+        "video-clipping",
+        "ffmpeg",
+        "youtube",
+        "twitch",
+        "transcoding"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
