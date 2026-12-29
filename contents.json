@@ -62941,6 +62941,22 @@
         "client-side",
         "media tools"
       ]
+    },
+    {
+      "title": "Everpop",
+      "homepage": "https://everpop.app",
+      "description": "Web app, REST API and remote MCP server that turns uploaded recordings and Google Drive videos up to 12 hours into captioned vertical Shorts, Reels and editable Final Cut Pro, Premiere Pro and DaVinci Resolve timelines (FCPXML and EDL). Paid plans remove the watermark, and eligible new accounts can clip two episodes for free.",
+      "category": [
+        "media-tools--ai-machine-learning-tools"
+      ],
+      "tags": [
+        "ai",
+        "video editing",
+        "podcast",
+        "shorts",
+        "fcpxml",
+        "edl"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
