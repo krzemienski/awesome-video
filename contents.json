@@ -62941,6 +62941,22 @@
         "client-side",
         "media tools"
       ]
+    },
+    {
+      "title": "SRTBurn",
+      "description": "Browser-based tool for permanently burning SRT, ASS, and VTT subtitles into MKV and MP4 videos using server-side FFmpeg encoding.",
+      "homepage": "https://www.srtburn.com",
+      "category": [
+        "media-tools--subtitle-caption-tools"
+      ],
+      "tags": [
+        "subtitles",
+        "srt",
+        "mkv",
+        "mp4",
+        "hardsub",
+        "ffmpeg"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
