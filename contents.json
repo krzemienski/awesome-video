@@ -62859,6 +62859,21 @@
         "video",
         "generative"
       ]
+    },
+    {
+      "title": "ScribeCue",
+      "description": "Web-based video and audio transcription tool that extracts clean transcripts and subtitles from YouTube videos, playlists, and Instagram reels with bulk export support.",
+      "homepage": "https://scribecue.com/",
+      "category": [
+        "media-tools--audio-subtitles--subtitles-captions"
+      ],
+      "tags": [
+        "subtitles",
+        "transcription",
+        "captions",
+        "youtube",
+        "web-tool"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
