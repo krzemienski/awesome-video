@@ -62859,6 +62859,88 @@
         "video",
         "generative"
       ]
+    },
+    {
+      "title": "LiveGen AI Webcam Filters",
+      "homepage": "https://livegen.ai/tools/ai-webcam-filter",
+      "description": "Browser tool that applies live AI effects to a webcam feed, including character, outfit and style changes. Its output window can be captured in OBS Studio and shared through OBS Virtual Camera. Background blur and replacement are free; AI effects run in the cloud and use paid credits.",
+      "category": [
+        "media-tools--ai-machine-learning-tools"
+      ],
+      "tags": [
+        "webcam",
+        "live streaming",
+        "OBS Studio",
+        "background blur",
+        "virtual camera"
+      ]
+    },
+    {
+      "title": "RabbitPlayer",
+      "homepage": "https://rabbitplayer.online",
+      "description": "Free player for your own M3U/M3U8 playlists and Xtream Codes logins, with live TV, movies and series on Android, macOS and Windows. No ads, no account, closed source, and no channels or content included.",
+      "category": [
+        "players-clients--desktop-players"
+      ],
+      "tags": [
+        "iptv",
+        "m3u",
+        "xtream",
+        "android",
+        "macos",
+        "windows"
+      ]
+    },
+    {
+      "title": "Bloodstream Download Engine",
+      "homepage": "https://bdle.stream",
+      "description": "Open-source (MIT) command-line downloader for HTTP, HLS and DASH media, with a local daemon, web app and browser extension. It downloads ranges and segments in parallel and refuses DRM-protected streams. Early project: it must be built from source with the pre-alpha Blood toolchain.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "bloodstream",
+        "bdle",
+        "video",
+        "video downloader",
+        "cli",
+        "daemon",
+        "PWA",
+        "extension"
+      ]
+    },
+    {
+      "title": "Moltum",
+      "homepage": "https://moltum.io",
+      "description": "AI video editor that turns long recordings such as streams, podcasts and vlogs into an edited YouTube video and captioned Shorts. Paid plans include a REST API and webhooks. A free trial is available.",
+      "category": [
+        "media-tools--ai-machine-learning-tools"
+      ],
+      "tags": [
+        "ai",
+        "video editing",
+        "streaming",
+        "podcast",
+        "shorts"
+      ]
+    },
+    {
+      "title": "Offline GIF Editor",
+      "homepage": "https://offlinegifeditor.com",
+      "description": "Free browser-based editor for GIF, WebP and APNG. It crops, trims, resizes, captions and compresses animations, converts video to GIF and exports MP4. Files are processed on the device, and an offline HTML copy can be saved.",
+      "category": [
+        "media-tools--conversion-format-tools"
+      ],
+      "tags": [
+        "webcodecs",
+        "gif",
+        "mp4",
+        "webp",
+        "apng",
+        "browser tool",
+        "client-side",
+        "media tools"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
