@@ -2856,6 +2856,7 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 - [SMPL RAWcooked Workflow (srw)](https://github.com/Stanford-Media-Preservation-Lab/srw) - Stanford Media Preservation Lab batch workflow that transcodes DPX sequences to FFV1 in MKV with verification and logging.
 - [Snacks](https://github.com/derekshreds/Snacks) - Automated transcoding workflow for video and music libraries, supporting unattended media-library conversion.
 - [SubPlz](https://github.com/kanjieater/SubPlz) - Subtitle workflow automation tool for generating, synchronizing, and managing subtitle files across a media collection.
+- [TabRetake](https://github.com/gnawbit/tabretake) - Record a web app walkthrough as editable JSON and replay it after UI changes to regenerate GIFs and landscape or portrait videos locally.
 - [Tdarr — Distributed Transcode Automation](https://github.com/HaveAGitGat/Tdarr) - Server/node architecture for distributed library transcoding over FFmpeg and HandBrake with folder watching, health checks, plugin pipelines and CPU/GPU worker classes.
 - [Tidal](https://github.com/rustyguts/tidal) - Multi-node video transcoding engine intended to distribute processing jobs across machines, providing queue-based scale-out for batch video workflows.
 - [Transcodarr](https://github.com/reedylab/transcodarr) - Watch-folder FFmpeg transcode orchestrator for the *arr/Jellyfin stack, with web UI, task queue, and automatic library refresh post-process.

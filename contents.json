@@ -36727,6 +36727,20 @@
       ]
     },
     {
+      "title": "TabRetake",
+      "homepage": "https://github.com/gnawbit/tabretake",
+      "description": "Record a web app walkthrough as editable JSON and replay it after UI changes to regenerate GIFs and landscape or portrait videos locally.",
+      "category": [
+        "media-tools--batch-processing-automation"
+      ],
+      "tags": [
+        "browser recording",
+        "Playwright",
+        "FFmpeg",
+        "GIF"
+      ]
+    },
+    {
       "title": "VHS (Terminal Recorder)",
       "homepage": "https://github.com/charmbracelet/vhs",
       "description": "A tool for turning terminal sessions into animated GIFs or videos. VHS lets you script terminal interactions and outputs them as recordings, useful for demos and documentation.",
