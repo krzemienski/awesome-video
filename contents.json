@@ -63076,6 +63076,21 @@
         "DRM",
         "C++"
       ]
+    },
+    {
+      "title": "WHIP vs RTMP vs SRT for live contribution",
+      "homepage": "https://streaming-cdn.ewin888.com/guides/whip-vs-rtmp-vs-srt",
+      "description": "Side-by-side comparison of the three contribution protocols (loss recovery, B-frames, codecs, encryption), with FFmpeg commands that turn RTMP or SRT into WHIP without re-encoding the video. Written by a streaming vendor.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "WHIP",
+        "RTMP",
+        "SRT",
+        "FFmpeg",
+        "WebRTC"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
