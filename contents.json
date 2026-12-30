@@ -63076,6 +63076,19 @@
         "DRM",
         "C++"
       ]
+    },
+    {
+      "title": "Kinoify Video Clipper",
+      "description": "Trim local video in the browser with FFmpeg WebAssembly. Compare keyframe-aligned stream copying with re-encoding for precise cuts.",
+      "homepage": "https://kinoify.com/video-clipper",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "ffmpeg",
+        "webassembly",
+        "trimming"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
