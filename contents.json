@@ -40926,6 +40926,20 @@
       ]
     },
     {
+      "title": "Ciada",
+      "homepage": "https://github.com/moglearn/ciada",
+      "description": "Aligns a transcript to its audio and writes word-timed subtitles (SRT, VTT) in 1,000+ languages. Runs offline.",
+      "category": [
+        "media-tools--subtitle-caption-tools"
+      ],
+      "tags": [
+        "forced alignment",
+        "timestamps",
+        "SRT",
+        "WebVTT"
+      ]
+    },
+    {
       "title": "WhisperTimeSync — Transcript-to-Whisper Subtitle Aligner",
       "description": "Aligns an existing accurate transcript over Whisper timestamps to produce SRT with both good text and good timing.",
       "homepage": "https://github.com/EtienneAb3d/WhisperTimeSync",
