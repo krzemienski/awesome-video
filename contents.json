@@ -62941,6 +62941,141 @@
         "client-side",
         "media tools"
       ]
+    },
+    {
+      "title": "dodocast HLS Test Streams",
+      "homepage": "https://dodocast.com/tools/hls-test-streams",
+      "description": "Six public HLS test streams with open CORS, made from one 38-second clip: fMP4 and MPEG-TS ladders, AES-128 with a public test key, byte ranges, a media playlist without a master, and audio only. The main fMP4 stream goes up to 1080p and has WebVTT subtitles in five languages.",
+      "category": [
+        "general-tools--test-content-sample-streams"
+      ],
+      "tags": [
+        "HLS",
+        "M3U8",
+        "CMAF",
+        "MPEG-TS",
+        "AES-128",
+        "WebVTT"
+      ]
+    },
+    {
+      "title": "libajantv2 (AJA NTV2 SDK)",
+      "homepage": "https://github.com/aja-video/libajantv2",
+      "description": "AJA's open-source (MIT) SDK for discovering, querying and controlling its NTV2 professional video I/O devices on Windows, macOS and Linux. It includes classes for SDI ancillary data and closed captions, demo programs and command-line tools.",
+      "category": [
+        "general-tools--api-libraries-sdks"
+      ],
+      "tags": [
+        "SDI",
+        "AJA",
+        "SDK",
+        "C++",
+        "ancillary data"
+      ]
+    },
+    {
+      "title": "ndi-python",
+      "homepage": "https://github.com/buresu/ndi-python",
+      "description": "Python bindings for the NDI SDK, installable with pip on Windows, macOS and Linux. Examples cover finding, sending, receiving and routing NDI sources. Capturing NDI|HX needs H.264 decoding, on Linux through FFmpeg. The bindings are MIT-licensed; NDI has its own licence.",
+      "category": [
+        "general-tools--api-libraries-sdks"
+      ],
+      "tags": [
+        "NDI",
+        "Python",
+        "bindings",
+        "SDK"
+      ]
+    },
+    {
+      "title": "FeedWatch",
+      "homepage": "https://github.com/daubli/FeedWatch",
+      "description": "Open-source (Apache-2.0) Android app that shows NDI and USB capture (UVC) feeds on phones, tablets and Android TV. It has focus peaking, zebra, waveform, vectorscope and framing guides, NDI tally and PTZ camera control, and finds senders through mDNS or an NDI Discovery Server.",
+      "category": [
+        "players-clients--mobile-web-players--android"
+      ],
+      "tags": [
+        "NDI",
+        "UVC",
+        "Android",
+        "waveform",
+        "vectorscope"
+      ]
+    },
+    {
+      "title": "decklink-io-manager",
+      "homepage": "https://github.com/andrewprusik/decklink-io-manager",
+      "description": "Open-source (MIT) Windows tool that sends NDI sources to the SDI outputs of Blackmagic DeckLink and AJA cards, with embedded audio and key and fill. Early project: its README lists visual, reference-lock and 24-hour tests as still open.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "NDI",
+        "SDI",
+        "DeckLink",
+        "AJA",
+        "Windows"
+      ]
+    },
+    {
+      "title": "bilbycast-decklink-rs",
+      "homepage": "https://github.com/Bilbycast/bilbycast-decklink-rs",
+      "description": "Rust library for SDI capture and playout with Blackmagic DeckLink cards through the DeckLink SDK. It lists devices, reports signal status and carries VANC ancillary data. MPL-2.0; it needs the Blackmagic SDK headers and Desktop Video.",
+      "category": [
+        "general-tools--api-libraries-sdks"
+      ],
+      "tags": [
+        "SDI",
+        "DeckLink",
+        "Rust",
+        "bindings",
+        "ancillary data"
+      ]
+    },
+    {
+      "title": "Simple-Ingest",
+      "homepage": "https://github.com/IrfanAzhar/Simple-Ingest",
+      "description": "Video recorder for TV newsrooms that captures SDI through Blackmagic DeckLink cards and records SRT, NDI and RTSP streams. Academic project: its README allows commercial use only with the author's permission.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": [
+        "SDI",
+        "SRT",
+        "NDI",
+        "RTSP",
+        "recording"
+      ]
+    },
+    {
+      "title": "fastvideo SRT Bridge",
+      "homepage": "https://github.com/peteraellig/srt-bridge",
+      "description": "Windows application that relays SRT feeds: sender and receiver both connect out, so only the bridge needs an open port. SRT packets pass through unchanged. It also takes a WHIP input and can output signals as OMT, NDI or SDI (DeckLink). Source code is under 0BSD.",
+      "category": [
+        "protocols-transport--transport-protocols--srt"
+      ],
+      "tags": [
+        "SRT",
+        "relay",
+        "WHIP",
+        "NDI",
+        "SDI",
+        "Windows"
+      ]
+    },
+    {
+      "title": "Shaka Packager library sample app",
+      "homepage": "https://github.com/maxutility2011/sample_app_using_shaka_packager",
+      "description": "Small C++ sample from 2021 that uses Shaka Packager as a library to encrypt content with a raw key, with CENC in AES-128 counter mode by default. The repository states no licence.",
+      "category": [
+        "general-tools--encryption-tools-for-streaming"
+      ],
+      "tags": [
+        "Shaka Packager",
+        "CENC",
+        "DRM",
+        "C++"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
