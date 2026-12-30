@@ -63076,6 +63076,19 @@
         "DRM",
         "C++"
       ]
+    },
+    {
+      "title": "Levea",
+      "homepage": "https://github.com/brajendrak00068/agentic-ai-video-production",
+      "description": "MCP server and agent skills for the commercial Levea cloud video editor. Agents can cut, caption, reframe and add motion graphics to existing footage, preview frames and export MP4.",
+      "category": [
+        "media-tools--ai-machine-learning-tools"
+      ],
+      "tags": [
+        "video editing",
+        "ai agents",
+        "mcp"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
