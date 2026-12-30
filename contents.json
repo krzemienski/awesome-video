@@ -32865,22 +32865,6 @@
       ]
     },
     {
-      "title": "x9k3",
-      "homepage": "https://github.com/futzu/SCTE-35_HLS_x9k3",
-      "description": "An HLS segmenter with SCTE-35 support, enabling live streaming from non-live sources and looping, useful for dynamic ad insertion scenarios.",
-      "category": [
-        "media-tools"
-      ],
-      "tags": [
-        "HLS",
-        "SCTE-35",
-        "live streaming",
-        "ad insertion",
-        "segmenter",
-        "ad-insertion"
-      ]
-    },
-    {
       "title": "Web Monetisation Video Ads",
       "description": "A utility that enables developers to monetize videos by utilizing web monetization when available and loading ads as a fallback through the IMA SDK.",
       "homepage": "https://libraries.io/npm/web-monetisation-video-ads",
@@ -63090,6 +63074,855 @@
         "DRM",
         "C++"
       ]
+    },
+    {
+      "title": "PagePop AI Product Video Generator",
+      "homepage": "https://www.pagepop.ai/ai-product-video-generator",
+      "description": "A browser-based tool for making product videos from a still photo or existing footage. Add a product shot and a short brief, plan the camera angles or close-ups, then preview and refine the clip before downloading it. Useful for comparing a studio showcase with a lifestyle demo when starting with the same source photo. AI generation uses account credits.",
+      "category": [
+        "media-tools--ai-machine-learning-tools"
+      ],
+      "tags": [
+        "ai-video",
+        "product-video",
+        "image-to-video",
+        "ecommerce"
+      ]
+    },
+    {
+      "title": "TapGrid",
+      "homepage": "https://tapgrid.dev/",
+      "description": "TapGrid connects Claude, Codex, OpenClaw, Gemini, OpenCode, n8n and custom apps to 22 live data endpoints across YouTube (search and timestamped transcripts), TikTok (search, account videos, profiles, comments), Instagram, Reddit, Meta Ad Library, X, LinkedIn, Google Maps, Amazon and the web via one remote MCP server (OAuth 2.1), Agent Skills, REST API or no-code browser Console. Schema-validated JSON responses with free /v1/quote price checks and hard max_cost_usd ceilings. Prepaid pay-as-you-go from $5 ($0.002-$0.006/call) with no subscription; failed calls cost $0 and paid credits never expire.",
+      "category": [
+        "media-tools"
+      ],
+      "tags": [
+        "youtube",
+        "transcripts",
+        "tiktok",
+        "video-api",
+        "mcp-server",
+        "ai-agents"
+      ]
+    },
+    {
+      "title": "2022-6-Sync-Test",
+      "homepage": "https://github.com/chriscglover/2022-6-Sync-Test",
+      "description": "Two Linux command-line tools that measure video delay and lip-sync offset through any signal chain, with DeckLink (SDI) and NDI input/output support.",
+      "category": [
+        "protocols-transport--transport-protocols"
+      ],
+      "tags": []
+    },
+    {
+      "title": "ristgo",
+      "homepage": "https://github.com/zsiec/ristgo",
+      "description": "A pure-Go implementation of RIST (Reliable Internet Stream Transport) for reliable, low-latency live media transport over lossy IP networks. It is pre-1.0 and requires Go 1.24 or newer.",
+      "category": [
+        "protocols-transport--transport-protocols--rist"
+      ],
+      "tags": []
+    },
+    {
+      "title": "New Relic Roku Agent",
+      "homepage": "https://github.com/newrelic/video-agent-roku",
+      "description": "A BrightScript/SceneGraph agent that collects video playback and system analytics from Roku channels and sends them to New Relic.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": []
+    },
+    {
+      "title": "PyMark",
+      "homepage": "https://github.com/master-of-zen/PyMark",
+      "description": "A simple Python benchmarker that encodes with aom and x265, scores the results with VMAF via ffmpeg/libvmaf, and calculates BD-rate and BSQ-rate between encoders.",
+      "category": [
+        "media-tools--video-analytics-benchmarking"
+      ],
+      "tags": []
+    },
+    {
+      "title": "libaribcaption",
+      "homepage": "https://github.com/xqq/libaribcaption",
+      "description": "Portable C++ library that decodes and renders ARIB STD-B24 captions, the caption format used in Japanese and some South American digital TV broadcasts.",
+      "category": [
+        "standards-industry--closed-captioning-subtitling-standards"
+      ],
+      "tags": []
+    },
+    {
+      "title": "pi_video_looper",
+      "homepage": "https://github.com/adafruit/pi_video_looper",
+      "description": "An application that turns a Raspberry Pi into a dedicated looping video playback device, for kiosk and signage-style embedded playback.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Player.js",
+      "homepage": "https://github.com/embedly/player.js",
+      "description": "A JavaScript library that lets a host page control and listen to iframe-embedded video players that implement the Player.js postMessage spec, such as play, pause, seek and events.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": []
+    },
+    {
+      "title": "lite-youtube-embed",
+      "homepage": "https://github.com/paulirish/lite-youtube-embed",
+      "description": "A lightweight YouTube embed that its maintainer describes as a faster drop-in replacement for the standard YouTube iframe embed.",
+      "category": [
+        "players-clients--embedded-players"
+      ],
+      "tags": []
+    },
+    {
+      "title": "V-Log-Alchemy",
+      "homepage": "https://github.com/shenmintao/V-Log-Alchemy",
+      "description": "Generates.cube LUTs for Panasonic V-Log footage that can be loaded straight into Panasonic cameras (S1R II, S1H, S5 series) for real-time in-camera monitoring, or used in post-production.",
+      "category": [
+        "media-tools--color-grading-correction-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "davinci-resolve-mcp",
+      "homepage": "https://github.com/samuelgursky/davinci-resolve-mcp",
+      "description": "A Model Context Protocol (MCP) server that lets AI assistants control DaVinci Resolve Studio, including color-page and grading operations, through Resolve's official Scripting API.",
+      "category": [
+        "media-tools--color-grading-correction-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "lut-generator",
+      "homepage": "https://github.com/mikheilkuzmidi/lut-generator",
+      "description": "A local tool that creates.cube LUT files from reference images, presets or manual controls, for use in video editors and grading tools.",
+      "category": [
+        "media-tools--color-grading-correction-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "ruseon-core",
+      "homepage": "https://github.com/RUSEGAL/ruseon-core",
+      "description": "A camera/NVR media core that takes ingested streams and muxes them in memory into several outputs at once: WebRTC (WHEP), HLS (fMP4 or TS), WebSocket for WebCodecs canvas playback, and continuous local fMP4 archives.",
+      "category": [
+        "encoding-codecs--multi-format-packaging-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "baka-dovi",
+      "homepage": "https://github.com/Zencok/baka-dovi",
+      "description": "Rust library and CLI for parsing Dolby Vision metadata in MP4/HEVC bitstreams. The README says it has no dependencies and forbids unsafe code.",
+      "category": [
+        "standards-industry--vendors-hdr"
+      ],
+      "tags": []
+    },
+    {
+      "title": "DDVT",
+      "homepage": "https://github.com/DonaldFaQ/DDVT",
+      "description": "Windows toolkit for Dolby Vision, HDR10+ and HEVC workflows. It bundles external tools behind a single front end for processing HDR metadata.",
+      "category": [
+        "standards-industry--vendors-hdr"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Tdarr_DoVi_Processing",
+      "homepage": "https://github.com/nichols89ben/Tdarr_DoVi_Processing",
+      "description": "Tdarr plugins and workflows that transcode and remux Dolby Vision (Profiles 4/5/7/8) and HDR10+ into MP4s compatible with LG TVs and similar devices.",
+      "category": [
+        "standards-industry--vendors-hdr"
+      ],
+      "tags": []
+    },
+    {
+      "title": "better_player_plus",
+      "homepage": "https://github.com/SunnatilloShavkatov/better_player_plus",
+      "description": "Flutter video player plugin that uses a different native player on each platform: AndroidX Media3 (ExoPlayer) on Android, AVPlayer on iOS and macOS, and the browser's HTML video element on the web.",
+      "category": [
+        "players-clients--mobile-players"
+      ],
+      "tags": []
+    },
+    {
+      "title": "PiTree",
+      "homepage": "https://github.com/newtrip-project/pitree",
+      "description": "Research tool that converts complex ABR algorithms, including neural ones like Pensieve, into lightweight decision trees for practical deployment.",
+      "category": [
+        "protocols-transport--adaptive-bitrate-algorithms-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Live-Video-Streaming-Challenge",
+      "homepage": "https://github.com/AItransCompetition/Live-Video-Streaming-Challenge",
+      "description": "Frame-level DASH live streaming simulator with a pluggable client module for jointly testing bitrate control and latency control algorithms.",
+      "category": [
+        "protocols-transport--adaptive-bitrate-algorithms-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "QARC",
+      "homepage": "https://github.com/thu-media/QARC",
+      "description": "Deep reinforcement learning bitrate controller for real-time video streaming that picks future bitrates from past network status and past video frames (quality-aware, VMAF-based).",
+      "category": [
+        "protocols-transport--adaptive-bitrate-algorithms-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "fairplay-ksm (Java)",
+      "homepage": "https://github.com/andreyrikunov/fairplay-ksm",
+      "description": "Java implementation of an Apple FairPlay Streaming Key Security Module (KSM), written to follow the FairPlay Streaming Programming Guide.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": []
+    },
+    {
+      "title": "drm-fairplay-integration-sample",
+      "homepage": "https://github.com/Axinom/drm-fairplay-integration-sample",
+      "description": "iOS sample showing how to play FairPlay-protected HLS with AVFoundation against the Axinom DRM license service, including skd:// key request handling.",
+      "category": [
+        "general-tools--widevine-fairplay-playready-integrations"
+      ],
+      "tags": []
+    },
+    {
+      "title": "HDR_Video_Analyzer",
+      "homepage": "https://github.com/HiBluey/HDR_Video_Analyzer",
+      "description": "An HDR video analysis tool that works out peak and average brightness in nits and how much of the Rec.2020 and P3 color gamuts a video covers. It processes 10-bit YUV natively and uses FFmpeg.",
+      "category": [
+        "media-tools--color-science-histogram-analysis"
+      ],
+      "tags": []
+    },
+    {
+      "title": "photographic-dctls",
+      "homepage": "https://github.com/mikaelsundell/photographic-dctls",
+      "description": "A set of DCTL scripts for experimenting with the math behind color science, covering transforms such as LogC, ACES AP0 and Cineon. It also includes an analysis tool, PD-Color-Analyse.",
+      "category": [
+        "media-tools--color-science-histogram-analysis"
+      ],
+      "tags": []
+    },
+    {
+      "title": "ffmpeg-over-ip",
+      "homepage": "https://github.com/steelbrain/ffmpeg-over-ip",
+      "description": "Client/server tool that lets a Docker container, VM or remote machine run GPU-accelerated ffmpeg on a separate GPU host over the network, without GPU passthrough or shared filesystems.",
+      "category": [
+        "encoding-codecs--hardware-accelerated-transcoding"
+      ],
+      "tags": []
+    },
+    {
+      "title": "oddity-rtsp",
+      "homepage": "https://github.com/oddity-ai/oddity-rtsp",
+      "description": "An RTSP server written in Rust that can act as an RTSP proxy or restreamer. It describes itself as RFC 2326 compliant.",
+      "category": [
+        "infrastructure-delivery--rtmprtsphttp-protocol-servers"
+      ],
+      "tags": []
+    },
+    {
+      "title": "TRTMP",
+      "homepage": "https://github.com/nalilord/TRTMP",
+      "description": "A native RTMP framework for Delphi and Free Pascal. It focuses on low-latency ingest, packet-level analysis, bounded buffering, restreaming and optional live preview.",
+      "category": [
+        "infrastructure-delivery--rtmprtsphttp-protocol-servers"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Griffith",
+      "homepage": "https://github.com/zhihu/griffith",
+      "description": "A React-based web video player from Zhihu. It uses Media Source Extensions (MSE) to load segments for both MP4 and HLS sources.",
+      "category": [
+        "players-clients--web-players"
+      ],
+      "tags": []
+    },
+    {
+      "title": "dh-p2p",
+      "homepage": "https://github.com/khoanguyen-3fc/dh-p2p",
+      "description": "A proof-of-concept implementation of RTSP over the Dahua P2P protocol. It lets standard RTSP clients reach Dahua cameras and NVRs, and products derived from them, through the vendor's P2P relay, so no port forwarding is needed.",
+      "category": [
+        "infrastructure-delivery--rtmprtsphttp-protocol-servers"
+      ],
+      "tags": []
+    },
+    {
+      "title": "multi-service-rtmp-broadcaster",
+      "homepage": "https://github.com/michaelkamprath/multi-service-rtmp-broadcaster",
+      "description": "A Docker-deployed RTMP relay service. It takes one ingest stream and rebroadcasts it to several streaming services at once, with optional transcoding per destination.",
+      "category": [
+        "infrastructure-delivery--rtmprtsphttp-protocol-servers"
+      ],
+      "tags": []
+    },
+    {
+      "title": "f4player",
+      "homepage": "https://github.com/gokerDEV/f4player",
+      "description": "A zero-dependency HTML5 video player built as a Web Component, the f4-player element. It comes with copy-paste React components for coss ui, shadcn/ui and React Spectrum 2.",
+      "category": [
+        "players-clients--web-players"
+      ],
+      "tags": []
+    },
+    {
+      "title": "moqxr",
+      "homepage": "https://github.com/openmoq/moqxr",
+      "description": "Media over QUIC (MoQ) tool that parses fragmented MP4 (ftyp + moov + moof/mdat) and remuxes progressive MP4 into fragmented media objects for MoQ transport. It detects CENC and signals it.",
+      "category": [
+        "protocols-transport--cmaf-fmp4-packaging"
+      ],
+      "tags": []
+    },
+    {
+      "title": "MUXL",
+      "homepage": "https://github.com/streamplace/muxl",
+      "description": "Deterministic MP4 muxer from Streamplace that aims to produce byte-identical MP4 output from the same logical content. This makes media outputs reproducible and hashable, for example for content provenance and signing workflows.",
+      "category": [
+        "protocols-transport--cmaf-fmp4-packaging"
+      ],
+      "tags": []
+    },
+    {
+      "title": "aiomoqt",
+      "homepage": "https://github.com/gmarzot/aiomoqt",
+      "description": "Python asyncio implementation of Media over QUIC Transport (MoQT). Its README lists MSF catalogs, LOC packaging (draft-ietf-moq-loc) and CMSF/CMAF packaging (draft-ietf-moq-cmsf), plus optional HLS/DASH ingest through PyAV.",
+      "category": [
+        "protocols-transport--cmaf-fmp4-packaging"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Shutoh",
+      "homepage": "https://github.com/awkrail/shotgun",
+      "description": "A scene detection tool written in C++20 that is meant to be a faster alternative to PySceneDetect.",
+      "category": [
+        "media-tools--scene-detection-segmentation"
+      ],
+      "tags": []
+    },
+    {
+      "title": "AMVerge",
+      "homepage": "https://github.com/AMVerge-team/AMVerge",
+      "description": "A desktop tool for splitting source video into clips. It cuts on keyframes and can optionally detect scenes with GPU-accelerated TransNetV2.",
+      "category": [
+        "media-tools--scene-detection-segmentation"
+      ],
+      "tags": []
+    },
+    {
+      "title": "video-reverse-engineer",
+      "homepage": "https://github.com/Pranav-Conova/video-reverse-engineer",
+      "description": "Analyses a finished video and recovers its cuts, beats, zooms, whip transitions, speed ramps, flashes and captions as a structured \"Edit AST\".",
+      "category": [
+        "media-tools--scene-detection-segmentation"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Goffli",
+      "homepage": "https://github.com/wolfy-j/goffli",
+      "description": "A Go wrapper around the FFmpeg command line. Conversion jobs for video, audio and streams are written as small Lua programs instead of long ffmpeg command lines.",
+      "category": [
+        "general-tools--command-line-utilities-wrappers"
+      ],
+      "tags": []
+    },
+    {
+      "title": "yt-dlp (Rust library)",
+      "homepage": "https://github.com/boul2gom/yt-dlp",
+      "description": "An async Rust library that wraps the yt-dlp command-line downloader, so Rust applications can fetch audio and video from code.",
+      "category": [
+        "general-tools--command-line-utilities-wrappers"
+      ],
+      "tags": []
+    },
+    {
+      "title": "ffmpeg-tutorials",
+      "homepage": "https://github.com/ffiirree/ffmpeg-tutorials",
+      "description": "A collection of code examples and tutorials for the FFmpeg libraries, covering decoding, encoding and complex filter graphs.",
+      "category": [
+        "intro-learning--tutorials-case-studies"
+      ],
+      "tags": []
+    },
+    {
+      "title": "ffdash",
+      "homepage": "https://github.com/bcherb2/ffdash",
+      "description": "A terminal UI for batch-encoding video to AV1 and VP9 with FFmpeg, with hardware acceleration support.",
+      "category": [
+        "encoding-codecs--next-generation-codecs-av1-vvc"
+      ],
+      "tags": []
+    },
+    {
+      "title": "mxl-st2110-gateway",
+      "homepage": "https://github.com/LeeO86/mxl-st2110-gateway",
+      "description": "Gateway that bridges SMPTE ST 2110 essence flows to and from the EBU/Linux Foundation MXL (Media eXchange Layer) shared-memory format. It uses Intel Media Transport Library/DPDK on E810 NICs and exposes NMOS IS-04/IS-05 control.",
+      "category": [
+        "standards-industry--specs-standards"
+      ],
+      "tags": []
+    },
+    {
+      "title": "nmos-patch-gui",
+      "homepage": "https://github.com/taqq505/nmos-patch-gui",
+      "description": "Lightweight NMOS IS-04/IS-05 patching interface that runs entirely in the browser and routes SMPTE ST 2110 senders to receivers. The README also mentions Stream Deck control.",
+      "category": [
+        "standards-industry--specs-standards"
+      ],
+      "tags": []
+    },
+    {
+      "title": "gpac-scte35-nhml-gen",
+      "homepage": "https://github.com/rafaelcaricio/gpac-scte35-nhml-gen",
+      "description": "Python tool that generates SCTE-35 event message tracks as NHML files for GPAC to mux, so ad-splice signalling can be carried as timed metadata in packaged output.",
+      "category": [
+        "standards-industry--specs-standards"
+      ],
+      "tags": []
+    },
+    {
+      "title": "x9k3",
+      "homepage": "https://github.com/superkabuki/x9k3",
+      "description": "HLS segmenter that inserts SCTE-35 cues into MPEG-TS streams and playlists, including live ABR HLS inputs, where it automatically matches the segment time and window size.",
+      "category": [
+        "standards-industry--specs-standards"
+      ],
+      "tags": []
+    },
+    {
+      "title": "m3ufu",
+      "homepage": "https://github.com/superkabuki/m3ufu",
+      "description": "M3U8 playlist parser with full SCTE-35 2023r1 support. It decodes ad-signalling tags found in HLS manifests.",
+      "category": [
+        "standards-industry--specs-standards"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Atoll",
+      "homepage": "https://github.com/dgp1000/pi-nmos-st2110",
+      "description": "ST 2110/NMOS broadcast-over-IP multiviewer, monitoring rig and standards demo, controlled from an iPad and built on a Raspberry Pi and an NVIDIA GPU.",
+      "category": [
+        "standards-industry--specs-standards"
+      ],
+      "tags": []
+    },
+    {
+      "title": "SRS Bench",
+      "homepage": "https://github.com/ossrs/srs-bench",
+      "description": "Benchmark and regression test tools in Go for SRS and other media servers. They cover RTMP/HLS/FLV load (master branch) and WebRTC (feature/rtc branch).",
+      "category": [
+        "infrastructure-delivery--live-streaming-servers"
+      ],
+      "tags": []
+    },
+    {
+      "title": "ScreenTinker",
+      "homepage": "https://github.com/screentinker/screentinker",
+      "description": "Open-source digital signage system with player apps for many devices: Android TV, Fire TV, Samsung Tizen, LG webOS, Amazon Vega OS, Roku, Raspberry Pi, Windows, ChromeOS and web browsers.",
+      "category": [
+        "players-clients--hardware-players"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Vitrail",
+      "homepage": "https://github.com/edkahall/vitrail",
+      "description": "AGPL-licensed, self-hosted digital signage platform with players for Linux, Windows, Raspberry Pi, Android, ChromeOS (PWA), a Chrome extension and BrightSign hardware.",
+      "category": [
+        "players-clients--hardware-players"
+      ],
+      "tags": []
+    },
+    {
+      "title": "CARACAL",
+      "homepage": "https://github.com/Gelluithor/Caracal",
+      "description": "Digital signage for Raspberry Pi 4/5 and PCs: a fullscreen player for web pages, Grafana dashboards, images, videos and IP camera feeds, managed from a web admin.",
+      "category": [
+        "players-clients--hardware-players"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Manifesto (Smooth Streaming to DASH)",
+      "homepage": "https://github.com/Diniboy1123/manifesto",
+      "description": "A real-time translator that turns Microsoft Smooth Streaming manifests into MPEG-DASH manifests. According to its README, it can also decrypt content if you supply the keys.",
+      "category": [
+        "protocols-transport--dash-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "HLSPlugin",
+      "homepage": "https://github.com/Blazemeter/HLSPlugin",
+      "description": "An Apache JMeter plugin for load testing HLS and MPEG-DASH streams. It simulates adaptive-bitrate playback, downloads manifests and segments, and handles both live and VOD.",
+      "category": [
+        "protocols-transport--dash-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "splicecheck",
+      "homepage": "https://github.com/sthavana/splicecheck",
+      "description": "An end-to-end toolkit for ad signalling in HLS and DASH. It decodes SCTE-35, reads the cues inside segments, grades SSAI output, monitors live streams and simulates the whole chain so you can inject faults.",
+      "category": [
+        "protocols-transport--dash-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "segvue",
+      "homepage": "https://github.com/segvue/segvue",
+      "description": "A free Chrome extension for playing and diagnosing HLS and DASH streams. It covers manifest and segment checks, DRM, LL-HLS, CMCD, and audio and subtitle tracks, and adds a DevTools panel for CDN cache and connection timing.",
+      "category": [
+        "protocols-transport--dash-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "ffmpeg-android-maker",
+      "homepage": "https://github.com/Javernaut/ffmpeg-android-maker",
+      "description": "Scripts that build FFmpeg shared libraries ready to drop into an Android project. According to the README, they target FFmpeg 8.1.2 by default.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": []
+    },
+    {
+      "title": "mpv-build",
+      "homepage": "https://github.com/mpv-player/mpv-build",
+      "description": "The mpv project's official helper scripts for compiling mpv, along with its FFmpeg and libass dependencies, on Linux.",
+      "category": [
+        "general-tools--specialized-utility-scripts"
+      ],
+      "tags": []
+    },
+    {
+      "title": "CorridorKey-Runtime",
+      "homepage": "https://github.com/alexandremendoncaalvaro/CorridorKey-Runtime",
+      "description": "Native AI keying runtime packaged as an OFX plugin for DaVinci Resolve and Foundry Nuke, for machine-learning-based green-screen keying.",
+      "category": [
+        "media-tools--effects-compositing-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "FFmpeg-PlusPlus",
+      "homepage": "https://github.com/numberwolf/FFmpeg-PlusPlus",
+      "description": "An FFmpeg extension that adds GLSL/OpenGL shader-based filters, effects and transitions.",
+      "category": [
+        "media-tools--effects-compositing-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "scaleplex",
+      "homepage": "https://github.com/Varashi/scaleplex",
+      "description": "Distributes Plex Media Server transcoding jobs across custom ffmpeg worker nodes built on jellyfin-ffmpeg.",
+      "category": [
+        "encoding-codecs--software-transcoding-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "media-optimizer",
+      "homepage": "https://github.com/Amazing-Earth/media-optimizer",
+      "description": "Windows tool that re-encodes a media library on the GPU or CPU, checks every output, and replaces originals only after the user approves.",
+      "category": [
+        "encoding-codecs--software-transcoding-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "BrakeSmith",
+      "homepage": "https://github.com/me-cedric/BrakeSmith",
+      "description": "Converts selected videos to 10-bit H.265 in MKV with HandBrakeCLI. It scans first, lists the exact candidates, and validates each output before publishing it.",
+      "category": [
+        "encoding-codecs--software-transcoding-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "handbrakemcp",
+      "homepage": "https://github.com/sandraschi/handbrakemcp",
+      "description": "FastMCP server that lets an AI agent or MCP client queue and run HandBrake batch encodes, so the HandBrake GUI isn't needed.",
+      "category": [
+        "encoding-codecs--software-transcoding-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "ffplayout",
+      "homepage": "https://github.com/ffplayout/ffplayout",
+      "description": "A 24/7 broadcast playout system for Linux. It plays a folder of clips or a daily JSON playlist, and the current playlist stays editable while it runs.",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Octoplex",
+      "homepage": "https://github.com/rfwatson/octoplex",
+      "description": "A Docker-native live video restreamer that takes one incoming live stream and sends it out to several destinations.",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": []
+    },
+    {
+      "title": "reolinkproxy",
+      "homepage": "https://github.com/Shareed2k/reolinkproxy",
+      "description": "A lightweight Go proxy that converts Reolink's proprietary Baichuan protocol into standard RTSP streams and an ONVIF API, so the cameras work with generic NVRs.",
+      "category": [
+        "infrastructure-delivery--streaming-servers"
+      ],
+      "tags": []
+    },
+    {
+      "title": "tv-mcp",
+      "homepage": "https://github.com/skdonthi/tv-mcp",
+      "description": "A Model Context Protocol (MCP) server that lets AI agents build, deploy and debug web apps on Samsung Tizen and LG webOS TVs.",
+      "category": [
+        "players-clients--smart-tv-players"
+      ],
+      "tags": []
+    },
+    {
+      "title": "RTSPtoHLSLL",
+      "homepage": "https://github.com/deepch/RTSPtoHLSLL",
+      "description": "A Go server that takes RTSP camera feeds and serves them as Low-Latency HLS. It repackages H.264/H.265 and AAC into fragmented MP4 parts and segments without decoding them.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Ritcher",
+      "homepage": "https://github.com/JoeldelPilar/ritcher",
+      "description": "An HLS/DASH manifest stitcher written in Rust for server-side ad insertion.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "go-m3u8 (Globo)",
+      "homepage": "https://github.com/globocom/go-m3u8",
+      "description": "A Go library from Globo for parsing and manipulating HLS (m3u8) manifests.",
+      "category": [
+        "protocols-transport--hls-manifest-parsers-generators"
+      ],
+      "tags": []
+    },
+    {
+      "title": "openmeters",
+      "homepage": "https://github.com/httpsworldview/openmeters",
+      "description": "A desktop audio metering app with BS.1770-5 K-weighted loudness in momentary, short-term and integrated modes.",
+      "category": [
+        "media-tools--audio-analysis-processing"
+      ],
+      "tags": []
+    },
+    {
+      "title": "meters.lv2",
+      "homepage": "https://github.com/x42/meters.lv2",
+      "description": "A collection of audio-level meters with GUIs, packaged as LV2 plugins for Linux audio hosts.",
+      "category": [
+        "media-tools--audio-analysis-processing"
+      ],
+      "tags": []
+    },
+    {
+      "title": "spek-z",
+      "homepage": "https://github.com/DerekYang2/spek-z",
+      "description": "A WinUI 3 audio spectrogram analyzer for Windows with interactive zoom and reusable.NET libraries, using an external FFmpeg for decoding.",
+      "category": [
+        "media-tools--audio-analysis-processing"
+      ],
+      "tags": []
+    },
+    {
+      "title": "sgram-tui",
+      "homepage": "https://github.com/arian-shamaei/sgram-tui",
+      "description": "A calibrated spectrogram analyzer for the terminal that takes live microphone input or audio files, with labeled PNG figure export and a headless render mode.",
+      "category": [
+        "media-tools--audio-analysis-processing"
+      ],
+      "tags": []
+    },
+    {
+      "title": "AudioFFT",
+      "homepage": "https://github.com/Emma-Winter-Pub/AudioFFT",
+      "description": "A Qt6 audio spectrogram analyzer built on FFmpeg and FFTW3, combining interactive analysis with batch export of spectrograms.",
+      "category": [
+        "media-tools--audio-analysis-processing"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Specty",
+      "homepage": "https://github.com/RoTatsuLabs/Specty",
+      "description": "An open-source Android audio analyzer with a spectrogram viewer, lossless and fake-FLAC checks, Hi-Res verification, LUFS loudness and dynamic range measurement.",
+      "category": [
+        "media-tools--audio-analysis-processing"
+      ],
+      "tags": []
+    },
+    {
+      "title": "multi-drm-flutter-sample",
+      "homepage": "https://github.com/doverunner/multi-drm-flutter-sample",
+      "description": "Sample code that integrates DoveRunner Multi-DRM with the Flutter Better Player package, showing how to set up protected playback on Android and iOS.",
+      "category": [
+        "general-tools--case-studies-best-practices-in-drm"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Alchemist",
+      "homepage": "https://github.com/eejd/alchemist",
+      "description": "Rust-based transcoding system that automatically converts a media library to AV1/HEVC, using GPU hardware acceleration when available and falling back to CPU software encoding.",
+      "category": [
+        "encoding-codecs--open-source-encoder-projects"
+      ],
+      "tags": []
+    },
+    {
+      "title": "cloudflare-range-cache",
+      "homepage": "https://github.com/KinoBD/cloudflare-range-cache",
+      "description": "A Cloudflare edge workaround for caching HTTP Range (206 Partial Content) responses, which matters for progressive video and byte-range media delivery, without needing a Cloudflare Enterprise plan.",
+      "category": [
+        "infrastructure-delivery--cloud-cdn"
+      ],
+      "tags": []
+    },
+    {
+      "title": "YoYo Player",
+      "homepage": "https://github.com/ko-htut/yoyo-player",
+      "description": "A Flutter video player that wraps the official video_player plugin and gives developers a base architecture for building their own player UI and features.",
+      "category": [
+        "players-clients--mobile-web-players"
+      ],
+      "tags": []
+    },
+    {
+      "title": "flutter_playout",
+      "homepage": "https://github.com/muslimtv/flutter_playout",
+      "description": "A Flutter audio and video playout plugin that supports HLS and progressive streaming on iOS and Android, including multiple audio tracks.",
+      "category": [
+        "players-clients--mobile-web-players"
+      ],
+      "tags": []
+    },
+    {
+      "title": "video_player_web_hls",
+      "homepage": "https://github.com/balvinderz/video_player_web_hls",
+      "description": "A web platform implementation for Flutter's video_player that uses hls.js to add HLS playback on Chrome and other browsers without native HLS.",
+      "category": [
+        "players-clients--mobile-web-players"
+      ],
+      "tags": []
+    },
+    {
+      "title": "RTSPtoWeb",
+      "homepage": "https://github.com/deepch/RTSPtoWeb",
+      "description": "A single Go binary that restreams the original RTSP camera tracks to browsers over WebRTC, MSE, HLS or LL-HLS, and serves a web UI.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "webrtc-streamer",
+      "homepage": "https://github.com/mpromonet/webrtc-streamer",
+      "description": "A WebRTC streamer that sends capture devices, screen capture, MKV files and RTMP/RTSP sources to browsers using a simple signaling mechanism.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "SharpRTSPtoWebRTC",
+      "homepage": "https://github.com/jimm98y/SharpRTSPtoWebRTC",
+      "description": "A.NET gateway that restreams H264/H265/AV1/VP9/VP8 RTSP sources to web browsers over WebRTC.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "pi-webrtc",
+      "homepage": "https://github.com/mazupo/pi-webrtc",
+      "description": "A single binary that streams a camera from a Raspberry Pi or Jetson to a browser over WebRTC, and carries control messages back to the device.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "BitWHIP",
+      "homepage": "https://github.com/bitwhip/bitwhip",
+      "description": "A CLI WebRTC agent written in Rust for publishing and playing low-latency streams over WHIP/WHEP.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "videocall.rs",
+      "homepage": "https://github.com/security-union/videocall-rs",
+      "description": "An open-source, low-latency video conferencing platform and streaming API written entirely in Rust.",
+      "category": [
+        "protocols-transport--low-latency-streaming-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "sickbeard_mp4_automator",
+      "homepage": "https://github.com/mdhiggins/sickbeard_mp4_automator",
+      "description": "Python automation scripts that use FFmpeg to convert video files to a standardized MP4 format and tag their metadata, hooked into media-library managers to keep a library uniform.",
+      "category": [
+        "media-tools--conversion-format-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Frame",
+      "homepage": "https://github.com/66HEX/frame",
+      "description": "A native desktop media conversion utility written in Rust for converting video and audio files locally.",
+      "category": [
+        "media-tools--conversion-format-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "Honeymelon",
+      "homepage": "https://github.com/Thavarshan/honeymelon",
+      "description": "A compact open-source desktop app for converting video, audio and image files.",
+      "category": [
+        "media-tools--conversion-format-tools"
+      ],
+      "tags": []
+    },
+    {
+      "title": "ffmpeg-cheatsheet",
+      "homepage": "https://github.com/rendi-api/ffmpeg-cheatsheet",
+      "description": "A categorized collection of FFmpeg commands aimed at video automation pipelines, intended as a practical reference for learning common FFmpeg operations.",
+      "category": [
+        "intro-learning--learning-resources"
+      ],
+      "tags": []
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
