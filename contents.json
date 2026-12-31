@@ -47343,7 +47343,7 @@
     {
       "title": "TorrentGlide",
       "homepage": "https://torrentglide.github.io",
-      "description": "A browser extension for Chrome and Firefox that plays magnet and.torrent links in a player tab while they download, streamed by a local rqbit client. It decodes MKV, HEVC and AVI in the browser with FFmpeg compiled to WebAssembly and WebCodecs.",
+      "description": "A browser extension for Chrome and Firefox that plays magnet and .torrent links in a player tab while they download, streamed by a local rqbit client. It decodes MKV, HEVC and AVI in the browser with FFmpeg compiled to WebAssembly and WebCodecs.",
       "tags": [
         "torrent",
         "browser extension",
@@ -63194,7 +63194,7 @@
     {
       "title": "V-Log-Alchemy",
       "homepage": "https://github.com/shenmintao/V-Log-Alchemy",
-      "description": "Generates.cube LUTs for Panasonic V-Log footage that can be loaded straight into Panasonic cameras (S1R II, S1H, S5 series) for real-time in-camera monitoring, or used in post-production.",
+      "description": "Generates .cube LUTs for Panasonic V-Log footage that can be loaded straight into Panasonic cameras (S1R II, S1H, S5 series) for real-time in-camera monitoring, or used in post-production.",
       "category": [
         "media-tools--color-grading-correction-tools"
       ],
@@ -63212,7 +63212,7 @@
     {
       "title": "lut-generator",
       "homepage": "https://github.com/mikheilkuzmidi/lut-generator",
-      "description": "A local tool that creates.cube LUT files from reference images, presets or manual controls, for use in video editors and grading tools.",
+      "description": "A local tool that creates .cube LUT files from reference images, presets or manual controls, for use in video editors and grading tools.",
       "category": [
         "media-tools--color-grading-correction-tools"
       ],
@@ -63761,7 +63761,7 @@
     {
       "title": "spek-z",
       "homepage": "https://github.com/DerekYang2/spek-z",
-      "description": "A WinUI 3 audio spectrogram analyzer for Windows with interactive zoom and reusable.NET libraries, using an external FFmpeg for decoding.",
+      "description": "A WinUI 3 audio spectrogram analyzer for Windows with interactive zoom and reusable .NET libraries, using an external FFmpeg for decoding.",
       "category": [
         "media-tools--audio-analysis-processing"
       ],
@@ -63869,7 +63869,7 @@
     {
       "title": "SharpRTSPtoWebRTC",
       "homepage": "https://github.com/jimm98y/SharpRTSPtoWebRTC",
-      "description": "A.NET gateway that restreams H264/H265/AV1/VP9/VP8 RTSP sources to web browsers over WebRTC.",
+      "description": "A .NET gateway that restreams H264/H265/AV1/VP9/VP8 RTSP sources to web browsers over WebRTC.",
       "category": [
         "protocols-transport--low-latency-streaming-tools"
       ],
