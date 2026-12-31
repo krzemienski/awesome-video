@@ -63937,6 +63937,22 @@
         "intro-learning--learning-resources"
       ],
       "tags": []
+    },
+    {
+      "title": "Look Ma No Cloud",
+      "description": "Browser-based peer-to-peer 4K/8K video transfer and live cut review over end-to-end encrypted WebRTC DataChannels, streaming directly to disk with zero cloud storage and 1-click marker export to Resolve (.edl), Premiere (.xml), and Final Cut Pro (.fcpxml).",
+      "homepage": "https://lookmanocloud.com",
+      "category": [
+        "infrastructure-delivery--peer-to-peer-streaming-solutions"
+      ],
+      "tags": [
+        "P2P",
+        "WebRTC",
+        "video transfer",
+        "live review",
+        "E2EE",
+        "post-production"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
