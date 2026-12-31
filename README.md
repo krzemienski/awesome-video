@@ -2856,7 +2856,7 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 - [spectre](https://github.com/snuffpuppet/spectre) - Go audio fingerprinting library built specifically for syncing movie subtitles to audio tracks.
 - [SpectroMap: Peak Detection Algorithm for Audio Fingerprinting](https://arxiv.org/pdf/2211.00982) - Academic paper on a peak-detection algorithm for audio fingerprinting with implementation.
 - [Specty](https://github.com/RoTatsuLabs/Specty) - An open-source Android audio analyzer with a spectrogram viewer, lossless and fake-FLAC checks, Hi-Res verification, LUFS loudness and dynamic range measurement.
-- [spek-z](https://github.com/DerekYang2/spek-z) - A WinUI 3 audio spectrogram analyzer for Windows with interactive zoom and reusable.NET libraries, using an external FFmpeg for decoding.
+- [spek-z](https://github.com/DerekYang2/spek-z) - A WinUI 3 audio spectrogram analyzer for Windows with interactive zoom and reusable .NET libraries, using an external FFmpeg for decoding.
 - [SyncSink](https://github.com/JorenSix/SyncSink) - Synchronizes media files sharing common audio by computing sub-second offsets to align multi-camera/multi-mic recordings.
 - [TimeSide](https://timeside.readthedocs.io/en/stable/intro.html) - TimeSide is a Python framework for scalable audio processing, analysis, imaging, transcoding, streaming, and labeling. It provides a high-level API designed to enable complex processing on large datasets of audio or video assets with a plug-in architecture and an extensible web frontend.
 - [TorchAudio](https://github.com/pytorch/audio) - TorchAudio provides a set of tools and building blocks for audio and speech processing, designed to accelerate the development and deployment of machine learning applications in these domains. It offers GPU-compatible, differentiable, and production-ready components, making it valuable for integrating audio processing into video streaming and encoding workflows.
@@ -2914,7 +2914,7 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 - [lut (ray-cast)](https://github.com/ray-cast/lut) - Single-header C++11 library for color correction/grading, embeddable in apps and engines.
 - [LUT Explorer](https://github.com/2TallTim/lut-explorer) - Qt/C++ tool to visualize color grading LUTs.
 - [LUT Maker](https://github.com/o-l-l-i/lut-maker) - Browser-only WebGL/Three.js GPU-accelerated LUT generator exporting .cube and Unity PNG LUTs, no install needed.
-- [lut-generator](https://github.com/mikheilkuzmidi/lut-generator) - A local tool that creates.cube LUT files from reference images, presets or manual controls, for use in video editors and grading tools.
+- [lut-generator](https://github.com/mikheilkuzmidi/lut-generator) - A local tool that creates .cube LUT files from reference images, presets or manual controls, for use in video editors and grading tools.
 - [lutgen-rs](https://github.com/ozwaldorf/lutgen-rs) - Rust CLI for blazing-fast interpolated LUT generation/application from palettes or reference images, batch-scriptable.
 - [myLUT](https://github.com/profmitchell/myLUT) - MIT-licensed LUT generator exporting 3D LUTs compatible with major photo/video editors.
 - [Nuke Colortools](https://github.com/jedypod/nuke-colortools) - Nuke color science and ACES toolset including an ACES Output Transform node.
@@ -2926,7 +2926,7 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 - [rawtoaces](https://github.com/AcademySoftwareFoundation/rawtoaces) - Converts camera RAW files to ACES container per SMPTE 2065-1, ASWF-backed.
 - [smol-cube — Compact LUT Binary Format](https://github.com/aras-p/smol-cube) - C++17 compact binary format for Adobe/Resolve .cube LUTs using half-precision floats, aimed at game engines.
 - [Spectral Film LUT](https://github.com/JanLohse/spectral_film_lut) - Generates film-emulation LUTs from real film stock datasheets using a spectral simulation pipeline, Python with GUI.
-- [V-Log-Alchemy](https://github.com/shenmintao/V-Log-Alchemy) - Generates.cube LUTs for Panasonic V-Log footage that can be loaded straight into Panasonic cameras (S1R II, S1H, S5 series) for real-time in-camera monitoring, or used in post-production.
+- [V-Log-Alchemy](https://github.com/shenmintao/V-Log-Alchemy) - Generates .cube LUTs for Panasonic V-Log footage that can be loaded straight into Panasonic cameras (S1R II, S1H, S5 series) for real-time in-camera monitoring, or used in post-production.
 - [vapoursynth-tonemap — HDR-to-SDR Tone-Mapping Plugin](https://github.com/ifb/vapoursynth-tonemap) - C VapourSynth plugin tone-mapping HDR video to SDR with Hable/Reinhard/Mobius operators ported from mpv and FFmpeg.
 - [VideoColorGrading (ICCV 2025)](https://github.com/seunghyuns98/VideoColorGrading) - Academic paper and code for video color grading via automated LUT generation, ICCV 2025.
 - [VS Placebo](https://github.com/Lypheo/vs-placebo) - VapourSynth plugin that uses libplacebo for GPU debanding, scaling, and color mapping.
@@ -3408,7 +3408,7 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 - [OpenVideo](https://openvideofs.github.io) - Ad-free streaming browser extension that detects video on streaming sites and plays it via its own player.
 - [stream-detector browser extension](https://github.com/54ac/stream-detector) - Firefox/Chrome extension that tracks HLS/HDS/DASH/Smooth Streaming manifests on a page and emits ready-to-use yt-dlp/ffmpeg/streamlink commands.
 - [StreamDetectorPro Chrome Extension](https://github.com/muzahirabbas/StreamDetectorPro_ChromeExtension) - Network-traffic-based stream URL sniffer capturing .mp4/.m3u8/.mpd/.webm streams across sites for developers and researchers.
-- [TorrentGlide](https://torrentglide.github.io) - A browser extension for Chrome and Firefox that plays magnet and.torrent links in a player tab while they download, streamed by a local rqbit client. It decodes MKV, HEVC and AVI in the browser with FFmpeg compiled to WebAssembly and WebCodecs.
+- [TorrentGlide](https://torrentglide.github.io) - A browser extension for Chrome and Firefox that plays magnet and .torrent links in a player tab while they download, streamed by a local rqbit client. It decodes MKV, HEVC and AVI in the browser with FFmpeg compiled to WebAssembly and WebCodecs.
 - [videodownloader (Chrome extension)](https://github.com/ChiefInnovator/videodownloader) - Chrome extension detecting and downloading HTML5/HLS/DASH/AES-128 streams including cross-origin iframe embeds (Vimeo, Mux, Wistia, Brightcove), no telemetry.
 - [WebRTC Externals](https://github.com/fippo/webrtc-externals) - WebExtension replicating the chrome://webrtc-internals workflow cross-browser (Firefox/Edge included).
 - [WebRTC Internals Exporter](https://github.com/vpalmisano/webrtc-internals-exporter) - Chromium extension exporting WebRTC stats to Prometheus PushGateway with an included Grafana dashboard.
@@ -4293,7 +4293,7 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 - [rtp2webrtc](https://github.com/gaetanlhf/rtp2webrtc) - Minimal WebRTC server with simple API that broadcasts RTP streams, lightweight alternative to full streaming platforms.
 - [RTSPtoWeb](https://github.com/deepch/RTSPtoWeb) - A single Go binary that restreams the original RTSP camera tracks to browsers over WebRTC, MSE, HLS or LL-HLS, and serves a web UI.
 - [Shaka Packager: Low Latency Tutorial](https://shaka-project.github.io/shaka-packager/html/tutorials/low_latency.html) - Official Shaka Packager docs showing a chunked CMAF low-latency DASH pipeline (ffmpeg → packager → dash.js).
-- [SharpRTSPtoWebRTC](https://github.com/jimm98y/SharpRTSPtoWebRTC) - A.NET gateway that restreams H264/H265/AV1/VP9/VP8 RTSP sources to web browsers over WebRTC.
+- [SharpRTSPtoWebRTC](https://github.com/jimm98y/SharpRTSPtoWebRTC) - A .NET gateway that restreams H264/H265/AV1/VP9/VP8 RTSP sources to web browsers over WebRTC.
 - [simple-whip-server (Janus)](https://github.com/meetecho/simple-whip-server) - Node.js WHIP server implementation built on the Janus WebRTC gateway, reference implementation by Meetecho (Janus maintainers).
 - [srt-whep — SRT to WHEP/WebRTC Gateway](https://github.com/Eyevinn/srt-whep) - Rust gateway ingesting SRT MPEG-TS and outputting WHEP/WebRTC with no transcode, for low-latency preview/monitoring.
 - [tinywhip](https://github.com/kevmo314/tinywhip) - Minimal WHIP-in / WHEP-out server for testing WebRTC ingest-to-egress pipelines.
