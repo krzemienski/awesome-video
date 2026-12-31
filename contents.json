@@ -63937,6 +63937,21 @@
         "intro-learning--learning-resources"
       ],
       "tags": []
+    },
+    {
+      "title": "GrabAnything",
+      "homepage": "https://github.com/fernandoalves25/GrabAnything",
+      "description": "Windows app that downloads HLS, DASH, MP4 and MediaSource/blob streams from any page by watching a real Chrome window over CDP, reusing the page headers and cookies.",
+      "category": [
+        "protocols-transport--hls-tools"
+      ],
+      "tags": [
+        "HLS",
+        "DASH",
+        "MSE",
+        "downloader",
+        "Chrome DevTools Protocol"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
