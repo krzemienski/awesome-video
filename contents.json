@@ -63937,6 +63937,20 @@
         "intro-learning--learning-resources"
       ],
       "tags": []
+    },
+    {
+      "title": "FreeAIClipping Video to SRT",
+      "description": "Browser-local subtitle generator and video micro-tool suite for extracting timestamped SRT captions, burning in subtitles, and framing vertical clips locally without uploading raw video files.",
+      "homepage": "https://freeaiclipping.net/tools/video-to-srt",
+      "category": [
+        "general-tools"
+      ],
+      "tags": [
+        "video",
+        "subtitles",
+        "srt",
+        "captions"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
