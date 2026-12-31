@@ -706,6 +706,18 @@
   ],
   "projects": [
     {
+      "title": "Tanglement free cinematic LUTs",
+      "description": "Six free 33-point .cube looks for video editors, each with a before and after still.",
+      "homepage": "https://tanglement.ai/cine-luts/free-luts/?utm_source=awesome-video&utm_medium=directory&utm_campaign=places-1231",
+      "category": [
+        "media-tools--color-grading-correction-tools"
+      ],
+      "tags": [
+        "lut",
+        "color-grading"
+      ]
+    },
+    {
       "title": "Advanced Video Coding (AVC) Standard",
       "description": "Also known as H.264 or MPEG-4 Part 10, AVC is a widely used video compression standard that supports high-definition video and is fundamental in various streaming and broadcasting applications. This resource provides comprehensive information on AVC.",
       "homepage": "https://www.itu.int/rec/T-REC-H.264",
