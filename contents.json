@@ -63937,6 +63937,19 @@
         "intro-learning--learning-resources"
       ],
       "tags": []
+    },
+    {
+      "title": "Warmr Safe Zone Checker",
+      "homepage": "https://warmr.pt-pro.ch/en/safe-zone-checker",
+      "description": "Browser tool that overlays the Instagram Reels, TikTok and YouTube Shorts interface margins on a vertical frame, flags text that may be covered, and exports the zones as a transparent PNG. The file is processed locally.",
+      "category": [
+        "media-tools--ads-qoe--quality-testing"
+      ],
+      "tags": [
+        "vertical video",
+        "safe area",
+        "overlay"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
