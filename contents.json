@@ -63937,6 +63937,22 @@
         "intro-learning--learning-resources"
       ],
       "tags": []
+    },
+    {
+      "title": "SimpleAvc",
+      "description": "Portable 33 KB Windows GUI video converter powered by ffmpeg.exe that encodes any video to universally compatible MP4 (H.264 High@L4.1, AAC Stereo, FastStart) with exact target file size presets and 2-Pass VBR.",
+      "homepage": "https://github.com/Luciogit26/SimpleAvc",
+      "category": [
+        "encoding-codecs--ffmpeg-based-tools"
+      ],
+      "tags": [
+        "FFmpeg",
+        "H.264",
+        "AVC",
+        "video converter",
+        "portable",
+        "Windows"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
