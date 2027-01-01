@@ -63937,6 +63937,19 @@
         "intro-learning--learning-resources"
       ],
       "tags": []
+    },
+    {
+      "title": "PostyFrames",
+      "homepage": "https://github.com/xhusnain/postyframes",
+      "description": "Open-source Rust engine that renders one HTML file to MP4 without a browser, with charts, captions, sound and 3D. Coding agents can check a film before it is rendered.",
+      "category": [
+        "media-tools--batch-processing-automation"
+      ],
+      "tags": [
+        "programmatic-video",
+        "rust",
+        "html"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
