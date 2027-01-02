@@ -63937,6 +63937,21 @@
         "intro-learning--learning-resources"
       ],
       "tags": []
+    },
+    {
+      "title": "VideoToolbox 4:2:0 vs 4:2:2 10-bit Text Clarity and 120 Hz Cadence",
+      "description": "Engineering deep dive into why crisp UI text blurs under 4:2:0 chroma subsampling vs Apple Silicon hardware-accelerated VideoToolbox 4:2:2 10-bit HEVC pipelines, with 4x pixel-diff evidence and 120 Hz scroll-cadence timing diagnostics.",
+      "homepage": "https://dev.to/pin_pong/why-120-hz-scrolling-still-stuttered-and-text-blurred-when-building-a-mac-to-mac-remote-desktop-ig6",
+      "category": [
+        "intro-learning--encoding-transcoding-guides"
+      ],
+      "tags": [
+        "videotoolbox",
+        "hevc",
+        "chroma-subsampling",
+        "macos",
+        "apple-silicon"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
