@@ -63937,6 +63937,21 @@
         "intro-learning--learning-resources"
       ],
       "tags": []
+    },
+    {
+      "title": "OBS Scene Collection Path Fixer",
+      "homepage": "https://github.com/parsa-p2p/obs-scene-path-fixer",
+      "description": "Zero-dependency Python CLI (MIT) to audit and bulk-replace local file paths in exported OBS Studio Scene Collection (.json) files across sources, LUT filters, and stinger transitions.",
+      "category": [
+        "general-tools--command-line-utilities-wrappers"
+      ],
+      "tags": [
+        "obs-studio",
+        "obs",
+        "scene-collection",
+        "python",
+        "cli"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
