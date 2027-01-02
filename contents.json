@@ -63952,6 +63952,21 @@
         "python",
         "cli"
       ]
+    },
+    {
+      "title": "VideoBase AI Video Cost Calculator & Open Benchmark",
+      "homepage": "https://videobase.app/ai-video-cost-calculator",
+      "description": "Interactive AI video per-second cost calculator and open CC BY 4.0 pricing benchmark covering 270 verified configurations across 14 live video engines alongside free browser-local storyboard and frame extraction utilities.",
+      "category": [
+        "media-tools--ai-machine-learning-tools"
+      ],
+      "tags": [
+        "ai-video",
+        "pricing-benchmark",
+        "cost-calculator",
+        "storyboard",
+        "browser-tools"
+      ]
     }
   ],
   "ios_app_link": "https://apps.apple.com/app/awesome-video/id1234567890"
