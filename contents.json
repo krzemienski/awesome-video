@@ -62955,6 +62955,23 @@
       ]
     },
     {
+      "title": "Video To Frames",
+      "homepage": "https://videotoframes.io/",
+      "description": "Extracts video frames locally in the browser and saves them as PNG, JPG, or WebP images.",
+      "category": [
+        "media-tools--conversion-format-tools"
+      ],
+      "tags": [
+        "video",
+        "frame extraction",
+        "PNG",
+        "JPG",
+        "WebP",
+        "browser tool",
+        "client-side"
+      ]
+    },
+    {
       "title": "dodocast HLS Test Streams",
       "homepage": "https://dodocast.com/tools/hls-test-streams",
       "description": "Six public HLS test streams with open CORS, made from one 38-second clip: fMP4 and MPEG-TS ladders, AES-128 with a public test key, byte ranges, a media playlist without a master, and audio only. The main fMP4 stream goes up to 1080p and has WebVTT subtitles in five languages.",
